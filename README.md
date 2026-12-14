@@ -2,6 +2,14 @@
 
 Next.js und TypeScript mit Supabase. Frühe Beta für Fahrzeugauswahl, Serviceheft und Schrittansicht. Die Zahl der Modellvorschläge ist unabhängig von der Anzahl verfügbarer Anleitungen.
 
+## GitHub Pages
+
+[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/)
+
+GitHub Pages veröffentlicht den Hauptordner von main. Nach Änderungen an der Anwendung mit Node 24 erst npm ci und dann npm run pages ausführen. Die erzeugten Dateien index.html, pages.css, pages.js, fonts-LICENSE.txt und sw.js zusammen mit den Quellen committen. Die Datei .nojekyll bleibt im Hauptordner. Die Bilder liegen in public. Das Frontend läuft vollständig statisch, die Datenbank und Anmeldung verwenden weiterhin Supabase.
+
+Für E-Mail-Bestätigung und OAuth in Supabase https://zzfizez-ux.github.io/Repair-Fix/ als Site URL und erlaubte Weiterleitung verwenden.
+
 ## Lokal starten
 
 Node 24, npm ci, npm run dev. Für den Offline-Test npm run build und npm start verwenden. Bei lokaler Ausführung in einer isolierten Umgebung gegebenenfalls npm start -- -H 127.0.0.1 verwenden.

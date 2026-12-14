@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { vehicles, langs, labels, basics, Guide } from "./data";
 import { Admin, Toolbox } from "./tools";
+import sample from "./example.json";
 import { db } from "./db";
 const empty = {
   brand: "",
@@ -76,10 +77,10 @@ export default function Home() {
     }
   }
   useEffect(() => {
-    Light(localStorage.theme === "light");
-    L(Number(localStorage.lang) || 0);
+    Light(localStorage.rf_theme === "light");
+    L(labels[Number(localStorage.rf_lang)] ? Number(localStorage.rf_lang) : 0);
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator)
-      navigator.serviceWorker.register("/sw.js");
+      navigator.serviceWorker.register("./sw.js");
     const { data } = db.auth.onAuthStateChange((_, s) => {
       U(s?.user.id || "");
       E(s?.user.email || "");
@@ -98,9 +99,9 @@ export default function Home() {
     Cars([]);
     I("");
     V(empty);
-    G([]);
+    G(JSON.parse(localStorage.rf_offlineGuides || "null") ?? sample);
     Posts([]);
-    if (!uid) Cars(JSON.parse(localStorage.cars || "[]"));
+    if (!uid) Cars(JSON.parse(localStorage.rf_cars || "[]"));
     else {
       db.from("editors")
         .select("id")
@@ -128,10 +129,10 @@ export default function Home() {
         if (active) {
           if (data) {
             G(data);
-            localStorage.offlineGuides = JSON.stringify(
+            localStorage.rf_offlineGuides = JSON.stringify(
               data.filter((g) => g.published),
             );
-          } else G(JSON.parse(localStorage.offlineGuides || "[]"));
+          }
         }
       });
     db.from("posts")
@@ -172,7 +173,7 @@ export default function Home() {
     const next = cars.filter((c) => c.id !== key);
     if (!remove) next.unshift(car);
     Cars(next);
-    if (!uid) localStorage.cars = JSON.stringify(next);
+    if (!uid) localStorage.rf_cars = JSON.stringify(next);
     if (remove) {
       V(empty);
       I("");
@@ -302,7 +303,7 @@ export default function Home() {
                 value={l}
                 onChange={(e) => {
                   L(+e.target.value);
-                  localStorage.lang = e.target.value;
+                  localStorage.rf_lang = e.target.value;
                 }}
               >
                 {langs.map((x, i) => (
@@ -316,7 +317,7 @@ export default function Home() {
               aria-label="Design"
               onClick={() => {
                 Light(!light);
-                localStorage.theme = light ? "dark" : "light";
+                localStorage.rf_theme = light ? "dark" : "light";
               }}
             >
               {light ? <Moon /> : <Sun />}
@@ -789,7 +790,10 @@ export default function Home() {
                       const { data, error } = signup
                         ? await db.auth.signUp({
                             ...creds,
-                            options: { emailRedirectTo: location.origin },
+                            options: {
+                              emailRedirectTo: new URL("./", location.href)
+                                .href,
+                            },
                           })
                         : await db.auth.signInWithPassword(creds);
                       if (error) M(error.message);
@@ -824,7 +828,9 @@ export default function Home() {
                       onClick={() =>
                         db.auth.signInWithOAuth({
                           provider,
-                          options: { redirectTo: location.origin },
+                          options: {
+                            redirectTo: new URL("./", location.href).href,
+                          },
                         })
                       }
                     >
