@@ -1,0 +1,293 @@
+import { useId } from "react";
+export const series: Record<string, string[]> = {
+  "stud-mat": [
+    "Fußraum freimachen",
+    "Matte lösen",
+    "Druckknöpfe befestigen",
+    "Pedalweg kontrollieren",
+  ],
+  "hatch-shelf": [
+    "Gepäck sichern",
+    "Aufhänger lösen",
+    "Abdeckung herausziehen",
+    "Schienen treffen",
+    "Aufhänger einrasten",
+  ],
+  "twin-lug": [
+    "Aufnahme vergleichen",
+    "Wechselposition erreichen",
+    "Blatt ausclipsen",
+    "Beide Zapfen einsetzen",
+    "Sitz prüfen",
+  ],
+  "h7-low": [
+    "Licht aus und abkühlen lassen",
+    "Radhaus öffnen",
+    "Deckel und Fassung lösen",
+    "Lampe wechseln",
+    "Fassung und Deckel verriegeln",
+    "Radhaus schließen",
+  ],
+};
+export function Diagram({ kind, n }: { kind: string; n: number }) {
+  const id = useId().replaceAll(":", "");
+  const accent = "#ff812f",
+    fill = "#475261";
+  const arrow = (d: string) => (
+    <path
+      d={d}
+      stroke={accent}
+      fill="none"
+      strokeWidth="4"
+      markerEnd={"url(#end" + id + ")"}
+    />
+  );
+  const text = (x: number, y: number, t: string) => (
+    <text
+      fontSize="16"
+      stroke="none"
+      fill="#fafafa"
+      fontWeight="600"
+      textAnchor="middle"
+      x={x}
+      y={y}
+    >
+      {t}
+    </text>
+  );
+  const check = (
+    <path
+      stroke="#6de1a3"
+      strokeWidth="6"
+      fill="none"
+      d="M352 98l13 13 32-35"
+    />
+  );
+  const head = series[kind]?.[n] || "Zündung aus";
+  return (
+    <svg className="sketch" role="img" aria-label={head} viewBox="0 0 440 194">
+      <defs>
+        <marker
+          id={"end" + id}
+          markerWidth="4"
+          markerHeight="4"
+          refX="3.3"
+          refY="2"
+          orient="auto"
+        >
+          <path fill={accent} d="M0 0L4 2L0 4Z" />
+        </marker>
+      </defs>
+      <g stroke="#c1ccd9" strokeWidth="2" fill={fill} strokeLinejoin="round">
+        {kind === "stud-mat" && (
+          <>
+            <path d="M99 164L127 28H276L321 164Z" fill="#1e252d" />
+            {[160, 236].map((x) => (
+              <g key={x}>
+                <rect x={x} y="14" width="23" height="43" rx="6" />
+                <path d={"M" + (x + 5) + " 27h13m-13 9h13m-13 9h13"} />
+              </g>
+            ))}
+            <path d="M112 154L133 76H277L301 154Z" />
+            <path d="M149 88H262M145 99H267M142 110H271" stroke="#8594a6" />
+            {[158, 251].map((x) => (
+              <g key={x}>
+                <circle cx={x} cy="134" r="10" stroke={accent} fill="#12171e" />
+                {n === 1 && arrow("M" + x + " 119v-37")}
+                {n === 2 && arrow("M" + x + " 82v37")}
+              </g>
+            ))}
+            {n === 0 && arrow("M340 77v70")}
+            {n === 3 && (
+              <>
+                {check}
+                <path d="M122 66h159" stroke={accent} strokeDasharray="5 4" />
+              </>
+            )}
+            {text(
+              211,
+              186,
+              [
+                "Sitz zurück",
+                "An den Haltern anheben",
+                "Beide Seiten andrücken",
+                "Abstand zu den Pedalen",
+              ][n],
+            )}
+          </>
+        )}
+        {kind === "hatch-shelf" && (
+          <>
+            <path d="M45 145L119 29H321L395 145Z" fill="#1c252d" />
+            {[0, 1].map((i) => (
+              <path
+                key={i}
+                d={i ? "M319 45L378 139" : "M121 45L62 139"}
+                stroke={accent}
+                strokeWidth="6"
+              />
+            ))}
+            <path
+              d={
+                n === 2 ? "M108 87H332L389 164H51Z" : "M124 54H316L361 125H79Z"
+              }
+            />
+            {n === 0 && (
+              <>
+                <rect x="177" y="58" width="86" height="56" rx="5" />
+                <path
+                  d="M193 58V114M247 58V114"
+                  stroke={accent}
+                  strokeWidth="6"
+                />
+                {text(220, 178, "Ladung separat sichern")}
+              </>
+            )}
+            {(n === 1 || n === 4) && (
+              <>
+                {[93, 347].map((x, i) => (
+                  <g key={x}>
+                    <path
+                      d={"M" + x + " 117V45"}
+                      stroke={accent}
+                      strokeWidth="4"
+                    />
+                    <circle cx={x} cy="32" r="12" />
+                    {arrow(
+                      "M" +
+                        (x + (i ? 27 : -27)) +
+                        (n === 1 ? " 78V31" : " 25V75"),
+                    )}
+                  </g>
+                ))}
+                {text(
+                  221,
+                  173,
+                  n === 1 ? "Anheben und aushängen" : "Nach unten einrasten",
+                )}
+              </>
+            )}
+            {(n === 2 || n === 3) && (
+              <>
+                {[160, 280].map((x) => (
+                  <g key={x}>
+                    {arrow("M" + x + (n === 2 ? " 101V153" : " 111V60"))}
+                  </g>
+                ))}
+                {text(220, 20, "Rücksitz")}
+                {text(220, 186, "Heckklappe")}
+              </>
+            )}
+          </>
+        )}
+        {kind === "twin-lug" && (
+          <>
+            <path d="M35 164H401" stroke="#81b5cf" strokeWidth="5" />
+            <g
+              transform={
+                n === 1
+                  ? "rotate(17 377 137)"
+                  : "translate(0 " + (n === 4 ? "44" : "0") + ")"
+              }
+            >
+              <path d="M167 47H314L385 81V95L303 73H248V60H193V73H167Z" />
+              <g
+                transform={
+                  "translate(0 " + (n === 2 || n === 3 ? "51" : "0") + ")"
+                }
+              >
+                <path d="M62 88Q200 73 351 88L351 101Q200 88 62 101Z" />
+                <rect
+                  x="193"
+                  y="63"
+                  width="55"
+                  height="17"
+                  rx="6"
+                  fill="#222831"
+                />
+                {[201, 240].map((x) => (
+                  <circle
+                    key={x}
+                    cx={x}
+                    cy="70"
+                    r="6"
+                    fill={accent}
+                    stroke="none"
+                  />
+                ))}
+              </g>
+            </g>
+            {n === 0 && (
+              <>
+                {text(218, 22, "Zwei Zapfen")}
+                {arrow("M201 30V57")}
+                {arrow("M240 30V57")}
+              </>
+            )}
+            {n === 1 && arrow("M95 134Q61 110 64 63")}
+            {(n === 2 || n === 3) && (
+              <>
+                {arrow(n === 2 ? "M218 77V108" : "M218 108V77")}
+                {text(219, 25, n === 2 ? "Vom Arm weg" : "Zum Arm hin")}
+              </>
+            )}
+            {n === 4 && check}
+            {text(213, 187, "Heckscheibe")}
+          </>
+        )}
+        {kind === "h7-low" && (
+          <>
+            {n === 0 || n === 3 ? (
+              <>
+                <path
+                  d="M194 106V46Q194 25 218 25Q242 25 242 46V106Z"
+                  fill="#849eb34d"
+                />
+                <path d="M212 104V55H225V104" fill="none" />
+                <path d="M178 105H258V114H239V137H197V114H178ZM203 137V153H211V137M225 137V153H233V137" />
+                {n === 0 ? (
+                  <>
+                    {text(100, 80, "Licht aus")}
+                    {text(328, 80, "Abkühlen")}
+                  </>
+                ) : (
+                  <>
+                    {arrow("M110 109H165")}
+                    {text(86, 92, "Sockel")}
+                    {text(333, 66, "Glas frei")}
+                  </>
+                )}
+                {text(218, 180, "H7 · 55 W")}
+              </>
+            ) : (
+              <>
+                <circle cx="219" cy="94" r="58" />
+                <circle cx="219" cy="94" r="47" fill="#212932" />
+                <rect x="185" y="86" width="68" height="16" rx="4" />
+                {arrow(
+                  n < 3
+                    ? "M293 105A76 76 0 0 0 151 64"
+                    : "M145 105A76 76 0 0 1 287 64",
+                )}
+                {text(
+                  220,
+                  181,
+                  n < 3 ? "Gegen den Uhrzeigersinn" : "Im Uhrzeigersinn",
+                )}
+                {text(73, 98, n === 1 || n === 5 ? "Radhaus" : "Gehäuse")}
+                {n === 5 && check}
+              </>
+            )}
+          </>
+        )}
+        {kind === "off" && (
+          <>
+            <circle cx="220" cy="82" r="46" />
+            <path d="M220 49V82" stroke={accent} strokeWidth="5" />
+            {text(220, 162, "Zündung und Wischer aus")}
+          </>
+        )}
+      </g>
+    </svg>
+  );
+}

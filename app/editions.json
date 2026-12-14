@@ -1,0 +1,23 @@
+[
+  {
+    "digest": "7289504b21f150c93ef4d743430e1a856b86660ee96fe2a0ee1884465b994ea9",
+    "model": "A-Klasse",
+    "variant": "W177 Schrägheck · 03/2019",
+    "year": 2019,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-a-class-hatchback-2019-march-w177-mbux-owners-manual-1.pdf"
+  },
+  {
+    "digest": "4000d25c0b98fedd4e9f69e6c46a639a54c15b82562adef2619c1263360b06c0",
+    "model": "B-Klasse",
+    "variant": "W247 Sports Tourer · 09/2019",
+    "year": 2019,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2019-september-w247-mbux-owners-manual-1.pdf"
+  },
+  {
+    "digest": "c57696645bf9a3995908fafd64f0aca9c022e994c5ead36155d1a841242e5c59",
+    "model": "E-Klasse",
+    "variant": "S213 T-Modell · 09/2016",
+    "year": 2016,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf"
+  }
+]

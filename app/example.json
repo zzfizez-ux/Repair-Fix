@@ -45,6 +45,170 @@
           "2": "Parke sicher. Schalte Wischer und Motor aus und zieh den Zündschlüssel ab. Diese Variante gilt nur für Fahrzeuge mit Zündschlüssel."
         },
         "approved": true
+      },
+      {
+        "brand": "Mercedes-Benz",
+        "model": "E-Klasse",
+        "year_start": 2016,
+        "year_end": 2016,
+        "variant": "S213 T-Modell · 09/2016 · Heckwischer mit zwei Clips",
+        "printed_page": 138,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf#page=141",
+        "approved": true,
+        "changes": {
+          "2": "Parke sicher. Schalte den Heckwischer und die Zündung aus. Warte, bis der Wischer stillsteht."
+        }
+      }
+    ]
+  },
+  {
+    "id": "427ba20f-1246-50d7-af4b-42d1a01a99c8",
+    "illustration": "stud-mat",
+    "title": "Fußmatte ausbauen und befestigen",
+    "category": "Innenraum",
+    "tools": "Passende Fußmatte mit Druckknöpfen · kein Spezialwerkzeug",
+    "steps": [
+      "Stelle das Auto sicher ab. Schiebe den Sitz zurück und räume den Fußraum frei. Verwende nie mehrere Matten übereinander.",
+      "Hebe die Matte an den Druckknöpfen von den Bodenhaltern ab. Nimm sie vollständig heraus.",
+      "Lege die passende Matte flach hin. Richte beide Druckknöpfe über den Haltern aus und drücke sie fest.",
+      "Prüfe, ob die Matte fest sitzt und kein Pedal behindert. Stelle den Sitz wieder ein. Wenn die Matte verrutscht oder den Pedalweg einschränkt, fahre nicht los."
+    ],
+    "published": true,
+    "brand": "Mercedes-Benz",
+    "model": "A-Klasse",
+    "year_start": 2019,
+    "year_end": 2019,
+    "variant": "W177 Schrägheck · 03/2019",
+    "printed_page": 132,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-a-class-hatchback-2019-march-w177-mbux-owners-manual-1.pdf#page=135",
+    "guide_fitments": [
+      {
+        "approved": true,
+        "changes": {},
+        "brand": "Mercedes-Benz",
+        "model": "B-Klasse",
+        "year_start": 2019,
+        "year_end": 2019,
+        "variant": "W247 Sports Tourer · 09/2019",
+        "printed_page": 140,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2019-september-w247-mbux-owners-manual-1.pdf#page=143"
+      },
+      {
+        "approved": true,
+        "changes": {},
+        "brand": "Mercedes-Benz",
+        "model": "E-Klasse",
+        "year_start": 2016,
+        "year_end": 2016,
+        "variant": "S213 T-Modell · 09/2016",
+        "printed_page": 124,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf#page=127"
+      }
+    ]
+  },
+  {
+    "id": "cfe4f91b-ef18-52d9-b654-d47cd89dfe09",
+    "illustration": "hatch-shelf",
+    "title": "Gepäckraumabdeckung aus- und einbauen",
+    "category": "Karosserie",
+    "tools": "Feste Abdeckung mit Aufhängern und seitlichen Führungen · kein Spezialwerkzeug",
+    "steps": [
+      "Stelle das Auto ab und öffne die Heckklappe vollständig. Räume die Abdeckung leer. Sie sichert keine Ladung. Befestige Gepäck separat.",
+      "Hebe die Aufhänger an der Heckklappe aus ihrer unteren Rastposition und hänge sie aus. Halte die Abdeckung dabei fest.",
+      "Schwenke die Abdeckung nach unten und ziehe sie in Richtung Kofferraumöffnung aus den Führungen.",
+      "Lege die Abdeckung wieder auf beide seitlichen Schienen. Schiebe sie mit beiden Händen gleichmäßig nach vorn, bis sie einrastet.",
+      "Schwenke die Abdeckung hoch. Führe die Aufhänger durch die obere Öffnung und ziehe sie nach unten, bis sie sitzen. Prüfe beide Seiten. Belaste die Abdeckung mit höchstens 2,5 kg."
+    ],
+    "published": true,
+    "brand": "Mercedes-Benz",
+    "model": "A-Klasse",
+    "year_start": 2019,
+    "year_end": 2019,
+    "variant": "W177 Schrägheck · 03/2019",
+    "printed_page": 117,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-a-class-hatchback-2019-march-w177-mbux-owners-manual-1.pdf#page=120",
+    "guide_fitments": [
+      {
+        "approved": true,
+        "changes": {},
+        "brand": "Mercedes-Benz",
+        "model": "B-Klasse",
+        "year_start": 2019,
+        "year_end": 2019,
+        "variant": "W247 Sports Tourer · 09/2019",
+        "printed_page": 124,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2019-september-w247-mbux-owners-manual-1.pdf#page=127"
+      }
+    ]
+  },
+  {
+    "id": "2565f81a-e773-57f1-9b67-52ac450b4796",
+    "illustration": "twin-lug",
+    "title": "Heckwischer mit zwei Zapfen wechseln",
+    "category": "Wartung",
+    "tools": "Passendes Wischerblatt mit zwei Zapfen · kein Spezialwerkzeug",
+    "steps": [
+      "Prüfe die Aufnahme am neuen Blatt. Sie muss zwei Zapfen haben. Stelle das Fahrzeug sicher ab und schalte Wischer und Zündung aus.",
+      "Hebe den Arm von der Heckscheibe, bis er in der Wechselposition einrastet. Halte ihn fest, damit er nicht auf das Glas schlägt.",
+      "Löse das Blatt aus der Halterung und ziehe es vom angehobenen Arm weg. Heble nicht an der Aufnahme.",
+      "Setze beide Zapfen des neuen Blatts an der Halterung an. Drücke das Blatt zum Arm hin, bis es einrastet.",
+      "Prüfe den festen Sitz. Nur wenn das Blatt sicher hält, führe den Arm aus der Wechselposition vorsichtig auf die Scheibe zurück."
+    ],
+    "published": true,
+    "brand": "Mercedes-Benz",
+    "model": "A-Klasse",
+    "year_start": 2019,
+    "year_end": 2019,
+    "variant": "W177 Schrägheck · 03/2019",
+    "printed_page": 148,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-a-class-hatchback-2019-march-w177-mbux-owners-manual-1.pdf#page=151",
+    "guide_fitments": [
+      {
+        "approved": true,
+        "changes": {},
+        "brand": "Mercedes-Benz",
+        "model": "B-Klasse",
+        "year_start": 2019,
+        "year_end": 2019,
+        "variant": "W247 Sports Tourer · 09/2019",
+        "printed_page": 157,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2019-september-w247-mbux-owners-manual-1.pdf#page=160"
+      }
+    ]
+  },
+  {
+    "id": "165e0f46-1d07-583d-83be-af2292b3fdd9",
+    "illustration": "h7-low",
+    "title": "Abblendlicht wechseln · H7 Halogen",
+    "category": "Elektrik",
+    "tools": "H7 55 W · saubere Handschuhe · nur für Halogenscheinwerfer mit rundem Radhausdeckel",
+    "steps": [
+      "Nur für Halogenscheinwerfer. Stelle das Auto sicher ab und schlage das betroffene Vorderrad nach innen ein. Schalte Licht und Zündung aus. Lass Lampe, Stecker und Gehäuse vollständig abkühlen.",
+      "Drehe die runde Abdeckung im vorderen Radhaus nach links und nimm sie ab. Ist der Zugang anders aufgebaut, stoppe hier.",
+      "Identifiziere den Deckel des Abblendlichts anhand der Abbildung im Handbuch. Drehe ihn gegen den Uhrzeigersinn ab. Löse dann die Fassung ebenfalls gegen den Uhrzeigersinn und ziehe sie heraus.",
+      "Ziehe die alte Lampe aus der Fassung. Verwende nur eine trockene, unbeschädigte H7 mit 55 W, die nicht heruntergefallen ist. Berühre das Glas nicht mit bloßen Fingern. Setze die Lampe so ein, dass der Sockel ganz aufliegt.",
+      "Setze die Fassung ein und drehe sie im Uhrzeigersinn fest. Drücke den Gehäusedeckel an und drehe ihn ebenfalls im Uhrzeigersinn zu.",
+      "Setze die Radhausabdeckung wieder ein und drehe sie nach rechts, bis sie einrastet. Prüfe das Abblendlicht vor der Fahrt. Bei unsicherem Sitz oder falschem Lichtbild lass es in der Werkstatt prüfen."
+    ],
+    "published": true,
+    "brand": "Mercedes-Benz",
+    "model": "A-Klasse",
+    "year_start": 2019,
+    "year_end": 2019,
+    "variant": "W177 Schrägheck · 03/2019 · Halogen mit rundem Radhausdeckel",
+    "printed_page": 144,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-a-class-hatchback-2019-march-w177-mbux-owners-manual-1.pdf#page=147",
+    "guide_fitments": [
+      {
+        "approved": true,
+        "changes": {},
+        "brand": "Mercedes-Benz",
+        "model": "B-Klasse",
+        "year_start": 2019,
+        "year_end": 2019,
+        "variant": "W247 Sports Tourer · 09/2019 · Halogen mit rundem Radhausdeckel",
+        "printed_page": 153,
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-b-class-sports-tourer-2019-september-w247-mbux-owners-manual-1.pdf#page=156"
       }
     ]
   }

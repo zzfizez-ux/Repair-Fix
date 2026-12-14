@@ -1,4 +1,5 @@
 "use client";
+import { series } from "./Diagrams";
 import { useEffect, useRef, useState } from "react";
 import {
   BookOpen,
@@ -70,10 +71,12 @@ export default function Home() {
     [step, S] = useState(0),
     [level, D] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
-  const isWiper =
-    guide.illustration === "rear-two-clips" && guide.steps.length === 6;
+  const illustratedGuide =
+    (guide.illustration === "rear-two-clips" && guide.steps.length === 6) ||
+    series[guide.illustration || ""]?.length === guide.steps.length;
   useEffect(() => {
     function deepLink() {
+      if (location.hash === "#konto") go("login");
       if (location.hash === "#handbuch") go("reader");
       if (location.hash === "#s205-heckwischer") open(sample[0]);
     }
@@ -87,7 +90,7 @@ export default function Home() {
     window.speechSynthesis?.cancel();
     if (!p) {
       dialog.current?.close();
-      if (["#handbuch", "#s205-heckwischer"].includes(location.hash))
+      if (["#konto", "#handbuch", "#s205-heckwischer"].includes(location.hash))
         history.replaceState(null, "", location.pathname + location.search);
     } else {
       dialog.current?.showModal();
@@ -121,11 +124,18 @@ export default function Home() {
     Posts([]);
     if (!uid) Cars(JSON.parse(localStorage.rf_cars || "[]"));
     else {
-      db.from("editors")
-        .select("id")
-        .then(({ data }) => {
-          if (active) AdminMode(!!data?.length);
-        });
+      db.rpc("rf_editor_access").then(({ data, error }) => {
+        if (!active) return;
+        if (error) {
+          M("Rollenprüfung fehlgeschlagen. Bitte erneut anmelden.");
+          return;
+        }
+        AdminMode(data === true);
+        if (data === true) {
+          Reload((n) => n + 1);
+          if (location.hash === "#konto") go("admin");
+        }
+      });
       db.from("garage")
         .select("id,vehicle")
         .then(({ data, error }) => {
@@ -703,7 +713,7 @@ export default function Home() {
               )}
             </>
           )}
-          {isWiper && (panel === "guide" || panel === "work") && (
+          {illustratedGuide && (panel === "guide" || panel === "work") && (
             <Illustrated
               step={step}
               move={move}
@@ -714,7 +724,7 @@ export default function Home() {
           )}
           {panel === "guide" && (
             <>
-              {!isWiper && (
+              {!illustratedGuide && (
                 <>
                   <h2>{guide.title}</h2>
                   <small>{guide.variant}</small>
@@ -757,7 +767,7 @@ export default function Home() {
               )}
             </>
           )}
-          {!isWiper && panel === "work" && (
+          {!illustratedGuide && panel === "work" && (
             <>
               <h2>{guide.title}</h2>
               <select value={level} onChange={(e) => D(+e.target.value)}>
@@ -808,6 +818,11 @@ export default function Home() {
           {panel === "login" && (
             <>
               <h2>{email || t[4]}</h2>
+              {admin && (
+                <button className="hot" onClick={() => go("admin")}>
+                  Redaktion öffnen
+                </button>
+              )}
               {uid ? (
                 <button
                   onClick={async () => {
@@ -840,8 +855,12 @@ export default function Home() {
                           })
                         : await db.auth.signInWithPassword(creds);
                       if (error) M(error.message);
-                      else if (data.session) go("garage");
-                      else M("Bitte prüfe dein E-Mail-Postfach.");
+                      else if (data.session)
+                        go(location.hash === "#konto" ? "login" : "garage");
+                      else
+                        M(
+                          "Bestätige deine Adresse über die E-Mail und melde dich danach hier mit deinem Passwort an.",
+                        );
                     }}
                   >
                     <input

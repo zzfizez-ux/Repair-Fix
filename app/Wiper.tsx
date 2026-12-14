@@ -1,3 +1,4 @@
+import { series, Diagram } from "./Diagrams";
 import { useId } from "react";
 import {
   ArrowRight,
@@ -10,7 +11,7 @@ import {
   Wrench,
 } from "lucide-react";
 import type { Guide } from "./data";
-const names = [
+const originalNames = [
   "Halterung prüfen",
   "Fahrzeug ausschalten",
   "Arm anheben",
@@ -273,11 +274,24 @@ export function Illustrated({
   work: boolean;
   go: (s: string) => void;
 }) {
+  const kind = guide.illustration || "";
+  const names = series[kind] || originalNames;
+  const eClass = guide.model === "E-Klasse";
+  const draw = (n: number) =>
+    series[kind] ? (
+      <Diagram kind={kind} n={n} />
+    ) : eClass && n === 1 ? (
+      <Diagram kind="off" n={n} />
+    ) : (
+      <Sketch keyOnly={keyOnly} n={n} />
+    );
   const keyOnly = guide.variant?.includes("Zündschlüssel") || false;
   const tip = (i: number) =>
-    keyOnly && i === 1
-      ? "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt."
-      : hints[i];
+    eClass && i === 1
+      ? "Warte, bis der Wischer vollständig stillsteht."
+      : keyOnly && i === 1
+        ? "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt."
+        : hints[i];
   const start = (n: number) => {
     move(n);
     go("work");
@@ -305,8 +319,7 @@ export function Illustrated({
           <div className="kit">
             <Wrench size={20} />
             <span>
-              <strong>Passendes Heckwischerblatt</strong>
-              <small>Kein Spezialwerkzeug nötig</small>
+              <strong>{guide.tools}</strong>
             </span>
           </div>
           <button className="hot" onClick={() => start(step)}>
@@ -315,7 +328,7 @@ export function Illustrated({
               : "Werkstattmodus starten"}{" "}
             <ArrowRight size={19} />
           </button>
-          <h3>Die 6 Schritte im Überblick</h3>
+          <h3>Die {names.length} Schritte im Überblick</h3>
           {names.map((x, i) => (
             <section className="instruction" key={x}>
               <button className="jump" onClick={() => start(i)}>
@@ -323,14 +336,16 @@ export function Illustrated({
                 {x}
                 <ArrowRight size={17} />
               </button>
-              <Sketch keyOnly={keyOnly} n={i} />
+              {draw(i)}
               <p>{guide.steps[i]}</p>
-              <details>
-                <summary>
-                  {i === 3 ? "Was tun, wenn es klemmt?" : "Tipp anzeigen"}
-                </summary>
-                {tip(i)}
-              </details>
+              {!series[kind] && (
+                <details>
+                  <summary>
+                    {i === 3 ? "Was tun, wenn es klemmt?" : "Tipp anzeigen"}
+                  </summary>
+                  {tip(i)}
+                </details>
+              )}
             </section>
           ))}
         </>
@@ -350,12 +365,14 @@ export function Illustrated({
           </div>
           <section aria-live="polite">
             <h3>{names[step]}</h3>
-            <Sketch keyOnly={keyOnly} n={step} />
+            {draw(step)}
             <p>{guide.steps[step]}</p>
-            <details key={step}>
-              <summary>Tipp anzeigen</summary>
-              {tip(step)}
-            </details>
+            {!series[kind] && (
+              <details key={step}>
+                <summary>Tipp anzeigen</summary>
+                {tip(step)}
+              </details>
+            )}
           </section>
           <div className="pair">
             <button onClick={() => (step ? move(step - 1) : go("guide"))}>
@@ -365,15 +382,15 @@ export function Illustrated({
             <button
               className="hot"
               onClick={() => {
-                if (step < 5) move(step + 1);
+                if (step < names.length - 1) move(step + 1);
                 else {
                   move(0);
                   go("guide");
                 }
               }}
             >
-              {step === 5 ? "Fertig" : "Weiter"}
-              {step === 5 ? <Check /> : <ArrowRight />}
+              {step === names.length - 1 ? "Fertig" : "Weiter"}
+              {step === names.length - 1 ? <Check /> : <ArrowRight />}
             </button>
           </div>
           <div className="pair">

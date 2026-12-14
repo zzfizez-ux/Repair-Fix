@@ -1,3 +1,5 @@
+import editions from "./editions.json";
+import { collect, Manual, Mode, draft } from "./importer";
 import { useEffect, useRef, useState } from "react";
 import { FileSearch, BookOpen } from "lucide-react";
 import { db } from "./db";
@@ -38,6 +40,8 @@ const topics = [
   ["Reifen", /reifenpanne|reifendruck|tyre pressure|flat tyre/i],
   ["Motoröl", /motoröl|engine oil/i],
   ["Sicherungen", /sicherungen|fuses/i],
+  ["Fußmatten", /Fußmatte|floor mat/i],
+  ["Abdeckung", /Gepäckraumabdeckung|load compartment cover/i],
   ["Filter", /luftfilter|air filter|pollenfilter/i],
 ] as const;
 export function ManualReader({
@@ -59,10 +63,18 @@ export function ManualReader({
     [url, U] = useState(""),
     [page, P] = useState(0),
     [busy, B] = useState(false);
+  const [docs, Docs] = useState<Manual[]>([]),
+    [mode, ModeSet] = useState<Mode>("auto"),
+    [lang, Lang] = useState("deu"),
+    [report, Report] = useState("");
+  const abort = useRef<AbortController | null>(null);
+  const current = docs.find((d) => d.digest === digest);
+  const proposal = draft(pages[page - 1] || "");
   const token = useRef(0);
   useEffect(
     () => () => {
       token.current++;
+      abort.current?.abort();
     },
     [],
   );
@@ -72,90 +84,75 @@ export function ManualReader({
     },
     [url],
   );
+  const edition = editions.find((e) => e.digest === digest);
+  const available = expandGuides(guides);
   const hit = known[digest],
     match =
       hit &&
       expandGuides(guides).find(
         (g) =>
-          g.illustration === "rear-two-clips" && g.variant?.includes(hit[0]),
+          g.model === "C-Klasse" &&
+          g.illustration === "rear-two-clips" &&
+          g.variant?.includes(hit[0]),
       );
-  async function read(f: File) {
+  function focusDoc(m: Manual, n?: number) {
+    reset?.();
+    F(m.file);
+    H(m.digest);
+    Pages(m.pages);
+    U(URL.createObjectURL(m.file));
+    P(n || known[m.digest]?.[1] || m.pages.findIndex(Boolean) + 1);
+    Q("");
+    set(
+      m.pages.filter((t) => t.length > 0).length +
+        " von " +
+        m.pages.length +
+        " Seiten mit Text" +
+        (m.failed.length ? " · Nicht erkannt: " + m.failed.join(", ") : ""),
+    );
+  }
+  async function read(files: File[]) {
+    abort.current?.abort();
+    const stop = new AbortController();
+    abort.current = stop;
     const job = ++token.current;
     reset?.();
-    F(f);
+    Docs([]);
+    F(undefined);
     H("");
     Pages([]);
     P(0);
     U("");
     Q("");
-    set("PDF wird geprüft …");
+    set("");
     B(true);
-    let task;
+    let first: Manual | undefined;
     try {
-      if (f.size > 50 * 1024 * 1024)
-        throw Error("Bitte eine PDF bis 50 MB wählen.");
-      const data = await f.arrayBuffer();
-      const hash = Array.from(
-        new Uint8Array(await crypto.subtle.digest("SHA-256", data)),
-        (b) => b.toString(16).padStart(2, "0"),
-      ).join("");
-      if (job !== token.current) return;
-      H(hash);
-      U(URL.createObjectURL(f));
-      const root = new URL("./public/", location.href);
-      const path = new URL("pdf.min.mjs", root).href;
-      const pdf = await import(/* webpackIgnore: true */ path);
-      pdf.GlobalWorkerOptions.workerSrc = new URL(
-        "pdf.worker.min.mjs",
-        root,
-      ).href;
-      task = pdf.getDocument({
-        data: new Uint8Array(data),
-        isEvalSupported: false,
-        useWorkerFetch: false,
-        disableFontFace: true,
-      });
-      const doc = await task.promise;
-      const list: string[] = [];
-      for (let i = 1; i <= doc.numPages; i++) {
-        if (job !== token.current) return;
-        if (i === 1 || i % 10 === 0)
-          set("Lese Seite " + i + " von " + doc.numPages);
-        const p = await doc.getPage(i);
-        const content = await p.getTextContent();
-        list.push(
-          content.items
-            .map((item: { str?: string }) => item.str || "")
-            .join(" ")
-            .replace(/\s+/g, " ")
-            .trim(),
-        );
-        p.cleanup();
-      }
-      if (job !== token.current) return;
-      Pages(list);
-      const count = list.filter((t) => t.length > 30).length;
-      set(
-        count
-          ? count + " von " + list.length + " Seiten mit Text"
-          : "Kein lesbarer Text. Für Scans ist eine Texterkennung nötig.",
+      const result = await collect(
+        files,
+        mode,
+        lang,
+        stop.signal,
+        (s) => {
+          if (job === token.current) Report(s);
+        },
+        (m) => {
+          if (job !== token.current) return;
+          Docs((old) => [...old, m]);
+          if (!first) {
+            first = m;
+            focusDoc(m);
+          }
+        },
       );
-      if (known[hash]) {
-        P(known[hash][1]);
-        Q("Heckwischer");
-      }
-    } catch (e) {
-      if (job === token.current) {
-        console.warn(e);
-        set(
-          f.size > 50 * 1024 * 1024
-            ? "Datei zu groß. Maximal 50 MB."
-            : "PDF nicht lesbar. Bitte eine unverschlüsselte Text-PDF in einem aktuellen Browser wählen.",
+      if (job === token.current) Report(result);
+    } catch {
+      if (job === token.current)
+        Report(
+          "Import unterbrochen. Bitte Internetverbindung und Browser prüfen.",
         );
-      }
     } finally {
       if (job === token.current) B(false);
-      await task?.destroy();
     }
   }
   const index = pages.map((text, i) => ({ text, i: i + 1 }));
@@ -172,59 +169,135 @@ export function ManualReader({
     <section className="reader">
       <h2>{pick ? "Quellenimport" : "Handbuch durchsuchen"}</h2>
       <p>
-        Suche direkt in deinem PDF. Die Datei bleibt auf deinem Gerät
+        Durchsuche mehrere PDFs auf einmal. Die Dateien bleiben auf deinem Gerät
         {pick ? ", bis du sie ausdrücklich archivierst" : ""}.
       </p>
+      <div className="pair">
+        <label>
+          Texterkennung
+          <select
+            disabled={busy}
+            value={mode}
+            onChange={(e) => ModeSet(e.target.value as Mode)}
+          >
+            <option value="auto">Automatisch</option>
+            <option value="all">Alle Seiten</option>
+            <option value="text">Nur PDF-Text</option>
+          </select>
+        </label>
+        <label>
+          Scan-Sprache
+          <select
+            disabled={busy || mode === "text"}
+            value={lang}
+            onChange={(e) => Lang(e.target.value)}
+          >
+            <option value="deu">Deutsch</option>
+            <option value="eng">English</option>
+            <option value="deu+eng">DE + EN</option>
+          </select>
+        </label>
+      </div>
       <label className="upload">
-        <FileSearch size={20} /> {file?.name || "PDF auswählen · bis 50 MB"}
+        <FileSearch size={20} /> PDFs wählen · je bis 50 MB
         <input
           type="file"
+          multiple
+          disabled={busy}
           accept="application/pdf"
           hidden
           onChange={(e) => {
-            const f = e.target.files?.[0];
-            if (f) read(f);
+            const f = Array.from(e.target.files || []);
+            if (f.length) read(f);
             e.target.value = "";
           }}
         />
       </label>
+      <small>
+        Automatisch erkennt textarme Bildseiten. Bei gemischten Scans wähle
+        „Alle Seiten“. OCR kann Zahlen und Warnungen falsch lesen.
+      </small>
+      <small className="report" aria-live="polite">
+        {report}
+      </small>
+      {docs.length > 0 && (
+        <label>
+          Datei auswählen
+          <select
+            value={digest}
+            onChange={(e) =>
+              focusDoc(docs.find((d) => d.digest === e.target.value)!)
+            }
+          >
+            {docs.map((d, i) => (
+              <option value={d.digest} key={d.digest}>
+                {i + 1} · {d.file.name} ({d.pages.length})
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       <small role="status">{status}</small>
       {!file && open && (
         <>
-          <h3>Ohne PDF ausprobieren</h3>
-          <p>
-            Mercedes-Benz C-Klasse · T-Modell S205
-            <br />
-            Wischerblatt hinten mit zwei Halteclips
-          </p>
-          {expandGuides(guides)
-            .filter(
-              (g) =>
-                g.illustration === "rear-two-clips" && g.model === "C-Klasse",
-            )
-            .map((g) => (
-              <button className="entry" key={g.source} onClick={() => open(g)}>
-                <span>
-                  {g.variant?.split(" · ").slice(1).join(" · ")}
-                  <small>
-                    Bildanleitung · Original auf Seite {g.printed_page}
-                  </small>
-                </span>
-                <BookOpen size={20} />
-              </button>
-            ))}
+          <h3>Mercedes-Benz · Bildanleitungen</h3>
+          {["A-Klasse", "B-Klasse", "C-Klasse", "E-Klasse"].map((model) => (
+            <details key={model} open={model === "A-Klasse"}>
+              <summary>
+                {model} · {available.filter((g) => g.model === model).length}{" "}
+                Zuordnungen
+              </summary>
+              {available
+                .filter((g) => g.model === model)
+                .map((g) => (
+                  <button
+                    className="entry"
+                    key={g.id + g.source}
+                    onClick={() => open(g)}
+                  >
+                    <span>
+                      {g.title}
+                      <small>
+                        {g.variant} · S. {g.printed_page}
+                      </small>
+                    </span>
+                    <BookOpen size={20} />
+                  </button>
+                ))}
+            </details>
+          ))}
         </>
       )}
       {busy && (
         <button
           onClick={() => {
             token.current++;
+            abort.current?.abort();
             B(false);
-            set("Lesen abgebrochen");
+            Report("Abgebrochen · gelesene Dateien bleiben verfügbar");
           }}
         >
           Abbrechen
         </button>
+      )}
+      {edition && (
+        <>
+          <h3>
+            {edition.model} · {edition.variant}
+          </h3>
+          {available
+            .filter((g) => g.source.startsWith(edition.source + "#"))
+            .map((g) => (
+              <button
+                key={g.id}
+                onClick={() =>
+                  open ? open(g) : P(Number(g.source.split("#page=")[1]))
+                }
+              >
+                {g.title} · S. {g.printed_page}
+              </button>
+            ))}
+        </>
       )}
       {hit && (
         <div className="kit">
@@ -241,6 +314,22 @@ export function ManualReader({
         <button className="hot" onClick={() => open(match)}>
           Bildanleitung · {match.title}
         </button>
+      )}
+      {pick && current && current.drafts.length > 0 && (
+        <details>
+          <summary>
+            {current.drafts.length} Seiten mit Entwurfsvorschlägen
+          </summary>
+          <div className="results">
+            {current.drafts.map((i) => (
+              <button key={i} onClick={() => P(i)}>
+                Seite {i} ·{" "}
+                {draft(current.pages[i - 1]).title ||
+                  draft(current.pages[i - 1]).steps[0].slice(0, 75)}
+              </button>
+            ))}
+          </div>
+        </details>
       )}
       {pages.length > 0 && (
         <>
@@ -284,7 +373,29 @@ export function ManualReader({
               <a target="_blank" rel="noreferrer" href={url + "#page=" + page}>
                 Seite {page} im PDF öffnen ↗
               </a>
-              <p>{pages[page - 1]}</p>
+              {current?.scans.includes(page) && (
+                <strong>
+                  Scan erkannt · Zahlen und Warnhinweise im Original prüfen.
+                </strong>
+              )}
+              <p style={{ whiteSpace: "pre-line" }}>{pages[page - 1]}</p>
+              {pick && (
+                <details>
+                  <summary>
+                    Automatischer Entwurf · {proposal.steps.length} Textstellen
+                  </summary>
+                  <p>
+                    {proposal.blocked
+                      ? "Technische Prüfung erforderlich."
+                      : "Ungeprüfte Auszüge. Mit dem vollständigen Original vergleichen."}
+                  </p>
+                  <ol>
+                    {proposal.steps.map((s, i) => (
+                      <li key={i}>{s}</li>
+                    ))}
+                  </ol>
+                </details>
+              )}
               {pick && file && (
                 <button
                   className="hot"
@@ -294,13 +405,39 @@ export function ManualReader({
                       digest,
                       page,
                       text: pages[page - 1],
-                      url: match && page === hit[1] ? match.source : "",
+                      url: edition
+                        ? edition.source + "#page=" + page
+                        : match && page === hit[1]
+                          ? match.source
+                          : "",
                     })
                   }
                 >
                   Seite für Entwurf auswählen
                 </button>
               )}
+            </div>
+          )}
+          {term && docs.length > 1 && (
+            <div className="row">
+              {docs
+                .filter((d) => d.digest !== digest)
+                .map((d) => {
+                  const i = d.pages.findIndex((t) =>
+                    topic ? topic[1].test(t) : normalize(t).includes(term),
+                  );
+                  return i === -1 ? null : (
+                    <button
+                      key={d.digest}
+                      onClick={() => {
+                        focusDoc(d, i + 1);
+                        Q(query);
+                      }}
+                    >
+                      Auch in {d.file.name} · S. {i + 1}
+                    </button>
+                  );
+                })}
             </div>
           )}
           {term && <h3>{hits.length} Trefferseiten</h3>}
@@ -341,6 +478,7 @@ export function Admin({
     [existing, E] = useState(""),
     [busy, B] = useState(false),
     [version, V] = useState(0);
+  const auto = draft(src?.text || "");
   const selected = guides.find((g) => g.id === existing);
   const codes =
     src?.text.match(
@@ -355,6 +493,7 @@ export function Admin({
     .map(([label]) => label);
   async function choose(s: Source) {
     S(s);
+    E("");
     V((v) => v + 1);
     N("Prüfe vorhandene Quellen …");
     const { data, error } = await db
@@ -362,9 +501,18 @@ export function Admin({
       .select("guide_id")
       .eq("digest", s.digest)
       .eq("page", s.page);
-    const similar = rear.test(s.text)
-      ? guides.find((g) => g.illustration === "rear-two-clips")
-      : undefined;
+    const similar =
+      !s.url && rear.test(s.text)
+        ? guides.find(
+            (g) =>
+              g.illustration ===
+              (/zwei zapfen|both lugs/i.test(s.text)
+                ? "twin-lug"
+                : /beide clips|both release clips/i.test(s.text)
+                  ? "rear-two-clips"
+                  : ""),
+          )
+        : undefined;
     E(data?.[0]?.guide_id || similar?.id || "");
     N(
       error?.message ||
@@ -544,19 +692,20 @@ export function Admin({
           page: "PDF-Seite",
           printed: "Gedruckte Seite",
         }).map(([k, v]) => {
+          const ed = editions.find((e) => e.digest === src?.digest);
           const hit = src && known[src.digest],
-            year = hit?.[0].slice(-4);
+            year = ed?.year || hit?.[0].slice(-4);
           const defaults: Record<string, string | number | undefined> = {
             brand: "Mercedes-Benz",
-            model: hit ? "C-Klasse" : undefined,
+            model: ed?.model || (hit ? "C-Klasse" : undefined),
             year_start: year,
             year_end: year,
-            variant: hit
-              ? "S205 T-Modell · Handbuch " + hit[0] + " · "
-              : undefined,
+            variant:
+              ed?.variant ||
+              (hit ? "S205 T-Modell · Handbuch " + hit[0] + " · " : undefined),
             source: src?.url.split("#")[0],
             page: src?.page,
-            printed: hit && src ? src.page - 3 : undefined,
+            printed: (ed || hit) && src ? src.page - 3 : undefined,
           };
           return (
             <label key={k}>
@@ -590,16 +739,34 @@ export function Admin({
           </details>
         ) : (
           <>
-            <input required name="title" placeholder="Reparatur" />
+            {src && (
+              <p>
+                {auto.blocked
+                  ? "Sicherheitsrelevante Seite. Bitte fachlich prüfen und manuell erfassen."
+                  : "Automatischer Entwurf aus Textstellen. Prüfe Reihenfolge, Warnungen und Werte am Original. Bearbeite den Entwurf vor der Freigabe."}
+              </p>
+            )}
+            <input
+              required
+              name="title"
+              defaultValue={auto.title}
+              placeholder="Reparatur"
+            />
             <select name="category">
               {labels[0].slice(17, 27).map((x) => (
                 <option key={x}>{x}</option>
               ))}
             </select>
-            <input name="tools" required placeholder="Werkzeug und Material" />
+            <input
+              name="tools"
+              defaultValue={auto.tools}
+              required
+              placeholder="Werkzeug und Material"
+            />
             <textarea
               required
               name="steps"
+              defaultValue={auto.steps.join("\n")}
               placeholder="Eigene Kurzfassung · ein Schritt je Zeile"
             />
           </>

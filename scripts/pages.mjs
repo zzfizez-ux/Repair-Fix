@@ -110,3 +110,34 @@ for (const name of ["pdf.min.mjs", "pdf.worker.min.mjs", "LICENSE"]) {
     ),
   );
 }
+for (const [src, dest] of Object.entries({
+  "tesseract.js/dist/tesseract.esm.min.js": "ocr.mjs",
+  "tesseract.js/dist/worker.min.js": "ocr-worker.js",
+  "tesseract.js-core/tesseract-core-lstm.wasm.js": "ocr-core.js",
+  "tesseract.js/LICENSE.md": "ocr-license.md",
+  "tesseract.js-core/LICENSE": "ocr-core-license.txt",
+  "tesseract.js/dist/worker.min.js.LICENSE.txt": "worker.min.js.LICENSE.txt",
+  "tesseract.js/dist/tesseract.min.js.LICENSE.txt":
+    "tesseract.min.js.LICENSE.txt",
+}))
+  write("public/" + dest, read("node_modules/" + src));
+for (const lang of ["eng", "deu"])
+  write(
+    "public/" + lang + ".b64",
+    read(
+      "node_modules/@tesseract.js-data/" +
+        lang +
+        "/4.0.0_best_int/" +
+        lang +
+        ".traineddata.gz",
+    ).toString("base64"),
+  );
+for (const file of [
+  "openjpeg_nowasm_fallback.js",
+  "jbig2_nowasm_fallback.js",
+  "LICENSE_JBIG2",
+  "LICENSE_OPENJPEG",
+  "LICENSE_PDFJS_JBIG2",
+  "LICENSE_PDFJS_OPENJPEG",
+])
+  write("public/" + file, read("node_modules/pdfjs-dist/wasm/" + file));
