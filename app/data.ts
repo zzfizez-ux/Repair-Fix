@@ -12,7 +12,7 @@ export const vehicles: Record<string, string> = {
   KTM: "Duke|Adventure",
   "Land Rover": "Defender|Discovery|Range Rover",
   "Mercedes-Benz":
-    "A-Klasse|B-Klasse|C-Klasse|E-Klasse|G-Klasse|S-Klasse|V-Klasse|190|CLA|CLK|CLS|GLA|GLB|GLC|GLE|SL|SLK|EQA|EQB|EQC|EQS|Sprinter|Vito|Citan",
+    "A-Klasse|B-Klasse|C-Klasse|E-Klasse|G-Klasse|S-Klasse|V-Klasse|190|CLA|CLK|CLS|GLA|GLB|GLC|GLE|SL|SLC|SLK|EQA|EQB|EQC|EQS|Sprinter|Vito|Citan",
   MINI: "Cooper|Countryman",
   Opel: "Astra|Corsa|Insignia|Zafira|Vivaro|Movano",
   Peugeot: "206|207|208|308|508|2008|3008|Boxer",

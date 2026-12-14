@@ -87,15 +87,29 @@ export function ManualReader({
   const edition = editions.find((e) => e.digest === digest);
   const available = expandGuides(guides);
   const [filter, setFilter] = useState("");
-  const terms = filter.trim().toLowerCase().split(/\s+/);
+  const [area, setArea] = useState("");
+  const areas = Array.from(
+    new Set(
+      available
+        .filter((g) => g.brand === "Mercedes-Benz")
+        .map((g) => g.category),
+    ),
+  ).sort();
+  const normalizeSearch = (t: string) =>
+    t
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[- ]/g, "");
+  const terms = filter.trim().split(/\s+/).map(normalizeSearch);
   const matches = available.filter(
     (g) =>
       g.brand === "Mercedes-Benz" &&
+      (!area || area === g.category) &&
       terms.every((t) =>
-        [g.model, g.variant, g.year_start, g.title, g.category]
-          .join(" ")
-          .toLowerCase()
-          .includes(t),
+        [g.model, g.variant, g.year_start, g.title, g.category, g.tools].some(
+          (value) => normalizeSearch(String(value)).includes(t),
+        ),
       ),
   );
   const models = Array.from(new Set(matches.map((g) => g.model))).sort();
@@ -212,7 +226,7 @@ export function ManualReader({
         </label>
       </div>
       <label className="upload">
-        <FileSearch size={20} /> PDFs wählen · je bis 50 MB
+        <FileSearch size={20} /> PDFs wählen · je bis 80 MB lokal
         <input
           type="file"
           multiple
@@ -261,6 +275,25 @@ export function ManualReader({
             value={filter}
             onChange={(e) => setFilter(e.target.value)}
           />
+          <div
+            className="catalogFilters"
+            role="group"
+            aria-label="Reparaturbereich"
+          >
+            {["", ...areas].map((a) => (
+              <button
+                type="button"
+                key={a}
+                aria-pressed={a === area}
+                onClick={() => setArea(a)}
+              >
+                {a || "Alle"}
+              </button>
+            ))}
+          </div>
+          <small aria-live="polite">
+            {matches.length} Zuordnungen · {models.length} Modellreihen
+          </small>
           {models.length === 0 && (
             <p>
               Keine passende Bildanleitung. Versuche es mit weniger
@@ -268,7 +301,10 @@ export function ManualReader({
             </p>
           )}
           {models.map((model) => (
-            <details key={model} open={!!filter.trim() || model === models[0]}>
+            <details
+              key={model + area}
+              open={!!filter.trim() || model === models[0]}
+            >
               <summary>
                 {model} · {matches.filter((g) => g.model === model).length}{" "}
                 Zuordnungen
@@ -312,7 +348,11 @@ export function ManualReader({
             {edition.model} · {edition.variant}
           </h3>
           {available
-            .filter((g) => g.source.startsWith(edition.source + "#"))
+            .filter(
+              (g) =>
+                g.source.startsWith(edition.source + "#") &&
+                !(match && open && g.id === match.id),
+            )
             .map((g) => (
               <button
                 key={g.id}
@@ -517,7 +557,11 @@ export function Admin({
   const subjects = topics
     .filter(([, re]) => src && re.test(src.text))
     .map(([label]) => label);
+  const revision = useRef(0);
+  const [linked, Linked] = useState<string[]>([]);
   async function choose(s: Source) {
+    const current = ++revision.current;
+    Linked([]);
     S(s);
     E("");
     V((v) => v + 1);
@@ -527,6 +571,9 @@ export function Admin({
       .select("guide_id")
       .eq("digest", s.digest)
       .eq("page", s.page);
+    if (current !== revision.current) return;
+    const ids = (data ?? []).map((d) => d.guide_id);
+    Linked(ids);
     const similar =
       !s.url && rear.test(s.text)
         ? guides.find(
@@ -539,14 +586,16 @@ export function Admin({
                   : ""),
           )
         : undefined;
-    E(data?.[0]?.guide_id || similar?.id || "");
+    E(ids.length > 1 ? "" : ids[0] || similar?.id || "");
     N(
       error?.message ||
-        (data?.length
-          ? "Diese Seite ist bereits verknüpft."
-          : similar
-            ? "Ähnliche Anleitung gefunden. Bitte die Befestigung vergleichen."
-            : "Seite ausgewählt. Angaben vor dem Speichern prüfen."),
+        (ids.length > 1
+          ? "Mehrere Anleitungen nutzen diese Seite. Wähle die passende Zuordnung aus."
+          : data?.length
+            ? "Diese Seite ist bereits verknüpft."
+            : similar
+              ? "Ähnliche Anleitung gefunden. Bitte die Befestigung vergleichen."
+              : "Seite ausgewählt. Angaben vor dem Speichern prüfen."),
     );
   }
   async function archive() {
@@ -572,6 +621,8 @@ export function Admin({
         guides={guides}
         pick={choose}
         reset={() => {
+          revision.current++;
+          Linked([]);
           S(undefined);
           N("");
           E("");
@@ -588,12 +639,30 @@ export function Admin({
             {[...new Set([...codes, ...subjects, ...tools])].join(" · ") ||
               "Keine eindeutigen Begriffe erkannt"}
           </p>
-          <button disabled={busy} onClick={archive}>
-            PDF privat archivieren
+          <button disabled={busy || src.file.size > 52428800} onClick={archive}>
+            {src.file.size > 52428800
+              ? "Nur lokal · privates Archiv bis 50 MB"
+              : "PDF privat archivieren"}
           </button>
         </>
       )}
       <p role="status">{notice}</p>
+      {linked.length > 1 && (
+        <div className="catalogFilters">
+          {guides
+            .filter((g) => linked.includes(g.id))
+            .map((g) => (
+              <button
+                type="button"
+                aria-pressed={existing === g.id}
+                key={g.id}
+                onClick={() => E(g.id)}
+              >
+                {g.title}
+              </button>
+            ))}
+        </div>
+      )}
       <h3>Anleitung zuordnen</h3>
       <select value={existing} onChange={(e) => E(e.target.value)}>
         <option value="">Neue Anleitung</option>

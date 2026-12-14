@@ -47,5 +47,68 @@
     "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-du/pdf/mercedes-cla-coupe-2020-september-c118-mbux-owners-manual-1.pdf",
     "year": 2020,
     "digest": "959ffdff572f09012a807c362346e42d5baacd929ca5e1342b34442c09e16bbc"
+  },
+  {
+    "digest": "6128ab4f79f7f9962d8057e2588b1cb453e357e62ff96ed449d2cd2197d69817",
+    "model": "S-Klasse",
+    "variant": "W222 Limousine · 08/2015",
+    "year": 2015,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lb/pdf/mercedes-s-class-saloon-2015-august-w222-owners-manual-1.pdf"
+  },
+  {
+    "digest": "9618ec5c08477480d689beba8c8d155e7480d17c8062b0bd2725d39a886b79ee",
+    "model": "GLE",
+    "variant": "W166 SUV · 04/2016",
+    "year": 2016,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-du/pdf/mercedes-gle-suv-2016-april-w166-owners-manual-1.pdf"
+  },
+  {
+    "digest": "74f2717eda688c02df5f6dc6f74ec539392c37ac23f4b9c0c2ff52dc2ba7013c",
+    "model": "SLC",
+    "variant": "R172 Roadster · 09/2016",
+    "year": 2016,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-slk-roadster-2016-september-r172-owners-manual-1.pdf"
+  },
+  {
+    "digest": "af4187c549dd1445d2835ba234d670441cd2b15ffc89ea12ff178dbee2712331",
+    "model": "C-Klasse",
+    "variant": "S205 T-Modell · Handbuch 09/2016",
+    "year": 2016,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-c-class-estate-2016-september-s205-audio20-owners-manual-1.pdf"
+  },
+  {
+    "digest": "3ca27d826499ddcbd44dbf225e598f5906c90b95c7c45600cf00b97ed8414541",
+    "model": "C-Klasse",
+    "variant": "S205 T-Modell · Handbuch 03/2016",
+    "year": 2016,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-c-class-estate-2016-march-s205-comand-owners-manual-1.pdf"
+  },
+  {
+    "digest": "7b27b48b909e382bd2122b9620d43ceee6a78e0f0c3c00d8e4626e0b8959877b",
+    "model": "C-Klasse",
+    "variant": "S205 T-Modell · Handbuch 09/2015",
+    "year": 2015,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-c-class-estate-2015-september-s205-comand-owners-manual-1.pdf"
+  },
+  {
+    "digest": "9db7a0faa4684940a15ddf4beb69ec00e75c4478d356bec83feabe069ef11a74",
+    "model": "SL",
+    "variant": "R231 Roadster · 11/2015",
+    "year": 2015,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-jo/pdf/mercedes-sl-roadster-2015-november-r231-owners-manual-1.pdf"
+  },
+  {
+    "digest": "dbd219e0a6686f2d84842fb502385a8ad80ec25fa1c5a31cf598df5e0e9380de",
+    "model": "CLS",
+    "variant": "C218 Coupé · 08/2015",
+    "year": 2015,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-kw/pdf/mercedes-cls-coupe-2015-august-c218-owners-manual-1.pdf"
+  },
+  {
+    "digest": "a8926018fdb5926238218eb9986b8855d6f9f0ec4c7dfa88f18cf94ed958bbd3",
+    "model": "CLS",
+    "variant": "C218 Coupé · 2010",
+    "year": 2010,
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-cls-coupe-2010-c218-owners-manual-01.pdf"
   }
 ]

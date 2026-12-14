@@ -16,24 +16,24 @@ Node 24, npm ci, npm run dev. Für den Offline-Test npm run build und npm start 
 
 ## Daten und Betrieb
 
-Die SQL-Dateien unter supabase wurden im eigenen Projekt Repair-Fix bereits ausgeführt. Bei einer neuen Installation zuerst init.sql, danach example.sql, phase1.sql, mercedes.sql, editor-access.sql und expansion.sql anwenden und die URL sowie den öffentlichen Schlüssel in app/db.ts ersetzen. Niemals einen Service-Schlüssel im Frontend einsetzen. Gastdaten bleiben im Browser und werden bei der Anmeldung nicht automatisch übertragen. Der Offline-Cache enthält nur die Anwendung und veröffentlichte Anleitungen. Bei Offline-Nutzung können ältere Fassungen angezeigt werden.
+Die SQL-Dateien unter supabase wurden im eigenen Projekt Repair-Fix bereits ausgeführt. Bei einer neuen Installation zuerst init.sql, danach example.sql, phase1.sql, mercedes.sql, editor-access.sql, expansion.sql und maintenance.sql anwenden und die URL sowie den öffentlichen Schlüssel in app/db.ts ersetzen. Niemals einen Service-Schlüssel im Frontend einsetzen. Gastdaten bleiben im Browser und werden bei der Anmeldung nicht automatisch übertragen. Der Offline-Cache enthält nur die Anwendung und veröffentlichte Anleitungen. Bei Offline-Nutzung können ältere Fassungen angezeigt werden.
 
 Vor dem Livebetrieb die Site URL und zulässigen Auth-Weiterleitungen im Supabase-Dashboard auf die eigene Domain setzen. Google und Apple benötigen dort Anbieter-Konfiguration und anschließend NEXT_PUBLIC_GOOGLE bzw. NEXT_PUBLIC_APPLE mit Wert 1 beim Build. Für die Redaktion die bestätigte Zieladresse in der privaten Tabelle rf_private.editor_invites reservieren. Beim nächsten Login löst rf_editor_access die Einladung einmalig für das verifizierte E-Mail-Konto ein. Die Rolle bleibt an die Benutzer-UUID gebunden. Kein Konto erhält automatisch diese Rechte. PDFs im privaten Bucket manuals sind nur für die Redaktion bestimmt. Die Redaktion prüft Quellen, Nutzungsrechte, Varianten und alle Schritte vor Freigabe. Der Import liest Textseiten lokal mit PDF.js. Nur die ausdrückliche Archivierung überträgt das PDF in den privaten Bucket. Beim Speichern werden die Zuordnung, der SHA-256-Wert und die Seitenzahl hinterlegt. Keine personenbezogenen Daten in Beiträge eintragen.
 
 ## Prüfen
 
-- Mercedes-Benz, C-Klasse, 2016, Wartung auswählen. Vor der Bestätigung der S205-Variante darf kein spezifischer Treffer erscheinen. Bei 2015 darf nur die Variante mit Zündschlüssel erscheinen. Für 2014 darf kein Treffer erscheinen.
+- Mercedes-Benz, C-Klasse, 2016, Wartung auswählen. Vor der Bestätigung der S205-Variante darf kein spezifischer Treffer erscheinen. Beim Heckwischer 2015 darf nur die Variante mit Zündschlüssel erscheinen. Für 2014 darf kein Treffer erscheinen.
 - Als Gast Fahrzeug und Kilometerstand speichern. Offline neu laden und Garage öffnen.
 - Allgemeine Pflegeanleitung starten, zweiten Schritt aufrufen und nach dem Schließen wieder aufnehmen.
 - Vor öffentlicher Freigabe in zwei getrennten Testkonten Isolation der Garagen, E-Mail-Weiterleitung, PDF-Zugriff und Moderation überprüfen.
 
 ## Grenzen
 
-Sieben bebilderte Abläufe mit 31 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Sprachwahl übersetzt die Hauptnavigation und wichtige Bedienelemente. Fachinhalte sind deutsch. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
+14 bebilderte Abläufe mit 122 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Sprachwahl übersetzt die Hauptnavigation und wichtige Bedienelemente. Fachinhalte sind deutsch. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
 
 ## Mercedes-Import
 
-Unter [Handbuch durchsuchen](https://zzfizez-ux.github.io/Repair-Fix/#handbuch) lassen sich Text-PDFs bis 50 MB lokal durchsuchen. Sechs bekannte Ausgaben werden über den exakten Datei-Hash erkannt. Bei geänderten Dateien ist die automatische Editionszuordnung absichtlich deaktiviert. Die Suche unterstützt deutsche und englische Stichworte. Die Stapelverarbeitung überspringt identische Dateien. Tesseract erkennt deutsche und englische Scans im Browser. Automatik prüft textarme Bildseiten und überspringt die drei neueren, bereits indizierten Originale. Bei gemischten Dokumenten alle Seiten wählen. Der Import ist flüchtig. Beim Schließen der Ansicht gehen ungespeicherte Eingaben verloren.
+Unter [Handbuch durchsuchen](https://zzfizez-ux.github.io/Repair-Fix/#handbuch) lassen sich Text-PDFs bis 80 MB lokal durchsuchen. Das private Archiv ist auf 50 MB pro Datei begrenzt. 16 bekannte Ausgaben werden über den exakten Datei-Hash erkannt. Bei geänderten Dateien ist die automatische Editionszuordnung absichtlich deaktiviert. Die Suche unterstützt deutsche und englische Stichworte. Die Stapelverarbeitung überspringt identische Dateien. Tesseract erkennt deutsche und englische Scans im Browser. Automatik prüft textarme Bildseiten und überspringt die bereits indizierten Originale. Bei gemischten Dokumenten alle Seiten wählen. Der Import ist flüchtig. Beim Schließen der Ansicht gehen ungespeicherte Eingaben verloren.
 
 In der Redaktion eine PDF-Seite auswählen. Vorhandene Verknüpfungen werden über manual_sources gesucht. Treffer aus dem Text sind Vorschläge. Eine bestehende Anleitung lässt sich durch guide_fitments erweitern. Änderungen enthalten nur abweichende Schritte mit Nummerierung ab 1. Die Basisanleitung und die zusätzliche Zuordnung brauchen jeweils eine Freigabe. Die Skizzenserie rear-two-clips passt nur zur gezeigten Befestigung und Schrittfolge. Vor weiteren Freigaben alle Zeichnungen gegen die jeweilige Quelle prüfen.
 
@@ -44,3 +44,9 @@ Regeln erkennen deutsche Handlungsanweisungen und Werkzeugbegriffe. Die Redaktio
 npm run check prüft den Textentwurf und die Zuordnungen. npm run pages schreibt auch die lokalen OCR-Module und Sprachdateien in public. Das OCR-Modul benötigt die Apache-2.0-lizenzierten Tesseract.js-Pakete und die deutschen und englischen Daten von tessdata_fast aus den im Lockfile fixierten Sprachpaketen. Das Format der Sprachdateien ist Base64. recognize.js dekodiert sie nur bei Bedarf. npm run build prüft die Next.js-Version. Für GitHub Pages im Hauptordner die Ausgabe von npm run pages veröffentlichen.
 
 Für E-Mail-Bestätigungen die öffentliche Pages-Adresse inklusive Projektpfad und letztem Schrägstrich in app/db.ts und in Supabase unter Authentication → URL Configuration als Site URL und zulässiges Weiterleitungsziel eintragen.
+
+## Katalog erweitern
+
+Für jede neue Ausgabe in app/editions.json SHA-256, exakte Quelle, Baureihe und Ausgabe erfassen. Titelblatt prüfen. Das Jahr bezeichnet die Ausgabe und garantiert keine Kompatibilität. Ausrüstung und Motorvarianten direkt im Handbuch abgleichen. Nur identische Verfahren als weitere guide_fitments anhängen. Änderungen einzelner Schritte in changes mit einsbasierter Nummer erfassen. Die zugehörigen Skizzen müssen weiter passen. Gemeinsame PDF-Seiten dürfen mehrere Anleitungen belegen.
+
+Vor dem Commit die letzte veröffentlichte app/example.json als Vergleich sichern. Mit node scripts/catalog-delta.mjs PFAD_ZUR_VORVERSION die zusätzlichen SQL-Einträge ausgeben, prüfen und als eigene Migration anwenden. Das Skript bricht bei entfernten oder geänderten Bestandsdaten ab. Vor jeder Freigabe die Katalogzahlen und Variantenfälle in scripts/check.mjs aktualisieren und npm run check sowie npm run pages ausführen.

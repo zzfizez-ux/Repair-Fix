@@ -328,6 +328,10 @@ export function Illustrated({
               : "Werkstattmodus starten"}{" "}
             <ArrowRight size={19} />
           </button>
+          <small>
+            Skizzen zur Orientierung. Prüfe Ausführung und Einbauort im
+            verlinkten Original.
+          </small>
           <h3>Die {names.length} Schritte im Überblick</h3>
           {names.map((x, i) => (
             <section className="instruction" key={x}>

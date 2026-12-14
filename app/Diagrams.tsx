@@ -1,5 +1,7 @@
+import { maintenance, MaintenanceSketch } from "./Maintenance";
 import { useId } from "react";
 export const series: Record<string, string[]> = {
+  ...maintenance,
   "front-slider": [
     "Aufnahme vergleichen",
     "Wechselposition anfahren",
@@ -44,6 +46,8 @@ export const series: Record<string, string[]> = {
 };
 export function Diagram({ kind, n }: { kind: string; n: number }) {
   const id = useId().replaceAll(":", "");
+  if (Object.hasOwn(maintenance, kind))
+    return <MaintenanceSketch kind={kind} n={n} />;
   const accent = "#ff812f",
     fill = "#475261";
   const arrow = (d: string) => (

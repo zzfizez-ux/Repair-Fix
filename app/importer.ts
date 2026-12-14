@@ -66,8 +66,8 @@ export async function collect(
       let task;
       try {
         progress(prefix + "Datei prüfen");
-        if (file.size > 50 * 1024 * 1024) {
-          errors.push(file.name + " über 50 MB");
+        if (file.size > 80 * 1024 * 1024) {
+          errors.push(file.name + " über 80 MB");
           continue;
         }
         const bytes = await file.arrayBuffer();

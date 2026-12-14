@@ -252,12 +252,20 @@ export default function Home() {
     } else I(key);
     go("garage");
   }
+  function stepKey(g: Guide) {
+    return (
+      "step" +
+      uid +
+      g.id +
+      (g.illustration ? "|" + g.source + "|" + g.variant : "")
+    );
+  }
   function open(g: Guide) {
     H(g);
     S(
       Math.min(
         g.steps.length - 1,
-        Number(localStorage.getItem("step" + uid + g.id)) || 0,
+        Number(localStorage.getItem(stepKey(g))) || 0,
       ),
     );
     go("guide");
@@ -266,7 +274,7 @@ export default function Home() {
     window.speechSynthesis?.cancel();
     S(n);
     dialog.current?.scrollTo(0, 0);
-    localStorage.setItem("step" + uid + guide.id, String(n));
+    localStorage.setItem(stepKey(guide), String(n));
   }
   const complete = !!(v.brand && v.model.trim() && v.year);
   const all = expandGuides(guides);
@@ -627,7 +635,7 @@ export default function Home() {
                       <label>
                         Fahrzeugvariante
                         <select
-                          value={v.variant}
+                          value={matches.length ? v.variant : ""}
                           onChange={(e) => change("variant", e.target.value)}
                         >
                           <option value="">{t[13]}</option>
