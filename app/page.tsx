@@ -22,6 +22,7 @@ import {
 } from "lucide-react";
 import { vehicles, langs, labels, basics, Guide } from "./data";
 import { Admin, Toolbox } from "./tools";
+import { Illustrated } from "./Wiper";
 import sample from "./example.json";
 import { db } from "./db";
 const empty = {
@@ -66,12 +67,24 @@ export default function Home() {
     [step, S] = useState(0),
     [level, D] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
+  const isWiper = guide.id === sample[0].id && guide.steps.length === 6;
+  useEffect(() => {
+    function deepLink() {
+      if (location.hash === "#s205-heckwischer") open(sample[0]);
+    }
+    deepLink();
+    window.addEventListener("hashchange", deepLink);
+    return () => window.removeEventListener("hashchange", deepLink);
+  }, []);
   function go(p: string) {
     M("");
     P(p);
     window.speechSynthesis?.cancel();
-    if (!p) dialog.current?.close();
-    else {
+    if (!p) {
+      dialog.current?.close();
+      if (location.hash === "#s205-heckwischer")
+        history.replaceState(null, "", location.pathname + location.search);
+    } else {
       dialog.current?.showModal();
       dialog.current?.scrollTo(0, 0);
     }
@@ -193,6 +206,7 @@ export default function Home() {
   function move(n: number) {
     window.speechSynthesis?.cancel();
     S(n);
+    dialog.current?.scrollTo(0, 0);
     localStorage.setItem("step" + uid + guide.id, String(n));
   }
   const complete = !!(v.brand && v.model.trim() && v.year);
@@ -673,28 +687,41 @@ export default function Home() {
               )}
             </>
           )}
+          {isWiper && (panel === "guide" || panel === "work") && (
+            <Illustrated
+              step={step}
+              move={move}
+              go={go}
+              work={panel === "work"}
+              guide={guide}
+            />
+          )}
           {panel === "guide" && (
             <>
-              <h2>{guide.title}</h2>
-              <small>{guide.variant}</small>
-              {guide.source.startsWith("https://") ? (
-                <a target="_blank" rel="noreferrer" href={guide.source}>
-                  Herstellerhandbuch ↗
-                </a>
-              ) : (
-                <small>{guide.source}</small>
+              {!isWiper && (
+                <>
+                  <h2>{guide.title}</h2>
+                  <small>{guide.variant}</small>
+                  {guide.source.startsWith("https://") ? (
+                    <a target="_blank" rel="noreferrer" href={guide.source}>
+                      Herstellerhandbuch ↗
+                    </a>
+                  ) : (
+                    <small>{guide.source}</small>
+                  )}
+                  <h3>{t[3]}</h3>
+                  <p>{guide.tools}</p>
+                  <ol>
+                    {guide.steps.map((x, i) => (
+                      <li key={i}>{x}</li>
+                    ))}
+                  </ol>
+                  <button className="hot" onClick={() => go("work")}>
+                    {t[30]} <ArrowRight />
+                  </button>
+                  <button onClick={() => print()}>PDF / Drucken</button>
+                </>
               )}
-              <h3>{t[3]}</h3>
-              <p>{guide.tools}</p>
-              <ol>
-                {guide.steps.map((x, i) => (
-                  <li key={i}>{x}</li>
-                ))}
-              </ol>
-              <button className="hot" onClick={() => go("work")}>
-                {t[30]} <ArrowRight />
-              </button>
-              <button onClick={() => print()}>PDF / Drucken</button>
               {uid && guide.published && (
                 <div className="row">
                   {[1, 2, 3, 4, 5].map((stars) => (
@@ -714,7 +741,7 @@ export default function Home() {
               )}
             </>
           )}
-          {panel === "work" && (
+          {!isWiper && panel === "work" && (
             <>
               <h2>{guide.title}</h2>
               <select value={level} onChange={(e) => D(+e.target.value)}>

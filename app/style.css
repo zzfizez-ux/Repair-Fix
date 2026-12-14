@@ -736,3 +736,196 @@ a {
 article select {
   max-width: 100%;
 }
+dialog:has(.illustrated) {
+  width: min(610px, 96%);
+  max-height: 94dvh;
+}
+.illustrated .series {
+  color: var(--orange);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin: 0 25px 8px 0;
+}
+.illustrated h2 {
+  margin-bottom: 5px;
+}
+.meta {
+  color: var(--muted);
+}
+.sourceLink {
+  display: inline-flex;
+  gap: 7px;
+  align-items: center;
+  font-size: 13px;
+  margin: 7px 0 0;
+  text-decoration: none;
+}
+.sourceLink:hover {
+  text-decoration: underline;
+}
+.kit,
+.manual {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--edge);
+  background: var(--bg);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-top: 18px;
+  text-decoration: none;
+}
+.kit svg,
+.jump span,
+.manual {
+  color: var(--orange);
+}
+.manual svg:last-child,
+.jump svg {
+  margin-left: auto;
+}
+.kit small,
+.manual small {
+  margin: 2px 0 0;
+}
+.illustrated h3 {
+  margin: 22px 0 12px;
+  font-size: 20px;
+  line-height: 1.2;
+}
+.instruction {
+  border-top: 1px solid var(--edge);
+  padding: 12px 0 20px;
+  break-inside: avoid;
+}
+.instruction .jump {
+  justify-content: flex-start;
+  background: none;
+  padding: 0;
+  min-height: 36px;
+  border: 0;
+  margin: 0 0 11px;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+}
+.jump span {
+  display: grid;
+  place-items: center;
+  min-width: 31px;
+  height: 31px;
+  background: #ff741719;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.sketch {
+  display: block;
+  width: 100%;
+  border: 1px solid #36393f;
+  border-radius: 13px;
+  background: radial-gradient(ellipse at center, #252931, #101216);
+  print-color-adjust: exact;
+}
+.illustrated section p {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--fg);
+  margin: 12px 0;
+}
+.illustrated details {
+  margin: 0;
+}
+.illustrated summary {
+  cursor: pointer;
+  color: var(--orange);
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.rail {
+  display: flex;
+  gap: 7px;
+  margin: 10px 0;
+}
+.rail button {
+  min-height: 36px;
+  padding: 7px;
+}
+.rail button[aria-current] {
+  background: #ff701e;
+  color: #111;
+  font-weight: 600;
+}
+.illustrated .pair button {
+  font-weight: 600;
+  padding: 8px;
+  font-size: 14px;
+}
+@media (max-width: 550px) {
+  .illustrated .series {
+    font-size: 10px;
+  }
+  .illustrated h2 {
+    font-size: 21px;
+  }
+  .illustrated .pair {
+    gap: 7px;
+  }
+  .illustrated .pair button {
+    font-size: 13px;
+  }
+  .illustrated section p {
+    font-size: 15px;
+  }
+  .manual {
+    font-size: 13px;
+    padding: 12px;
+    gap: 8px;
+  }
+}
+@media print {
+  dialog:has(.illustrated)[open] {
+    max-height: none;
+    width: 100%;
+  }
+  .site:has(.illustrated) {
+    overflow: visible;
+    background: white;
+    color: black;
+  }
+  .illustrated .jump {
+    display: flex;
+    color: black;
+  }
+  .illustrated .jump svg,
+  .illustrated details,
+  .kit svg,
+  .sourceLink {
+    display: none;
+  }
+  .illustrated section p,
+  .illustrated .meta,
+  .manual,
+  .kit,
+  .illustrated small {
+    color: black;
+    background: white;
+  }
+  .sketch {
+    max-width: 330px;
+  }
+  .instruction {
+    padding: 5px 0;
+  }
+  .illustrated .series {
+    color: black;
+  }
+}
+@media print{
+ html,body,.site:has(.illustrated){height:auto!important;overflow:visible!important;margin:0}
+ dialog:has(.illustrated)[open]{position:absolute!important;inset:0 auto auto 0!important;margin:0!important;height:auto!important;max-height:none!important;overflow:visible!important}
+ dialog:has(.illustrated)::backdrop{display:none}
+ .illustrated section p{font-size:14px}
+ .illustrated .sketch{max-width:290px}
+ .illustrated .manual{break-inside:avoid}
+}
