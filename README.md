@@ -29,7 +29,7 @@ Vor dem Livebetrieb die Site URL und zulässigen Auth-Weiterleitungen im Supabas
 
 ## Grenzen
 
-14 bebilderte Abläufe mit 122 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Sprachwahl übersetzt die Hauptnavigation und wichtige Bedienelemente. Fachinhalte sind deutsch. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
+14 bebilderte Abläufe mit 122 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Oberfläche und die mitgelieferten Anleitungen gibt es auf Deutsch, Englisch, Französisch, Polnisch und Rumänisch. Community-Beiträge, PDF-Auszüge und redaktionelle Eingabefelder bleiben im Original. Neue Texte in app/messages.json mit dem exakten deutschen Ausgangstext als Schlüssel und Übersetzungen in der Reihenfolge EN, FR, PL, RO eintragen. Ohne Übersetzung erscheint der Ausgangstext. npm run check prüft den mitgelieferten Katalog und die Sprachvarianten. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
 
 ## Mercedes-Import
 

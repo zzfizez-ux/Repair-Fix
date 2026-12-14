@@ -1,3 +1,4 @@
+import { useLanguage } from "./locale";
 import { maintenance, MaintenanceSketch } from "./Maintenance";
 import { useId } from "react";
 export const series: Record<string, string[]> = {
@@ -45,6 +46,7 @@ export const series: Record<string, string[]> = {
   ],
 };
 export function Diagram({ kind, n }: { kind: string; n: number }) {
+  const { tr } = useLanguage();
   const id = useId().replaceAll(":", "");
   if (Object.hasOwn(maintenance, kind))
     return <MaintenanceSketch kind={kind} n={n} />;
@@ -69,7 +71,7 @@ export function Diagram({ kind, n }: { kind: string; n: number }) {
       x={x}
       y={y}
     >
-      {t}
+      {tr(t)}
     </text>
   );
   const check = (
@@ -82,7 +84,12 @@ export function Diagram({ kind, n }: { kind: string; n: number }) {
   );
   const head = series[kind]?.[n] || "Zündung aus";
   return (
-    <svg className="sketch" role="img" aria-label={head} viewBox="0 0 440 194">
+    <svg
+      className="sketch"
+      role="img"
+      aria-label={tr(head)}
+      viewBox="0 0 440 194"
+    >
       <defs>
         <marker
           id={"end" + id}

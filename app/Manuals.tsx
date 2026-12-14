@@ -1,3 +1,4 @@
+import { useLanguage } from "./locale";
 import editions from "./editions.json";
 import { collect, Manual, Mode, draft } from "./importer";
 import { useEffect, useRef, useState } from "react";
@@ -55,6 +56,7 @@ export function ManualReader({
   reset?: () => void;
   pick?: (s: Source) => void;
 }) {
+  const { tr, variant, search: normalizeSearch } = useLanguage();
   const [status, set] = useState(""),
     [pages, Pages] = useState<string[]>([]),
     [query, Q] = useState(""),
@@ -95,21 +97,25 @@ export function ManualReader({
         .map((g) => g.category),
     ),
   ).sort();
-  const normalizeSearch = (t: string) =>
-    t
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .replace(/[- ]/g, "");
   const terms = filter.trim().split(/\s+/).map(normalizeSearch);
   const matches = available.filter(
     (g) =>
       g.brand === "Mercedes-Benz" &&
       (!area || area === g.category) &&
       terms.every((t) =>
-        [g.model, g.variant, g.year_start, g.title, g.category, g.tools].some(
-          (value) => normalizeSearch(String(value)).includes(t),
-        ),
+        [
+          g.model,
+          g.variant,
+          g.year_start,
+          g.title,
+          g.category,
+          g.tools,
+          tr(g.model || ""),
+          variant(g.variant),
+          tr(g.title),
+          tr(g.category),
+          tr(g.tools),
+        ].some((value) => normalizeSearch(String(value)).includes(t)),
       ),
   );
   const models = Array.from(new Set(matches.map((g) => g.model))).sort();
@@ -132,10 +138,15 @@ export function ManualReader({
     Q("");
     set(
       m.pages.filter((t) => t.length > 0).length +
-        " von " +
+        " " +
+        tr("von") +
+        " " +
         m.pages.length +
-        " Seiten mit Text" +
-        (m.failed.length ? " · Nicht erkannt: " + m.failed.join(", ") : ""),
+        " " +
+        tr("Seiten mit Text") +
+        (m.failed.length
+          ? " " + tr("· Nicht erkannt:") + " " + m.failed.join(", ")
+          : ""),
     );
   }
   async function read(files: File[]) {
@@ -171,12 +182,15 @@ export function ManualReader({
             focusDoc(m);
           }
         },
+        tr,
       );
       if (job === token.current) Report(result);
     } catch {
       if (job === token.current)
         Report(
-          "Import unterbrochen. Bitte Internetverbindung und Browser prüfen.",
+          tr(
+            "Import unterbrochen. Bitte Internetverbindung und Browser prüfen.",
+          ),
         );
     } finally {
       if (job === token.current) B(false);
@@ -184,7 +198,9 @@ export function ManualReader({
   }
   const index = pages.map((text, i) => ({ text, i: i + 1 }));
   const term = normalize(query);
-  const topic = topics.find(([name]) => normalize(name) === term);
+  const topic = topics.find(
+    ([name]) => normalize(name) === term || normalize(tr(name)) === term,
+  );
   const hits = index.filter((x) =>
     topic
       ? topic[1].test(x.text)
@@ -194,39 +210,41 @@ export function ManualReader({
   );
   return (
     <section className="reader">
-      <h2>{pick ? "Quellenimport" : "Handbuch durchsuchen"}</h2>
+      <h2>{pick ? tr("Quellenimport") : tr("Handbuch durchsuchen")}</h2>
       <p>
-        Durchsuche mehrere PDFs auf einmal. Die Dateien bleiben auf deinem Gerät
-        {pick ? ", bis du sie ausdrücklich archivierst" : ""}.
+        {tr(
+          "Durchsuche mehrere PDFs auf einmal. Die Dateien bleiben auf deinem Gerät",
+        )}
+        {pick ? tr(", bis du sie ausdrücklich archivierst") : ""}.
       </p>
       <div className="pair">
         <label>
-          Texterkennung
+          {tr("Texterkennung")}
           <select
             disabled={busy}
             value={mode}
             onChange={(e) => ModeSet(e.target.value as Mode)}
           >
-            <option value="auto">Automatisch</option>
-            <option value="all">Alle Seiten</option>
-            <option value="text">Nur PDF-Text</option>
+            <option value="auto">{tr("Automatisch")}</option>
+            <option value="all">{tr("Alle Seiten")}</option>
+            <option value="text">{tr("Nur PDF-Text")}</option>
           </select>
         </label>
         <label>
-          Scan-Sprache
+          {tr("Scan-Sprache")}
           <select
             disabled={busy || mode === "text"}
             value={lang}
             onChange={(e) => Lang(e.target.value)}
           >
-            <option value="deu">Deutsch</option>
-            <option value="eng">English</option>
+            <option value="deu">{tr("Deutsch")}</option>
+            <option value="eng">{tr("English")}</option>
             <option value="deu+eng">DE + EN</option>
           </select>
         </label>
       </div>
       <label className="upload">
-        <FileSearch size={20} /> PDFs wählen · je bis 80 MB lokal
+        <FileSearch size={20} /> {tr("PDFs wählen · je bis 80 MB lokal")}
         <input
           type="file"
           multiple
@@ -241,15 +259,16 @@ export function ManualReader({
         />
       </label>
       <small>
-        Automatisch erkennt textarme Bildseiten. Bei gemischten Scans wähle
-        „Alle Seiten“. OCR kann Zahlen und Warnungen falsch lesen.
+        {tr(
+          "Automatisch erkennt textarme Bildseiten. Bei gemischten Scans wähle „Alle Seiten“. OCR kann Zahlen und Warnungen falsch lesen.",
+        )}
       </small>
       <small className="report" aria-live="polite">
         {report}
       </small>
       {docs.length > 0 && (
         <label>
-          Datei auswählen
+          {tr("Datei auswählen")}
           <select
             value={digest}
             onChange={(e) =>
@@ -267,18 +286,18 @@ export function ManualReader({
       <small role="status">{status}</small>
       {!file && open && (
         <>
-          <h3>Mercedes-Benz · Bildanleitungen</h3>
+          <h3>{tr("Mercedes-Benz · Bildanleitungen")}</h3>
           <input
             type="search"
-            aria-label="Bildanleitungen durchsuchen"
-            placeholder="Modell, Baujahr oder Aufgabe"
+            aria-label={tr("Bildanleitungen durchsuchen")}
+            placeholder={tr("Modell, Baujahr oder Aufgabe")}
             value={filter}
             onChange={(e) => setFilter(e.target.value)}
           />
           <div
             className="catalogFilters"
             role="group"
-            aria-label="Reparaturbereich"
+            aria-label={tr("Reparaturbereich")}
           >
             {["", ...areas].map((a) => (
               <button
@@ -287,17 +306,19 @@ export function ManualReader({
                 aria-pressed={a === area}
                 onClick={() => setArea(a)}
               >
-                {a || "Alle"}
+                {tr(a) || tr("Alle")}
               </button>
             ))}
           </div>
           <small aria-live="polite">
-            {matches.length} Zuordnungen · {models.length} Modellreihen
+            {matches.length} {tr("Zuordnungen ·")} {models.length}{" "}
+            {tr("Modellreihen")}
           </small>
           {models.length === 0 && (
             <p>
-              Keine passende Bildanleitung. Versuche es mit weniger
-              Suchbegriffen.
+              {tr(
+                "Keine passende Bildanleitung. Versuche es mit weniger Suchbegriffen.",
+              )}
             </p>
           )}
           {models.map((model) => (
@@ -306,8 +327,9 @@ export function ManualReader({
               open={!!filter.trim() || model === models[0]}
             >
               <summary>
-                {model} · {matches.filter((g) => g.model === model).length}{" "}
-                Zuordnungen
+                {tr(model || "")} ·{" "}
+                {matches.filter((g) => g.model === model).length}{" "}
+                {tr("Zuordnungen")}
               </summary>
               {matches
                 .filter((g) => g.model === model)
@@ -318,9 +340,9 @@ export function ManualReader({
                     onClick={() => open(g)}
                   >
                     <span>
-                      {g.title}
+                      {tr(g.title)}
                       <small>
-                        {g.variant} · S. {g.printed_page}
+                        {variant(g.variant)} {tr("· S.")} {g.printed_page}
                       </small>
                     </span>
                     <BookOpen size={20} />
@@ -336,16 +358,16 @@ export function ManualReader({
             token.current++;
             abort.current?.abort();
             B(false);
-            Report("Abgebrochen · gelesene Dateien bleiben verfügbar");
+            Report(tr("Abgebrochen · gelesene Dateien bleiben verfügbar"));
           }}
         >
-          Abbrechen
+          {tr("Abbrechen")}
         </button>
       )}
       {edition && (
         <>
           <h3>
-            {edition.model} · {edition.variant}
+            {tr(edition.model)} · {variant(edition.variant)}
           </h3>
           {available
             .filter(
@@ -360,7 +382,7 @@ export function ManualReader({
                   open ? open(g) : P(Number(g.source.split("#page=")[1]))
                 }
               >
-                {g.title} · S. {g.printed_page}
+                {tr(g.title)} {tr("· S.")} {g.printed_page}
               </button>
             ))}
         </>
@@ -369,27 +391,27 @@ export function ManualReader({
         <div className="kit">
           <BookOpen />
           <span>
-            Mercedes-Benz · C-Klasse S205
+            {tr("Mercedes-Benz · C-Klasse S205")}
             <small>
-              Ausgabe {hit[0]} · PDF-Seite {hit[1]}
+              {tr("Ausgabe")} {hit[0]} {tr("· PDF-Seite")} {hit[1]}
             </small>
           </span>
         </div>
       )}
       {match && open && (
         <button className="hot" onClick={() => open(match)}>
-          Bildanleitung · {match.title}
+          {tr("Bildanleitung ·")} {tr(match.title)}
         </button>
       )}
       {pick && current && current.drafts.length > 0 && (
         <details>
           <summary>
-            {current.drafts.length} Seiten mit Entwurfsvorschlägen
+            {current.drafts.length} {tr("Seiten mit Entwurfsvorschlägen")}
           </summary>
           <div className="results">
             {current.drafts.map((i) => (
               <button key={i} onClick={() => P(i)}>
-                Seite {i} ·{" "}
+                {tr("Seite")} {i} ·{" "}
                 {draft(current.pages[i - 1]).title ||
                   draft(current.pages[i - 1]).steps[0].slice(0, 75)}
               </button>
@@ -401,7 +423,7 @@ export function ManualReader({
         <>
           <input
             type="search"
-            placeholder="Begriff im Handbuch suchen"
+            placeholder={tr("Begriff im Handbuch suchen")}
             value={query}
             onChange={(e) => {
               P(0);
@@ -413,19 +435,19 @@ export function ManualReader({
               ([name, re]) =>
                 index.some((x) => re.test(x.text)) && (
                   <button
-                    key={name}
+                    key={tr(name)}
                     onClick={() => {
                       P(0);
-                      Q(name);
+                      Q(tr(name));
                     }}
                   >
-                    {name}
+                    {tr(name)}
                   </button>
                 ),
             )}
           </div>
           <label>
-            PDF-Seite direkt öffnen
+            {tr("PDF-Seite direkt öffnen")}
             <input
               type="number"
               min={1}
@@ -437,23 +459,28 @@ export function ManualReader({
           {!!pages[page - 1] && (
             <div className="sourcepage">
               <a target="_blank" rel="noreferrer" href={url + "#page=" + page}>
-                Seite {page} im PDF öffnen ↗
+                {tr("Seite")} {page} {tr("im PDF öffnen ↗")}
               </a>
               {current?.scans.includes(page) && (
                 <strong>
-                  Scan erkannt · Zahlen und Warnhinweise im Original prüfen.
+                  {tr(
+                    "Scan erkannt · Zahlen und Warnhinweise im Original prüfen.",
+                  )}
                 </strong>
               )}
               <p style={{ whiteSpace: "pre-line" }}>{pages[page - 1]}</p>
               {pick && (
                 <details>
                   <summary>
-                    Automatischer Entwurf · {proposal.steps.length} Textstellen
+                    {tr("Automatischer Entwurf ·")} {proposal.steps.length}{" "}
+                    {tr("Textstellen")}
                   </summary>
                   <p>
                     {proposal.blocked
-                      ? "Technische Prüfung erforderlich."
-                      : "Ungeprüfte Auszüge. Mit dem vollständigen Original vergleichen."}
+                      ? tr("Technische Prüfung erforderlich.")
+                      : tr(
+                          "Ungeprüfte Auszüge. Mit dem vollständigen Original vergleichen.",
+                        )}
                   </p>
                   <ol>
                     {proposal.steps.map((s, i) => (
@@ -479,7 +506,7 @@ export function ManualReader({
                     })
                   }
                 >
-                  Seite für Entwurf auswählen
+                  {tr("Seite für Entwurf auswählen")}
                 </button>
               )}
             </div>
@@ -500,13 +527,17 @@ export function ManualReader({
                         Q(query);
                       }}
                     >
-                      Auch in {d.file.name} · S. {i + 1}
+                      {tr("Auch in")} {d.file.name} {tr("· S.")} {i + 1}
                     </button>
                   );
                 })}
             </div>
           )}
-          {term && <h3>{hits.length} Trefferseiten</h3>}
+          {term && (
+            <h3>
+              {hits.length} {tr("Trefferseiten")}
+            </h3>
+          )}
           <div className="results">
             {hits.map((x) => {
               const at = topic
@@ -515,7 +546,7 @@ export function ManualReader({
               return (
                 <button className="entry" key={x.i} onClick={() => P(x.i)}>
                   <span>
-                    Seite {x.i}
+                    {tr("Seite")} {x.i}
                     <small>
                       …{" "}
                       {x.text.slice(Math.max(0, at - 45), Math.max(0, at) + 95)}{" "}
@@ -539,6 +570,7 @@ export function Admin({
   guides: Guide[];
   reload: () => void;
 }) {
+  const { tr, variant } = useLanguage();
   const [src, S] = useState<Source>(),
     [notice, N] = useState(""),
     [existing, E] = useState(""),
@@ -556,7 +588,7 @@ export function Admin({
     ) || [];
   const subjects = topics
     .filter(([, re]) => src && re.test(src.text))
-    .map(([label]) => label);
+    .map(([label]) => tr(label));
   const revision = useRef(0);
   const [linked, Linked] = useState<string[]>([]);
   async function choose(s: Source) {
@@ -565,7 +597,7 @@ export function Admin({
     S(s);
     E("");
     V((v) => v + 1);
-    N("Prüfe vorhandene Quellen …");
+    N(tr("Prüfe vorhandene Quellen …"));
     const { data, error } = await db
       .from("manual_sources")
       .select("guide_id")
@@ -590,12 +622,16 @@ export function Admin({
     N(
       error?.message ||
         (ids.length > 1
-          ? "Mehrere Anleitungen nutzen diese Seite. Wähle die passende Zuordnung aus."
+          ? tr(
+              "Mehrere Anleitungen nutzen diese Seite. Wähle die passende Zuordnung aus.",
+            )
           : data?.length
-            ? "Diese Seite ist bereits verknüpft."
+            ? tr("Diese Seite ist bereits verknüpft.")
             : similar
-              ? "Ähnliche Anleitung gefunden. Bitte die Befestigung vergleichen."
-              : "Seite ausgewählt. Angaben vor dem Speichern prüfen."),
+              ? tr(
+                  "Ähnliche Anleitung gefunden. Bitte die Befestigung vergleichen.",
+                )
+              : tr("Seite ausgewählt. Angaben vor dem Speichern prüfen.")),
     );
   }
   async function archive() {
@@ -608,9 +644,9 @@ export function Admin({
     });
     N(
       !error
-        ? "Privat archiviert."
+        ? tr("Privat archiviert.")
         : /exists|duplicate/i.test(error.message)
-          ? "Dieses PDF ist bereits im Archiv."
+          ? tr("Dieses PDF ist bereits im Archiv.")
           : error.message,
     );
     B(false);
@@ -632,17 +668,17 @@ export function Admin({
       {src && (
         <>
           <h3>
-            {src.file.name} · Seite {src.page}
+            {src.file.name} {tr("· Seite")} {src.page}
           </h3>
-          <small>Texttreffer zur Prüfung</small>
+          <small>{tr("Texttreffer zur Prüfung")}</small>
           <p>
             {[...new Set([...codes, ...subjects, ...tools])].join(" · ") ||
-              "Keine eindeutigen Begriffe erkannt"}
+              tr("Keine eindeutigen Begriffe erkannt")}
           </p>
           <button disabled={busy || src.file.size > 52428800} onClick={archive}>
             {src.file.size > 52428800
-              ? "Nur lokal · privates Archiv bis 50 MB"
-              : "PDF privat archivieren"}
+              ? tr("Nur lokal · privates Archiv bis 50 MB")
+              : tr("PDF privat archivieren")}
           </button>
         </>
       )}
@@ -658,29 +694,30 @@ export function Admin({
                 key={g.id}
                 onClick={() => E(g.id)}
               >
-                {g.title}
+                {tr(g.title)}
               </button>
             ))}
         </div>
       )}
-      <h3>Anleitung zuordnen</h3>
+      <h3>{tr("Anleitung zuordnen")}</h3>
       <select value={existing} onChange={(e) => E(e.target.value)}>
-        <option value="">Neue Anleitung</option>
+        <option value="">{tr("Neue Anleitung")}</option>
         {guides.map((g) => (
           <option key={g.id} value={g.id}>
-            {g.title} · {g.variant}
+            {tr(g.title)} · {variant(g.variant)}
           </option>
         ))}
       </select>
       {selected && (
         <>
           <p>
-            Werkzeuge, Schritte und vorhandene Skizzen werden übernommen.
-            Speichere nur die neue Zuordnung.
+            {tr(
+              "Werkzeuge, Schritte und vorhandene Skizzen werden übernommen. Speichere nur die neue Zuordnung.",
+            )}
           </p>
           <ol>
             {selected.steps.map((s, i) => (
-              <li key={i}>{s}</li>
+              <li key={i}>{tr(s)}</li>
             ))}
           </ol>
         </>
@@ -707,7 +744,9 @@ export function Admin({
             base.year_end < base.year_start ||
             !base.source.startsWith("https://")
           )
-            return N("Fahrzeug, Baujahre und öffentliche HTTPS-Quelle prüfen.");
+            return N(
+              tr("Fahrzeug, Baujahre und öffentliche HTTPS-Quelle prüfen."),
+            );
           const same = guides.find(
             (g) =>
               [g, ...(g.guide_fitments || [])].some(
@@ -723,7 +762,11 @@ export function Admin({
                 : normalize(g.title) === normalize(get("title"))),
           );
           if (same)
-            return N("Diese Zuordnung existiert bereits für " + same.title);
+            return N(
+              tr("Diese Zuordnung existiert bereits für") +
+                " " +
+                tr(same.title),
+            );
           const changes = Object.fromEntries(
             (selected?.steps || []).flatMap((s, i) =>
               get("change" + i) && get("change" + i) !== s
@@ -757,7 +800,9 @@ export function Admin({
             if (result.error)
               return N(
                 result.error.code === "23505"
-                  ? "Ablauf oder Zuordnung bereits vorhanden. Bestehende Anleitung wählen."
+                  ? tr(
+                      "Ablauf oder Zuordnung bereits vorhanden. Bestehende Anleitung wählen.",
+                    )
                   : result.error.message,
               );
             let warning = "";
@@ -768,9 +813,13 @@ export function Admin({
                 guide_id: existing || result.data.id,
               });
               if (error && error.code !== "23505")
-                warning = " Quellenbezug fehlgeschlagen: " + error.message;
+                warning =
+                  " " +
+                  tr("Quellenbezug fehlgeschlagen:") +
+                  " " +
+                  error.message;
             }
-            N("Entwurf gespeichert. Vor der Freigabe prüfen." + warning);
+            N(tr("Entwurf gespeichert. Vor der Freigabe prüfen.") + warning);
             reload();
           } finally {
             B(false);
@@ -778,14 +827,14 @@ export function Admin({
         }}
       >
         {Object.entries({
-          brand: "Marke",
-          model: "Modell",
-          year_start: "Ab Baujahr",
-          year_end: "Bis Baujahr",
-          variant: "Baureihe, Motorcode und relevante Ausstattung",
-          source: "Öffentlicher Link zum Handbuch",
-          page: "PDF-Seite",
-          printed: "Gedruckte Seite",
+          brand: tr("Marke"),
+          model: tr("Modell"),
+          year_start: tr("Ab Baujahr"),
+          year_end: tr("Bis Baujahr"),
+          variant: tr("Baureihe, Motorcode und relevante Ausstattung"),
+          source: tr("Öffentlicher Link zum Handbuch"),
+          page: tr("PDF-Seite"),
+          printed: tr("Gedruckte Seite"),
         }).map(([k, v]) => {
           const ed = editions.find((e) => e.digest === src?.digest);
           const hit = src && known[src.digest],
@@ -824,10 +873,10 @@ export function Admin({
         })}
         {selected ? (
           <details>
-            <summary>Abweichende Schritte</summary>
+            <summary>{tr("Abweichende Schritte")}</summary>
             {selected.steps.map((s, i) => (
               <label key={i}>
-                Schritt {i + 1}
+                {tr("Schritt")} {i + 1}
                 <textarea name={"change" + i} placeholder={s} />
               </label>
             ))}
@@ -837,57 +886,63 @@ export function Admin({
             {src && (
               <p>
                 {auto.blocked
-                  ? "Sicherheitsrelevante Seite. Bitte fachlich prüfen und manuell erfassen."
-                  : "Automatischer Entwurf aus Textstellen. Prüfe Reihenfolge, Warnungen und Werte am Original. Bearbeite den Entwurf vor der Freigabe."}
+                  ? tr(
+                      "Sicherheitsrelevante Seite. Bitte fachlich prüfen und manuell erfassen.",
+                    )
+                  : tr(
+                      "Automatischer Entwurf aus Textstellen. Prüfe Reihenfolge, Warnungen und Werte am Original. Bearbeite den Entwurf vor der Freigabe.",
+                    )}
               </p>
             )}
             <input
               required
               name="title"
               defaultValue={auto.title}
-              placeholder="Reparatur"
+              placeholder={tr("Reparatur")}
             />
             <select name="category">
               {labels[0].slice(17, 27).map((x) => (
-                <option key={x}>{x}</option>
+                <option key={x} value={x}>
+                  {tr(x)}
+                </option>
               ))}
             </select>
             <input
               name="tools"
               defaultValue={auto.tools}
               required
-              placeholder="Werkzeug und Material"
+              placeholder={tr("Werkzeug und Material")}
             />
             <textarea
               required
               name="steps"
               defaultValue={auto.steps.join("\n")}
-              placeholder="Eigene Kurzfassung · ein Schritt je Zeile"
+              placeholder={tr("Eigene Kurzfassung · ein Schritt je Zeile")}
             />
           </>
         )}
         <button disabled={busy} className="hot">
-          Entwurf speichern
+          {tr("Entwurf speichern")}
         </button>
       </form>
       <p role="status">{notice}</p>
-      <h3>Zuordnungen prüfen</h3>
+      <h3>{tr("Zuordnungen prüfen")}</h3>
       {guides.flatMap(
         (g) =>
           g.guide_fitments?.map((f) => (
             <details key={f.id || f.variant}>
               <summary>
-                {f.approved ? "✓" : "Entwurf"} · {g.title} · {f.model}{" "}
-                {f.variant}
+                {f.approved ? "✓" : tr("Entwurf")} · {tr(g.title)} ·{" "}
+                {tr(f.model || "")} {variant(f.variant)}
               </summary>
               {f.brand} {f.year_start}–{f.year_end}
               <a target="_blank" rel="noreferrer" href={f.source}>
-                Original öffnen ↗
+                {tr("Original öffnen ↗")}
               </a>
-              <p>{g.tools}</p>
+              <p>{tr(g.tools)}</p>
               <ol>
                 {g.steps.map((s, i) => (
-                  <li key={i}>{f.changes[i + 1] || s}</li>
+                  <li key={i}>{tr(f.changes[i + 1] || s)}</li>
                 ))}
               </ol>
               <button
@@ -896,7 +951,9 @@ export function Admin({
                   if (
                     !f.approved &&
                     !confirm(
-                      "Quelle, Rechte, Fahrzeug, Skizzen und Arbeitsschritte geprüft?",
+                      tr(
+                        "Quelle, Rechte, Fahrzeug, Skizzen und Arbeitsschritte geprüft?",
+                      ),
                     )
                   )
                     return;
@@ -904,16 +961,18 @@ export function Admin({
                     .from("guide_fitments")
                     .update({ approved: !f.approved })
                     .eq("id", f.id!);
-                  N(error?.message || "Aktualisiert");
+                  N(error?.message || tr("Aktualisiert"));
                   reload();
                 }}
               >
-                {f.approved ? "Zuordnung zurückziehen" : "Zuordnung freigeben"}
+                {f.approved
+                  ? tr("Zuordnung zurückziehen")
+                  : tr("Zuordnung freigeben")}
               </button>
             </details>
           )) || [],
       )}
-      <h3>Basisanleitungen</h3>
+      <h3>{tr("Basisanleitungen")}</h3>
     </>
   );
 }

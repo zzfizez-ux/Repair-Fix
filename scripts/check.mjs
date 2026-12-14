@@ -74,3 +74,4 @@ for (const g of guides) {
   if (g.illustration.startsWith("key-"))
     assert.equal(g.tools.includes("CR2025"), g.year_start <= 2016);
 }
+await import("./check-languages.mjs");

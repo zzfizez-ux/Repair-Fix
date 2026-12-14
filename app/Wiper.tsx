@@ -1,3 +1,4 @@
+import { useLanguage } from "./locale";
 import { series, Diagram } from "./Diagrams";
 import { useId } from "react";
 import {
@@ -36,6 +37,7 @@ const alts = [
   "Beide Clips sind eingerastet. Der Arm wird langsam auf die Heckscheibe abgesenkt.",
 ];
 function Sketch({ n, keyOnly }: { n: number; keyOnly: boolean }) {
+  const { tr } = useLanguage();
   const id = useId().replaceAll(":", "");
   const orange = "#ff822f";
   const arrow = (d: string) => (
@@ -57,7 +59,7 @@ function Sketch({ n, keyOnly }: { n: number; keyOnly: boolean }) {
       fontSize="16"
       fontWeight="600"
     >
-      {s}
+      {tr(s)}
     </text>
   );
   const blade = (
@@ -80,7 +82,7 @@ function Sketch({ n, keyOnly }: { n: number; keyOnly: boolean }) {
     <svg
       className="sketch"
       role="img"
-      aria-label={keyOnly && n === 1 ? "Zündschlüssel abziehen" : alts[n]}
+      aria-label={tr(keyOnly && n === 1 ? "Zündschlüssel abziehen" : alts[n])}
       viewBox="0 0 440 194"
     >
       <defs>
@@ -266,7 +268,7 @@ export function Illustrated({
   move,
   work,
   go,
-  guide,
+  guide: rawGuide,
 }: {
   guide: Guide;
   step: number;
@@ -274,9 +276,11 @@ export function Illustrated({
   work: boolean;
   go: (s: string) => void;
 }) {
+  const { tr, voice, localGuide } = useLanguage();
+  const guide = localGuide(rawGuide);
   const kind = guide.illustration || "";
-  const names = series[kind] || originalNames;
-  const eClass = guide.model === "E-Klasse";
+  const names = (series[kind] || originalNames).map(tr);
+  const eClass = rawGuide.model === "E-Klasse";
   const draw = (n: number) =>
     series[kind] ? (
       <Diagram kind={kind} n={n} />
@@ -285,13 +289,15 @@ export function Illustrated({
     ) : (
       <Sketch keyOnly={keyOnly} n={n} />
     );
-  const keyOnly = guide.variant?.includes("Zündschlüssel") || false;
+  const keyOnly = rawGuide.variant?.includes("Zündschlüssel") || false;
   const tip = (i: number) =>
     eClass && i === 1
-      ? "Warte, bis der Wischer vollständig stillsteht."
+      ? tr("Warte, bis der Wischer vollständig stillsteht.")
       : keyOnly && i === 1
-        ? "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt."
-        : hints[i];
+        ? tr(
+            "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt.",
+          )
+        : tr(hints[i]);
   const start = (n: number) => {
     move(n);
     go("work");
@@ -310,8 +316,10 @@ export function Illustrated({
         target="_blank"
         rel="noreferrer"
       >
-        {guide.brand} · Original{" "}
-        {guide.printed_page ? "auf S. " + guide.printed_page : "öffnen"}{" "}
+        {guide.brand} {tr("· Original")}{" "}
+        {guide.printed_page
+          ? tr("auf S.") + " " + guide.printed_page
+          : tr("öffnen")}{" "}
         <ExternalLink size={14} />
       </a>
       {!work ? (
@@ -324,15 +332,18 @@ export function Illustrated({
           </div>
           <button className="hot" onClick={() => start(step)}>
             {step
-              ? "Weiter bei Schritt " + (step + 1)
-              : "Werkstattmodus starten"}{" "}
+              ? tr("Weiter bei Schritt") + " " + (step + 1)
+              : tr("Werkstattmodus starten")}{" "}
             <ArrowRight size={19} />
           </button>
           <small>
-            Skizzen zur Orientierung. Prüfe Ausführung und Einbauort im
-            verlinkten Original.
+            {tr(
+              "Skizzen zur Orientierung. Prüfe Ausführung und Einbauort im verlinkten Original.",
+            )}
           </small>
-          <h3>Die {names.length} Schritte im Überblick</h3>
+          <h3>
+            {tr("Die")} {names.length} {tr("Schritte im Überblick")}
+          </h3>
           {names.map((x, i) => (
             <section className="instruction" key={x}>
               <button className="jump" onClick={() => start(i)}>
@@ -345,7 +356,9 @@ export function Illustrated({
               {!series[kind] && (
                 <details>
                   <summary>
-                    {i === 3 ? "Was tun, wenn es klemmt?" : "Tipp anzeigen"}
+                    {i === 3
+                      ? tr("Was tun, wenn es klemmt?")
+                      : tr("Tipp anzeigen")}
                   </summary>
                   {tip(i)}
                 </details>
@@ -373,7 +386,7 @@ export function Illustrated({
             <p>{guide.steps[step]}</p>
             {!series[kind] && (
               <details key={step}>
-                <summary>Tipp anzeigen</summary>
+                <summary>{tr("Tipp anzeigen")}</summary>
                 {tip(step)}
               </details>
             )}
@@ -381,7 +394,7 @@ export function Illustrated({
           <div className="pair">
             <button onClick={() => (step ? move(step - 1) : go("guide"))}>
               <ArrowLeft size={17} />
-              {step ? "Zurück" : "Übersicht"}
+              {step ? tr("Zurück") : tr("Übersicht")}
             </button>
             <button
               className="hot"
@@ -393,26 +406,26 @@ export function Illustrated({
                 }
               }}
             >
-              {step === names.length - 1 ? "Fertig" : "Weiter"}
+              {step === names.length - 1 ? tr("Fertig") : tr("Weiter")}
               {step === names.length - 1 ? <Check /> : <ArrowRight />}
             </button>
           </div>
           <div className="pair">
             <button onClick={() => go("guide")}>
               <BookOpen size={17} />
-              Alle Schritte
+              {tr("Alle Schritte")}
             </button>
             {typeof speechSynthesis !== "undefined" && (
               <button
                 onClick={() => {
                   speechSynthesis.cancel();
                   const sound = new SpeechSynthesisUtterance(guide.steps[step]);
-                  sound.lang = "de-DE";
+                  sound.lang = voice;
                   speechSynthesis.speak(sound);
                 }}
               >
                 <Volume2 size={17} />
-                Vorlesen
+                {tr("Vorlesen")}
               </button>
             )}
           </div>
@@ -426,19 +439,23 @@ export function Illustrated({
       >
         <BookOpen size={21} />
         <span>
-          {guide.brand} Originalhandbuch
+          {guide.brand} {tr("Originalhandbuch")}
           <small>
-            {guide.printed_page ? "S. " + guide.printed_page + " · " : ""}
-            PDF-Seite {guide.source.split("#page=")[1]}
+            {guide.printed_page
+              ? tr("S.") + " " + guide.printed_page + " · "
+              : ""}
+            {tr("PDF-Seite")} {guide.source.split("#page=")[1]}
           </small>
         </span>
         <ExternalLink size={17} />
       </a>
-      <small>Eigene schematische Zeichnungen · nicht maßstabsgetreu</small>
+      <small>
+        {tr("Eigene schematische Zeichnungen · nicht maßstabsgetreu")}
+      </small>
       {!work && (
         <button onClick={() => print()}>
           <Printer size={17} />
-          PDF / Drucken
+          {tr("PDF / Drucken")}
         </button>
       )}
     </div>

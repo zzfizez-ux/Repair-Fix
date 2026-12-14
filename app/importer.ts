@@ -15,6 +15,7 @@ export async function collect(
   signal: AbortSignal,
   progress: (s: string) => void,
   complete: (doc: Manual) => void,
+  tr: (s: string) => string = (s) => s,
 ) {
   const root = new URL("./public/", location.href);
   const path = (n: string) => new URL(n, root).href;
@@ -65,9 +66,9 @@ export async function collect(
       const prefix = k + 1 + " / " + files.length + " · " + file.name + " · ";
       let task;
       try {
-        progress(prefix + "Datei prüfen");
+        progress(prefix + tr("Datei prüfen"));
         if (file.size > 80 * 1024 * 1024) {
-          errors.push(file.name + " über 80 MB");
+          errors.push(file.name + " " + tr("über 80 MB"));
           continue;
         }
         const bytes = await file.arrayBuffer();
@@ -100,7 +101,7 @@ export async function collect(
         for (let i = 1; i <= doc.numPages; i++) {
           signal.throwIfAborted();
           if (i === 1 || i % 10 === 0)
-            progress(prefix + "Seite " + i + " / " + doc.numPages);
+            progress(prefix + tr("Seite") + " " + i + " / " + doc.numPages);
           let text = "",
             p;
           try {
@@ -130,7 +131,12 @@ export async function collect(
                 )
               ) {
                 progress(
-                  prefix + "Texterkennung · Seite " + i + " / " + doc.numPages,
+                  prefix +
+                    tr("Texterkennung · Seite") +
+                    " " +
+                    i +
+                    " / " +
+                    doc.numPages,
                 );
                 const recognized = (await recognize(p)).trim();
                 if (recognized) {
@@ -154,16 +160,18 @@ export async function collect(
         complete(m);
       } catch {
         signal.throwIfAborted();
-        errors.push(file.name + " nicht lesbar");
+        errors.push(file.name + " " + tr("nicht lesbar"));
       } finally {
         await task?.destroy();
       }
     }
     return [
       unique.size +
-        (unique.size === 1 ? " PDF verarbeitet" : " PDFs verarbeitet"),
-      dupes + " doppelt",
-      scans + (scans === 1 ? " OCR-Seite" : " OCR-Seiten"),
+        (unique.size === 1
+          ? " " + tr("PDF verarbeitet")
+          : " " + tr("PDFs verarbeitet")),
+      dupes + " " + tr("doppelt"),
+      scans + (scans === 1 ? " " + tr("OCR-Seite") : " " + tr("OCR-Seiten")),
       ...errors,
     ].join(" · ");
   } finally {

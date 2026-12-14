@@ -1,0 +1,2966 @@
+{
+  "Rollenprüfung fehlgeschlagen. Bitte erneut anmelden.": [
+    "Could not check access. Sign in again.",
+    "Impossible de vérifier les droits. Reconnecte-toi.",
+    "Nie udało się sprawdzić uprawnień. Zaloguj się ponownie.",
+    "Nu s-au putut verifica permisiunile. Autentifică-te din nou."
+  ],
+  "Community": [
+    "Community",
+    "Communauté",
+    "Społeczność",
+    "Comunitate"
+  ],
+  "Baureihe / Motorcode": [
+    "Series / engine code",
+    "Série / code moteur",
+    "Seria / kod silnika",
+    "Serie / cod motor"
+  ],
+  "Antrieb": [
+    "Powertrain",
+    "Motorisation",
+    "Napęd",
+    "Motorizare"
+  ],
+  "Benzin": [
+    "Petrol",
+    "Essence",
+    "Benzyna",
+    "Benzină"
+  ],
+  "Diesel": [
+    "Diesel",
+    "Diesel",
+    "Diesel",
+    "Motorină"
+  ],
+  "Elektro": [
+    "Electric",
+    "Électrique",
+    "Elektryczny",
+    "Electric"
+  ],
+  "Hybrid": [
+    "Hybrid",
+    "Hybride",
+    "Hybrydowy",
+    "Hibrid"
+  ],
+  "Plug-in-Hybrid": [
+    "Plug-in hybrid",
+    "Hybride rechargeable",
+    "Hybryda plug-in",
+    "Hibrid plug-in"
+  ],
+  "Sonstige": [
+    "Other",
+    "Autre",
+    "Inny",
+    "Altele"
+  ],
+  "Sprache": [
+    "Language",
+    "Langue",
+    "Język",
+    "Limbă"
+  ],
+  "Design": [
+    "Theme",
+    "Thème",
+    "Motyw",
+    "Temă"
+  ],
+  "Menü": [
+    "Menu",
+    "Menu",
+    "Menu",
+    "Meniu"
+  ],
+  "Beispiel ausprobieren · Mercedes-Benz C-Klasse 2016": [
+    "Try an example · 2016 Mercedes-Benz C-Class",
+    "Voir l’exemple · Mercedes-Benz Classe C 2016",
+    "Zobacz przykład · Mercedes-Benz Klasa C 2016",
+    "Vezi exemplul · Mercedes-Benz Clasa C 2016"
+  ],
+  "Im eigenen PDF-Handbuch suchen": [
+    "Search your own PDF manual",
+    "Rechercher dans ton manuel PDF",
+    "Przeszukaj własną instrukcję PDF",
+    "Caută în manualul tău PDF"
+  ],
+  "Lokale Vorschau für Foto, Video oder Ton. Die KI-Erkennung ist noch nicht aktiv. Deine Datei bleibt auf diesem Gerät.": [
+    "Preview a photo, video or recording. AI recognition is not active yet. Your file stays on this device.",
+    "Aperçu photo, vidéo ou audio. La reconnaissance par IA est encore inactive. Ton fichier reste sur cet appareil.",
+    "Podgląd zdjęcia, filmu lub nagrania. Rozpoznawanie przez AI jeszcze nie działa. Plik zostaje na tym urządzeniu.",
+    "Previzualizează o fotografie, un clip sau o înregistrare. Recunoașterea AI nu este încă activă. Fișierul rămâne pe dispozitiv."
+  ],
+  "Datei ändern": [
+    "Change file",
+    "Changer de fichier",
+    "Zmień plik",
+    "Schimbă fișierul"
+  ],
+  "Datei wählen": [
+    "Choose file",
+    "Choisir un fichier",
+    "Wybierz plik",
+    "Alege fișierul"
+  ],
+  "Vorschau": [
+    "Preview",
+    "Aperçu",
+    "Podgląd",
+    "Previzualizare"
+  ],
+  "Fahrzeugvariante": [
+    "Vehicle variant",
+    "Version du véhicule",
+    "Wersja pojazdu",
+    "Versiunea vehiculului"
+  ],
+  "Bitte gleiche Baureihe, Ausführung und die angezeigten Merkmale mit deinem Fahrzeug ab.": [
+    "Check that the series, version and equipment shown match your vehicle.",
+    "Vérifie que la série, la version et les équipements correspondent à ton véhicule.",
+    "Sprawdź, czy seria, wersja i wyposażenie pasują do pojazdu.",
+    "Verifică dacă seria, versiunea și dotările corespund vehiculului tău."
+  ],
+  "Gast · auf diesem Gerät": [
+    "Guest · on this device",
+    "Invité · sur cet appareil",
+    "Gość · na tym urządzeniu",
+    "Oaspete · pe acest dispozitiv"
+  ],
+  "Nächste Wartung": [
+    "Next service",
+    "Prochain entretien",
+    "Następny przegląd",
+    "Următoarea revizie"
+  ],
+  "Serviceheft / Notizen": [
+    "Service history / notes",
+    "Carnet d’entretien / notes",
+    "Książka serwisowa / notatki",
+    "Istoric service / notițe"
+  ],
+  "Herstellerhandbuch ↗": [
+    "Manufacturer’s manual ↗",
+    "Manuel du constructeur ↗",
+    "Instrukcja producenta ↗",
+    "Manualul producătorului ↗"
+  ],
+  "PDF / Drucken": [
+    "PDF / Print",
+    "PDF / Imprimer",
+    "PDF / Drukuj",
+    "PDF / Tipărește"
+  ],
+  "Bewertung gespeichert": [
+    "Rating saved",
+    "Note enregistrée",
+    "Zapisano ocenę",
+    "Evaluare salvată"
+  ],
+  "Ausführlich": [
+    "Detailed",
+    "Détaillé",
+    "Szczegółowo",
+    "Detaliat"
+  ],
+  "Kompakt": [
+    "Compact",
+    "Condensé",
+    "Skrót",
+    "Pe scurt"
+  ],
+  "REPAIR&FIX · KONTO": [
+    "REPAIR&FIX · ACCOUNT",
+    "REPAIR&FIX · COMPTE",
+    "REPAIR&FIX · KONTO",
+    "REPAIR&FIX · CONT"
+  ],
+  "Bestätigung wird geprüft …": [
+    "Checking confirmation…",
+    "Vérification en cours…",
+    "Sprawdzanie potwierdzenia…",
+    "Se verifică confirmarea…"
+  ],
+  "E-Mail-Adresse bestätigt": [
+    "Email verified",
+    "Adresse e-mail confirmée",
+    "Adres e-mail potwierdzony",
+    "Adresă de e-mail confirmată"
+  ],
+  "Dein Konto ist bereit. Jetzt kannst du deine Fahrzeuge speichern und Wartungen planen.": [
+    "Your account is ready. Save vehicles and plan maintenance.",
+    "Ton compte est prêt. Enregistre tes véhicules et planifie leur entretien.",
+    "Konto jest gotowe. Zapisuj pojazdy i planuj przeglądy.",
+    "Contul este gata. Salvează vehicule și planifică reviziile."
+  ],
+  "Redaktion öffnen": [
+    "Open editor",
+    "Ouvrir l’éditeur",
+    "Otwórz panel redakcji",
+    "Deschide editorul"
+  ],
+  "Zur Fahrzeugsuche": [
+    "Find a vehicle",
+    "Chercher un véhicule",
+    "Znajdź pojazd",
+    "Caută un vehicul"
+  ],
+  "Prüfe dein Postfach": [
+    "Check your inbox",
+    "Consulte ta messagerie",
+    "Sprawdź skrzynkę",
+    "Verifică mesajele"
+  ],
+  "Falls deine Adresse noch bestätigt werden muss, öffne den neuesten Link aus deiner E-Mail. Schau auch im Spam-Ordner nach.": [
+    "If you still need to verify your address, open the latest email link. Check your spam folder too.",
+    "Si ton adresse reste à confirmer, ouvre le dernier lien reçu par e-mail. Vérifie aussi les indésirables.",
+    "Jeśli adres wymaga potwierdzenia, otwórz link z najnowszej wiadomości. Sprawdź też spam.",
+    "Dacă adresa mai trebuie confirmată, deschide cel mai recent link primit prin e-mail. Verifică și dosarul spam."
+  ],
+  "Zur Anmeldung": [
+    "Go to sign in",
+    "Se connecter",
+    "Przejdź do logowania",
+    "Conectează-te"
+  ],
+  "Link erneut anfordern": [
+    "Request another link",
+    "Redemander un lien",
+    "Poproś o kolejny link",
+    "Solicită alt link"
+  ],
+  "Link abgelaufen oder schon verwendet": [
+    "Link expired or already used",
+    "Lien expiré ou déjà utilisé",
+    "Link wygasł lub został już użyty",
+    "Link expirat sau deja folosit"
+  ],
+  "Bestätigung nicht möglich": [
+    "Unable to verify",
+    "Confirmation impossible",
+    "Nie udało się potwierdzić",
+    "Confirmarea nu a reușit"
+  ],
+  "Neuen Link anfordern": [
+    "Request a new link",
+    "Demander un nouveau lien",
+    "Poproś o nowy link",
+    "Solicită un link nou"
+  ],
+  "Hast du deine E-Mail-Adresse schon bestätigt? Dann kannst du dich direkt anmelden.": [
+    "Already verified your email? You can sign in now.",
+    "Adresse déjà confirmée ? Connecte-toi directement.",
+    "Adres już potwierdzony? Możesz się zalogować.",
+    "Ai confirmat deja adresa? Te poți conecta."
+  ],
+  "Bitte warte einen Moment, bevor du es erneut versuchst.": [
+    "Wait a moment before trying again.",
+    "Patiente un instant avant de réessayer.",
+    "Poczekaj chwilę i spróbuj ponownie.",
+    "Așteaptă puțin și încearcă din nou."
+  ],
+  "Versand nicht möglich. Bitte versuche es später erneut.": [
+    "Could not send. Try again later.",
+    "Envoi impossible. Réessaie plus tard.",
+    "Wysyłka nie powiodła się. Spróbuj później.",
+    "Trimiterea nu a reușit. Încearcă mai târziu."
+  ],
+  "Keine Verbindung. Bitte erneut versuchen.": [
+    "No connection. Try again.",
+    "Pas de connexion. Réessaie.",
+    "Brak połączenia. Spróbuj ponownie.",
+    "Fără conexiune. Încearcă din nou."
+  ],
+  "Bestätigungslink per E-Mail erhalten": [
+    "Get a verification link by email",
+    "Recevoir un lien de confirmation par e-mail",
+    "Odbierz link potwierdzający e-mailem",
+    "Primește linkul de confirmare prin e-mail"
+  ],
+  "E-Mail-Adresse": [
+    "Email address",
+    "Adresse e-mail",
+    "Adres e-mail",
+    "Adresă de e-mail"
+  ],
+  "Wird gesendet …": [
+    "Sending…",
+    "Envoi…",
+    "Wysyłanie…",
+    "Se trimite…"
+  ],
+  "Neuen Link senden": [
+    "Send new link",
+    "Envoyer un nouveau lien",
+    "Wyślij nowy link",
+    "Trimite link nou"
+  ],
+  "E-Mail oder Passwort stimmt nicht.": [
+    "Incorrect email or password.",
+    "Adresse e-mail ou mot de passe incorrect.",
+    "Nieprawidłowy e-mail lub hasło.",
+    "E-mail sau parolă incorectă."
+  ],
+  "E-Mail": [
+    "Email",
+    "E-mail",
+    "E-mail",
+    "E-mail"
+  ],
+  "Bestätigungsmail fehlt?": [
+    "Missing the verification email?",
+    "E-mail de confirmation non reçu ?",
+    "Brak wiadomości z potwierdzeniem?",
+    "Nu ai primit e-mailul de confirmare?"
+  ],
+  "Zur Prüfung eingereicht": [
+    "Submitted for review",
+    "Envoyé pour modération",
+    "Wysłano do moderacji",
+    "Trimis spre aprobare"
+  ],
+  "Deine Frage oder Erfahrung": [
+    "Share a question or experience",
+    "Ta question ou ton expérience",
+    "Twoje pytanie lub doświadczenie",
+    "Întrebarea sau experiența ta"
+  ],
+  "Einreichen": [
+    "Submit",
+    "Envoyer",
+    "Wyślij",
+    "Trimite"
+  ],
+  "Noch keine Beiträge": [
+    "No posts yet",
+    "Aucune publication pour le moment",
+    "Nie ma jeszcze wpisów",
+    "Nu există încă postări"
+  ],
+  "In Prüfung": [
+    "Under review",
+    "En cours de vérification",
+    "W moderacji",
+    "În curs de verificare"
+  ],
+  "Freigeben": [
+    "Approve",
+    "Approuver",
+    "Zatwierdź",
+    "Aprobă"
+  ],
+  "Quelle, Nutzungsrechte, Fahrzeugzuordnung und alle Schritte geprüft?": [
+    "Checked the source, usage rights, vehicle and every step?",
+    "Source, droits, véhicule et étapes vérifiés ?",
+    "Sprawdzono źródło, prawa, pojazd i wszystkie kroki?",
+    "Ai verificat sursa, drepturile, vehiculul și toți pașii?"
+  ],
+  "Zurückziehen": [
+    "Unpublish",
+    "Dépublier",
+    "Wycofaj",
+    "Retrage"
+  ],
+  "Geprüft veröffentlichen": [
+    "Publish after review",
+    "Publier après vérification",
+    "Opublikuj po sprawdzeniu",
+    "Publică după verificare"
+  ],
+  "P0300 · Zufällige oder mehrfache Verbrennungsaussetzer": [
+    "P0300 · Random or multiple cylinder misfires",
+    "P0300 · Ratés de combustion aléatoires ou multiples",
+    "P0300 · Losowe lub wielokrotne wypadanie zapłonu",
+    "P0300 · Rateuri aleatorii sau multiple"
+  ],
+  "P0301 · Verbrennungsaussetzer an Zylinder 1": [
+    "P0301 · Misfire in cylinder 1",
+    "P0301 · Ratés de combustion du cylindre 1",
+    "P0301 · Wypadanie zapłonu w cylindrze 1",
+    "P0301 · Rateuri la cilindrul 1"
+  ],
+  "P0420 · Katalysatorwirkung unter Schwellenwert, Bank 1": [
+    "P0420 · Catalyst efficiency below threshold, bank 1",
+    "P0420 · Rendement du catalyseur trop faible, banc 1",
+    "P0420 · Sprawność katalizatora poniżej progu, bank 1",
+    "P0420 · Eficiența catalizatorului sub prag, bancul 1"
+  ],
+  "P0171 · Gemisch zu mager, Bank 1": [
+    "P0171 · Mixture too lean, bank 1",
+    "P0171 · Mélange trop pauvre, banc 1",
+    "P0171 · Zbyt uboga mieszanka, bank 1",
+    "P0171 · Amestec prea sărac, bancul 1"
+  ],
+  "FIN · Fahrzeug-Identifizierungsnummer": [
+    "VIN · Vehicle identification number",
+    "VIN · Numéro d’identification du véhicule",
+    "VIN · Numer identyfikacyjny pojazdu",
+    "VIN · Număr de identificare al vehiculului"
+  ],
+  "HSN · Herstellerschlüsselnummer": [
+    "HSN · German manufacturer code",
+    "HSN · Code constructeur allemand",
+    "HSN · Niemiecki kod producenta",
+    "HSN · Cod german al producătorului"
+  ],
+  "TSN · Typschlüsselnummer": [
+    "TSN · German vehicle type code",
+    "TSN · Code type allemand",
+    "TSN · Niemiecki kod typu pojazdu",
+    "TSN · Cod german al tipului de vehicul"
+  ],
+  "OBD · On-Board-Diagnose": [
+    "OBD · On-board diagnostics",
+    "OBD · Diagnostic embarqué",
+    "OBD · Diagnostyka pokładowa",
+    "OBD · Diagnoză la bord"
+  ],
+  "BEV · Batterieelektrisches Fahrzeug": [
+    "BEV · Battery electric vehicle",
+    "BEV · Véhicule électrique à batterie",
+    "BEV · Pojazd elektryczny z akumulatorem",
+    "BEV · Vehicul electric cu baterie"
+  ],
+  "PHEV · Plug-in-Hybrid": [
+    "PHEV · Plug-in hybrid",
+    "PHEV · Hybride rechargeable",
+    "PHEV · Hybryda plug-in",
+    "PHEV · Hibrid plug-in"
+  ],
+  "PLZ / Ort": [
+    "Postal code / city",
+    "Code postal / ville",
+    "Kod pocztowy / miasto",
+    "Cod poștal / oraș"
+  ],
+  "Autowerkstatt": [
+    "Car repair shop",
+    "Garage automobile",
+    "Warsztat samochodowy",
+    "Service auto"
+  ],
+  "Beispielauswahl · Ein Code allein bestätigt keinen Bauteildefekt.": [
+    "Examples only. A code alone does not confirm a faulty part.",
+    "Exemples. Un code seul ne confirme pas une pièce défectueuse.",
+    "Przykłady. Sam kod nie potwierdza awarii części.",
+    "Exemple. Un cod singur nu confirmă defectarea unei piese."
+  ],
+  "Heckwischer": [
+    "Rear wiper",
+    "Essuie-glace arrière",
+    "Tylna wycieraczka",
+    "Ștergător spate"
+  ],
+  "Beleuchtung": [
+    "Lighting",
+    "Éclairage",
+    "Oświetlenie",
+    "Iluminare"
+  ],
+  "Reifen": [
+    "Tyres",
+    "Pneus",
+    "Opony",
+    "Anvelope"
+  ],
+  "Motoröl": [
+    "Engine oil",
+    "Huile moteur",
+    "Olej silnikowy",
+    "Ulei de motor"
+  ],
+  "Sicherungen": [
+    "Fuses",
+    "Fusibles",
+    "Bezpieczniki",
+    "Siguranțe"
+  ],
+  "Fußmatten": [
+    "Floor mats",
+    "Tapis de sol",
+    "Dywaniki",
+    "Covorașe"
+  ],
+  "Abdeckung": [
+    "Cover",
+    "Cache",
+    "Osłona",
+    "Capac"
+  ],
+  "Filter": [
+    "Filter",
+    "Filtre",
+    "Filtr",
+    "Filtru"
+  ],
+  "Seiten mit Text": [
+    "pages with text",
+    "pages avec texte",
+    "stron z tekstem",
+    "pagini cu text"
+  ],
+  "· Nicht erkannt:": [
+    "· Unreadable",
+    "· Pages illisibles",
+    "· Nieczytelne",
+    "· Pagini ilizibile"
+  ],
+  "Import unterbrochen. Bitte Internetverbindung und Browser prüfen.": [
+    "Import interrupted. Check your connection and browser.",
+    "Import interrompu. Vérifie ta connexion et ton navigateur.",
+    "Import przerwany. Sprawdź połączenie i przeglądarkę.",
+    "Import întrerupt. Verifică rețeaua și browserul."
+  ],
+  "Quellenimport": [
+    "Import sources",
+    "Importer des sources",
+    "Import źródeł",
+    "Importă surse"
+  ],
+  "Handbuch durchsuchen": [
+    "Search the manual",
+    "Rechercher dans le manuel",
+    "Przeszukaj instrukcję",
+    "Caută în manual"
+  ],
+  "Durchsuche mehrere PDFs auf einmal. Die Dateien bleiben auf deinem Gerät": [
+    "Search several PDFs at once. Files stay on your device",
+    "Recherche dans plusieurs PDF à la fois. Les fichiers restent sur ton appareil",
+    "Przeszukaj wiele plików PDF naraz. Pliki pozostają na urządzeniu",
+    "Caută în mai multe PDF-uri simultan. Fișierele rămân pe dispozitiv"
+  ],
+  ", bis du sie ausdrücklich archivierst": [
+    ", unless you choose to archive them",
+    ", sauf si tu choisis de les archiver",
+    ", chyba że je zarchiwizujesz",
+    ", dacă nu alegi să le arhivezi"
+  ],
+  "Texterkennung": [
+    "Text recognition",
+    "Reconnaissance de texte",
+    "Rozpoznawanie tekstu",
+    "Recunoaștere text"
+  ],
+  "Automatisch": [
+    "Automatic",
+    "Automatique",
+    "Automatycznie",
+    "Automat"
+  ],
+  "Alle Seiten": [
+    "All pages",
+    "Toutes les pages",
+    "Wszystkie strony",
+    "Toate paginile"
+  ],
+  "Nur PDF-Text": [
+    "PDF text only",
+    "Texte PDF uniquement",
+    "Tylko tekst PDF",
+    "Doar textul PDF"
+  ],
+  "Scan-Sprache": [
+    "Scan language",
+    "Langue du scan",
+    "Język skanu",
+    "Limba scanării"
+  ],
+  "Deutsch": [
+    "German",
+    "Allemand",
+    "Niemiecki",
+    "Germană"
+  ],
+  "English": [
+    "English",
+    "Anglais",
+    "Angielski",
+    "Engleză"
+  ],
+  "PDFs wählen · je bis 80 MB lokal": [
+    "Choose PDFs · up to 80 MB each locally",
+    "Choisir des PDF · 80 Mo chacun en local",
+    "Wybierz PDF-y · lokalnie do 80 MB każdy",
+    "Alege PDF-uri · până la 80 MB fiecare local"
+  ],
+  "Automatisch erkennt textarme Bildseiten. Bei gemischten Scans wähle „Alle Seiten“. OCR kann Zahlen und Warnungen falsch lesen.": [
+    "Automatic mode detects image pages with little text. Choose “All pages” for mixed scans. OCR may misread numbers and warnings.",
+    "Le mode automatique détecte les images avec peu de texte. Pour des scans mixtes, choisis « Toutes les pages ». L’OCR peut mal lire les chiffres et les avertissements.",
+    "Tryb automatyczny wykrywa obrazy z małą ilością tekstu. Dla skanów mieszanych wybierz „Wszystkie strony”. OCR może błędnie odczytać liczby i ostrzeżenia.",
+    "Modul automat detectează imaginile cu puțin text. Pentru scanări mixte alege „Toate paginile”. OCR poate citi greșit numere și avertismente."
+  ],
+  "Datei auswählen": [
+    "Select file",
+    "Sélectionner un fichier",
+    "Wybierz plik",
+    "Selectează fișierul"
+  ],
+  "Mercedes-Benz · Bildanleitungen": [
+    "Mercedes-Benz · Illustrated guides",
+    "Mercedes-Benz · Guides illustrés",
+    "Mercedes-Benz · Instrukcje ilustrowane",
+    "Mercedes-Benz · Ghiduri ilustrate"
+  ],
+  "Bildanleitungen durchsuchen": [
+    "Search illustrated guides",
+    "Rechercher dans les guides illustrés",
+    "Przeszukaj instrukcje ilustrowane",
+    "Caută în ghidurile ilustrate"
+  ],
+  "Modell, Baujahr oder Aufgabe": [
+    "Model, year or task",
+    "Modèle, année ou tâche",
+    "Model, rocznik lub czynność",
+    "Model, an sau operațiune"
+  ],
+  "Reparaturbereich": [
+    "Repair category",
+    "Catégorie",
+    "Kategoria naprawy",
+    "Categorie de reparații"
+  ],
+  "Alle": [
+    "All",
+    "Tout",
+    "Wszystkie",
+    "Toate"
+  ],
+  "Zuordnungen ·": [
+    "matches ·",
+    "résultats ·",
+    "dopasowań ·",
+    "potriviri ·"
+  ],
+  "Modellreihen": [
+    "model ranges",
+    "gammes",
+    "serii modeli",
+    "serii de modele"
+  ],
+  "Keine passende Bildanleitung. Versuche es mit weniger Suchbegriffen.": [
+    "No matching guide. Try fewer search terms.",
+    "Aucun guide trouvé. Essaie moins de mots.",
+    "Brak pasujących instrukcji. Wpisz mniej słów.",
+    "Niciun ghid găsit. Încearcă mai puține cuvinte."
+  ],
+  "Zuordnungen": [
+    "matches",
+    "résultats",
+    "dopasowań",
+    "potriviri"
+  ],
+  "· S.": [
+    "· p.",
+    "· p.",
+    "· s.",
+    "· p."
+  ],
+  "Abgebrochen · gelesene Dateien bleiben verfügbar": [
+    "Cancelled · processed files still available",
+    "Annulé · fichiers lus disponibles",
+    "Anulowano · odczytane pliki są dostępne",
+    "Anulat · fișierele citite rămân disponibile"
+  ],
+  "Abbrechen": [
+    "Cancel",
+    "Annuler",
+    "Anuluj",
+    "Anulează"
+  ],
+  "Mercedes-Benz · C-Klasse S205": [
+    "Mercedes-Benz · C-Class S205",
+    "Mercedes-Benz · Classe C S205",
+    "Mercedes-Benz · Klasa C S205",
+    "Mercedes-Benz · Clasa C S205"
+  ],
+  "Ausgabe": [
+    "Edition",
+    "Édition",
+    "Wydanie",
+    "Ediția"
+  ],
+  "· PDF-Seite": [
+    "· PDF page",
+    "· Page PDF",
+    "· Strona PDF",
+    "· Pagina PDF"
+  ],
+  "Bildanleitung ·": [
+    "Illustrated guide ·",
+    "Guide illustré ·",
+    "Instrukcja ilustrowana ·",
+    "Ghid ilustrat ·"
+  ],
+  "Seiten mit Entwurfsvorschlägen": [
+    "pages with draft suggestions",
+    "pages avec suggestions",
+    "stron z propozycjami",
+    "pagini cu sugestii"
+  ],
+  "Seite": [
+    "Page",
+    "Page",
+    "Strona",
+    "Pagina"
+  ],
+  "Begriff im Handbuch suchen": [
+    "Search the manual",
+    "Rechercher dans le manuel",
+    "Szukaj w instrukcji",
+    "Caută în manual"
+  ],
+  "PDF-Seite direkt öffnen": [
+    "Go to PDF page",
+    "Aller à la page PDF",
+    "Przejdź do strony PDF",
+    "Mergi la pagina PDF"
+  ],
+  "im PDF öffnen ↗": [
+    "in PDF ↗",
+    "dans le PDF ↗",
+    "w PDF ↗",
+    "în PDF ↗"
+  ],
+  "Scan erkannt · Zahlen und Warnhinweise im Original prüfen.": [
+    "Scan detected · check numbers and warnings against the original.",
+    "Scan détecté · vérifie les chiffres et avertissements dans l’original.",
+    "Wykryto skan · sprawdź liczby i ostrzeżenia w oryginale.",
+    "Scanare detectată · verifică cifrele și avertismentele în original."
+  ],
+  "Automatischer Entwurf ·": [
+    "Automatic draft ·",
+    "Brouillon automatique ·",
+    "Szkic automatyczny ·",
+    "Schiță automată ·"
+  ],
+  "Textstellen": [
+    "excerpts",
+    "extraits",
+    "fragmentów",
+    "fragmente"
+  ],
+  "Technische Prüfung erforderlich.": [
+    "Technical review required.",
+    "Contrôle technique requis.",
+    "Wymagana weryfikacja techniczna.",
+    "Este necesară verificarea tehnică."
+  ],
+  "Ungeprüfte Auszüge. Mit dem vollständigen Original vergleichen.": [
+    "Unverified excerpts. Compare with the full original.",
+    "Extraits non vérifiés. Compare avec l’original intégral.",
+    "Niezweryfikowane fragmenty. Porównaj z pełnym oryginałem.",
+    "Fragmente neverificate. Compară cu originalul integral."
+  ],
+  "Seite für Entwurf auswählen": [
+    "Use page for draft",
+    "Utiliser pour le brouillon",
+    "Wybierz stronę do szkicu",
+    "Folosește pagina pentru schiță"
+  ],
+  "Auch in": [
+    "Also in",
+    "Aussi dans",
+    "Również w",
+    "Și în"
+  ],
+  "Trefferseiten": [
+    "matching pages",
+    "pages trouvées",
+    "pasujących stron",
+    "pagini găsite"
+  ],
+  "Prüfe vorhandene Quellen …": [
+    "Checking sources…",
+    "Vérification des sources…",
+    "Sprawdzanie źródeł…",
+    "Se verifică sursele…"
+  ],
+  "Mehrere Anleitungen nutzen diese Seite. Wähle die passende Zuordnung aus.": [
+    "Several guides use this page. Select the right match.",
+    "Plusieurs guides utilisent cette page. Choisis le bon.",
+    "Kilka instrukcji używa tej strony. Wybierz właściwą.",
+    "Mai multe ghiduri folosesc pagina. Alege ghidul corect."
+  ],
+  "Diese Seite ist bereits verknüpft.": [
+    "This page is already linked.",
+    "Page déjà associée.",
+    "Strona jest już powiązana.",
+    "Pagina este deja asociată."
+  ],
+  "Ähnliche Anleitung gefunden. Bitte die Befestigung vergleichen.": [
+    "Similar guide found. Compare the mount.",
+    "Guide similaire trouvé. Compare la fixation.",
+    "Znaleziono podobną instrukcję. Porównaj mocowanie.",
+    "Ghid similar găsit. Compară prinderea."
+  ],
+  "Seite ausgewählt. Angaben vor dem Speichern prüfen.": [
+    "Page selected. Check before saving.",
+    "Page choisie. Vérifie avant d’enregistrer.",
+    "Wybrano stronę. Sprawdź przed zapisaniem.",
+    "Pagină selectată. Verifică înainte de salvare."
+  ],
+  "Privat archiviert.": [
+    "Archived privately.",
+    "Archivé en privé.",
+    "Zapisano w prywatnym archiwum.",
+    "Arhivat privat."
+  ],
+  "Dieses PDF ist bereits im Archiv.": [
+    "PDF already archived.",
+    "PDF déjà archivé.",
+    "PDF już w archiwum.",
+    "PDF deja arhivat."
+  ],
+  "· Seite": [
+    "· Page",
+    "· Page",
+    "· Strona",
+    "· Pagina"
+  ],
+  "Texttreffer zur Prüfung": [
+    "Matches to review",
+    "Résultats à vérifier",
+    "Wyniki do sprawdzenia",
+    "Rezultate de verificat"
+  ],
+  "Keine eindeutigen Begriffe erkannt": [
+    "No clear matches",
+    "Aucun résultat clair",
+    "Brak jednoznacznych wyników",
+    "Nicio potrivire clară"
+  ],
+  "Nur lokal · privates Archiv bis 50 MB": [
+    "Local only · private archive up to 50 MB",
+    "Local uniquement · archive privée 50 Mo max.",
+    "Tylko lokalnie · prywatne archiwum do 50 MB",
+    "Doar local · arhivă privată până la 50 MB"
+  ],
+  "PDF privat archivieren": [
+    "Archive PDF privately",
+    "Archiver le PDF en privé",
+    "Dodaj PDF do prywatnego archiwum",
+    "Arhivează PDF-ul privat"
+  ],
+  "Anleitung zuordnen": [
+    "Link a guide",
+    "Associer un guide",
+    "Powiąż instrukcję",
+    "Asociază un ghid"
+  ],
+  "Neue Anleitung": [
+    "New guide",
+    "Nouveau guide",
+    "Nowa instrukcja",
+    "Ghid nou"
+  ],
+  "Werkzeuge, Schritte und vorhandene Skizzen werden übernommen. Speichere nur die neue Zuordnung.": [
+    "Tools, steps and sketches are reused. Save only the new match.",
+    "Outils, étapes et schémas sont repris. Enregistre uniquement la nouvelle association.",
+    "Narzędzia, kroki i szkice zostają zachowane. Zapisz tylko nowe przypisanie.",
+    "Uneltele, pașii și schițele se reutilizează. Salvează doar noua asociere."
+  ],
+  "Fahrzeug, Baujahre und öffentliche HTTPS-Quelle prüfen.": [
+    "Check vehicle, years and public HTTPS source.",
+    "Vérifie le véhicule, les années et la source HTTPS publique.",
+    "Sprawdź pojazd, roczniki i publiczne źródło HTTPS.",
+    "Verifică vehiculul, anii și sursa HTTPS publică."
+  ],
+  "Diese Zuordnung existiert bereits für": [
+    "Already linked to",
+    "Déjà associé à",
+    "Już powiązano z",
+    "Deja asociat cu"
+  ],
+  "Ablauf oder Zuordnung bereits vorhanden. Bestehende Anleitung wählen.": [
+    "Procedure or match already exists. Select an existing guide.",
+    "Procédure ou association existante. Choisis le guide existant.",
+    "Procedura lub powiązanie już istnieje. Wybierz istniejącą instrukcję.",
+    "Procedura sau asocierea există deja. Alege un ghid existent."
+  ],
+  "Quellenbezug fehlgeschlagen:": [
+    "Source link failed",
+    "Échec de l’association",
+    "Błąd powiązania źródła",
+    "Asocierea sursei a eșuat"
+  ],
+  "Entwurf gespeichert. Vor der Freigabe prüfen.": [
+    "Draft saved. Review before publishing.",
+    "Brouillon enregistré. Vérifie avant publication.",
+    "Szkic zapisany. Sprawdź przed publikacją.",
+    "Schiță salvată. Verifică înainte de publicare."
+  ],
+  "Ab Baujahr": [
+    "From year",
+    "Depuis",
+    "Od roku",
+    "Din anul"
+  ],
+  "Bis Baujahr": [
+    "Through year",
+    "Jusqu’à",
+    "Do roku",
+    "Până în anul"
+  ],
+  "Baureihe, Motorcode und relevante Ausstattung": [
+    "Series, engine code and equipment",
+    "Série, code moteur et équipement",
+    "Seria, kod silnika i wyposażenie",
+    "Serie, cod motor și dotări"
+  ],
+  "Öffentlicher Link zum Handbuch": [
+    "Public manual link",
+    "Lien public du manuel",
+    "Publiczny link do instrukcji",
+    "Link public către manual"
+  ],
+  "PDF-Seite": [
+    "PDF page",
+    "Page PDF",
+    "Strona PDF",
+    "Pagina PDF"
+  ],
+  "Gedruckte Seite": [
+    "Printed page",
+    "Page imprimée",
+    "Strona drukowana",
+    "Pagina tipărită"
+  ],
+  "Abweichende Schritte": [
+    "Modified steps",
+    "Étapes modifiées",
+    "Zmienione kroki",
+    "Pași modificați"
+  ],
+  "Schritt": [
+    "Step",
+    "Étape",
+    "Krok",
+    "Pas"
+  ],
+  "Sicherheitsrelevante Seite. Bitte fachlich prüfen und manuell erfassen.": [
+    "Safety-critical page. Have it reviewed and enter it manually.",
+    "Page sensible pour la sécurité. Fais-la vérifier et saisis-la manuellement.",
+    "Strona dotyczy bezpieczeństwa. Zleć weryfikację i wprowadź ręcznie.",
+    "Pagină critică pentru siguranță. Solicită verificare și introdu manual."
+  ],
+  "Automatischer Entwurf aus Textstellen. Prüfe Reihenfolge, Warnungen und Werte am Original. Bearbeite den Entwurf vor der Freigabe.": [
+    "Automatic draft. Check order, warnings and values against the original. Edit before publishing.",
+    "Brouillon automatique. Vérifie l’ordre, les avertissements et les valeurs dans l’original. Modifie avant publication.",
+    "Szkic automatyczny. Porównaj kolejność, ostrzeżenia i wartości z oryginałem. Popraw przed publikacją.",
+    "Schiță automată. Verifică ordinea, avertismentele și valorile în original. Editează înainte de publicare."
+  ],
+  "Reparatur": [
+    "Repair",
+    "Réparation",
+    "Naprawa",
+    "Reparație"
+  ],
+  "Werkzeug und Material": [
+    "Tools and materials",
+    "Outils et matériel",
+    "Narzędzia i materiały",
+    "Unelte și materiale"
+  ],
+  "Eigene Kurzfassung · ein Schritt je Zeile": [
+    "Your summary · one step per line",
+    "Ton résumé · une étape par ligne",
+    "Twoje podsumowanie · jeden krok w wierszu",
+    "Rezumatul tău · un pas pe rând"
+  ],
+  "Entwurf speichern": [
+    "Save draft",
+    "Enregistrer le brouillon",
+    "Zapisz szkic",
+    "Salvează schița"
+  ],
+  "Zuordnungen prüfen": [
+    "Review matches",
+    "Vérifier les associations",
+    "Sprawdź powiązania",
+    "Verifică asocierile"
+  ],
+  "Entwurf": [
+    "Draft",
+    "Brouillon",
+    "Szkic",
+    "Schiță"
+  ],
+  "Original öffnen ↗": [
+    "Open original ↗",
+    "Ouvrir l’original ↗",
+    "Otwórz oryginał ↗",
+    "Deschide originalul ↗"
+  ],
+  "Quelle, Rechte, Fahrzeug, Skizzen und Arbeitsschritte geprüft?": [
+    "Checked source, rights, vehicle, sketches and steps?",
+    "Source, droits, véhicule, schémas et étapes vérifiés ?",
+    "Sprawdzono źródło, prawa, pojazd, szkice i kroki?",
+    "Ai verificat sursa, drepturile, vehiculul, schițele și pașii?"
+  ],
+  "Aktualisiert": [
+    "Updated",
+    "Mis à jour",
+    "Zaktualizowano",
+    "Actualizat"
+  ],
+  "Zuordnung zurückziehen": [
+    "Withdraw match",
+    "Retirer l’association",
+    "Wycofaj powiązanie",
+    "Retrage asocierea"
+  ],
+  "Zuordnung freigeben": [
+    "Approve match",
+    "Valider l’association",
+    "Zatwierdź powiązanie",
+    "Aprobă asocierea"
+  ],
+  "Basisanleitungen": [
+    "Base guides",
+    "Guides de base",
+    "Instrukcje bazowe",
+    "Ghiduri de bază"
+  ],
+  "Datei prüfen": [
+    "Checking file",
+    "Vérification du fichier",
+    "Sprawdzanie pliku",
+    "Se verifică fișierul"
+  ],
+  "über 80 MB": [
+    "over 80 MB",
+    "plus de 80 Mo",
+    "ponad 80 MB",
+    "peste 80 MB"
+  ],
+  "Texterkennung · Seite": [
+    "OCR · Page",
+    "OCR · Page",
+    "OCR · Strona",
+    "OCR · Pagina"
+  ],
+  "nicht lesbar": [
+    "unreadable",
+    "illisible",
+    "nieczytelny",
+    "ilizibil"
+  ],
+  "PDF verarbeitet": [
+    "PDF processed",
+    "PDF traité",
+    "PDF przetworzony",
+    "PDF procesat"
+  ],
+  "PDFs verarbeitet": [
+    "PDFs processed",
+    "PDF traités",
+    "przetworzonych PDF",
+    "PDF-uri procesate"
+  ],
+  "OCR-Seite": [
+    "OCR page",
+    "page OCR",
+    "strona OCR",
+    "pagină OCR"
+  ],
+  "OCR-Seiten": [
+    "OCR pages",
+    "pages OCR",
+    "stron OCR",
+    "pagini OCR"
+  ],
+  "zur Prüfung": [
+    "for review",
+    "à vérifier",
+    "do sprawdzenia",
+    "de verificat"
+  ],
+  "Innenscheiben streifenfrei reinigen": [
+    "Clean interior glass without streaks",
+    "Nettoyer les vitres intérieures sans traces",
+    "Mycie szyb od środka bez smug",
+    "Curățarea geamurilor la interior fără urme"
+  ],
+  "Zwei saubere Mikrofasertücher · geeigneter Autoglasreiniger": [
+    "Two clean microfibre cloths · automotive glass cleaner",
+    "Deux chiffons microfibres propres · nettoyant pour vitres auto",
+    "Dwie czyste ściereczki z mikrofibry · płyn do szyb samochodowych",
+    "Două lavete curate din microfibră · soluție pentru geamuri auto"
+  ],
+  "Allgemeine Pflege · ca. 10 Minuten": [
+    "General care · about 10 minutes",
+    "Nettoyage courant · environ 10 min",
+    "Pielęgnacja · ok. 10 min",
+    "Îngrijire generală · circa 10 min"
+  ],
+  "Fahrzeug abstellen. Die Scheiben im Schatten abkühlen lassen. Bei Folien die Pflegehinweise des Herstellers beachten.": [
+    "Park in the shade and let the glass cool. For tinted film, follow its care instructions.",
+    "Gare-toi à l’ombre et laisse refroidir les vitres. Si elles sont filmées, suis les consignes du fabricant du film.",
+    "Zaparkuj w cieniu i poczekaj, aż szyby ostygną. Jeśli mają folię, stosuj zalecenia jej producenta.",
+    "Parchează la umbră și lasă geamurile să se răcească. Pentru folie respectă indicațiile producătorului."
+  ],
+  "Reiniger sparsam auf das erste Tuch geben. So gelangt kein Sprühnebel auf Displays oder Armaturen.": [
+    "Apply a little cleaner to the first cloth to avoid spraying the dashboard or screens.",
+    "Mets un peu de produit sur le premier chiffon pour éviter les projections sur les écrans et le tableau de bord.",
+    "Nanieś trochę płynu na pierwszą ściereczkę, aby nie spryskać ekranów i deski rozdzielczej.",
+    "Aplică puțină soluție pe prima lavetă pentru a evita stropirea ecranelor și a bordului."
+  ],
+  "Glas in überlappenden Bahnen abwischen. An den Rändern das Tuch falten und Dichtungen aussparen.": [
+    "Wipe in overlapping strokes. Fold the cloth at the edges and avoid the seals.",
+    "Essuie par bandes qui se chevauchent. Plie le chiffon aux bords et évite les joints.",
+    "Przecieraj zachodzącymi na siebie pasami. Przy krawędziach złóż ściereczkę i omijaj uszczelki.",
+    "Șterge în benzi suprapuse. Îndoaie laveta la margini și evită garniturile."
+  ],
+  "Mit dem zweiten Tuch trocknen. Die Sicht aus der Sitzposition bei schrägem Lichteinfall prüfen.": [
+    "Dry with the second cloth. Check visibility from the driver’s seat with light coming in at an angle.",
+    "Sèche avec le deuxième chiffon. Vérifie la visibilité depuis le siège conducteur en lumière rasante.",
+    "Osusz drugą ściereczką. Sprawdź widoczność z fotela kierowcy przy świetle padającym pod kątem.",
+    "Usucă folosind a doua lavetă. Verifică vizibilitatea de la volan în lumină oblică."
+  ],
+  "Innenraum und Ablagen entstauben": [
+    "Dust the interior and storage compartments",
+    "Dépoussiérer l’habitacle et les rangements",
+    "Odkurzanie wnętrza i schowków",
+    "Îndepărtarea prafului din habitaclu și compartimente"
+  ],
+  "Weicher Pinsel · Mikrofasertuch": [
+    "Soft brush · microfibre cloth",
+    "Pinceau souple · chiffon microfibre",
+    "Miękki pędzel · ściereczka z mikrofibry",
+    "Pensulă moale · lavetă din microfibră"
+  ],
+  "Allgemeine Pflege · ca. 15 Minuten": [
+    "General care · about 15 minutes",
+    "Nettoyage courant · environ 15 min",
+    "Pielęgnacja · ok. 15 min",
+    "Îngrijire generală · circa 15 min"
+  ],
+  "Fahrzeug abstellen und lose Gegenstände aus den Ablagen nehmen.": [
+    "Park and remove loose items from the compartments.",
+    "Gare-toi et vide les rangements.",
+    "Zaparkuj i wyjmij luźne przedmioty ze schowków.",
+    "Parchează și scoate obiectele libere din compartimente."
+  ],
+  "Staub in Fugen mit einem weichen Pinsel lösen. Displays und empfindliche Oberflächen aussparen.": [
+    "Loosen dust in gaps with a soft brush. Avoid screens and delicate surfaces.",
+    "Déloge la poussière des interstices avec le pinceau. Évite les écrans et surfaces fragiles.",
+    "Usuń kurz ze szczelin miękkim pędzelkiem. Omijaj ekrany i delikatne powierzchnie.",
+    "Desprinde praful din rosturi cu pensula moale. Evită ecranele și suprafețele sensibile."
+  ],
+  "Ablagen mit einem trockenen Mikrofasertuch auswischen und Gegenstände wieder sicher verstauen.": [
+    "Wipe compartments with a dry microfibre cloth and secure all items again.",
+    "Essuie avec la microfibre sèche puis range les objets en lieu sûr.",
+    "Wytrzyj schowki suchą mikrofibrą i zabezpiecz przedmioty.",
+    "Șterge compartimentele cu laveta uscată și fixează obiectele la loc."
+  ],
+  "Wartungsplan aus dem Serviceheft übernehmen": [
+    "Copy the maintenance schedule from the service booklet",
+    "Reporter le programme du carnet d’entretien",
+    "Przepisanie harmonogramu z książki serwisowej",
+    "Preluarea planului din carnetul de service"
+  ],
+  "Serviceheft · letzte Wartungsrechnung": [
+    "Service booklet · latest service invoice",
+    "Carnet d’entretien · dernière facture d’entretien",
+    "Książka serwisowa · ostatnia faktura za przegląd",
+    "Carnet de service · ultima factură de revizie"
+  ],
+  "Organisation · ca. 5 Minuten": [
+    "Planning · about 5 minutes",
+    "Organisation · environ 5 min",
+    "Planowanie · ok. 5 min",
+    "Planificare · circa 5 min"
+  ],
+  "Im Serviceheft die Angaben zur Fahrzeugvariante mit deinem Fahrzeug vergleichen.": [
+    "Check that the vehicle version in the booklet matches your vehicle.",
+    "Vérifie que la version du véhicule indiquée dans le carnet correspond à la tienne.",
+    "Sprawdź, czy wersja pojazdu w książce odpowiada twojej.",
+    "Verifică dacă versiunea din carnet corespunde vehiculului tău."
+  ],
+  "Letzte Wartung mit Datum und Kilometerstand suchen. Den nächsten Termin laut Herstellerunterlagen ablesen.": [
+    "Find the date and odometer reading for the last service. Check the next due date in the manufacturer’s documents.",
+    "Repère la date et le kilométrage du dernier entretien. Consulte la prochaine échéance dans les documents du constructeur.",
+    "Znajdź datę i przebieg ostatniego przeglądu. Sprawdź kolejny termin w dokumentacji producenta.",
+    "Caută data și kilometrajul ultimei revizii. Verifică următorul termen în documentația producătorului."
+  ],
+  "Den nächsten Termin in „Meine Garage“ eintragen. Bei widersprüchlichen Angaben den Servicebetrieb fragen.": [
+    "Enter the next date in My garage. If the records disagree, ask your workshop.",
+    "Saisis la prochaine date dans Mon garage. En cas de contradiction, demande à ton garage.",
+    "Wpisz kolejny termin w sekcji Mój garaż. W razie rozbieżności zapytaj w serwisie.",
+    "Introdu data în Garajul meu. Dacă informațiile diferă, întreabă la service."
+  ],
+  "Halterung prüfen": [
+    "Check mount",
+    "Vérifier la fixation",
+    "Sprawdź mocowanie",
+    "Verifică prinderea"
+  ],
+  "Fahrzeug ausschalten": [
+    "Switch off vehicle",
+    "Couper le contact",
+    "Wyłącz pojazd",
+    "Oprește vehiculul"
+  ],
+  "Arm anheben": [
+    "Lift arm",
+    "Lever le bras",
+    "Unieś ramię",
+    "Ridică brațul"
+  ],
+  "Altes Blatt lösen": [
+    "Release old blade",
+    "Libérer l’ancien balai",
+    "Zwolnij stare pióro",
+    "Desprinde lamela veche"
+  ],
+  "Neues Blatt einsetzen": [
+    "Fit new blade",
+    "Monter le balai neuf",
+    "Załóż nowe pióro",
+    "Montează lamela nouă"
+  ],
+  "Sitz kontrollieren": [
+    "Check fit",
+    "Vérifier la tenue",
+    "Sprawdź osadzenie",
+    "Verifică fixarea"
+  ],
+  "Das Blatt ist der lange Teil mit der Gummilippe. Der Arm verbindet es mit dem Fahrzeug. Schau am Übergang auf beide Seiten.": [
+    "The blade carries the rubber strip. The arm connects it to the car. Inspect both sides of the joint.",
+    "Le balai porte la lame en caoutchouc. Le bras le relie au véhicule. Examine les deux côtés du raccord.",
+    "Pióro ma gumową listwę. Ramię łączy je z autem. Obejrzyj połączenie z obu stron.",
+    "Lamela are o bandă de cauciuc. Brațul o leagă de mașină. Verifică îmbinarea pe ambele părți."
+  ],
+  "Bei einem Startknopf reicht das Abschalten des Motors allein für diesen Schritt nicht aus.": [
+    "With push-button start, switching off the engine alone is not enough.",
+    "Avec le démarrage par bouton, couper le moteur ne suffit pas.",
+    "Przy rozruchu przyciskiem samo wyłączenie silnika nie wystarczy.",
+    "La pornirea cu buton, simpla oprire a motorului nu este suficientă."
+  ],
+  "Greif den stabilen Arm und halte ihn auch dann fest, wenn du das alte Blatt schon abgenommen hast.": [
+    "Hold the rigid arm even when the blade is off.",
+    "Tiens fermement le bras même sans balai.",
+    "Trzymaj sztywne ramię także po zdjęciu pióra.",
+    "Ține bine brațul chiar și după demontarea lamelei."
+  ],
+  "Klemmt das Blatt? Nicht hebeln. Prüfe, ob beide Clips frei sind, bevor du es weiter schwenkst.": [
+    "Stuck? Do not pry. Check both clips are free before pivoting further.",
+    "Ça bloque ? Ne fais pas levier. Libère les deux clips avant de pivoter davantage.",
+    "Zacięło się? Nie podważaj. Przed obróceniem zwolnij oba zatrzaski.",
+    "S-a blocat? Nu forța. Eliberează ambele cleme înainte de rotire."
+  ],
+  "Die Nase ist der kleine Vorsprung am Ende des Arms. Er dient beim Einklappen als Drehpunkt.": [
+    "The small tab at the arm tip acts as a pivot when folding in.",
+    "L’ergot au bout du bras sert de pivot au rabattement.",
+    "Występ na końcu ramienia jest osią obrotu przy składaniu.",
+    "Proeminența de la capătul brațului servește drept pivot la pliere."
+  ],
+  "Beide Seiten müssen in der Halterung sitzen. Wenn eine Seite absteht, kontrolliere die Verbindung noch einmal.": [
+    "Both sides must sit in the mount. Check again if either sticks out.",
+    "Les deux côtés doivent être engagés. Vérifie si un côté dépasse.",
+    "Obie strony muszą być osadzone. Jeśli któraś odstaje, sprawdź ponownie.",
+    "Ambele părți trebuie fixate. Verifică din nou dacă una iese în afară."
+  ],
+  "Draufsicht auf das Wischerblatt mit je einem orange markierten Clip auf beiden Seiten der Aufnahme.": [
+    "Orange clips on both sides of the mount",
+    "Clips orange des deux côtés de la fixation",
+    "Pomarańczowe zatrzaski po obu stronach mocowania",
+    "Cleme portocalii pe ambele părți ale prinderii"
+  ],
+  "Zündung aus. Schlüssel abziehen oder bei KEYLESS-GO die Fahrertür öffnen.": [
+    "Ignition off. Remove key or open driver’s door with KEYLESS-GO.",
+    "Contact coupé. Retirer la clé ou ouvrir la porte conducteur avec KEYLESS-GO.",
+    "Wyłącz zapłon. Wyjmij kluczyk lub otwórz drzwi kierowcy przy KEYLESS-GO.",
+    "Contact oprit. Scoate cheia sau deschide ușa șoferului la KEYLESS-GO."
+  ],
+  "Seitenansicht des Wischerarms, der sich vom Glas weg bewegt.": [
+    "Arm lifting away from glass",
+    "Bras écarté de la vitre",
+    "Ramię unoszone znad szyby",
+    "Braț ridicat de pe geam"
+  ],
+  "Das Blatt schwenkt von der Aufnahme weg und wird über das freie Ende abgezogen.": [
+    "Pivot blade off mount and pull past tip",
+    "Pivoter et dégager le balai par le bout",
+    "Odchyl pióro i zsuń przez koniec",
+    "Rotește lamela și scoate-o peste capăt"
+  ],
+  "Die Aussparung greift über die Nase. Das Wischerblatt klappt zurück zum Arm.": [
+    "Notch on tab, blade pivots towards arm",
+    "Encoche sur ergot, balai vers le bras",
+    "Wycięcie na występie, pióro do ramienia",
+    "Crestătura pe pinten, lamela spre braț"
+  ],
+  "Beide Clips sind eingerastet. Der Arm wird langsam auf die Heckscheibe abgesenkt.": [
+    "Both clips locked, lower arm slowly",
+    "Clips engagés, abaisser doucement le bras",
+    "Zatrzaski zamknięte, powoli opuść ramię",
+    "Cleme fixate, coboară încet brațul"
+  ],
+  "Zündschlüssel abziehen": [
+    "Remove ignition key",
+    "Retirer la clé",
+    "Wyjmij kluczyk",
+    "Scoate cheia"
+  ],
+  "Clip 1": [
+    "Clip 1",
+    "Clip 1",
+    "Zaczep 1",
+    "Clemă 1"
+  ],
+  "Clip 2": [
+    "Clip 2",
+    "Clip 2",
+    "Zaczep 2",
+    "Clemă 2"
+  ],
+  "Blatt": [
+    "Blade",
+    "Balai",
+    "Pióro",
+    "Lamelă"
+  ],
+  "Arm": [
+    "Arm",
+    "Bras",
+    "Ramię",
+    "Braț"
+  ],
+  "Schlüssel raus": [
+    "Key out",
+    "Clé retirée",
+    "Wyjmij klucz",
+    "Scoate cheia"
+  ],
+  "Zündung aus": [
+    "Ignition off",
+    "Contact coupé",
+    "Zapłon wył.",
+    "Contact oprit"
+  ],
+  "Tür öffnen": [
+    "Open door",
+    "Ouvrir porte",
+    "Otwórz drzwi",
+    "Deschide ușa"
+  ],
+  "Heckscheibe": [
+    "Rear glass",
+    "Lunette",
+    "Tylna szyba",
+    "Lunetă"
+  ],
+  "Arm festhalten": [
+    "Hold arm",
+    "Tenir le bras",
+    "Trzymaj ramię",
+    "Ține brațul"
+  ],
+  "Langsam ablegen": [
+    "Lower slowly",
+    "Abaisser doucement",
+    "Opuść powoli",
+    "Coboară încet"
+  ],
+  "1 · Schwenken": [
+    "1 · Pivot",
+    "1 · Pivoter",
+    "1 · Odchyl",
+    "1 · Rotește"
+  ],
+  "2 · Abziehen": [
+    "2 · Pull off",
+    "2 · Retirer",
+    "2 · Zsuń",
+    "2 · Scoate"
+  ],
+  "Einklappen": [
+    "Fold in",
+    "Rabattre",
+    "Złóż",
+    "Pliază"
+  ],
+  "Nase": [
+    "Tab",
+    "Ergot",
+    "Występ",
+    "Pinten"
+  ],
+  "Aussparung": [
+    "Notch",
+    "Encoche",
+    "Wycięcie",
+    "Crestătură"
+  ],
+  "Zündschlüssel": [
+    "Ignition key",
+    "Clé de contact",
+    "Kluczyk",
+    "Cheie de contact"
+  ],
+  "Warte, bis der Wischer vollständig stillsteht.": [
+    "Wait until the wiper stops completely.",
+    "Attends l’arrêt complet du balai.",
+    "Poczekaj, aż wycieraczka się zatrzyma.",
+    "Așteaptă oprirea completă a ștergătorului."
+  ],
+  "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt.": [
+    "Not confirmed for push-button start or KEYLESS-GO.",
+    "Non confirmé pour démarrage par bouton ou KEYLESS-GO.",
+    "Nie potwierdzono dla rozruchu przyciskiem ani KEYLESS-GO.",
+    "Neconfirmat pentru pornire cu buton sau KEYLESS-GO."
+  ],
+  "· Original": [
+    "· Original",
+    "· Original",
+    "· Oryginał",
+    "· Original"
+  ],
+  "auf S.": [
+    "on p.",
+    "p.",
+    "s.",
+    "pag."
+  ],
+  "öffnen": [
+    "open",
+    "ouvrir",
+    "otwórz",
+    "deschide"
+  ],
+  "Weiter bei Schritt": [
+    "Resume at step",
+    "Reprendre à l’étape",
+    "Wznów od kroku",
+    "Reia de la pasul"
+  ],
+  "Werkstattmodus starten": [
+    "Start workshop mode",
+    "Lancer le mode atelier",
+    "Uruchom tryb warsztatu",
+    "Pornește modul atelier"
+  ],
+  "Skizzen zur Orientierung. Prüfe Ausführung und Einbauort im verlinkten Original.": [
+    "Sketches are for reference. Check the version and position in the linked original.",
+    "Schémas indicatifs. Vérifie la version et l’emplacement dans l’original en lien.",
+    "Szkice są poglądowe. Sprawdź wersję i położenie w oryginale.",
+    "Schițe orientative. Verifică versiunea și poziția în originalul din link."
+  ],
+  "Die": [
+    "Overview ·",
+    "Aperçu ·",
+    "Przegląd ·",
+    "Prezentare ·"
+  ],
+  "Schritte im Überblick": [
+    "steps",
+    "étapes",
+    "kroków",
+    "pași"
+  ],
+  "Was tun, wenn es klemmt?": [
+    "What if it sticks?",
+    "Ça bloque ?",
+    "Co zrobić, jeśli się zacina?",
+    "Dacă se blochează?"
+  ],
+  "Tipp anzeigen": [
+    "Show tip",
+    "Afficher l’astuce",
+    "Pokaż wskazówkę",
+    "Vezi sfatul"
+  ],
+  "Übersicht": [
+    "Overview",
+    "Aperçu",
+    "Przegląd",
+    "Prezentare"
+  ],
+  "Alle Schritte": [
+    "All steps",
+    "Toutes les étapes",
+    "Wszystkie kroki",
+    "Toți pașii"
+  ],
+  "Originalhandbuch": [
+    "original manual",
+    "manuel d’origine",
+    "oryginalna instrukcja",
+    "manual original"
+  ],
+  "S.": [
+    "p.",
+    "p.",
+    "s.",
+    "pag."
+  ],
+  "Eigene schematische Zeichnungen · nicht maßstabsgetreu": [
+    "Original sketches · not to scale",
+    "Schémas originaux · hors échelle",
+    "Szkice własne · bez skali",
+    "Schițe proprii · fără scară"
+  ],
+  "Aufnahme vergleichen": [
+    "Compare mount",
+    "Comparer la fixation",
+    "Porównaj mocowanie",
+    "Compară prinderea"
+  ],
+  "Wechselposition anfahren": [
+    "Move to service position",
+    "Mettre en position de remplacement",
+    "Ustaw w pozycji serwisowej",
+    "Adu în poziția de service"
+  ],
+  "Blatt ausschwenken": [
+    "Pivot blade out",
+    "Écarter le balai",
+    "Odchyl pióro",
+    "Rotește lamela"
+  ],
+  "Schieber entriegeln": [
+    "Release slider",
+    "Déverrouiller la glissière",
+    "Odblokuj suwak",
+    "Deblochează glisorul"
+  ],
+  "Neues Blatt sichern": [
+    "Secure new blade",
+    "Fixer le balai neuf",
+    "Zamocuj nowe pióro",
+    "Fixează lamela nouă"
+  ],
+  "Arme zurücklegen": [
+    "Lower arms",
+    "Rabattre les bras",
+    "Opuść ramiona",
+    "Coboară brațele"
+  ],
+  "Wischer ausschalten": [
+    "Switch wipers off",
+    "Arrêter les essuie-glaces",
+    "Wyłącz wycieraczki",
+    "Oprește ștergătoarele"
+  ],
+  "Einlass finden": [
+    "Locate intake",
+    "Repérer l’entrée d’air",
+    "Znajdź wlot",
+    "Localizează admisia"
+  ],
+  "Öffnungen freihalten": [
+    "Keep openings clear",
+    "Dégager les ouvertures",
+    "Udrożnij otwory",
+    "Eliberează orificiile"
+  ],
+  "Fußraum freimachen": [
+    "Clear footwell",
+    "Dégager le plancher",
+    "Zwolnij miejsce na nogi",
+    "Eliberează podeaua"
+  ],
+  "Matte lösen": [
+    "Release mat",
+    "Détacher le tapis",
+    "Odepnij dywanik",
+    "Desprinde covorașul"
+  ],
+  "Druckknöpfe befestigen": [
+    "Fasten snaps",
+    "Fixer les boutons-pression",
+    "Zapnij zatrzaski",
+    "Închide capsele"
+  ],
+  "Pedalweg kontrollieren": [
+    "Check pedal travel",
+    "Vérifier la course des pédales",
+    "Sprawdź skok pedałów",
+    "Verifică cursa pedalelor"
+  ],
+  "Gepäck sichern": [
+    "Secure luggage",
+    "Arrimer les bagages",
+    "Zabezpiecz bagaż",
+    "Fixează bagajele"
+  ],
+  "Aufhänger lösen": [
+    "Unhook straps",
+    "Décrocher les attaches",
+    "Odepnij zawieszki",
+    "Desprinde agățătorile"
+  ],
+  "Abdeckung herausziehen": [
+    "Pull shelf out",
+    "Retirer la tablette",
+    "Wyciągnij półkę",
+    "Scoate polița"
+  ],
+  "Schienen treffen": [
+    "Align with rails",
+    "Aligner sur les rails",
+    "Dopasuj do prowadnic",
+    "Aliniază pe șine"
+  ],
+  "Aufhänger einrasten": [
+    "Lock straps",
+    "Fixer les attaches",
+    "Zapnij zawieszki",
+    "Fixează agățătorile"
+  ],
+  "Wechselposition erreichen": [
+    "Set service position",
+    "Atteindre la position de remplacement",
+    "Ustaw pozycję serwisową",
+    "Stabilește poziția de service"
+  ],
+  "Blatt ausclipsen": [
+    "Unclip blade",
+    "Déclipser le balai",
+    "Odepnij pióro",
+    "Desprinde lamela"
+  ],
+  "Beide Zapfen einsetzen": [
+    "Insert both pins",
+    "Insérer les deux ergots",
+    "Włóż oba trzpienie",
+    "Introdu ambii pini"
+  ],
+  "Sitz prüfen": [
+    "Check fit",
+    "Vérifier la fixation",
+    "Sprawdź mocowanie",
+    "Verifică prinderea"
+  ],
+  "Licht aus und abkühlen lassen": [
+    "Lights off, let cool",
+    "Éteindre les feux et laisser refroidir",
+    "Wyłącz światła i poczekaj na ostygnięcie",
+    "Stinge luminile și lasă să se răcească"
+  ],
+  "Radhaus öffnen": [
+    "Open wheel arch cover",
+    "Ouvrir le passage de roue",
+    "Otwórz pokrywę nadkola",
+    "Deschide capacul din pasajul roții"
+  ],
+  "Deckel und Fassung lösen": [
+    "Release cap and holder",
+    "Retirer cache et douille",
+    "Zdejmij pokrywę i oprawkę",
+    "Desprinde capacul și soclul"
+  ],
+  "Lampe wechseln": [
+    "Replace bulb",
+    "Changer l’ampoule",
+    "Wymień żarówkę",
+    "Schimbă becul"
+  ],
+  "Fassung und Deckel verriegeln": [
+    "Lock holder and cap",
+    "Bloquer douille et cache",
+    "Zablokuj oprawkę i pokrywę",
+    "Blochează soclul și capacul"
+  ],
+  "Radhaus schließen": [
+    "Close wheel arch cover",
+    "Refermer le passage de roue",
+    "Zamknij pokrywę nadkola",
+    "Închide capacul pasajului"
+  ],
+  "Zündung und Wischer aus": [
+    "Ignition and wipers off",
+    "Contact et essuie-glaces coupés",
+    "Zapłon i wycieraczki wyłączone",
+    "Contact și ștergătoare oprite"
+  ],
+  "Zwischen Haube und Scheibe": [
+    "Between bonnet and glass",
+    "Entre capot et pare-brise",
+    "Między maską a szybą",
+    "Între capotă și parbriz"
+  ],
+  "Einlass frei": [
+    "Clear intake",
+    "Entrée dégagée",
+    "Wlot drożny",
+    "Admisie liberă"
+  ],
+  "Innerhalb von 15 s · ca. 3 s halten": [
+    "Within 15 s · hold for ~3 s",
+    "Sous 15 s · maintenir env. 3 s",
+    "W ciągu 15 s · trzymaj ok. 3 s",
+    "În 15 s · ține circa 3 s"
+  ],
+  "Beide Arme auf dem Glas": [
+    "Both arms on glass",
+    "Deux bras sur la vitre",
+    "Oba ramiona na szybie",
+    "Ambele brațe pe geam"
+  ],
+  "Schiebeverschluss": [
+    "Sliding lock",
+    "Verrou coulissant",
+    "Suwak blokujący",
+    "Blocaj culisant"
+  ],
+  "Entriegeln und abnehmen": [
+    "Unlock and remove",
+    "Déverrouiller et retirer",
+    "Odblokuj i zdejmij",
+    "Deblochează și scoate"
+  ],
+  "Einrasten und Sitz prüfen": [
+    "Lock and check",
+    "Enclencher et vérifier",
+    "Zatrzaśnij i sprawdź",
+    "Blochează și verifică"
+  ],
+  "Sitz zurück": [
+    "Seat back",
+    "Reculer le siège",
+    "Cofnij fotel",
+    "Scaun în spate"
+  ],
+  "An den Haltern anheben": [
+    "Lift at fasteners",
+    "Lever aux attaches",
+    "Unieś przy zaczepach",
+    "Ridică de la prinderi"
+  ],
+  "Beide Seiten andrücken": [
+    "Press both sides",
+    "Presser des deux côtés",
+    "Dociśnij obie strony",
+    "Apasă ambele părți"
+  ],
+  "Abstand zu den Pedalen": [
+    "Clear of pedals",
+    "Pédales dégagées",
+    "Wolne pedały",
+    "Pedale libere"
+  ],
+  "Ladung separat sichern": [
+    "Secure cargo separately",
+    "Arrimer la charge à part",
+    "Zabezpiecz bagaż osobno",
+    "Fixează separat bagajele"
+  ],
+  "Anheben und aushängen": [
+    "Lift and unhook",
+    "Lever et décrocher",
+    "Unieś i odepnij",
+    "Ridică și desprinde"
+  ],
+  "Nach unten einrasten": [
+    "Clip downwards",
+    "Enclencher vers le bas",
+    "Zatrzaśnij w dół",
+    "Fixează în jos"
+  ],
+  "Rücksitz": [
+    "Rear seat",
+    "Siège arrière",
+    "Tylna kanapa",
+    "Banchetă"
+  ],
+  "Heckklappe": [
+    "Tailgate",
+    "Hayon",
+    "Klapa",
+    "Hayon"
+  ],
+  "Zwei Zapfen": [
+    "Two pins",
+    "Deux ergots",
+    "Dwa trzpienie",
+    "Doi pini"
+  ],
+  "Vom Arm weg": [
+    "Away from arm",
+    "Écarter du bras",
+    "Od ramienia",
+    "Dinspre braț"
+  ],
+  "Zum Arm hin": [
+    "Towards arm",
+    "Vers le bras",
+    "Do ramienia",
+    "Spre braț"
+  ],
+  "Licht aus": [
+    "Lights off",
+    "Feux éteints",
+    "Światła wył.",
+    "Lumini oprite"
+  ],
+  "Abkühlen": [
+    "Let cool",
+    "Laisser refroidir",
+    "Ostudź",
+    "Lasă la răcit"
+  ],
+  "Sockel": [
+    "Base",
+    "Culot",
+    "Trzonek",
+    "Soclu"
+  ],
+  "Glas frei": [
+    "Avoid glass",
+    "Éviter le verre",
+    "Nie dotykaj szkła",
+    "Evită sticla"
+  ],
+  "Gegen den Uhrzeigersinn": [
+    "Anticlockwise",
+    "Sens antihoraire",
+    "W lewo",
+    "Sens antiorar"
+  ],
+  "Im Uhrzeigersinn": [
+    "Clockwise",
+    "Sens horaire",
+    "W prawo",
+    "Sens orar"
+  ],
+  "Radhaus": [
+    "Wheel arch",
+    "Passage de roue",
+    "Nadkole",
+    "Pasaj roată"
+  ],
+  "Gehäuse": [
+    "Housing",
+    "Boîtier",
+    "Obudowa",
+    "Carcasă"
+  ],
+  "Batterietyp abgleichen": [
+    "Check battery type",
+    "Vérifier le type de pile",
+    "Sprawdź typ baterii",
+    "Verifică tipul bateriei"
+  ],
+  "Notschlüssel entnehmen": [
+    "Remove emergency key",
+    "Retirer la clé de secours",
+    "Wyjmij kluczyk awaryjny",
+    "Scoate cheia de urgență"
+  ],
+  "Deckel entriegeln": [
+    "Release cover",
+    "Déverrouiller le cache",
+    "Odblokuj pokrywę",
+    "Deblochează capacul"
+  ],
+  "Plusseite nach oben": [
+    "Positive side up",
+    "Pôle positif vers le haut",
+    "Plus do góry",
+    "Plus în sus"
+  ],
+  "Schlüssel prüfen": [
+    "Test key",
+    "Tester la clé",
+    "Sprawdź kluczyk",
+    "Testează cheia"
+  ],
+  "Batteriefach herausziehen": [
+    "Pull out tray",
+    "Extraire le tiroir",
+    "Wysuń szufladkę",
+    "Scoate suportul"
+  ],
+  "Plusmarkierungen abgleichen": [
+    "Align plus marks",
+    "Aligner les signes plus",
+    "Dopasuj oznaczenia plus",
+    "Aliniază semnele plus"
+  ],
+  "Zündung einschalten": [
+    "Switch on ignition",
+    "Mettre le contact",
+    "Włącz zapłon",
+    "Pune contactul"
+  ],
+  "Servicemenü öffnen": [
+    "Open service menu",
+    "Ouvrir le menu Maintenance",
+    "Otwórz menu serwisowe",
+    "Deschide meniul Service"
+  ],
+  "ASSYST PLUS auswählen": [
+    "Select ASSYST PLUS",
+    "Choisir ASSYST PLUS",
+    "Wybierz ASSYST PLUS",
+    "Selectează ASSYST PLUS"
+  ],
+  "Fälligkeit notieren": [
+    "Record due date",
+    "Noter l’échéance",
+    "Zapisz termin",
+    "Notează termenul"
+  ],
+  "Warnungen beachten": [
+    "Check warnings",
+    "Vérifier les alertes",
+    "Sprawdź ostrzeżenia",
+    "Verifică avertismentele"
+  ],
+  "Messbedingungen prüfen": [
+    "Check conditions",
+    "Vérifier les conditions",
+    "Sprawdź warunki pomiaru",
+    "Verifică condițiile"
+  ],
+  "Motorölstand aufrufen": [
+    "Open engine oil level",
+    "Afficher le niveau d’huile",
+    "Wyświetl poziom oleju",
+    "Afișează nivelul uleiului"
+  ],
+  "Anzeige auswerten": [
+    "Read display",
+    "Lire l’affichage",
+    "Odczytaj wskazanie",
+    "Citește afișajul"
+  ],
+  "Nach der Fahrt warten": [
+    "Wait after driving",
+    "Attendre après le trajet",
+    "Odczekaj po jeździe",
+    "Așteaptă după oprire"
+  ],
+  "Sicherer Zugang": [
+    "Safe access",
+    "Accès sécurisé",
+    "Bezpieczny dostęp",
+    "Acces sigur"
+  ],
+  "Messstab abwischen": [
+    "Wipe dipstick",
+    "Essuyer la jauge",
+    "Wytrzyj bagnet",
+    "Șterge joja"
+  ],
+  "Erneut messen": [
+    "Measure again",
+    "Mesurer à nouveau",
+    "Zmierz ponownie",
+    "Măsoară din nou"
+  ],
+  "Markierungen vergleichen": [
+    "Compare marks",
+    "Comparer les repères",
+    "Porównaj oznaczenia",
+    "Compară marcajele"
+  ],
+  "Motor abkühlen lassen": [
+    "Let engine cool",
+    "Laisser refroidir le moteur",
+    "Poczekaj na ostygnięcie silnika",
+    "Lasă motorul să se răcească"
+  ],
+  "Waschbehälter finden": [
+    "Find washer reservoir",
+    "Repérer le lave-glace",
+    "Znajdź zbiornik spryskiwaczy",
+    "Identifică rezervorul de spălare"
+  ],
+  "Waschmittel einfüllen": [
+    "Add washer fluid",
+    "Remplir de lave-glace",
+    "Dolej płynu",
+    "Adaugă lichid"
+  ],
+  "Deckel schließen": [
+    "Close cap",
+    "Fermer le bouchon",
+    "Zamknij korek",
+    "Închide capacul"
+  ],
+  "Vollständig abkühlen lassen": [
+    "Let cool completely",
+    "Laisser refroidir complètement",
+    "Poczekaj na całkowite ostygnięcie",
+    "Lasă să se răcească complet"
+  ],
+  "Temperatur prüfen": [
+    "Check temperature",
+    "Vérifier la température",
+    "Sprawdź temperaturę",
+    "Verifică temperatura"
+  ],
+  "Behälter abgleichen": [
+    "Identify reservoir",
+    "Identifier le réservoir",
+    "Rozpoznaj zbiornik",
+    "Identifică rezervorul"
+  ],
+  "Restdruck beachten": [
+    "Beware of residual pressure",
+    "Attention à la pression résiduelle",
+    "Uwaga na ciśnienie resztkowe",
+    "Atenție la presiunea reziduală"
+  ],
+  "Kaltstand ablesen": [
+    "Read cold level",
+    "Lire le niveau à froid",
+    "Odczytaj poziom na zimno",
+    "Citește nivelul la rece"
+  ],
+  "heiß": [
+    "hot",
+    "chaud",
+    "gorący",
+    "cald"
+  ],
+  "Von Kindern fernhalten": [
+    "Keep away from children",
+    "Tenir hors de portée des enfants",
+    "Chroń przed dziećmi",
+    "Nu lăsa la îndemâna copiilor"
+  ],
+  "Pluszeichen am Fach beachten": [
+    "Check plus sign on tray",
+    "Vérifier le + du tiroir",
+    "Sprawdź + na szufladce",
+    "Verifică + de pe suport"
+  ],
+  "Plusseite oben": [
+    "Plus side up",
+    "Plus vers le haut",
+    "Plus do góry",
+    "Plus în sus"
+  ],
+  "Entriegeln und herausziehen": [
+    "Unlock and pull out",
+    "Déverrouiller et retirer",
+    "Odblokuj i wyciągnij",
+    "Deblochează și trage"
+  ],
+  "Schublade herausziehen": [
+    "Pull tray out",
+    "Extraire le tiroir",
+    "Wysuń szufladkę",
+    "Trage suportul"
+  ],
+  "Deckel frei halten": [
+    "Keep cover clear",
+    "Laisser le cache libre",
+    "Nie blokuj pokrywy",
+    "Lasă capacul liber"
+  ],
+  "Deckel fest · Tasten prüfen": [
+    "Cover secure · test buttons",
+    "Cache fixé · tester les boutons",
+    "Pokrywa zamknięta · sprawdź przyciski",
+    "Capac fixat · verifică butoanele"
+  ],
+  "Im Freien": [
+    "Outdoors",
+    "À l’extérieur",
+    "Na zewnątrz",
+    "În aer liber"
+  ],
+  "Fällig in …": [
+    "Due in…",
+    "Échéance dans…",
+    "Termin za…",
+    "Scadență în…"
+  ],
+  "Bordcomputer": [
+    "Trip computer",
+    "Ordinateur de bord",
+    "Komputer pokładowy",
+    "Computer de bord"
+  ],
+  "Ebene · Leerlauf": [
+    "Level · idling",
+    "À plat · au ralenti",
+    "Równo · bieg jałowy",
+    "Plan drept · ralanti"
+  ],
+  "Service": [
+    "Service",
+    "Maintenance",
+    "Serwis",
+    "Service"
+  ],
+  "Motorölstand": [
+    "Engine oil level",
+    "Niveau d’huile",
+    "Poziom oleju",
+    "Nivel ulei motor"
+  ],
+  "Tagen oder km": [
+    "days or km",
+    "jours ou km",
+    "dni lub km",
+    "zile sau km"
+  ],
+  "Öldruckwarnung? Motor aus": [
+    "Oil pressure alert? Engine off",
+    "Alerte pression d’huile ? Arrêter",
+    "Alarm ciśnienia? Wyłącz silnik",
+    "Alertă presiune? Oprește motorul"
+  ],
+  "Haube geschlossen": [
+    "Bonnet closed",
+    "Capot fermé",
+    "Maska zamknięta",
+    "Capotă închisă"
+  ],
+  "Service → Motorölstand": [
+    "Service → Engine oil level",
+    "Maintenance → Niveau d’huile",
+    "Serwis → Poziom oleju",
+    "Service → Nivel ulei motor"
+  ],
+  "Beispiel für den Sollbereich": [
+    "Example of correct range",
+    "Exemple de plage normale",
+    "Przykład właściwego zakresu",
+    "Exemplu de interval normal"
+  ],
+  "Fahrzeug steht": [
+    "Vehicle stationary",
+    "Véhicule à l’arrêt",
+    "Pojazd stoi",
+    "Vehicul staționat"
+  ],
+  "Am Lenkrad auswählen": [
+    "Select on steering wheel",
+    "Choisir au volant",
+    "Wybierz na kierownicy",
+    "Selectează pe volan"
+  ],
+  "Auswahl bestätigen": [
+    "Confirm selection",
+    "Confirmer le choix",
+    "Potwierdź wybór",
+    "Confirmă selecția"
+  ],
+  "Kein Zurücksetzen": [
+    "Do not reset",
+    "Ne pas réinitialiser",
+    "Nie resetuj",
+    "Nu reseta"
+  ],
+  "Betriebswarm abgestellt": [
+    "Stopped at operating temperature",
+    "Arrêt à température de service",
+    "Po rozgrzaniu silnika",
+    "Oprit la temperatura de lucru"
+  ],
+  "Abstand zum Lüfter": [
+    "Stay clear of fan",
+    "Rester loin du ventilateur",
+    "Zachowaj odstęp od wentylatora",
+    "Stai departe de ventilator"
+  ],
+  "Bis zum Anschlag · Text beachten": [
+    "Insert fully · see instructions",
+    "À fond · voir instructions",
+    "Do oporu · patrz opis",
+    "Până la capăt · vezi textul"
+  ],
+  "Sauber und fusselfrei": [
+    "Clean and lint-free",
+    "Propre et non pelucheux",
+    "Czysta, niepyląca szmatka",
+    "Curat și fără scame"
+  ],
+  "Ölspur im Sollbereich": [
+    "Oil within range",
+    "Niveau correct",
+    "Poziom prawidłowy",
+    "Nivel normal"
+  ],
+  "Nur bei kaltem Motor": [
+    "Cold engine only",
+    "Moteur froid uniquement",
+    "Tylko zimny silnik",
+    "Doar cu motor rece"
+  ],
+  "Unter 70 °C und vollständig kalt": [
+    "Below 70 °C and fully cold",
+    "Sous 70 °C et moteur froid",
+    "Poniżej 70 °C i całkiem zimny",
+    "Sub 70 °C și complet rece"
+  ],
+  "Scheibenwaschsymbol": [
+    "Washer symbol",
+    "Symbole lave-glace",
+    "Symbol spryskiwacza",
+    "Simbol spălare geam"
+  ],
+  "Fertigmischung": [
+    "Ready mix",
+    "Prêt à l’emploi",
+    "Gotowy płyn",
+    "Amestec gata preparat"
+  ],
+  "Deckel fest schließen": [
+    "Close cap firmly",
+    "Bien fermer",
+    "Mocno zamknij",
+    "Închide bine"
+  ],
+  "Mit Originalbild vergleichen": [
+    "Compare with original",
+    "Comparer avec l’original",
+    "Porównaj z oryginałem",
+    "Compară cu originalul"
+  ],
+  "Bei Druck stoppen": [
+    "Stop if pressurised",
+    "Arrêter si sous pression",
+    "Przerwij przy ciśnieniu",
+    "Oprește-te la presiune"
+  ],
+  "Kalt bis zum Steg": [
+    "Cold level at bar",
+    "À froid au repère",
+    "Na zimno do znacznika",
+    "La rece până la reper"
+  ],
+  "Wischerblatt hinten wechseln": [
+    "Replace the rear wiper blade",
+    "Remplacer le balai arrière",
+    "Wymiana pióra tylnej wycieraczki",
+    "Înlocuirea lamelei ștergătorului spate"
+  ],
+  "Kein Spezialwerkzeug · passendes Heckwischerblatt mit zwei Halteclips": [
+    "No special tools · matching rear blade with two clips",
+    "Sans outil spécial · balai arrière compatible à deux clips",
+    "Bez specjalnych narzędzi · pasujące tylne pióro z dwoma zatrzaskami",
+    "Fără scule speciale · lamelă spate compatibilă cu două cleme"
+  ],
+  "Schau dir die Verbindung zwischen Wischerarm und Blatt an. Sie muss zwei gegenüberliegende Halteclips haben. Sieht sie anders aus, passt diese Anleitung nicht.": [
+    "Check the joint between arm and blade. It must have two opposing clips. Stop if it looks different.",
+    "Vérifie la jonction du bras et du balai. Il faut deux clips opposés. Si elle diffère, arrête-toi.",
+    "Sprawdź połączenie ramienia i pióra. Musi mieć dwa przeciwległe zatrzaski. Jeśli wygląda inaczej, przerwij.",
+    "Verifică îmbinarea dintre braț și lamelă. Trebuie să aibă două cleme opuse. Dacă diferă, oprește-te."
+  ],
+  "Parke sicher. Schalte Wischer und Motor aus. Zieh den Schlüssel ab. Bei KEYLESS-GO oder Startknopf öffnest du nach dem Abschalten stattdessen die Fahrertür.": [
+    "Park safely. Switch off the wipers and engine. Remove the key. With KEYLESS-GO or push-button start, open the driver’s door instead after switching off.",
+    "Gare-toi en sécurité. Coupe les essuie-glaces et le moteur. Retire la clé. Avec KEYLESS-GO ou un bouton de démarrage, ouvre plutôt la porte conducteur après l’arrêt.",
+    "Zaparkuj bezpiecznie. Wyłącz wycieraczki i silnik. Wyjmij kluczyk. Przy KEYLESS-GO lub przycisku rozruchu po wyłączeniu otwórz zamiast tego drzwi kierowcy.",
+    "Parchează în siguranță. Oprește ștergătoarele și motorul. Scoate cheia. La KEYLESS-GO sau pornire cu buton deschide în schimb ușa șoferului după oprire."
+  ],
+  "Hebe den Wischerarm von der Heckscheibe ab. Halte den Arm während des gesamten Wechsels fest, damit er nicht auf das Glas zurückschnellt.": [
+    "Lift the arm off the rear glass. Hold it throughout so it cannot snap back against the glass.",
+    "Écarte le bras de la lunette. Tiens-le pendant toute l’opération pour éviter un choc contre la vitre.",
+    "Unieś ramię znad tylnej szyby. Trzymaj je przez cały czas, aby nie uderzyło w szybę.",
+    "Ridică brațul de pe lunetă. Ține-l ferm pe tot parcursul schimbării ca să nu lovească geamul."
+  ],
+  "Drücke beide Clips gleichzeitig zusammen. Schwenke das Blatt vom Arm weg. Zieh es dann über die kleine Nase am freien Ende des Arms hinaus ab.": [
+    "Squeeze both clips together. Pivot the blade away from the arm and pull it past the tab at the free end.",
+    "Presse les deux clips en même temps. Écarte le balai du bras puis tire-le au-delà de l’ergot à l’extrémité libre.",
+    "Ściśnij oba zatrzaski jednocześnie. Odchyl pióro od ramienia i zsuń je przez występ na końcu.",
+    "Apasă simultan ambele cleme. Rotește lamela în afara brațului și trage-o peste pintenul de la capătul liber."
+  ],
+  "Setze die Aussparung des neuen Blatts auf die kleine Nase am Arm. Schwenke das Blatt zum Arm hin, bis beide Clips einrasten.": [
+    "Place the new blade’s notch on the tab. Pivot towards the arm until both clips engage.",
+    "Place l’encoche du nouveau balai sur l’ergot. Rabats vers le bras jusqu’à enclencher les deux clips.",
+    "Osadź wycięcie nowego pióra na występie. Obróć w stronę ramienia, aż oba zatrzaski zaskoczą.",
+    "Așază crestătura lamelei noi pe pinten. Rotește spre braț până se fixează ambele cleme."
+  ],
+  "Prüfe, ob beide Clips eingerastet sind und das Blatt fest sitzt. Lege den Arm erst dann vorsichtig auf die Scheibe. Sitzt das Blatt locker, lass den Wischer ausgeschaltet.": [
+    "Check both clips and the blade’s fit before gently lowering the arm onto the glass. Leave the wiper off if loose.",
+    "Vérifie les deux clips et la tenue du balai avant de reposer doucement le bras. En cas de jeu, laisse l’essuie-glace arrêté.",
+    "Sprawdź oba zatrzaski i mocowanie pióra. Dopiero wtedy powoli opuść ramię na szybę. Przy luzie nie włączaj wycieraczki.",
+    "Verifică ambele cleme și fixarea lamelei înainte să cobori ușor brațul pe geam. Nu porni ștergătorul dacă are joc."
+  ],
+  "Parke sicher. Schalte Wischer und Motor aus und zieh den Zündschlüssel ab. Diese Variante gilt nur für Fahrzeuge mit Zündschlüssel.": [
+    "Park safely. Switch off wipers and engine and remove the ignition key. Only for vehicles with a physical ignition key.",
+    "Gare-toi en sécurité. Coupe les essuie-glaces et le moteur, puis retire la clé. Uniquement pour véhicules à clé de contact.",
+    "Zaparkuj bezpiecznie. Wyłącz wycieraczki i silnik, wyjmij kluczyk. Tylko dla aut z kluczykiem w stacyjce.",
+    "Parchează în siguranță. Oprește ștergătoarele și motorul și scoate cheia. Doar pentru vehicule cu cheie de contact."
+  ],
+  "Parke sicher. Schalte den Heckwischer und die Zündung aus. Warte, bis der Wischer stillsteht.": [
+    "Park safely. Turn off rear wiper and ignition. Wait for the wiper to stop.",
+    "Gare-toi en sécurité. Coupe l’essuie-glace arrière et le contact. Attends l’arrêt du balai.",
+    "Zaparkuj bezpiecznie. Wyłącz tylną wycieraczkę i zapłon. Poczekaj na zatrzymanie wycieraczki.",
+    "Parchează în siguranță. Oprește ștergătorul spate și contactul. Așteaptă oprirea ștergătorului."
+  ],
+  "Fußmatte ausbauen und befestigen": [
+    "Remove and secure the floor mat",
+    "Déposer et fixer le tapis de sol",
+    "Demontaż i mocowanie dywanika",
+    "Demontarea și fixarea covorașului"
+  ],
+  "Passende Fußmatte mit Druckknöpfen · kein Spezialwerkzeug": [
+    "Matching snap-in mat · no special tools",
+    "Tapis adapté à boutons-pression · sans outil spécial",
+    "Dopasowany dywanik z zatrzaskami · bez specjalnych narzędzi",
+    "Covoraș compatibil cu capse · fără scule speciale"
+  ],
+  "Stelle das Auto sicher ab. Schiebe den Sitz zurück und räume den Fußraum frei. Verwende nie mehrere Matten übereinander.": [
+    "Park safely. Move the seat back and clear the footwell. Never stack mats.",
+    "Gare-toi en sécurité. Recule le siège et dégage le plancher. Ne superpose jamais les tapis.",
+    "Zaparkuj bezpiecznie. Cofnij fotel i zwolnij miejsce na nogi. Nigdy nie układaj dywaników jeden na drugim.",
+    "Parchează în siguranță. Dă scaunul în spate și eliberează podeaua. Nu suprapune covorașele."
+  ],
+  "Hebe die Matte an den Druckknöpfen von den Bodenhaltern ab. Nimm sie vollständig heraus.": [
+    "Lift the mat at the snaps to release it from the floor anchors. Remove it completely.",
+    "Soulève le tapis aux boutons-pression pour le détacher des supports. Retire-le entièrement.",
+    "Unieś dywanik przy zatrzaskach, odepnij od podłogi i wyjmij całkowicie.",
+    "Ridică de la capse pentru a desprinde covorașul de suporturi. Scoate-l complet."
+  ],
+  "Lege die passende Matte flach hin. Richte beide Druckknöpfe über den Haltern aus und drücke sie fest.": [
+    "Lay the correct mat flat. Align both snaps with the anchors and press firmly.",
+    "Pose le tapis adapté à plat. Aligne les deux boutons sur les supports et presse fermement.",
+    "Połóż dopasowany dywanik płasko. Ustaw oba zatrzaski nad uchwytami i dociśnij.",
+    "Așază drept covorașul potrivit. Aliniază capsele cu suporturile și apasă ferm."
+  ],
+  "Prüfe, ob die Matte fest sitzt und kein Pedal behindert. Stelle den Sitz wieder ein. Wenn die Matte verrutscht oder den Pedalweg einschränkt, fahre nicht los.": [
+    "Check the mat is secure and all pedals move freely. Readjust the seat. Do not drive if the mat slips or restricts pedal travel.",
+    "Vérifie la fixation et la liberté des pédales. Règle le siège. Ne roule pas si le tapis glisse ou gêne une pédale.",
+    "Sprawdź mocowanie i swobodny ruch pedałów. Ustaw fotel. Nie jedź, jeśli dywanik się przesuwa lub ogranicza ruch pedałów.",
+    "Verifică fixarea și cursa liberă a pedalelor. Reglează scaunul. Nu pleca dacă se mișcă covorașul sau limitează pedalele."
+  ],
+  "Gepäckraumabdeckung aus- und einbauen": [
+    "Remove and refit the parcel shelf",
+    "Déposer et reposer la tablette arrière",
+    "Demontaż i montaż półki bagażnika",
+    "Demontarea și montarea poliței portbagajului"
+  ],
+  "Feste Abdeckung mit Aufhängern und seitlichen Führungen · kein Spezialwerkzeug": [
+    "Rigid shelf with straps and side rails · no special tools",
+    "Tablette rigide avec attaches et rails latéraux · sans outil spécial",
+    "Sztywna półka z zawieszkami i prowadnicami · bez specjalnych narzędzi",
+    "Poliță rigidă cu agățători și șine laterale · fără scule speciale"
+  ],
+  "Stelle das Auto ab und öffne die Heckklappe vollständig. Räume die Abdeckung leer. Sie sichert keine Ladung. Befestige Gepäck separat.": [
+    "Park and fully open the tailgate. Empty the shelf. It cannot restrain cargo. Secure luggage separately.",
+    "Gare-toi et ouvre entièrement le hayon. Vide la tablette. Elle ne retient pas le chargement. Arrime les bagages séparément.",
+    "Zaparkuj i otwórz całkowicie klapę. Opróżnij półkę. Nie zabezpiecza ładunku. Przymocuj bagaż osobno.",
+    "Parchează și deschide complet hayonul. Golește polița. Nu reține încărcătura. Fixează bagajele separat."
+  ],
+  "Hebe die Aufhänger an der Heckklappe aus ihrer unteren Rastposition und hänge sie aus. Halte die Abdeckung dabei fest.": [
+    "Hold the shelf. Lift the straps out of their lower catches on the tailgate and unhook them.",
+    "Tiens la tablette. Soulève les attaches hors des crans inférieurs du hayon et décroche-les.",
+    "Przytrzymaj półkę. Unieś zawieszki z dolnych zaczepów klapy i odczep je.",
+    "Ține polița. Ridică agățătorile din poziția inferioară de pe hayon și desprinde-le."
+  ],
+  "Schwenke die Abdeckung nach unten und ziehe sie in Richtung Kofferraumöffnung aus den Führungen.": [
+    "Pivot down and pull the shelf out of its guides towards the boot opening.",
+    "Bascule la tablette vers le bas puis tire-la hors des rails vers l’ouverture du coffre.",
+    "Odchyl półkę w dół i wysuń z prowadnic w stronę otworu bagażnika.",
+    "Înclină polița în jos și trage-o din ghidaje spre deschiderea portbagajului."
+  ],
+  "Lege die Abdeckung wieder auf beide seitlichen Schienen. Schiebe sie mit beiden Händen gleichmäßig nach vorn, bis sie einrastet.": [
+    "Rest the shelf on both side rails. Push evenly forwards with both hands until it clicks in.",
+    "Pose la tablette sur les deux rails. Pousse régulièrement des deux mains vers l’avant jusqu’au déclic.",
+    "Połóż półkę na obu prowadnicach. Pchaj równo do przodu obiema rękami aż do zatrzaśnięcia.",
+    "Pune polița pe ambele șine. Împinge uniform înainte cu ambele mâini până se fixează."
+  ],
+  "Schwenke die Abdeckung hoch. Führe die Aufhänger durch die obere Öffnung und ziehe sie nach unten, bis sie sitzen. Prüfe beide Seiten. Belaste die Abdeckung mit höchstens 2,5 kg.": [
+    "Lift the shelf. Pass the straps through the upper opening and pull down until seated. Check both sides. Maximum load 2.5 kg.",
+    "Relève la tablette. Passe les attaches par l’ouverture supérieure puis tire vers le bas jusqu’au blocage. Vérifie les deux côtés. Maximum 2,5 kg.",
+    "Unieś półkę. Włóż zawieszki w górny otwór i pociągnij w dół do zablokowania. Sprawdź obie strony. Maksymalnie 2,5 kg.",
+    "Ridică polița. Introdu agățătorile prin deschiderea de sus și trage în jos până se fixează. Verifică ambele părți. Cel mult 2,5 kg."
+  ],
+  "Heckwischer mit zwei Zapfen wechseln": [
+    "Replace a two-pin rear wiper blade",
+    "Changer le balai arrière à deux ergots",
+    "Wymiana tylnego pióra z dwoma trzpieniami",
+    "Schimbarea lamelei spate cu doi pini"
+  ],
+  "Passendes Wischerblatt mit zwei Zapfen · kein Spezialwerkzeug": [
+    "Matching two-pin blade · no special tools",
+    "Balai adapté à deux ergots · sans outil spécial",
+    "Pasujące pióro z dwoma trzpieniami · bez specjalnych narzędzi",
+    "Lamelă compatibilă cu doi pini · fără scule speciale"
+  ],
+  "Prüfe die Aufnahme am neuen Blatt. Sie muss zwei Zapfen haben. Stelle das Fahrzeug sicher ab und schalte Wischer und Zündung aus.": [
+    "Check the new blade has two mounting pins. Park safely and switch off wipers and ignition.",
+    "Vérifie les deux ergots du nouveau balai. Gare-toi en sécurité et coupe les essuie-glaces et le contact.",
+    "Sprawdź, czy nowe pióro ma dwa trzpienie. Zaparkuj bezpiecznie i wyłącz wycieraczki oraz zapłon.",
+    "Verifică cei doi pini ai lamelei noi. Parchează în siguranță și oprește ștergătoarele și contactul."
+  ],
+  "Hebe den Arm von der Heckscheibe, bis er in der Wechselposition einrastet. Halte ihn fest, damit er nicht auf das Glas schlägt.": [
+    "Lift the arm until it locks in the service position. Hold it to prevent it striking the glass.",
+    "Lève le bras jusqu’au verrouillage en position de remplacement. Tiens-le pour éviter un choc contre la vitre.",
+    "Unieś ramię do zatrzaśnięcia w pozycji serwisowej. Trzymaj je, by nie uderzyło w szybę.",
+    "Ridică brațul până se fixează în poziția de service. Ține-l ca să nu lovească geamul."
+  ],
+  "Löse das Blatt aus der Halterung und ziehe es vom angehobenen Arm weg. Heble nicht an der Aufnahme.": [
+    "Release the blade from the mount and pull it away from the raised arm. Do not pry.",
+    "Déclipse le balai et écarte-le du bras levé. Ne fais pas levier.",
+    "Odepnij pióro z uchwytu i odciągnij od uniesionego ramienia. Nie podważaj.",
+    "Desprinde lamela și trage-o dinspre brațul ridicat. Nu forța prinderea."
+  ],
+  "Setze beide Zapfen des neuen Blatts an der Halterung an. Drücke das Blatt zum Arm hin, bis es einrastet.": [
+    "Align both pins with the mount. Press the new blade towards the arm until it clicks in.",
+    "Aligne les deux ergots sur la fixation. Pousse le nouveau balai vers le bras jusqu’au déclic.",
+    "Ustaw oba trzpienie w uchwycie. Dociśnij nowe pióro do ramienia aż do zatrzaśnięcia.",
+    "Aliniază ambii pini la suport. Apasă lamela nouă spre braț până se fixează."
+  ],
+  "Prüfe den festen Sitz. Nur wenn das Blatt sicher hält, führe den Arm aus der Wechselposition vorsichtig auf die Scheibe zurück.": [
+    "Check the blade is secure. Only then gently lower the arm from its service position onto the glass.",
+    "Vérifie la fixation du balai. Ensuite seulement, ramène doucement le bras sur la vitre.",
+    "Sprawdź, czy pióro trzyma się pewnie. Dopiero wtedy ostrożnie opuść ramię z pozycji serwisowej na szybę.",
+    "Verifică fixarea lamelei. Abia apoi coboară ușor brațul din poziția de service pe geam."
+  ],
+  "Abblendlicht wechseln · H7 Halogen": [
+    "Replace dipped beam bulb · H7 halogen",
+    "Remplacer le feu de croisement · H7 halogène",
+    "Wymiana żarówki świateł mijania · H7",
+    "Schimbarea becului de fază scurtă · H7"
+  ],
+  "H7 55 W · saubere Handschuhe · nur für Halogenscheinwerfer mit rundem Radhausdeckel": [
+    "H7 55 W · clean gloves · halogen headlights with round wheel arch cover only",
+    "H7 55 W · gants propres · uniquement phares halogènes avec cache rond dans le passage de roue",
+    "H7 55 W · czyste rękawiczki · tylko halogeny z okrągłą pokrywą nadkola",
+    "H7 55 W · mănuși curate · doar faruri cu halogen și capac rotund în pasajul roții"
+  ],
+  "Nur für Halogenscheinwerfer. Stelle das Auto sicher ab und schlage das betroffene Vorderrad nach innen ein. Schalte Licht und Zündung aus. Lass Lampe, Stecker und Gehäuse vollständig abkühlen.": [
+    "Halogen only. Park safely and turn the relevant front wheel inwards. Turn off lights and ignition. Let bulb, connector and housing cool completely.",
+    "Halogène uniquement. Gare-toi en sécurité et braque la roue avant concernée vers l’intérieur. Coupe les feux et le contact. Laisse refroidir complètement ampoule, connecteur et boîtier.",
+    "Tylko halogeny. Zaparkuj bezpiecznie i skręć odpowiednie przednie koło do środka. Wyłącz światła i zapłon. Poczekaj na pełne ostygnięcie żarówki, wtyczki i obudowy.",
+    "Doar halogen. Parchează în siguranță și virează roata din față vizată spre interior. Oprește luminile și contactul. Lasă becul, conectorul și carcasa să se răcească complet."
+  ],
+  "Drehe die runde Abdeckung im vorderen Radhaus nach links und nimm sie ab. Ist der Zugang anders aufgebaut, stoppe hier.": [
+    "Turn the round front wheel arch cover left and remove it. Stop if the access differs.",
+    "Tourne le cache rond du passage de roue avant vers la gauche et retire-le. Arrête-toi si l’accès diffère.",
+    "Obróć okrągłą pokrywę przedniego nadkola w lewo i zdejmij ją. Przy innym dostępie przerwij.",
+    "Rotește spre stânga capacul rotund din pasajul roții față și scoate-l. Dacă accesul diferă, oprește-te."
+  ],
+  "Identifiziere den Deckel des Abblendlichts anhand der Abbildung im Handbuch. Drehe ihn gegen den Uhrzeigersinn ab. Löse dann die Fassung ebenfalls gegen den Uhrzeigersinn und ziehe sie heraus.": [
+    "Identify the dipped beam cap in the manual illustration. Unscrew anticlockwise. Turn the holder anticlockwise too and pull it out.",
+    "Repère le cache du feu de croisement sur le schéma du manuel. Dévisse-le dans le sens antihoraire. Tourne la douille dans le même sens et retire-la.",
+    "Znajdź pokrywę światła mijania na rysunku w instrukcji. Odkręć w lewo. Obróć oprawkę również w lewo i wyjmij ją.",
+    "Identifică în imaginea din manual capacul fazei scurte. Desfiletează-l în sens antiorar. Rotește și soclul în același sens și scoate-l."
+  ],
+  "Ziehe die alte Lampe aus der Fassung. Verwende nur eine trockene, unbeschädigte H7 mit 55 W, die nicht heruntergefallen ist. Berühre das Glas nicht mit bloßen Fingern. Setze die Lampe so ein, dass der Sockel ganz aufliegt.": [
+    "Pull the old bulb out. Use only a dry, undamaged H7 55 W that has never been dropped. Do not touch the glass with bare fingers. Seat the base fully.",
+    "Retire l’ampoule. Utilise uniquement une H7 55 W sèche, intacte et jamais tombée. Ne touche pas le verre à mains nues. Engage le culot à fond.",
+    "Wyciągnij żarówkę. Użyj suchej, nieuszkodzonej H7 55 W, która nie upadła. Nie dotykaj szkła gołymi palcami. Osadź trzonek do końca.",
+    "Scoate becul vechi. Folosește doar un H7 de 55 W uscat, intact, care nu a căzut. Nu atinge sticla cu mâna goală. Așază complet baza."
+  ],
+  "Setze die Fassung ein und drehe sie im Uhrzeigersinn fest. Drücke den Gehäusedeckel an und drehe ihn ebenfalls im Uhrzeigersinn zu.": [
+    "Insert the holder and turn clockwise to lock. Press on the housing cap and turn clockwise too.",
+    "Insère la douille et verrouille dans le sens horaire. Appuie sur le cache du boîtier et ferme dans le même sens.",
+    "Włóż oprawkę i dokręć w prawo. Dociśnij pokrywę obudowy i również dokręć w prawo.",
+    "Introdu soclul și fixează-l în sens orar. Apasă capacul carcasei și închide-l tot în sens orar."
+  ],
+  "Setze die Radhausabdeckung wieder ein und drehe sie nach rechts, bis sie einrastet. Prüfe das Abblendlicht vor der Fahrt. Bei unsicherem Sitz oder falschem Lichtbild lass es in der Werkstatt prüfen.": [
+    "Refit the wheel arch cover and turn right until locked. Check dipped beam before driving. Have a workshop check any loose fit or abnormal beam pattern.",
+    "Remets le cache du passage de roue et tourne à droite jusqu’au verrouillage. Vérifie le feu avant de rouler. En cas de jeu ou de faisceau anormal, consulte un atelier.",
+    "Załóż pokrywę nadkola i obróć w prawo do zatrzaśnięcia. Sprawdź światła mijania przed jazdą. Przy luzie lub złym rozkładzie światła zleć kontrolę w warsztacie.",
+    "Pune capacul pasajului la loc și rotește la dreapta până se fixează. Verifică faza scurtă înainte de drum. Pentru joc sau fascicul incorect mergi la service."
+  ],
+  "Vordere Wischerblätter wechseln": [
+    "Replace front wiper blades",
+    "Remplacer les balais avant",
+    "Wymiana przednich piór wycieraczek",
+    "Înlocuirea lamelelor față"
+  ],
+  "Passende Frontwischer mit Schiebeverschluss · kein Spezialwerkzeug": [
+    "Matching front blades with sliding locks · no special tools",
+    "Balais avant adaptés à verrou coulissant · sans outil spécial",
+    "Dopasowane przednie pióra z suwakiem · bez specjalnych narzędzi",
+    "Lamele față compatibile cu blocaj culisant · fără scule speciale"
+  ],
+  "Parke sicher. Vergleiche den Schiebeverschluss mit dem Bild im Handbuch. Bei einer anderen Halterung hier stoppen. Schalte die Wischer aus und halte den Bereich vor der Scheibe frei.": [
+    "Park safely. Compare the sliding lock with the manual. Stop if different. Turn wipers off and keep the windscreen area clear.",
+    "Gare-toi en sécurité. Compare le verrou coulissant au manuel. S’il diffère, arrête-toi. Coupe les essuie-glaces et dégage le pare-brise.",
+    "Zaparkuj bezpiecznie. Porównaj suwak z instrukcją. Jeśli się różni, przerwij. Wyłącz wycieraczki i zwolnij obszar szyby.",
+    "Parchează în siguranță. Compară glisorul cu manualul. Dacă diferă, oprește-te. Oprește ștergătoarele și lasă parbrizul liber."
+  ],
+  "Schalte die Zündung ein und sofort wieder aus. Drücke innerhalb von etwa 15 Sekunden die Taste für einmaliges Wischen am Lenkstockhebel etwa 3 Sekunden lang. Warte, bis beide Arme in Wechselposition stehen.": [
+    "Switch ignition on then immediately off. Within about 15 seconds, hold the single-wipe button on the stalk for about 3 seconds. Wait for both arms to reach service position.",
+    "Mets puis coupe immédiatement le contact. Dans les 15 secondes environ, maintiens la touche de balayage unique du commodo environ 3 secondes. Attends que les deux bras soient en position de remplacement.",
+    "Włącz i natychmiast wyłącz zapłon. W ciągu ok. 15 sekund przytrzymaj przycisk pojedynczego przetarcia na manetce przez ok. 3 sekundy. Poczekaj na pozycję serwisową obu ramion.",
+    "Pune și ia imediat contactul. În circa 15 secunde ține apăsat circa 3 secunde butonul pentru o singură ștergere de pe manetă. Așteaptă poziția de service a ambelor brațe."
+  ],
+  "Lass Zündung und Wischer aus. Klappe die Arme von der Scheibe weg. Halte den Arm beim Wechsel fest, damit er nicht auf das Glas schlägt. Drehe das Blatt bis zum Anschlag vom Arm weg.": [
+    "Keep ignition and wipers off. Lift arms off the glass. Hold each arm firmly throughout the change so it cannot strike the glass. Pivot the blade away to the stop.",
+    "Garde le contact et les essuie-glaces coupés. Relève les bras. Tiens chaque bras pendant le changement pour éviter un choc sur la vitre. Écarte le balai jusqu’en butée.",
+    "Zostaw zapłon i wycieraczki wyłączone. Unieś ramiona. Podczas wymiany trzymaj ramię, by nie uderzyło w szybę. Odchyl pióro od ramienia do oporu.",
+    "Lasă contactul și ștergătoarele oprite. Ridică brațele. Ține brațul ferm la schimbare pentru a nu lovi geamul. Rotește lamela în afara brațului până la opritor."
+  ],
+  "Schiebe den Verschluss bis zur Ausbauposition, bis er einrastet. Ziehe das Blatt vom Arm ab. Wenn es klemmt, vergleiche die Pfeile im Original, bevor du weitermachst.": [
+    "Slide the lock until it clicks into removal position. Pull off the blade. If stuck, check the original arrows before continuing.",
+    "Fais coulisser le verrou jusqu’au cran de dépose. Retire le balai. Si ça bloque, vérifie les flèches du manuel avant de continuer.",
+    "Przesuń blokadę aż zaskoczy w pozycji demontażu. Zsuń pióro. Jeśli się zacina, sprawdź strzałki w oryginale przed kontynuacją.",
+    "Glisează blocajul până se fixează în poziția de demontare. Scoate lamela. Dacă se blochează, verifică săgețile din original înainte să continui."
+  ],
+  "Setze das neue Blatt in den Arm ein. Schiebe den Verschluss zurück, bis er einrastet. Prüfe den festen Sitz. Wiederhole den Wechsel am zweiten Arm. Entferne gegebenenfalls die Schutzfolie der Wartungsanzeige.": [
+    "Fit the new blade. Slide the lock back until it clicks. Check security. Repeat on the other arm. Remove the service indicator film if fitted.",
+    "Monte le balai neuf. Ramène le verrou au déclic. Vérifie la tenue. Répète sur l’autre bras. Retire le film du témoin d’usure s’il existe.",
+    "Załóż nowe pióro. Cofnij suwak do zatrzaśnięcia. Sprawdź mocowanie. Powtórz na drugim ramieniu. Usuń folię wskaźnika zużycia, jeśli występuje.",
+    "Montează lamela nouă. Glisează blocajul înapoi până se fixează. Verifică fixarea. Repetă la celălalt braț. Îndepărtează folia indicatorului de uzură dacă există."
+  ],
+  "Lege beide Arme vorsichtig auf die Scheibe zurück. Halte die Hände frei vom Wischbereich. Schalte die Zündung ein und drücke die Taste für einmaliges Wischen. Warte auf die Ausgangsposition und schalte die Zündung aus.": [
+    "Lower both arms gently onto the glass. Keep hands away. Turn on ignition and press single wipe. Wait for the parked position, then switch off ignition.",
+    "Repose doucement les deux bras sur la vitre. Éloigne les mains. Mets le contact et appuie sur le balayage unique. Attends la position de repos et coupe le contact.",
+    "Opuść delikatnie oba ramiona na szybę. Odsuń ręce. Włącz zapłon i naciśnij przycisk pojedynczego przetarcia. Poczekaj na powrót i wyłącz zapłon.",
+    "Coboară ușor ambele brațe pe geam. Retrage mâinile. Pune contactul și apasă butonul de ștergere unică. Așteaptă revenirea și ia contactul."
+  ],
+  "Lufteinlass unter der Frontscheibe freihalten": [
+    "Keep the windscreen air intake clear",
+    "Dégager l’entrée d’air sous le pare-brise",
+    "Udrożnienie wlotu powietrza pod szybą",
+    "Curățarea admisiei de sub parbriz"
+  ],
+  "Sichtprüfung · bei losem Laub weiche Bürste": [
+    "Visual check · soft brush for loose leaves",
+    "Contrôle visuel · brosse souple pour les feuilles",
+    "Oględziny · miękka szczotka do liści",
+    "Control vizual · perie moale pentru frunze"
+  ],
+  "Stelle das Fahrzeug sicher ab. Schalte Zündung und Wischer aus. Warte, bis die Wischer stillstehen. Lass die Motorhaube geschlossen.": [
+    "Park safely. Turn off ignition and wipers. Wait until wipers stop. Keep the bonnet closed.",
+    "Gare-toi en sécurité. Coupe le contact et les essuie-glaces. Attends leur arrêt. Garde le capot fermé.",
+    "Zaparkuj bezpiecznie. Wyłącz zapłon i wycieraczki. Poczekaj na ich zatrzymanie. Nie otwieraj maski.",
+    "Parchează în siguranță. Oprește contactul și ștergătoarele. Așteaptă oprirea lor. Ține capota închisă."
+  ],
+  "Schau an den unteren Rand der Frontscheibe. Prüfe den Bereich zwischen Scheibe und Motorhaube auf Laub, Schnee und Eis.": [
+    "Check the area between the bottom of the windscreen and the bonnet for leaves, snow and ice.",
+    "Cherche feuilles, neige et glace entre le bas du pare-brise et le capot.",
+    "Sprawdź, czy między dolną krawędzią szyby a maską są liście, śnieg lub lód.",
+    "Verifică dacă sunt frunze, zăpadă sau gheață între baza parbrizului și capotă."
+  ],
+  "Entferne loses Laub und Schnee schonend nach außen. Lass Eis abtauen. Prüfe, ob die Öffnungen frei sind. Bei tiefer sitzenden Verstopfungen lass den Kanal prüfen.": [
+    "Gently brush loose leaves and snow outwards. Let ice thaw. Check openings are clear. Have deeper blockages inspected.",
+    "Brosse doucement feuilles et neige vers l’extérieur. Laisse fondre la glace. Vérifie les ouvertures. Fais contrôler toute obstruction profonde.",
+    "Delikatnie usuń liście i śnieg na zewnątrz. Pozwól lodowi stopnieć. Sprawdź drożność otworów. Głębszy zator zleć do sprawdzenia.",
+    "Îndepărtează ușor frunzele și zăpada spre exterior. Lasă gheața să se topească. Verifică orificiile. Cere verificarea blocajelor adânci."
+  ],
+  "Nächsten Servicetermin mit ASSYST PLUS ablesen": [
+    "Check the next service with ASSYST PLUS",
+    "Consulter la prochaine échéance avec ASSYST PLUS",
+    "Sprawdzanie terminu przeglądu w ASSYST PLUS",
+    "Verificarea următoarei revizii cu ASSYST PLUS"
+  ],
+  "Bordcomputer · kein Werkzeug": [
+    "Trip computer · no tools",
+    "Ordinateur de bord · sans outil",
+    "Komputer pokładowy · bez narzędzi",
+    "Computer de bord · fără scule"
+  ],
+  "Stelle das Auto sicher ab und schalte die Zündung ein. Der Motor kann aus bleiben. Bediene das Menü im Fahrerdisplay nur im Stand.": [
+    "Park safely. Switch on ignition. The engine can stay off. Only use the driver display menu while stationary.",
+    "Gare-toi en sécurité et mets le contact. Le moteur peut rester arrêté. Utilise le menu du combiné uniquement à l’arrêt.",
+    "Zaparkuj bezpiecznie i włącz zapłon. Silnik może pozostać wyłączony. Obsługuj menu tylko na postoju.",
+    "Parchează în siguranță și pune contactul. Motorul poate rămâne oprit. Folosește meniul de bord doar în staționare."
+  ],
+  "Wähle mit den Lenkradtasten im Bordcomputer „Service“ oder „Serv.“. Bestätige die Auswahl, falls das Menü nicht direkt öffnet.": [
+    "Use the steering wheel buttons to select Service or Serv. Confirm if the menu does not open directly.",
+    "Sélectionne « Service » ou « Serv. » au volant. Confirme si le menu ne s’ouvre pas directement.",
+    "Przyciskami kierownicy wybierz „Service” lub „Serv.”. Potwierdź, jeśli menu nie otworzy się od razu.",
+    "Alege „Service” sau „Serv.” cu butoanele de pe volan. Confirmă dacă meniul nu se deschide direct."
+  ],
+  "Wähle „ASSYST PLUS“ und bestätige. Lies den nächsten Termin ab. Achte darauf, ob die Anzeige eine Restzeit, eine Strecke oder eine Überschreitung nennt.": [
+    "Select ASSYST PLUS and confirm. Read the next due date. Check for time or distance remaining or an overdue message.",
+    "Choisis ASSYST PLUS et confirme. Relève l’échéance. Vérifie le temps ou la distance restante ou un éventuel dépassement.",
+    "Wybierz ASSYST PLUS i potwierdź. Odczytaj termin. Sprawdź pozostały czas, dystans lub przekroczenie terminu.",
+    "Selectează ASSYST PLUS și confirmă. Citește termenul. Verifică timpul sau distanța rămasă ori depășirea termenului."
+  ],
+  "Notiere die Meldung zusammen mit Datum und Kilometerstand. Verlasse die Anzeige und schalte die Zündung aus. Setze das Intervall nicht zurück. Die Anzeige ersetzt keine Ölstandskontrolle.": [
+    "Record the message, date and mileage. Exit and switch off ignition. Do not reset the interval. Check oil level separately.",
+    "Note le message, la date et le kilométrage. Quitte le menu et coupe le contact. Ne réinitialise pas l’intervalle. Vérifie l’huile séparément.",
+    "Zapisz komunikat, datę i przebieg. Wyjdź i wyłącz zapłon. Nie zeruj interwału. Poziom oleju sprawdź osobno.",
+    "Notează mesajul, data și kilometrajul. Ieși și ia contactul. Nu reseta intervalul. Verifică separat nivelul uleiului."
+  ],
+  "Schlüsselbatterie wechseln · CR2025": [
+    "Replace key battery · CR2025",
+    "Remplacer la pile de clé · CR2025",
+    "Wymiana baterii kluczyka · CR2025",
+    "Schimbarea bateriei cheii · CR2025"
+  ],
+  "CR2025 · 3 V · Notschlüssel · fusselfreies Tuch": [
+    "CR2025 · 3 V · emergency key · lint-free cloth",
+    "CR2025 · 3 V · clé de secours · chiffon non pelucheux",
+    "CR2025 · 3 V · kluczyk awaryjny · niepyląca szmatka",
+    "CR2025 · 3 V · cheie de urgență · lavetă fără scame"
+  ],
+  "Halte neue und gebrauchte Knopfzellen von Kindern fern. Bei Verdacht auf Verschlucken sofort medizinische Hilfe holen. Vergleiche das Batteriefach mit der Originalabbildung. Diese Anleitung gilt nur für den Deckel, der mit dem Notschlüssel entriegelt wird.": [
+    "Keep new and used button cells away from children. If swallowing is suspected, get medical help immediately. Compare with the original illustration. Only for covers unlocked by the emergency key.",
+    "Garde les piles boutons neuves et usées hors de portée des enfants. En cas d’ingestion suspectée, consulte immédiatement les urgences. Compare au schéma d’origine. Uniquement pour cache déverrouillé avec la clé de secours.",
+    "Chroń nowe i zużyte baterie guzikowe przed dziećmi. Przy podejrzeniu połknięcia natychmiast wezwij pomoc medyczną. Porównaj z rysunkiem. Tylko dla pokryw otwieranych kluczykiem awaryjnym.",
+    "Ține bateriile tip pastilă noi și uzate departe de copii. La suspiciune de înghițire solicită imediat ajutor medical. Compară cu imaginea originală. Doar pentru capac deblocat cu cheia de urgență."
+  ],
+  "Betätige die Entriegelung und ziehe den mechanischen Notschlüssel heraus. Suche die kleine Öffnung am Gehäuse, die das Handbuch zeigt.": [
+    "Release and pull out the mechanical emergency key. Locate the small opening shown in the manual.",
+    "Déverrouille et retire la clé de secours mécanique. Repère le petit orifice indiqué dans le manuel.",
+    "Zwolnij i wyciągnij kluczyk mechaniczny. Znajdź mały otwór pokazany w instrukcji.",
+    "Deblochează și scoate cheia mecanică. Identifică orificiul mic din manual."
+  ],
+  "Drücke den Notschlüssel in diese Öffnung, bis der Deckel aufspringt. Halte den Deckel dabei frei. Nimm ihn ab. Klopfe den Schlüssel behutsam gegen die Handfläche, bis die Zelle herausfällt.": [
+    "Press the emergency key into the opening until the cover pops open. Do not hold it shut. Remove it and gently tap the key against your palm until the cell falls out.",
+    "Enfonce la clé de secours dans l’orifice sans retenir le cache. Une fois ouvert, retire-le. Tapote la clé contre la paume jusqu’à ce que la pile tombe.",
+    "Wciśnij kluczyk w otwór, aż pokrywa odskoczy. Nie przytrzymuj jej. Zdejmij i delikatnie postukaj kluczykiem o dłoń, aż bateria wypadnie.",
+    "Apasă cheia de urgență în orificiu până sare capacul. Nu îl ține închis. Scoate-l și bate ușor cheia în palmă până cade bateria."
+  ],
+  "Prüfe die Beschriftung der alten Zelle. Fasse die neue CR2025 mit dem sauberen Tuch an und setze sie mit der Plusseite nach oben ein. Hänge die vorderen Laschen des Deckels ein und drücke ihn zu.": [
+    "Check the old cell label. Handle the new CR2025 with the clean cloth. Insert positive side up. Hook in the front tabs and press the cover shut.",
+    "Vérifie la référence. Prends la CR2025 avec le chiffon propre. Insère-la pôle positif en haut. Engage les pattes avant et presse le cache pour fermer.",
+    "Sprawdź oznaczenie starej baterii. Chwyć nową CR2025 przez czystą szmatkę. Włóż plusem do góry. Wsuń przednie zaczepy i dociśnij pokrywę.",
+    "Verifică inscripția bateriei vechi. Prinde CR2025 cu laveta curată și introdu cu plusul în sus. Prinde urechile din față și apasă capacul."
+  ],
+  "Setze den Notschlüssel wieder ein. Prüfe, ob das Gehäuse sicher schließt und die Tasten funktionieren. Bei losem Deckel den Schlüssel außer Reichweite von Kindern aufbewahren und reparieren lassen. Gib die alte Zelle bei einer Sammelstelle ab.": [
+    "Refit the emergency key. Check closure and buttons. If the cover is loose, keep the key away from children and have it repaired. Recycle the old cell at a collection point.",
+    "Remets la clé de secours. Vérifie fermeture et boutons. Si le cache tient mal, éloigne la clé des enfants et fais-la réparer. Dépose la pile usée en point de collecte.",
+    "Włóż kluczyk awaryjny. Sprawdź zamknięcie i przyciski. Przy luźnej pokrywie trzymaj kluczyk z dala od dzieci i zleć naprawę. Oddaj baterię do punktu zbiórki.",
+    "Reintrodu cheia de urgență. Verifică închiderea și butoanele. Dacă joacă capacul, ține cheia departe de copii și cere repararea ei. Predă bateria uzată la un punct de colectare."
+  ],
+  "Schlüsselbatterie wechseln · CR2032": [
+    "Replace key battery · CR2032",
+    "Remplacer la pile de clé · CR2032",
+    "Wymiana baterii kluczyka · CR2032",
+    "Schimbarea bateriei cheii · CR2032"
+  ],
+  "CR2032 · 3 V · Schlüssel mit herausziehbarem Batteriefach": [
+    "CR2032 · 3 V · key with removable battery tray",
+    "CR2032 · 3 V · clé avec tiroir à pile amovible",
+    "CR2032 · 3 V · kluczyk z wysuwaną szufladką",
+    "CR2032 · 3 V · cheie cu suport detașabil"
+  ],
+  "Halte neue und gebrauchte Knopfzellen von Kindern fern. Bei Verdacht auf Verschlucken sofort medizinische Hilfe holen. Vergleiche die Ausführung mit der Handbuchabbildung. Bei einem anderen Verschluss hier stoppen.": [
+    "Keep new and used button cells away from children. If swallowing is suspected, get medical help immediately. Compare with the manual. Stop if the catch differs.",
+    "Garde les piles boutons neuves et usées hors de portée des enfants. En cas d’ingestion suspectée, consulte immédiatement les urgences. Compare au manuel. Si le verrou diffère, arrête-toi.",
+    "Chroń nowe i zużyte baterie guzikowe przed dziećmi. Przy podejrzeniu połknięcia natychmiast wezwij pomoc medyczną. Porównaj z instrukcją. Przy innym zamku przerwij.",
+    "Ține bateriile tip pastilă noi și uzate departe de copii. La suspiciune de înghițire solicită imediat ajutor medical. Compară cu manualul. Dacă închiderea diferă, oprește-te."
+  ],
+  "Entriegle den mechanischen Notschlüssel und nimm ihn vollständig heraus. Drücke die Entriegelung am Gehäuse ganz ein.": [
+    "Release and fully remove the mechanical emergency key. Press the housing release all the way in.",
+    "Déverrouille et retire complètement la clé de secours. Enfonce à fond le bouton du boîtier.",
+    "Odblokuj i wyjmij całkowicie kluczyk awaryjny. Wciśnij do końca przycisk zwalniający obudowy.",
+    "Deblochează și scoate complet cheia de urgență. Apasă complet butonul de deblocare al carcasei."
+  ],
+  "Schiebe den Deckel in der im Original gezeigten Pfeilrichtung und klappe ihn auf. Ziehe das Batteriefach heraus und nimm die alte Zelle heraus.": [
+    "Slide the cover along the arrow in the manual and fold it open. Pull out the tray and remove the old cell.",
+    "Fais glisser le cache selon la flèche du manuel et relève-le. Sors le tiroir et retire la pile.",
+    "Przesuń pokrywę zgodnie ze strzałką w instrukcji i odchyl. Wysuń szufladkę i wyjmij starą baterię.",
+    "Glisează capacul în direcția săgeții din manual și rabatează-l. Scoate suportul și bateria veche."
+  ],
+  "Vergleiche die Typnummer. Richte das Pluszeichen der neuen CR2032 an der Plusmarkierung des Fachs aus. Schiebe das Fach wieder ein und schließe den Deckel, bis er einrastet.": [
+    "Verify the type. Align the plus on the new CR2032 with the tray’s plus mark. Reinsert the tray and close the cover until it clicks.",
+    "Vérifie la référence. Aligne le + de la CR2032 neuve sur le + du tiroir. Repousse le tiroir et ferme le cache jusqu’au déclic.",
+    "Sprawdź typ. Dopasuj plus nowej CR2032 do plusa na szufladce. Wsuń szufladkę i zatrzaśnij pokrywę.",
+    "Verifică tipul. Aliniază plusul noii CR2032 cu plusul suportului. Reintrodu suportul și închide capacul până se fixează."
+  ],
+  "Scheibenwaschwasser nachfüllen": [
+    "Top up windscreen washer fluid",
+    "Faire l’appoint de lave-glace",
+    "Uzupełnianie płynu do spryskiwaczy",
+    "Completarea lichidului de parbriz"
+  ],
+  "Freigegebene, zur Jahreszeit passende Fertigmischung · sauberes Tuch": [
+    "Approved seasonal ready mix · clean cloth",
+    "Liquide prêt à l’emploi homologué pour la saison · chiffon propre",
+    "Zatwierdzony płyn na daną porę roku · czysta szmatka",
+    "Amestec gata preparat aprobat pentru sezon · lavetă curată"
+  ],
+  "Parke sicher. Schalte Motor, Zündung und Wischer aus. Lass den Motor vollständig abkühlen. Bei Dampf die Haube geschlossen lassen. Halte Flammen und Zündquellen fern.": [
+    "Park safely. Turn off engine, ignition and wipers. Let the engine cool completely. If steaming, leave the bonnet closed. Keep away from flames and ignition sources.",
+    "Gare-toi en sécurité. Coupe moteur, contact et essuie-glaces. Laisse refroidir complètement. En présence de vapeur, garde le capot fermé. Éloigne flammes et sources d’inflammation.",
+    "Zaparkuj bezpiecznie. Wyłącz silnik, zapłon i wycieraczki. Poczekaj na całkowite ostygnięcie. Przy parze nie otwieraj maski. Unikaj ognia i źródeł zapłonu.",
+    "Parchează în siguranță. Oprește motorul, contactul și ștergătoarele. Lasă motorul să se răcească complet. La abur ține capota închisă. Evită flăcările și sursele de aprindere."
+  ],
+  "Öffne und sichere die Haube nach Handbuch. Halte Abstand vom Lüfter, der selbstständig anlaufen kann. Suche den Deckel mit dem Scheibenwaschsymbol. Gleiche die Lage mit dem Original ab. Bei Verwechslungsgefahr nicht einfüllen.": [
+    "Open and secure the bonnet as instructed. Stay clear of the fan, which can start automatically. Match the cap with the washer symbol to the original illustration. Do not fill if unsure.",
+    "Ouvre et bloque le capot selon le manuel. Évite le ventilateur qui peut démarrer seul. Repère le bouchon avec le symbole lave-glace et compare au schéma. Ne remplis pas en cas de doute.",
+    "Otwórz i zabezpiecz maskę według instrukcji. Unikaj wentylatora, który może sam ruszyć. Porównaj położenie korka z symbolem spryskiwaczy z rysunkiem. W razie wątpliwości nie dolewaj.",
+    "Deschide și fixează capota conform manualului. Evită ventilatorul care poate porni singur. Compară poziția capacului cu simbolul de spălare cu originalul. Nu turna dacă ai dubii."
+  ],
+  "Hebe den Deckel an der Lasche an. Fülle das geeignete vorgemischte Scheibenwaschmittel langsam ein. Nicht überfüllen. Lasse keine Flüssigkeit auf Motorteile gelangen.": [
+    "Lift the cap by its tab. Slowly pour in suitable premixed washer fluid. Do not overfill or spill on engine parts.",
+    "Soulève le bouchon par la languette. Verse lentement le lave-glace adapté prémélangé. Ne dépasse pas la capacité et évite les projections sur le moteur.",
+    "Unieś korek za uchwyt. Powoli wlej właściwy gotowy płyn. Nie przepełniaj ani nie rozlewaj na części silnika.",
+    "Ridică capacul de la clapetă. Toarnă încet amestecul potrivit. Nu umple excesiv și nu vărsa pe componentele motorului."
+  ],
+  "Drücke den Deckel wieder fest. Wische Tropfen ab und entferne das Tuch. Schließe die Haube nach Handbuch und prüfe die Verriegelung vor der Fahrt.": [
+    "Press cap shut. Wipe spills and remove the cloth. Close bonnet per manual and verify it is locked before driving.",
+    "Referme par pression. Essuie les gouttes et retire le chiffon. Ferme le capot selon le manuel et vérifie son verrouillage avant de rouler.",
+    "Dociśnij korek. Wytrzyj krople i usuń szmatkę. Zamknij maskę według instrukcji i sprawdź zamek przed jazdą.",
+    "Apasă capacul la loc. Șterge picăturile și ia laveta. Închide capota conform manualului și verifică blocarea înainte de drum."
+  ],
+  "Motorölstand am Messstab prüfen": [
+    "Check engine oil with the dipstick",
+    "Contrôler le niveau d’huile à la jauge",
+    "Sprawdzanie poziomu oleju bagnetem",
+    "Verificarea nivelului de ulei cu joja"
+  ],
+  "Ölmessstab mit zwei Markierungen · fusselfreies Tuch · Schutzhandschuhe": [
+    "Two-mark dipstick · lint-free cloth · protective gloves",
+    "Jauge à deux repères · chiffon non pelucheux · gants de protection",
+    "Bagnet z dwoma znakami · niepyląca szmatka · rękawice ochronne",
+    "Jojă cu două marcaje · lavetă fără scame · mănuși de protecție"
+  ],
+  "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte etwa fünf Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.": [
+    "Only for a compatible engine with dipstick. Park safely on level ground at operating temperature. Turn off engine, wipers and ignition. Wait about five minutes. If oil pressure warning appears, leave engine off and call roadside assistance.",
+    "Uniquement pour moteur compatible à jauge. À température de service, stationne à plat en sécurité. Coupe moteur, essuie-glaces et contact. Attends environ cinq minutes. En cas d’alerte de pression d’huile, laisse le moteur arrêté et appelle l’assistance.",
+    "Tylko do odpowiedniego silnika z bagnetem. Po rozgrzaniu zaparkuj bezpiecznie na równym terenie. Wyłącz silnik, wycieraczki i zapłon. Odczekaj około pięciu minut. Przy alarmie ciśnienia oleju nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Doar pentru motor compatibil cu jojă. La temperatura de lucru parchează în siguranță pe teren drept. Oprește motorul, ștergătoarele și contactul. Așteaptă circa cinci minute. La alertă de presiune ulei lasă motorul oprit și cheamă asistența rutieră."
+  ],
+  "Bei Dampf oder Überhitzung die Haube geschlossen lassen. Sonst Haube nach Handbuch öffnen und sichern. Meide heiße Teile und den Lüfter, der auch bei abgestelltem Motor anlaufen kann. Bei unklarem oder unsicherem Zugang abbrechen.": [
+    "Keep the bonnet closed if steaming or overheating. Otherwise open and secure as instructed. Avoid hot parts and the fan, which can start even with the engine off. Stop if access is unclear or unsafe.",
+    "En cas de vapeur ou surchauffe, garde le capot fermé. Sinon ouvre et bloque selon le manuel. Évite les pièces chaudes et le ventilateur, qui peut démarrer moteur arrêté. Arrête-toi si l’accès est incertain ou dangereux.",
+    "Przy parze lub przegrzaniu nie otwieraj maski. W innym przypadku otwórz i zabezpiecz według instrukcji. Unikaj gorących części i wentylatora, który może ruszyć przy wyłączonym silniku. Przy niepewnym dostępie przerwij.",
+    "La abur sau supraîncălzire ține capota închisă. Altfel deschide și fixează conform manualului. Evită piesele fierbinți și ventilatorul care poate porni chiar cu motorul oprit. Oprește-te dacă accesul nu este clar sau sigur."
+  ],
+  "Identifiziere den Motorölmessstab anhand des Handbuchs. Ziehe ihn heraus und wische das Messende mit einem sauberen, fusselfreien Tuch ab.": [
+    "Identify the engine oil dipstick in the manual. Pull it out and wipe the measuring end with a clean lint-free cloth.",
+    "Identifie la jauge d’huile moteur dans le manuel. Retire-la et essuie l’extrémité avec un chiffon propre non pelucheux.",
+    "Znajdź w instrukcji bagnet oleju silnikowego. Wyjmij i wytrzyj końcówkę czystą niepylącą szmatką.",
+    "Identifică joja de ulei în manual. Scoate-o și șterge capătul cu o lavetă curată fără scame."
+  ],
+  "Schiebe den sauberen Stab langsam bis zum Anschlag hinein. Ziehe ihn wieder heraus und lies die Ölspur ab.": [
+    "Slowly insert fully, then withdraw and read the oil trace.",
+    "Insère lentement à fond puis retire la jauge et lis la trace d’huile.",
+    "Wsuń powoli do oporu. Wyjmij i odczytaj ślad oleju.",
+    "Introdu lent până la capăt. Scoate și citește urma de ulei."
+  ],
+  "Die Ölspur soll zwischen der unteren und der oberen Markierung enden. Bei unklarem Ergebnis erneut messen. Setze den Stab vollständig ein und verriegele die Haube. Bei Stand am Minimum, darunter oder über Maximum vor der Fahrt prüfen lassen. Keine pauschale Menge nachfüllen.": [
+    "Oil should end between the marks. Repeat if unclear. Reinsert fully and latch the bonnet. At or below minimum or above maximum, have it checked before driving. Do not add a generic quantity.",
+    "La trace doit finir entre les repères. Répète en cas de doute. Réinsère à fond et verrouille le capot. Au minimum, en dessous ou au-dessus du maximum, fais contrôler avant de rouler. N’ajoute pas de quantité forfaitaire.",
+    "Ślad powinien kończyć się między znakami. W razie wątpliwości powtórz. Włóż bagnet do końca i zamknij maskę. Przy minimum, poniżej lub powyżej maksimum zleć kontrolę przed jazdą. Nie dolewaj na oko.",
+    "Urma trebuie să se termine între marcaje. Repetă dacă nu e clar. Introdu complet joja și blochează capota. La minim, sub minim sau peste maxim cere verificare înainte de drum. Nu adăuga o cantitate standard."
+  ],
+  "Schiebe den sauberen Stab langsam bis zum Anschlag hinein. Warte etwa drei Sekunden. Ziehe ihn wieder heraus und lies die Ölspur ab.": [
+    "Slowly insert fully. Wait about three seconds. Withdraw and read the oil trace.",
+    "Insère lentement à fond. Attends environ trois secondes. Retire et lis la trace d’huile.",
+    "Wsuń powoli do oporu. Odczekaj około trzech sekund. Wyjmij i odczytaj ślad oleju.",
+    "Introdu lent până la capăt. Așteaptă circa trei secunde. Scoate și citește urma de ulei."
+  ],
+  "Motorölstand im Bordcomputer prüfen": [
+    "Check engine oil on the trip computer",
+    "Contrôler l’huile sur l’ordinateur de bord",
+    "Sprawdzanie poziomu oleju w komputerze pokładowym",
+    "Verificarea nivelului de ulei la bord"
+  ],
+  "Fahrerdisplay mit Menü Motorölstand · kein Werkzeug": [
+    "Driver display with oil level menu · no tools",
+    "Afficheur avec menu de niveau d’huile · sans outil",
+    "Wyświetlacz z menu poziomu oleju · bez narzędzi",
+    "Afișaj cu meniu pentru nivelul uleiului · fără scule"
+  ],
+  "Nur für Fahrzeuge mit elektronischer Ölstandsmessung. Bei roter Öldruckwarnung sicher anhalten, Motor ausschalten und Pannenhilfe rufen. Für diese Prüfung keine Warnung ignorieren.": [
+    "Electronic measurement only. For a red oil pressure warning stop safely, switch off engine and call roadside assistance. Never ignore warnings to perform this check.",
+    "Mesure électronique uniquement. En cas d’alerte rouge de pression d’huile, arrête-toi en sécurité, coupe le moteur et appelle l’assistance. N’ignore aucune alerte pour ce contrôle.",
+    "Tylko pomiar elektroniczny. Przy czerwonym alarmie ciśnienia oleju bezpiecznie zatrzymaj auto, wyłącz silnik i wezwij pomoc drogową. Nie ignoruj ostrzeżeń dla wykonania pomiaru.",
+    "Doar măsurare electronică. La alertă roșie de presiune ulei oprește în siguranță, oprește motorul și cheamă asistența rutieră. Nu ignora avertismentele pentru acest control."
+  ],
+  "Nach einer normalen Fahrt mit warmem Motor im Freien auf einer ebenen Fläche parken. Fahrzeug gegen Wegrollen sichern. Motor im Leerlauf laufen lassen, Haube geschlossen halten. Niemals in geschlossenen Räumen messen.": [
+    "After normal driving with a warm engine, park outdoors on level ground and secure against rolling. Keep the engine idling and bonnet closed. Never measure in enclosed spaces.",
+    "Après un trajet normal, moteur chaud, stationne dehors à plat et immobilise le véhicule. Laisse tourner au ralenti, capot fermé. Ne mesure jamais en espace clos.",
+    "Po zwykłej jeździe z rozgrzanym silnikiem zaparkuj na zewnątrz na równej powierzchni. Zabezpiecz przed stoczeniem. Silnik na biegu jałowym, maska zamknięta. Nigdy nie mierz w zamkniętym pomieszczeniu.",
+    "După un drum normal cu motorul cald parchează afară pe teren drept și asigură împotriva rulării. Lasă motorul la ralanti cu capota închisă. Nu măsura niciodată în spații închise."
+  ],
+  "Öffne im Fahrerdisplay „Service“ und dann „Motorölstand“. Läuft die Messung noch, versuche es nach einer späteren Fahrt erneut. Die Ermittlung kann 30 Minuten Fahrt oder länger dauern. Nicht dafür im Stand laufen lassen.": [
+    "Select Service then Engine oil level. If still measuring, retry after a later trip. It can take 30 minutes of driving or longer. Do not idle while waiting for it.",
+    "Choisis Maintenance puis Niveau d’huile moteur. Si la mesure continue, réessaie après un autre trajet. Elle peut demander 30 minutes de route ou plus. Ne laisse pas tourner à l’arrêt pour attendre.",
+    "Wybierz Serwis i Poziom oleju silnikowego. Jeśli pomiar trwa, spróbuj po kolejnej jeździe. Może wymagać 30 minut jazdy lub więcej. Nie czekaj z pracującym silnikiem na postoju.",
+    "Alege Service și Nivel ulei motor. Dacă măsurarea continuă, reîncearcă după alt drum. Poate necesita 30 de minute de mers sau mai mult. Nu aștepta cu motorul pornit pe loc."
+  ],
+  "Eine OK-Meldung mit grünem Balken zwischen Minimum und Maximum zeigt den Sollbereich. Stelle den Motor ab. Bei abweichendem Stand oder Sensorfehler die konkrete Displaymeldung und das Handbuch beachten. Keine Menge schätzen.": [
+    "OK with a green bar between minimum and maximum is normal. Switch off engine. For an abnormal level or sensor fault, follow the display and manual. Never guess a quantity.",
+    "OK et barre verte entre minimum et maximum indiquent le bon niveau. Coupe le moteur. En cas d’écart ou de défaut du capteur, suis le message et le manuel. N’estime pas la quantité.",
+    "OK i zielony pasek między minimum i maksimum oznaczają właściwy poziom. Wyłącz silnik. Przy odchyleniu lub błędzie czujnika postępuj według komunikatu i instrukcji. Nie zgaduj ilości.",
+    "OK cu bară verde între minim și maxim indică nivel normal. Oprește motorul. La abatere sau eroare de senzor urmează mesajul și manualul. Nu estima cantitatea."
+  ],
+  "Kühlmittelstand bei kaltem Motor prüfen": [
+    "Check coolant level with the engine cold",
+    "Vérifier le niveau de liquide de refroidissement à froid",
+    "Kontrola poziomu płynu chłodniczego na zimno",
+    "Verificarea lichidului de răcire la rece"
+  ],
+  "Schutzbrille · Schutzhandschuhe · Ausgleichsbehälter mit Markierungssteg": [
+    "Safety goggles · protective gloves · expansion tank with marker bar",
+    "Lunettes et gants de protection · vase d’expansion avec barrette de repère",
+    "Okulary i rękawice ochronne · zbiornik wyrównawczy z poprzeczką",
+    "Ochelari și mănuși de protecție · vas de expansiune cu reper transversal"
+  ],
+  "Nur am vollständig kalten Fahrzeug prüfen, am besten vor der ersten Fahrt. Parke eben und sichere das Fahrzeug. Bei Dampf, Überhitzung oder Kühlmittelaustritt geschlossen lassen und Pannenhilfe rufen.": [
+    "Check only when completely cold, preferably before the first trip. Park level and secure the car. If steaming, overheating or leaking coolant, keep closed and call roadside assistance.",
+    "Vérifie uniquement à froid complet, idéalement avant le premier trajet. Immobilise à plat. En cas de vapeur, surchauffe ou fuite, laisse fermé et appelle l’assistance.",
+    "Sprawdzaj tylko po całkowitym ostygnięciu, najlepiej przed pierwszą jazdą. Zabezpiecz auto na równej powierzchni. Przy parze, przegrzaniu lub wycieku nie otwieraj i wezwij pomoc drogową.",
+    "Verifică doar complet rece, preferabil înainte de primul drum. Parchează drept și imobilizează mașina. La abur, supraîncălzire sau scurgeri nu deschide și cheamă asistența rutieră."
+  ],
+  "Prüfe die Kühlmitteltemperatur im Fahrzeug. Sie muss unter 70 °C liegen. Warte auch dann, bis der Motor vollständig kalt ist. Schalte Motor, Wischer und Zündung aus. Bei unklarer Temperatur nicht öffnen.": [
+    "Check coolant temperature on the vehicle display. It must be below 70 °C. Even then wait until the engine is completely cold. Switch off engine, wipers and ignition. Do not open if temperature is uncertain.",
+    "Vérifie la température du liquide au tableau de bord. Elle doit être inférieure à 70 °C. Attends quand même le refroidissement complet. Coupe moteur, essuie-glaces et contact. N’ouvre pas en cas de doute.",
+    "Sprawdź temperaturę płynu na wskaźniku. Musi być poniżej 70 °C. Mimo to poczekaj na całkowite ostygnięcie silnika. Wyłącz silnik, wycieraczki i zapłon. Nie otwieraj przy nieznanej temperaturze.",
+    "Verifică temperatura lichidului la bord. Trebuie să fie sub 70 °C. Chiar și atunci așteaptă răcirea completă a motorului. Oprește motorul, ștergătoarele și contactul. Dacă temperatura e incertă, nu deschide."
+  ],
+  "Schutzbrille und Handschuhe anlegen. Öffne und sichere die Haube nach Handbuch. Halte Abstand vom Lüfter. Vergleiche den Motorkühlmittelbehälter mit der Abbildung im Original. Bei mehreren Kreisen oder unklarer Zuordnung abbrechen.": [
+    "Wear goggles and gloves. Open and secure the bonnet per manual. Avoid the fan. Compare the engine coolant tank with the original illustration. Stop if there are multiple circuits or identification is uncertain.",
+    "Porte lunettes et gants. Ouvre et bloque le capot selon le manuel. Évite le ventilateur. Compare le vase du circuit moteur au schéma d’origine. Arrête-toi si plusieurs circuits existent ou en cas de doute.",
+    "Załóż okulary i rękawice. Otwórz i zabezpiecz maskę według instrukcji. Unikaj wentylatora. Porównaj zbiornik chłodzenia silnika z rysunkiem. Przy kilku obiegach lub niejasności przerwij.",
+    "Poartă ochelari și mănuși. Deschide și fixează capota conform manualului. Evită ventilatorul. Compară vasul de răcire al motorului cu imaginea originală. La mai multe circuite sau dubii oprește-te."
+  ],
+  "Drehe den Deckel nur am kalten Behälter langsam gegen den Uhrzeigersinn an. Halte Gesicht und Körper seitlich. Bei Druck, Zischen oder austretender Flüssigkeit nicht weiter öffnen. Erst drucklos vollständig abnehmen.": [
+    "Only on a cold tank, slowly loosen the cap anticlockwise. Keep face and body to one side. Stop if there is pressure, hissing or escaping fluid. Remove fully only when depressurised.",
+    "Uniquement à froid, desserre lentement le bouchon dans le sens antihoraire. Garde visage et corps sur le côté. Arrête en cas de pression, sifflement ou fuite. Ne retire complètement qu’à pression nulle.",
+    "Wyłącznie na zimnym zbiorniku powoli poluzuj korek w lewo. Trzymaj twarz i ciało z boku. Przy ciśnieniu, syczeniu lub wycieku przerwij. Zdejmij dopiero przy braku ciśnienia.",
+    "Doar pe vas rece slăbește lent capacul în sens antiorar. Ține fața și corpul lateral. La presiune, șuierat sau scurgere oprește-te. Scoate complet doar fără presiune."
+  ],
+  "Bei kaltem Motor soll der Pegel bis zum Markierungssteg im Einfüllstutzen reichen. Drehe den Deckel im Uhrzeigersinn bis zum Anschlag zu. Verriegele die Haube. Bei abweichendem Stand oder wiederholtem Verlust vor der Fahrt die Ursache prüfen lassen.": [
+    "When cold the level should reach the bar in the filler neck. Turn the cap fully clockwise. Latch the bonnet. If level is abnormal or loss recurs, have the cause checked before driving.",
+    "À froid le liquide doit atteindre la barrette dans le goulot. Revisse à fond dans le sens horaire. Verrouille le capot. Si le niveau est anormal ou la perte répétée, fais contrôler la cause avant de rouler.",
+    "Na zimno płyn powinien sięgać poprzeczki we wlewie. Dokręć korek w prawo do oporu. Zamknij maskę. Przy odchyleniu lub powtarzającym się ubytku zleć sprawdzenie przyczyny przed jazdą.",
+    "La rece nivelul trebuie să ajungă la reperul din gura de umplere. Strânge capacul în sens orar până la capăt. Blochează capota. La nivel anormal sau pierderi repetate cere verificarea cauzei înainte de drum."
+  ],
+  "von": [
+    "of",
+    "sur",
+    "z",
+    "din"
+  ],
+  "doppelt": [
+    "duplicates",
+    "doublons",
+    "duplikaty",
+    "duplicate"
+  ],
+  "kalt": [
+    "cold",
+    "froid",
+    "zimny",
+    "rece"
+  ],
+  "Messstab": [
+    "Dipstick",
+    "Jauge",
+    "Bagnet",
+    "Jojă"
+  ],
+  "ohne AMG": [
+    "excluding AMG",
+    "hors AMG",
+    "bez AMG",
+    "fără AMG"
+  ],
+  "ohne S 600 und AMG": [
+    "excluding S 600 and AMG",
+    "hors S 600 et AMG",
+    "bez S 600 i AMG",
+    "fără S 600 și AMG"
+  ],
+  "ohne E 220 d und AMG": [
+    "excluding E 220 d and AMG",
+    "hors E 220 d et AMG",
+    "bez E 220 d i AMG",
+    "fără E 220 d și AMG"
+  ],
+  "elektronische Ölstandsmessung": [
+    "electronic oil level measurement",
+    "mesure électronique du niveau d’huile",
+    "elektroniczny pomiar poziomu oleju",
+    "măsurare electronică a nivelului de ulei"
+  ],
+  "Kühlmittelbehälter mit Markierungssteg": [
+    "coolant tank with marker bar",
+    "vase d’expansion avec barrette",
+    "zbiornik płynu z poprzeczką",
+    "vas de expansiune cu reper"
+  ],
+  "Halogen mit rundem Radhausdeckel": [
+    "halogen with round wheel arch cover",
+    "halogène avec cache rond dans le passage de roue",
+    "halogen z okrągłą pokrywą nadkola",
+    "halogen cu capac rotund în pasajul roții"
+  ],
+  "Heckwischer mit zwei Clips": [
+    "two-clip rear wiper",
+    "essuie-glace arrière à deux clips",
+    "tylna wycieraczka z dwoma zatrzaskami",
+    "ștergător spate cu două cleme"
+  ],
+  "Handbuch": [
+    "Manual",
+    "Manuel",
+    "Instrukcja",
+    "Manual"
+  ],
+  "T-Modell": [
+    "Estate",
+    "Break",
+    "Kombi",
+    "Break"
+  ],
+  "Schrägheck": [
+    "Hatchback",
+    "Compacte",
+    "Hatchback",
+    "Hatchback"
+  ],
+  "Limousine": [
+    "Saloon",
+    "Berline",
+    "Sedan",
+    "Sedan"
+  ],
+  "Aktion fehlgeschlagen. Bitte erneut versuchen.": [
+    "Action failed. Try again.",
+    "Échec de l’opération. Réessaie.",
+    "Operacja nie powiodła się. Spróbuj ponownie.",
+    "Operațiunea a eșuat. Încearcă din nou."
+  ],
+  "Mindestens 8 Zeichen": [
+    "At least 8 characters",
+    "Au moins 8 caractères",
+    "Co najmniej 8 znaków",
+    "Cel puțin 8 caractere"
+  ],
+  "oder": [
+    "or",
+    "ou",
+    "lub",
+    "sau"
+  ],
+  "A-Klasse": [
+    "A-Class",
+    "Classe A",
+    "Klasa A",
+    "Clasa A"
+  ],
+  "B-Klasse": [
+    "B-Class",
+    "Classe B",
+    "Klasa B",
+    "Clasa B"
+  ],
+  "C-Klasse": [
+    "C-Class",
+    "Classe C",
+    "Klasa C",
+    "Clasa C"
+  ],
+  "E-Klasse": [
+    "E-Class",
+    "Classe E",
+    "Klasa E",
+    "Clasa E"
+  ],
+  "G-Klasse": [
+    "G-Class",
+    "Classe G",
+    "Klasa G",
+    "Clasa G"
+  ],
+  "S-Klasse": [
+    "S-Class",
+    "Classe S",
+    "Klasa S",
+    "Clasa S"
+  ],
+  "V-Klasse": [
+    "V-Class",
+    "Classe V",
+    "Klasa V",
+    "Clasa V"
+  ]
+}

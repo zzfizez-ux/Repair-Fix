@@ -1,3 +1,4 @@
+import { useLanguage } from "./locale";
 import { useId } from "react";
 export const maintenance: Record<string, string[]> = {
   "key-lid": [
@@ -48,6 +49,7 @@ export const maintenance: Record<string, string[]> = {
   ],
 };
 export function MaintenanceSketch({ kind, n }: { kind: string; n: number }) {
+  const { tr } = useLanguage();
   const id = useId().replaceAll(":", "");
   const orange = "#ff812f",
     green = "#73dfb8",
@@ -63,7 +65,7 @@ export function MaintenanceSketch({ kind, n }: { kind: string; n: number }) {
       fontWeight="650"
       fontSize={s}
     >
-      {t}
+      {tr(t)}
     </text>
   );
   const arrow = (d: string) => (
@@ -108,7 +110,7 @@ export function MaintenanceSketch({ kind, n }: { kind: string; n: number }) {
     <svg
       className="sketch"
       role="img"
-      aria-label={maintenance[kind][n]}
+      aria-label={tr(maintenance[kind][n])}
       viewBox="0 0 440 194"
     >
       <defs>
