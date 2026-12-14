@@ -921,11 +921,62 @@ dialog:has(.illustrated) {
     color: black;
   }
 }
-@media print{
- html,body,.site:has(.illustrated){height:auto!important;overflow:visible!important;margin:0}
- dialog:has(.illustrated)[open]{position:absolute!important;inset:0 auto auto 0!important;margin:0!important;height:auto!important;max-height:none!important;overflow:visible!important}
- dialog:has(.illustrated)::backdrop{display:none}
- .illustrated section p{font-size:14px}
- .illustrated .sketch{max-width:290px}
- .illustrated .manual{break-inside:avoid}
+@media print {
+  html,
+  body,
+  .site:has(.illustrated) {
+    height: auto !important;
+    overflow: visible !important;
+    margin: 0;
+  }
+  dialog:has(.illustrated)[open] {
+    position: absolute !important;
+    inset: 0 auto auto 0 !important;
+    margin: 0 !important;
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  dialog:has(.illustrated)::backdrop {
+    display: none;
+  }
+  .illustrated section p {
+    font-size: 14px;
+  }
+  .illustrated .sketch {
+    max-width: 290px;
+  }
+  .illustrated .manual {
+    break-inside: avoid;
+  }
+}
+.bookLink {
+  color: var(--muted);
+  gap: 10px;
+  margin-top: 20px;
+  text-align: left;
+}
+.reader .upload {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  min-height: 70px;
+}
+.reader .row button {
+  font-size: 13px;
+}
+.reader .results,
+.sourcepage p {
+  max-height: 30vh;
+  overflow: auto;
+}
+.sourcepage {
+  border-left: 3px solid var(--orange);
+  padding-left: 12px;
+}
+.reader .entry {
+  justify-content: flex-start;
+}
+article summary {
+  cursor: pointer;
 }

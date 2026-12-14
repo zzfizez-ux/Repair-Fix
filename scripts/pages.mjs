@@ -100,3 +100,13 @@ write(
   "sw.js",
   read("scripts/worker.js", "utf8").replaceAll("BUILD_VERSION", version),
 );
+
+// Serve PDF.js locally. Only the manual reader loads these modules.
+for (const name of ["pdf.min.mjs", "pdf.worker.min.mjs", "LICENSE"]) {
+  write(
+    "public/" + (name === "LICENSE" ? "pdf-LICENSE.txt" : name),
+    read(
+      "node_modules/pdfjs-dist/" + (name === "LICENSE" ? "" : "build/") + name,
+    ),
+  );
+}

@@ -37,6 +37,9 @@ const strings = [
 ];
 export const labels = strings.map((s) => s.split("|"));
 export type Guide = {
+  illustration?: string | null;
+  printed_page?: number | null;
+  guide_fitments?: Fitment[];
   id: string;
   title: string;
   tools: string;
@@ -89,3 +92,36 @@ export const basics: Guide[] = [
     ],
   },
 ];
+
+export type Fitment = {
+  id?: string;
+  brand: string;
+  model: string;
+  variant: string;
+  year_start: number;
+  year_end: number;
+  source: string;
+  printed_page?: number | null;
+  approved: boolean;
+  changes: Record<string, string | undefined>;
+};
+export function expandGuides(guides: Guide[]): Guide[] {
+  return guides
+    .filter((g) => g.published)
+    .flatMap((g) => [
+      g,
+      ...(g.guide_fitments || [])
+        .filter((f) => f.approved)
+        .map((f) => ({
+          ...g,
+          brand: f.brand,
+          model: f.model,
+          variant: f.variant,
+          year_start: f.year_start,
+          year_end: f.year_end,
+          source: f.source,
+          printed_page: f.printed_page,
+          steps: g.steps.map((s, i) => f.changes[String(i + 1)] || s),
+        })),
+    ]);
+}

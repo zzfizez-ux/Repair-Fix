@@ -18,6 +18,34 @@
       "Setze die Aussparung des neuen Blatts auf die kleine Nase am Arm. Schwenke das Blatt zum Arm hin, bis beide Clips einrasten.",
       "Prüfe, ob beide Clips eingerastet sind und das Blatt fest sitzt. Lege den Arm erst dann vorsichtig auf die Scheibe. Sitzt das Blatt locker, lass den Wischer ausgeschaltet."
     ],
-    "published": true
+    "published": true,
+    "illustration": "rear-two-clips",
+    "printed_page": 133,
+    "guide_fitments": [
+      {
+        "brand": "Mercedes-Benz",
+        "model": "C-Klasse",
+        "year_start": 2016,
+        "year_end": 2016,
+        "variant": "S205 T-Modell · Handbuch 03/2016 · Heckwischer mit zwei Clips",
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-c-class-estate-2016-march-s205-comand-owners-manual-1.pdf#page=138",
+        "printed_page": 135,
+        "changes": {},
+        "approved": true
+      },
+      {
+        "brand": "Mercedes-Benz",
+        "model": "C-Klasse",
+        "year_start": 2015,
+        "year_end": 2015,
+        "variant": "S205 T-Modell · Handbuch 09/2015 · Heckwischer mit zwei Clips · Zündschlüssel",
+        "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-c-class-estate-2015-september-s205-comand-owners-manual-1.pdf#page=140",
+        "printed_page": 137,
+        "changes": {
+          "2": "Parke sicher. Schalte Wischer und Motor aus und zieh den Zündschlüssel ab. Diese Variante gilt nur für Fahrzeuge mit Zündschlüssel."
+        },
+        "approved": true
+      }
+    ]
   }
 ]

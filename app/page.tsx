@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import {
+  BookOpen,
   ArrowRight,
   ArrowUpRight,
   Sun,
@@ -21,7 +22,9 @@ import {
   Hexagon,
 } from "lucide-react";
 import { vehicles, langs, labels, basics, Guide } from "./data";
-import { Admin, Toolbox } from "./tools";
+import { Admin, ManualReader } from "./Manuals";
+import { expandGuides } from "./data";
+import { Toolbox } from "./tools";
 import { Illustrated } from "./Wiper";
 import sample from "./example.json";
 import { db } from "./db";
@@ -67,9 +70,11 @@ export default function Home() {
     [step, S] = useState(0),
     [level, D] = useState(0);
   const dialog = useRef<HTMLDialogElement>(null);
-  const isWiper = guide.id === sample[0].id && guide.steps.length === 6;
+  const isWiper =
+    guide.illustration === "rear-two-clips" && guide.steps.length === 6;
   useEffect(() => {
     function deepLink() {
+      if (location.hash === "#handbuch") go("reader");
       if (location.hash === "#s205-heckwischer") open(sample[0]);
     }
     deepLink();
@@ -82,7 +87,7 @@ export default function Home() {
     window.speechSynthesis?.cancel();
     if (!p) {
       dialog.current?.close();
-      if (location.hash === "#s205-heckwischer")
+      if (["#handbuch", "#s205-heckwischer"].includes(location.hash))
         history.replaceState(null, "", location.pathname + location.search);
     } else {
       dialog.current?.showModal();
@@ -137,13 +142,20 @@ export default function Home() {
   useEffect(() => {
     let active = true;
     db.from("guides")
-      .select("*")
+      .select("*,guide_fitments(*)")
       .then(({ data }) => {
         if (active) {
           if (data) {
             G(data);
             localStorage.rf_offlineGuides = JSON.stringify(
-              data.filter((g) => g.published),
+              data
+                .filter((g) => g.published)
+                .map((g) => ({
+                  ...g,
+                  guide_fitments: g.guide_fitments.filter(
+                    (f: { approved: boolean }) => f.approved,
+                  ),
+                })),
             );
           }
         }
@@ -210,7 +222,7 @@ export default function Home() {
     localStorage.setItem("step" + uid + guide.id, String(n));
   }
   const complete = !!(v.brand && v.model.trim() && v.year);
-  const all = guides.filter((g) => g.published);
+  const all = expandGuides(guides);
   const filter = (g: Guide) =>
     (cat === -1 || g.category === labels[0][17 + cat]) &&
     (g.title + " " + g.tools + " " + g.category)
@@ -484,6 +496,10 @@ export default function Home() {
             }}
           >
             Beispiel ausprobieren · Mercedes-Benz C-Klasse 2016{" "}
+            <ArrowRight size={17} />
+          </button>
+          <button className="bookLink" onClick={() => go("reader")}>
+            <BookOpen size={19} /> Im eigenen PDF-Handbuch suchen{" "}
             <ArrowRight size={17} />
           </button>
           <div className="sectionTitle">
@@ -927,9 +943,10 @@ export default function Home() {
               ))}
             </>
           )}
+          {panel === "reader" && <ManualReader guides={guides} open={open} />}
           {panel === "admin" && admin && (
             <>
-              <Admin reload={() => Reload(tick + 1)} />
+              <Admin guides={guides} reload={() => Reload(tick + 1)} />
               {guides.map((g) => (
                 <details key={g.id}>
                   <summary>
@@ -942,6 +959,13 @@ export default function Home() {
                   ))}
                   <button
                     onClick={async () => {
+                      if (
+                        !g.published &&
+                        !confirm(
+                          "Quelle, Nutzungsrechte, Fahrzeugzuordnung und alle Schritte geprüft?",
+                        )
+                      )
+                        return;
                       const { error } = await db
                         .from("guides")
                         .update({ published: !g.published })

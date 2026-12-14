@@ -1,9 +1,9 @@
-const key = "repair-fix-pages-c7f1a07ff5a2";
+const key = "repair-fix-pages-bb5241f8d3bf";
 const base = self.registration.scope;
 const assets = [
   "./",
-  "./pages.js?v=c7f1a07ff5a2",
-  "./pages.css?v=c7f1a07ff5a2",
+  "./pages.js?v=bb5241f8d3bf",
+  "./pages.css?v=bb5241f8d3bf",
   "./public/car.svg",
   "./public/parts.svg",
 ].map((x) => new URL(x, base).href);

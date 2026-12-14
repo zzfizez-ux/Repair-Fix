@@ -34,7 +34,7 @@ const alts = [
   "Die Aussparung greift über die Nase. Das Wischerblatt klappt zurück zum Arm.",
   "Beide Clips sind eingerastet. Der Arm wird langsam auf die Heckscheibe abgesenkt.",
 ];
-function Sketch({ n }: { n: number }) {
+function Sketch({ n, keyOnly }: { n: number; keyOnly: boolean }) {
   const id = useId().replaceAll(":", "");
   const orange = "#ff822f";
   const arrow = (d: string) => (
@@ -79,7 +79,7 @@ function Sketch({ n }: { n: number }) {
     <svg
       className="sketch"
       role="img"
-      aria-label={alts[n]}
+      aria-label={keyOnly && n === 1 ? "Zündschlüssel abziehen" : alts[n]}
       viewBox="0 0 440 194"
     >
       <defs>
@@ -149,13 +149,21 @@ function Sketch({ n }: { n: number }) {
           >
             <path d="M105 41a30 30 0 1 0 18 47h57v-15h-14V60h-42a30 30 0 0 0-19-19Z" />
             <circle cx="87" cy="70" r="7" />
-            <path d="M277 112V65L305 33H365V112ZM294 65L312 46H352V65Z" />
-            <path d="M339 79h14" stroke={orange} />
+            <g opacity={keyOnly ? 0 : 1}>
+              <path d="M277 112V65L305 33H365V112ZM294 65L312 46H352V65Z" />
+              <path d="M339 79h14" stroke={orange} />
+            </g>
           </g>
           {label(114, 152, "Schlüssel raus")}
-          {label(321, 152, "Tür öffnen")}
-          {label(321, 175, "(KEYLESS-GO)")}
-          {label(221, 88, "oder")}
+          {keyOnly ? (
+            label(313, 78, "Zündung aus")
+          ) : (
+            <>
+              {label(321, 152, "Tür öffnen")}
+              {label(321, 175, "(KEYLESS-GO)")}
+              {label(221, 88, "oder")}
+            </>
+          )}
         </>
       )}
       {(n === 2 || n === 5) && (
@@ -265,22 +273,32 @@ export function Illustrated({
   work: boolean;
   go: (s: string) => void;
 }) {
+  const keyOnly = guide.variant?.includes("Zündschlüssel") || false;
+  const tip = (i: number) =>
+    keyOnly && i === 1
+      ? "Bei Startknopf oder KEYLESS-GO ist diese Variante nicht bestätigt."
+      : hints[i];
   const start = (n: number) => {
     move(n);
     go("work");
   };
   return (
     <div className="illustrated">
-      <div className="series">MERCEDES-BENZ · C-KLASSE · 2016</div>
+      <div className="series">
+        {guide.brand} · {guide.model} · {guide.year_start}
+        {guide.year_start !== guide.year_end ? "–" + guide.year_end : ""}
+      </div>
       <h2>{guide.title}</h2>
-      <div className="meta">T-Modell S205 · Heckwischer mit zwei Clips</div>
+      <div className="meta">{guide.variant}</div>
       <a
         className="sourceLink"
-        href={guide.source.replace("#page=135", "#page=136")}
+        href={guide.source}
         target="_blank"
         rel="noreferrer"
       >
-        Mercedes-Benz · Original auf S. 133 <ExternalLink size={14} />
+        {guide.brand} · Original{" "}
+        {guide.printed_page ? "auf S. " + guide.printed_page : "öffnen"}{" "}
+        <ExternalLink size={14} />
       </a>
       {!work ? (
         <>
@@ -305,13 +323,13 @@ export function Illustrated({
                 {x}
                 <ArrowRight size={17} />
               </button>
-              <Sketch n={i} />
+              <Sketch keyOnly={keyOnly} n={i} />
               <p>{guide.steps[i]}</p>
               <details>
                 <summary>
                   {i === 3 ? "Was tun, wenn es klemmt?" : "Tipp anzeigen"}
                 </summary>
-                {hints[i]}
+                {tip(i)}
               </details>
             </section>
           ))}
@@ -332,11 +350,11 @@ export function Illustrated({
           </div>
           <section aria-live="polite">
             <h3>{names[step]}</h3>
-            <Sketch n={step} />
+            <Sketch keyOnly={keyOnly} n={step} />
             <p>{guide.steps[step]}</p>
             <details key={step}>
               <summary>Tipp anzeigen</summary>
-              {hints[step]}
+              {tip(step)}
             </details>
           </section>
           <div className="pair">
@@ -383,12 +401,15 @@ export function Illustrated({
         className="manual"
         target="_blank"
         rel="noreferrer"
-        href={guide.source.replace("#page=135", "#page=136")}
+        href={guide.source}
       >
         <BookOpen size={21} />
         <span>
-          Mercedes-Benz Originalhandbuch
-          <small>Ausgabe 09/2016 · S. 133 · PDF-Seite 136 (EN)</small>
+          {guide.brand} Originalhandbuch
+          <small>
+            {guide.printed_page ? "S. " + guide.printed_page + " · " : ""}
+            PDF-Seite {guide.source.split("#page=")[1]}
+          </small>
         </span>
         <ExternalLink size={17} />
       </a>
