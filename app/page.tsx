@@ -1,0 +1,931 @@
+"use client";
+import { useEffect, useRef, useState } from "react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  Sun,
+  Moon,
+  UserRound,
+  CarFront,
+  ScanLine,
+  Search,
+  Globe,
+  ChevronDown,
+  Menu,
+  X,
+  Volume2,
+  Camera,
+  Plus,
+  ChevronRight,
+  Wrench,
+  Hexagon,
+} from "lucide-react";
+import { vehicles, langs, labels, basics, Guide } from "./data";
+import { Admin, Toolbox } from "./tools";
+import { db } from "./db";
+const empty = {
+  brand: "",
+  model: "",
+  year: "",
+  variant: "",
+  km: "",
+  date: "",
+  notes: "",
+  power: "",
+  hsn: "",
+  tsn: "",
+};
+type Vehicle = typeof empty;
+type Car = { id: string; vehicle: Vehicle };
+const title = (v: Vehicle) => [v.brand, v.model, v.year, v.variant].join(" ");
+export default function Home() {
+  const [l, L] = useState(0),
+    t = labels[l],
+    [light, Light] = useState(false),
+    [panel, P] = useState(""),
+    [msg, M] = useState(""),
+    [media, Media] = useState(""),
+    [kind, K] = useState(""),
+    [cat, C] = useState(-1),
+    [q, Q] = useState(""),
+    [more, More] = useState(false),
+    [custom, Custom] = useState(false);
+  const [v, V] = useState(empty),
+    [cars, Cars] = useState<Car[]>([]),
+    [id, I] = useState(""),
+    [email, E] = useState(""),
+    [uid, U] = useState(""),
+    [admin, AdminMode] = useState(false),
+    [tick, Reload] = useState(0),
+    [guides, G] = useState<Guide[]>([]),
+    [posts, Posts] = useState<
+      { id: string; body: string; approved: boolean }[]
+    >([]);
+  const [guide, H] = useState(basics[0]),
+    [step, S] = useState(0),
+    [level, D] = useState(0);
+  const dialog = useRef<HTMLDialogElement>(null);
+  function go(p: string) {
+    M("");
+    P(p);
+    window.speechSynthesis?.cancel();
+    if (!p) dialog.current?.close();
+    else {
+      dialog.current?.showModal();
+      dialog.current?.scrollTo(0, 0);
+    }
+  }
+  useEffect(() => {
+    Light(localStorage.theme === "light");
+    L(Number(localStorage.lang) || 0);
+    if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator)
+      navigator.serviceWorker.register("/sw.js");
+    const { data } = db.auth.onAuthStateChange((_, s) => {
+      U(s?.user.id || "");
+      E(s?.user.email || "");
+    });
+    return () => data.subscription.unsubscribe();
+  }, []);
+  useEffect(() => {
+    document.documentElement.lang = langs[l].toLowerCase();
+  }, [l]);
+  useEffect(() => {
+    if (media) return () => URL.revokeObjectURL(media);
+  }, [media]);
+  useEffect(() => {
+    let active = true;
+    AdminMode(false);
+    Cars([]);
+    I("");
+    V(empty);
+    G([]);
+    Posts([]);
+    if (!uid) Cars(JSON.parse(localStorage.cars || "[]"));
+    else {
+      db.from("editors")
+        .select("id")
+        .then(({ data }) => {
+          if (active) AdminMode(!!data?.length);
+        });
+      db.from("garage")
+        .select("id,vehicle")
+        .then(({ data, error }) => {
+          if (active) {
+            Cars(data || []);
+            if (error) M(error.message);
+          }
+        });
+    }
+    return () => {
+      active = false;
+    };
+  }, [uid]);
+  useEffect(() => {
+    let active = true;
+    db.from("guides")
+      .select("*")
+      .then(({ data }) => {
+        if (active) {
+          if (data) {
+            G(data);
+            localStorage.offlineGuides = JSON.stringify(
+              data.filter((g) => g.published),
+            );
+          } else G(JSON.parse(localStorage.offlineGuides || "[]"));
+        }
+      });
+    db.from("posts")
+      .select("id,body,approved")
+      .order("created_at", { ascending: false })
+      .limit(50)
+      .then(({ data }) => {
+        if (active) Posts(data || []);
+      });
+    return () => {
+      active = false;
+    };
+  }, [uid, tick]);
+  function change(k: keyof Vehicle, x: string) {
+    V({ ...v, [k]: x });
+  }
+  function search(category = -1) {
+    C(category);
+    Q("");
+    go("results");
+  }
+  function reset() {
+    I("");
+    V(empty);
+    Custom(false);
+    go("");
+    document.querySelector("main")?.scrollIntoView();
+  }
+  async function save(remove = false) {
+    const key = id || crypto.randomUUID(),
+      car = { id: key, vehicle: v };
+    if (uid) {
+      const { error } = remove
+        ? await db.from("garage").delete().eq("id", key)
+        : await db.from("garage").upsert(car);
+      if (error) return M(error.message);
+    }
+    const next = cars.filter((c) => c.id !== key);
+    if (!remove) next.unshift(car);
+    Cars(next);
+    if (!uid) localStorage.cars = JSON.stringify(next);
+    if (remove) {
+      V(empty);
+      I("");
+    } else I(key);
+    go("garage");
+  }
+  function open(g: Guide) {
+    H(g);
+    S(
+      Math.min(
+        g.steps.length - 1,
+        Number(localStorage.getItem("step" + uid + g.id)) || 0,
+      ),
+    );
+    go("guide");
+  }
+  function move(n: number) {
+    window.speechSynthesis?.cancel();
+    S(n);
+    localStorage.setItem("step" + uid + guide.id, String(n));
+  }
+  const complete = !!(v.brand && v.model.trim() && v.year);
+  const all = guides.filter((g) => g.published);
+  const filter = (g: Guide) =>
+    (cat === -1 || g.category === labels[0][17 + cat]) &&
+    (g.title + " " + g.tools + " " + g.category)
+      .toLowerCase()
+      .includes(q.toLowerCase());
+  const candidates = all.filter(
+    (g) =>
+      g.brand === v.brand &&
+      g.model?.toLowerCase() === v.model.trim().toLowerCase() &&
+      g.year_start! <= +v.year &&
+      g.year_end! >= +v.year &&
+      filter(g),
+  );
+  const matches = candidates.filter((g) => g.variant === v.variant);
+  const cards = (list: Guide[]) =>
+    list.map((g) => (
+      <button className="entry" key={g.id} onClick={() => open(g)}>
+        <span>
+          {g.title}
+          <small>{g.variant || g.source}</small>
+        </span>
+        <ChevronRight />
+      </button>
+    ));
+  const nav = [
+    t[0],
+    t[1],
+    t[2],
+    t[3],
+    "Community",
+    ...(admin ? ["Admin"] : []),
+  ].map((x, i) => (
+    <button
+      key={x}
+      className={i === 0 ? "active" : ""}
+      onClick={() =>
+        i === 0
+          ? (go(""), scrollTo(0, 0))
+          : i === 1
+            ? search()
+            : go(["", "", "garage", "tools", "community", "admin"][i])
+      }
+    >
+      {x}
+    </button>
+  ));
+  const extras = (
+    <>
+      <label>
+        Baureihe / Motorcode
+        <input
+          value={v.variant}
+          onChange={(e) => change("variant", e.target.value)}
+        />
+      </label>
+      <label>
+        Antrieb
+        <select
+          value={v.power}
+          onChange={(e) => change("power", e.target.value)}
+        >
+          {[
+            "",
+            "Benzin",
+            "Diesel",
+            "Elektro",
+            "Hybrid",
+            "Plug-in-Hybrid",
+            "Sonstige",
+          ].map((x) => (
+            <option key={x}>{x}</option>
+          ))}
+        </select>
+      </label>
+      <div className="pair">
+        {(["hsn", "tsn"] as const).map((x) => (
+          <label key={x}>
+            {x.toUpperCase()}
+            <input value={v[x]} onChange={(e) => change(x, e.target.value)} />
+          </label>
+        ))}
+      </div>
+    </>
+  );
+  return (
+    <div className={light ? "site light" : "site"}>
+      <header>
+        <div className="wrap bar">
+          <button className="brand" onClick={() => scrollTo(0, 0)}>
+            <span>
+              <Hexagon />
+              <Wrench />
+            </span>
+            REPAIR<b>&amp;FIX</b>
+          </button>
+          <nav>{nav}</nav>
+          <div className="actions">
+            <label className="language">
+              <Globe size={17} />
+              {langs[l]}
+              <ChevronDown size={14} />
+              <select
+                aria-label="Sprache"
+                value={l}
+                onChange={(e) => {
+                  L(+e.target.value);
+                  localStorage.lang = e.target.value;
+                }}
+              >
+                {langs.map((x, i) => (
+                  <option value={i} key={x}>
+                    {x}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <button
+              aria-label="Design"
+              onClick={() => {
+                Light(!light);
+                localStorage.theme = light ? "dark" : "light";
+              }}
+            >
+              {light ? <Moon /> : <Sun />}
+            </button>
+            <button
+              className="account"
+              aria-label={t[4]}
+              onClick={() => go("login")}
+            >
+              <UserRound size={18} />
+              <span>{email ? email.split("@")[0] : t[4]}</span>
+            </button>
+            <button
+              className="mobile"
+              aria-label="Menü"
+              onClick={() => go("menu")}
+            >
+              <Menu />
+            </button>
+          </div>
+        </div>
+      </header>
+      <main>
+        <div className="art" />
+        <div className="wrap">
+          <div className="intro">
+            <div className="eyebrow">
+              <i /> REPAIR&amp;FIX
+            </div>
+            <h1>
+              {t[5]}
+              <br />
+              <b>{t[6]}</b>
+            </h1>
+            <p>{t[7]}</p>
+          </div>
+          <section className="finder">
+            <div className="tabs">
+              <button
+                className="chosen"
+                onClick={() => document.getElementById("brand")?.focus()}
+              >
+                <CarFront />
+                {t[8]}
+              </button>
+              <button onClick={() => go("scan")}>
+                <ScanLine />
+                {t[9]}
+              </button>
+            </div>
+            <form
+              className="fields"
+              onSubmit={(e) => {
+                e.preventDefault();
+                search();
+              }}
+            >
+              {(["brand", "model", "year"] as const).map((field, i) => (
+                <label key={field}>
+                  {t[i + 10]}
+                  {i === 1 && custom ? (
+                    <input
+                      autoFocus
+                      required
+                      placeholder={t[11]}
+                      value={v.model}
+                      onChange={(e) => change("model", e.target.value)}
+                    />
+                  ) : (
+                    <div className="pick">
+                      <select
+                        id={field}
+                        required
+                        disabled={i === 1 && !v.brand}
+                        value={v[field]}
+                        onChange={(e) => {
+                          const x = e.target.value;
+                          I("");
+                          if (i === 0) {
+                            Custom(false);
+                            V({ ...empty, brand: x });
+                          } else if (i === 1) {
+                            Custom(x === "*");
+                            V({
+                              ...empty,
+                              brand: v.brand,
+                              model: x === "*" ? "" : x,
+                            });
+                          } else V({ ...v, variant: "", year: x });
+                        }}
+                      >
+                        <option value="">{t[13]}</option>
+                        {(i === 0
+                          ? Object.keys(vehicles)
+                          : i === 1
+                            ? vehicles[v.brand]?.split("|")
+                            : Array.from({ length: 87 }, (_, i) =>
+                                String(2026 - i),
+                              )
+                        )?.map((x) => (
+                          <option key={x}>{x}</option>
+                        ))}
+                        {i === 1 && <option value="*">{t[36]}</option>}
+                      </select>
+                      <ChevronDown size={18} />
+                    </div>
+                  )}
+                </label>
+              ))}
+              <button className="hot">
+                <Search size={20} />
+                {t[14]}
+              </button>
+            </form>
+          </section>
+          <div className="sectionTitle">
+            <h2>{t[15]}</h2>
+            <button onClick={() => More(!more)}>
+              {more ? t[28] : t[16]} <ArrowRight size={17} />
+            </button>
+          </div>
+          <div className="categories">
+            {t.slice(17, more ? 27 : 21).map((x, i) => (
+              <button key={x} onClick={() => search(i)}>
+                {i < 4 && (
+                  <span
+                    style={{
+                      backgroundPosition:
+                        (i % 2 ? "100%" : "0") + " " + (i > 1 ? "100%" : "0"),
+                    }}
+                  />
+                )}
+                <strong>{x}</strong>
+                <ArrowUpRight size={19} />
+              </button>
+            ))}
+          </div>
+          <button
+            className="example"
+            onClick={() => {
+              I("");
+              Custom(false);
+              V({
+                ...empty,
+                brand: "Mercedes-Benz",
+                model: "C-Klasse",
+                year: "2016",
+              });
+              search(0);
+            }}
+          >
+            Beispiel ausprobieren · Mercedes-Benz C-Klasse 2016{" "}
+            <ArrowRight size={17} />
+          </button>
+          <div className="sectionTitle">
+            <h2>{t[39]}</h2>
+          </div>
+          {cards(basics)}
+          <footer>
+            Repair&amp;Fix · Beta{" "}
+            <button onClick={() => go("tools")}>{t[44]}</button>
+          </footer>
+        </div>
+      </main>
+      <dialog
+        ref={dialog}
+        onCancel={() => go("")}
+        onClick={(e) => {
+          if (e.target === dialog.current) go("");
+        }}
+      >
+        <article>
+          <button className="close" aria-label={t[38]} onClick={() => go("")}>
+            <X />
+          </button>
+          {panel === "menu" && <div className="stack">{nav}</div>}
+          {panel === "scan" && (
+            <>
+              <h2>{t[9]}</h2>
+              <p>
+                Lokale Vorschau für Foto, Video oder Ton. Die KI-Erkennung ist
+                noch nicht aktiv. Deine Datei bleibt auf diesem Gerät.
+              </p>
+              <label className="upload">
+                <Camera />
+                {media ? "Datei ändern" : "Datei wählen"}
+                <input
+                  hidden
+                  type="file"
+                  accept="image/*,video/*,audio/*"
+                  onChange={(e) => {
+                    const f = e.target.files?.[0];
+                    if (f) {
+                      K(f.type);
+                      Media(URL.createObjectURL(f));
+                    }
+                  }}
+                />
+              </label>
+              {media && (
+                <>
+                  {kind.startsWith("image") ? (
+                    <img src={media} alt="Vorschau" />
+                  ) : (
+                    <video controls src={media} />
+                  )}
+                  <button onClick={() => Media("")}>{t[49]}</button>
+                </>
+              )}
+              <button className="hot" onClick={() => go("")}>
+                {t[8]}
+              </button>
+            </>
+          )}
+          {panel === "results" && (
+            <>
+              <h2>{cat < 0 ? t[1] : t[17 + cat]}</h2>
+              <input
+                placeholder={t[45]}
+                value={q}
+                onChange={(e) => Q(e.target.value)}
+              />
+              {complete ? (
+                <>
+                  <h3>
+                    {v.brand} {v.model} · {v.year}
+                  </h3>
+                  {candidates.length ? (
+                    <>
+                      <label>
+                        Fahrzeugvariante
+                        <select
+                          value={v.variant}
+                          onChange={(e) => change("variant", e.target.value)}
+                        >
+                          <option value="">{t[13]}</option>
+                          {Array.from(
+                            new Set(candidates.map((g) => g.variant)),
+                          ).map((x) => (
+                            <option key={x}>{x}</option>
+                          ))}
+                        </select>
+                      </label>
+                      {matches.length ? (
+                        cards(matches)
+                      ) : (
+                        <p>
+                          Bitte gleiche Baureihe, Ausführung und die angezeigten
+                          Merkmale mit deinem Fahrzeug ab.
+                        </p>
+                      )}
+                    </>
+                  ) : (
+                    <p>{t[32]}</p>
+                  )}
+                  <div className="row">
+                    <button onClick={() => go("edit")}>
+                      <Plus />
+                      {t[2]}
+                    </button>
+                    <button onClick={() => go("")}>{t[8]}</button>
+                  </div>
+                </>
+              ) : (
+                <button className="hot" onClick={() => go("")}>
+                  {t[8]}
+                </button>
+              )}
+              <h3>{t[39]}</h3>
+              {cards(basics.filter(filter))}
+              {!basics.some(filter) && <p>–</p>}
+              <button onClick={() => search()}>{t[16]}</button>
+            </>
+          )}
+          {panel === "garage" && (
+            <>
+              <h2>{t[2]}</h2>
+              <small>{email || "Gast · auf diesem Gerät"}</small>
+              {cars.map((c) => (
+                <button
+                  key={c.id}
+                  className="entry"
+                  onClick={() => {
+                    I(c.id);
+                    V(c.vehicle);
+                    Custom(
+                      !vehicles[c.vehicle.brand]
+                        ?.split("|")
+                        .includes(c.vehicle.model),
+                    );
+                    go("edit");
+                  }}
+                >
+                  <span>
+                    {title(c.vehicle)}
+                    <small>
+                      {c.vehicle.km} km · {c.vehicle.date}
+                    </small>
+                  </span>
+                  <ChevronRight />
+                </button>
+              ))}
+              <button className="hot" onClick={reset}>
+                <Plus />
+                {t[37]}
+              </button>
+            </>
+          )}
+          {panel === "edit" && (
+            <>
+              <h2>
+                {v.brand} {v.model} · {v.year}
+              </h2>
+              <form
+                onSubmit={(e) => {
+                  e.preventDefault();
+                  save();
+                }}
+              >
+                {extras}
+                <div className="pair">
+                  <label>
+                    km
+                    <input
+                      type="number"
+                      min="0"
+                      value={v.km}
+                      onChange={(e) => change("km", e.target.value)}
+                    />
+                  </label>
+                  <label>
+                    Nächste Wartung
+                    <input
+                      type="date"
+                      value={v.date}
+                      onChange={(e) => change("date", e.target.value)}
+                    />
+                  </label>
+                </div>
+                <textarea
+                  placeholder="Serviceheft / Notizen"
+                  maxLength={5000}
+                  value={v.notes}
+                  onChange={(e) => change("notes", e.target.value)}
+                />
+                <button className="hot">{t[27]}</button>
+              </form>
+              <button onClick={() => search()}>{t[14]}</button>
+              {id && (
+                <button onClick={() => confirm(t[49] + "?") && save(true)}>
+                  {t[49]}
+                </button>
+              )}
+            </>
+          )}
+          {panel === "guide" && (
+            <>
+              <h2>{guide.title}</h2>
+              <small>{guide.variant}</small>
+              {guide.source.startsWith("https://") ? (
+                <a target="_blank" rel="noreferrer" href={guide.source}>
+                  Herstellerhandbuch ↗
+                </a>
+              ) : (
+                <small>{guide.source}</small>
+              )}
+              <h3>{t[3]}</h3>
+              <p>{guide.tools}</p>
+              <ol>
+                {guide.steps.map((x, i) => (
+                  <li key={i}>{x}</li>
+                ))}
+              </ol>
+              <button className="hot" onClick={() => go("work")}>
+                {t[30]} <ArrowRight />
+              </button>
+              <button onClick={() => print()}>PDF / Drucken</button>
+              {uid && guide.published && (
+                <div className="row">
+                  {[1, 2, 3, 4, 5].map((stars) => (
+                    <button
+                      key={stars}
+                      onClick={async () => {
+                        const { error } = await db
+                          .from("ratings")
+                          .upsert({ guide: guide.id, stars });
+                        M(error?.message || "Bewertung gespeichert");
+                      }}
+                    >
+                      {stars} ★
+                    </button>
+                  ))}
+                </div>
+              )}
+            </>
+          )}
+          {panel === "work" && (
+            <>
+              <h2>{guide.title}</h2>
+              <select value={level} onChange={(e) => D(+e.target.value)}>
+                <option value="0">Ausführlich</option>
+                <option value="1">Kompakt</option>
+              </select>
+              <progress value={step + 1} max={guide.steps.length} />
+              {step + 1} / {guide.steps.length}
+              <h2>
+                {level ? guide.steps[step]?.split(". ")[0] : guide.steps[step]}
+              </h2>
+              {!!level && (
+                <p>{guide.steps[step]?.split(". ").slice(1).join(". ")}</p>
+              )}
+              <button
+                onClick={() => {
+                  speechSynthesis.cancel();
+                  const sound = new SpeechSynthesisUtterance(guide.steps[step]);
+                  sound.lang = "de-DE";
+                  speechSynthesis.speak(sound);
+                }}
+              >
+                <Volume2 />
+                {t[48]}
+              </button>
+              <div className="pair">
+                <button onClick={() => (step ? move(step - 1) : go("guide"))}>
+                  {t[28]}
+                </button>
+                <button
+                  className="hot"
+                  onClick={() => {
+                    if (step + 1 < guide.steps.length) move(step + 1);
+                    else {
+                      move(0);
+                      go("");
+                    }
+                  }}
+                >
+                  {step + 1 === guide.steps.length ? t[31] : t[29]}
+                </button>
+              </div>
+            </>
+          )}
+          {panel === "tools" && (
+            <Toolbox t={t} all={[...basics, ...matches]} open={open} />
+          )}
+          {panel === "login" && (
+            <>
+              <h2>{email || t[4]}</h2>
+              {uid ? (
+                <button
+                  onClick={async () => {
+                    await db.auth.signOut({ scope: "local" });
+                    go("");
+                  }}
+                >
+                  {t[50]}
+                </button>
+              ) : (
+                <>
+                  <form
+                    onSubmit={async (e) => {
+                      e.preventDefault();
+                      const f = new FormData(e.currentTarget),
+                        creds = {
+                          email: String(f.get("email")),
+                          password: String(f.get("password")),
+                        };
+                      const signup =
+                        (e.nativeEvent as SubmitEvent).submitter?.id ===
+                        "register";
+                      const { data, error } = signup
+                        ? await db.auth.signUp({
+                            ...creds,
+                            options: { emailRedirectTo: location.origin },
+                          })
+                        : await db.auth.signInWithPassword(creds);
+                      if (error) M(error.message);
+                      else if (data.session) go("garage");
+                      else M("Bitte prüfe dein E-Mail-Postfach.");
+                    }}
+                  >
+                    <input
+                      required
+                      name="email"
+                      type="email"
+                      placeholder="E-Mail"
+                    />
+                    <input
+                      required
+                      minLength={8}
+                      name="password"
+                      type="password"
+                      placeholder={t[35]}
+                    />
+                    <button className="hot">{t[4]}</button>
+                    <button id="register">{t[34]}</button>
+                  </form>
+                  {(["google", "apple"] as const).map((provider) => (
+                    <button
+                      key={provider}
+                      disabled={
+                        !(provider === "google"
+                          ? process.env.NEXT_PUBLIC_GOOGLE
+                          : process.env.NEXT_PUBLIC_APPLE)
+                      }
+                      onClick={() =>
+                        db.auth.signInWithOAuth({
+                          provider,
+                          options: { redirectTo: location.origin },
+                        })
+                      }
+                    >
+                      {provider === "google" ? "Google" : "Apple"}
+                    </button>
+                  ))}
+                  <button onClick={() => go("")}>{t[33]}</button>
+                </>
+              )}
+            </>
+          )}
+          {panel === "community" && (
+            <>
+              <h2>Community</h2>
+              {uid ? (
+                <form
+                  onSubmit={async (e) => {
+                    e.preventDefault();
+                    const f = e.currentTarget;
+                    const { error } = await db
+                      .from("posts")
+                      .insert({ body: new FormData(f).get("body") });
+                    M(error?.message || "Zur Prüfung eingereicht");
+                    if (!error) {
+                      f.reset();
+                      Reload(tick + 1);
+                    }
+                  }}
+                >
+                  <textarea
+                    required
+                    name="body"
+                    maxLength={1500}
+                    placeholder="Deine Frage oder Erfahrung"
+                  />
+                  <button className="hot">Einreichen</button>
+                </form>
+              ) : (
+                <button onClick={() => go("login")}>{t[4]}</button>
+              )}
+              {!posts.length && <p>Noch keine Beiträge</p>}
+              {posts.map((p) => (
+                <section key={p.id}>
+                  <p>{p.body}</p>
+                  {!p.approved && <small>In Prüfung</small>}
+                  {admin && (
+                    <div className="row">
+                      {["Freigeben", "Löschen"].map((x, i) => (
+                        <button
+                          key={x}
+                          onClick={async () => {
+                            const { error } = await (
+                              i
+                                ? db.from("posts").delete()
+                                : db.from("posts").update({ approved: true })
+                            ).eq("id", p.id);
+                            M(error?.message || "OK");
+                            Reload(tick + 1);
+                          }}
+                        >
+                          {x}
+                        </button>
+                      ))}
+                    </div>
+                  )}
+                </section>
+              ))}
+            </>
+          )}
+          {panel === "admin" && admin && (
+            <>
+              <Admin reload={() => Reload(tick + 1)} />
+              {guides.map((g) => (
+                <details key={g.id}>
+                  <summary>
+                    {g.title} · {g.variant}
+                  </summary>
+                  {g.brand} {g.model} {g.year_start}–{g.year_end} · {g.source} ·{" "}
+                  {g.tools}
+                  {g.steps.map((s, i) => (
+                    <p key={i}>{s}</p>
+                  ))}
+                  <button
+                    onClick={async () => {
+                      const { error } = await db
+                        .from("guides")
+                        .update({ published: !g.published })
+                        .eq("id", g.id);
+                      M(error?.message || "OK");
+                      Reload(tick + 1);
+                    }}
+                  >
+                    {g.published ? "Zurückziehen" : "Geprüft veröffentlichen"}
+                  </button>
+                </details>
+              ))}
+            </>
+          )}
+          {msg && <p role="status">{msg}</p>}
+        </article>
+      </dialog>
+    </div>
+  );
+}

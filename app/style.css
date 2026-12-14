@@ -1,0 +1,738 @@
+* {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+p {
+  margin: 0;
+}
+body {
+  background: #090a0c;
+  font:
+    14px Inter,
+    sans-serif;
+}
+.site {
+  --bg: #090a0c;
+  --fg: #fafafa;
+  --surface: #141518;
+  --edge: #303135;
+  --muted: #adafb6;
+  --orange: #ff701e;
+  background: var(--bg);
+  color: var(--fg);
+  min-height: 100vh;
+  overflow: hidden;
+}
+.light {
+  --bg: #f4f4f5;
+  --fg: #19191c;
+  --surface: white;
+  --edge: #d8d8da;
+  --muted: #595961;
+  --orange: #c64500;
+}
+.wrap {
+  width: min(88%, 1216px);
+  margin: auto;
+  position: relative;
+}
+header {
+  border-bottom: 1px solid var(--edge);
+  position: relative;
+  z-index: 1;
+}
+.bar,
+nav,
+button,
+.actions,
+.language,
+.tabs,
+.sectionTitle,
+.row,
+footer,
+.eyebrow,
+.upload {
+  display: flex;
+  align-items: center;
+}
+.bar,
+.sectionTitle,
+footer {
+  justify-content: space-between;
+}
+.bar {
+  height: 78px;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  gap: 9px;
+  font-weight: 600;
+  justify-content: center;
+  transition: 0.2s;
+}
+button:hover,
+a,
+b,
+.active,
+.chosen,
+.sectionTitle button,
+.eyebrow {
+  color: var(--orange);
+}
+button:disabled,
+select:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.brand,
+h1 {
+  font:
+    italic 800 29px "Barlow Condensed",
+    sans-serif;
+  letter-spacing: -0.7px;
+  gap: 0;
+}
+.brand span {
+  position: relative;
+  display: grid;
+  place-items: center;
+  margin-right: 8px;
+  color: #ff701e;
+}
+.brand span svg:first-child {
+  width: 39px;
+  height: 39px;
+  stroke-width: 2.4;
+}
+.brand span svg + svg {
+  position: absolute;
+  width: 21px;
+  height: 21px;
+  fill: currentColor;
+}
+b {
+  font-weight: inherit;
+}
+nav {
+  gap: clamp(15px, 2.2vw, 36px);
+  height: 100%;
+}
+nav button {
+  height: 100%;
+  font-size: 13px;
+  position: relative;
+}
+nav .active:after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  height: 3px;
+  background: var(--orange);
+  width: 100%;
+}
+.actions {
+  gap: 21px;
+}
+.language {
+  position: relative;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 13px;
+}
+.language select {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+  cursor: pointer;
+}
+.account {
+  border: 1px solid var(--edge);
+  padding: 11px 16px;
+  border-radius: 9px;
+}
+.account span {
+  max-width: 95px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mobile {
+  display: none;
+}
+main {
+  position: relative;
+}
+.art {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 100%;
+  height: clamp(480px, 42vw, 680px);
+  background:
+    linear-gradient(to top, var(--bg), transparent 25%),
+    linear-gradient(to right, #090a0c 31%, transparent 57%),
+    url(/car.svg) right -3vw top -6vw / 62vw auto no-repeat,
+    #090a0c;
+  animation: arrive 0.9s ease-out;
+}
+.intro {
+  position: relative;
+  padding: clamp(54px, 5.2vw, 90px) 0 clamp(56px, 5vw, 110px);
+  color: white;
+}
+.eyebrow {
+  font-weight: 600;
+  letter-spacing: 2.6px;
+  font-size: 12px;
+  gap: 12px;
+  color: #ff701e;
+}
+.eyebrow i {
+  width: 34px;
+  height: 2px;
+  background: currentColor;
+}
+h1 {
+  font-size: clamp(68px, 6.6vw, 112px);
+  text-transform: uppercase;
+  line-height: 0.98;
+  margin: 16px 0 20px;
+  letter-spacing: -0.025em;
+}
+h1 b {
+  color: #ff701e;
+}
+.intro p {
+  font-size: clamp(15px, 1.18vw, 20px);
+  color: #dadadd;
+  line-height: 1.55;
+  max-width: 48%;
+}
+.finder {
+  background: color-mix(in srgb, var(--surface) 93%, transparent);
+  border: 1px solid var(--edge);
+  backdrop-filter: blur(20px);
+  padding: 0 30px 29px;
+  border-radius: 18px;
+  box-shadow: 0 14px 36px #0002;
+}
+.tabs {
+  gap: 31px;
+  border-bottom: 1px solid var(--edge);
+  margin-bottom: 23px;
+}
+.tabs button {
+  padding: 21px 0 19px;
+  color: var(--muted);
+  font-size: 15px;
+}
+.tabs .chosen {
+  color: var(--orange);
+  box-shadow: 0 2px var(--orange);
+}
+.tabs svg {
+  width: 21px;
+}
+.fields,
+.categories,
+.pair {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+.fields {
+  align-items: end;
+  grid-template-columns: 1.12fr 1.12fr 0.85fr 1fr;
+}
+.fields label {
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+}
+.pick {
+  position: relative;
+}
+.pick svg {
+  position: absolute;
+  right: 15px;
+  bottom: 16px;
+  pointer-events: none;
+}
+.fields select {
+  appearance: none;
+  padding-right: 37px;
+}
+.fields select:invalid {
+  color: var(--muted);
+}
+input,
+select,
+textarea,
+.hot,
+article button,
+.upload {
+  border: 1px solid var(--edge);
+  background: var(--bg);
+  border-radius: 9px;
+  width: 100%;
+  min-height: 51px;
+  padding: 12px 15px;
+  margin-top: 9px;
+  font-size: 14px;
+  font-weight: 400;
+}
+option {
+  color: var(--fg);
+  background: var(--surface);
+}
+.hot {
+  background: #ff701e;
+  color: #13100d;
+  border: none;
+  font-weight: 600;
+  font-size: 15px;
+}
+.hot:hover {
+  background: #ff8b45;
+  color: black;
+}
+.sectionTitle {
+  margin: 43px 0 21px;
+}
+h2 {
+  font-size: clamp(22px, 2vw, 30px);
+  letter-spacing: -0.8px;
+}
+.categories button {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--edge);
+  background: linear-gradient(115deg, #1d1e21, #101113);
+  color: white;
+  border-radius: 14px;
+  min-height: 137px;
+  align-items: start;
+  justify-content: space-between;
+  padding: 21px;
+  font-size: 18px;
+  isolation: isolate;
+}
+.categories button span {
+  position: absolute;
+  right: -10px;
+  bottom: -20px;
+  width: 150px;
+  aspect-ratio: 1;
+  background: url(/parts.svg) 0 0/200%;
+  mix-blend-mode: lighten;
+  transition: 0.4s;
+  z-index: -1;
+}
+.categories button:hover span {
+  transform: rotate(-7deg) scale(1.09);
+}
+.categories button svg {
+  color: #ff701e;
+  align-self: end;
+}
+.categories button strong {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  text-shadow: 0 2px 6px black;
+}
+.categories button:hover,
+.entry:hover {
+  border-color: var(--orange);
+}
+footer {
+  margin: 60px 0 30px;
+  color: var(--muted);
+}
+dialog {
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--edge);
+  border-radius: 20px;
+  width: min(560px, 94%);
+  padding: 0;
+  max-height: 88dvh;
+}
+dialog::backdrop {
+  background: #000a;
+  backdrop-filter: blur(6px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+article {
+  padding: 32px;
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+article h2 {
+  margin: 0 32px 18px 0;
+  line-height: 1.15;
+}
+article p,
+li,
+details {
+  margin: 14px 0;
+  color: var(--muted);
+}
+.close {
+  position: absolute;
+  right: 15px;
+  top: 14px;
+  width: auto;
+  padding: 6px;
+  background: none;
+  border: 0;
+  margin: 0;
+  min-height: 0;
+}
+.entry {
+  margin: 10px 0;
+  border-radius: 12px;
+  background: var(--surface);
+  padding: 17px;
+  border: 1px solid var(--edge);
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+}
+small {
+  display: block;
+  color: var(--muted);
+  margin: 6px 0;
+}
+.row {
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.row button {
+  width: auto;
+  min-height: 40px;
+  padding: 8px 12px;
+}
+.pair {
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+article label {
+  display: block;
+  margin-top: 12px;
+}
+textarea {
+  min-height: 105px;
+}
+img,
+video,
+progress {
+  width: 100%;
+  max-height: 42vh;
+  object-fit: contain;
+  margin: 14px 0;
+  accent-color: #ff701e;
+}
+.upload {
+  cursor: pointer;
+  text-align: center;
+  border-style: dashed;
+}
+.upload svg {
+  vertical-align: middle;
+  margin-right: 10px;
+}
+a {
+  display: block;
+  margin-top: 16px;
+}
+@keyframes arrive {
+  from {
+    opacity: 0.4;
+    transform: translateX(15px);
+  }
+}
+@media (min-width: 1700px) {
+  .art {
+    background-position:
+      center,
+      center,
+      right calc(50% - 445px) top -117px,
+      center;
+    background-size:
+      auto,
+      auto,
+      1050px auto,
+      auto;
+  }
+}
+@media (max-width: 1100px) {
+  nav {
+    display: none;
+  }
+  .mobile {
+    display: flex;
+  }
+  .fields {
+    gap: 12px;
+  }
+  .categories button span {
+    width: 128px;
+  }
+  .art {
+    background-position:
+      center,
+      center,
+      right -6vw top -1vw,
+      center;
+  }
+  .fields .hot {
+    font-size: 13px;
+    padding: 8px;
+  }
+}
+@media (max-width: 850px) {
+  .fields,
+  .categories {
+    grid-template-columns: 1fr 1fr;
+  }
+  .intro p {
+    max-width: 46%;
+  }
+  .art {
+    background-position:
+      center,
+      center,
+      right -13vw top 28px,
+      center;
+    background-size:
+      auto,
+      auto,
+      74vw auto,
+      auto;
+  }
+  .categories button span {
+    width: 146px;
+  }
+  .intro {
+    padding: 40px 0;
+  }
+  .intro h1 {
+    font-size: 7vw;
+  }
+}
+@media (max-width: 640px) {
+  .wrap {
+    width: 91%;
+  }
+  .bar {
+    height: 64px;
+  }
+  .brand {
+    font-size: 22px;
+  }
+  .brand span {
+    margin-right: 4px;
+  }
+  .brand span svg:first-child {
+    width: 30px;
+  }
+  .brand span svg + svg {
+    width: 16px;
+  }
+  .actions {
+    gap: 13px;
+  }
+  .actions button svg {
+    width: 19px;
+  }
+  .account {
+    padding: 0;
+    border: 0;
+  }
+  .account span,
+  .language svg {
+    display: none;
+  }
+  .intro {
+    padding: 30px 0 44vw;
+  }
+  .intro h1 {
+    font-size: clamp(36px, 11.4vw, 70px);
+    margin: 9px 0;
+  }
+  .intro p {
+    max-width: 94%;
+    font-size: 14px;
+  }
+  .art {
+    height: calc(248px + 45vw);
+    background:
+      linear-gradient(to top, var(--bg), transparent 14%),
+      linear-gradient(#090a0c 34%, transparent 56%),
+      url(/car.svg) center bottom -4vw/98vw auto no-repeat,
+      #090a0c;
+  }
+  .finder {
+    padding: 0 15px 16px;
+  }
+  .tabs {
+    gap: 15px;
+    margin-bottom: 15px;
+  }
+  .tabs button {
+    font-size: 12px;
+    gap: 6px;
+    padding: 14px 0;
+  }
+  .fields {
+    gap: 14px 10px;
+  }
+  .fields label:first-child,
+  .fields .hot {
+    grid-column: span 2;
+  }
+  .fields .hot {
+    margin: 0;
+    font-size: 15px;
+  }
+  .fields select,
+  .fields input {
+    min-height: 46px;
+    margin-top: 6px;
+    padding-left: 10px;
+  }
+  .pick svg {
+    bottom: 14px;
+    right: 10px;
+  }
+  .sectionTitle {
+    margin: 27px 0 15px;
+    gap: 8px;
+  }
+  .sectionTitle h2 {
+    font-size: 19px;
+  }
+  .sectionTitle button {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .categories {
+    gap: 10px;
+  }
+  .categories button {
+    font-size: 15px;
+    padding: 12px;
+    min-height: 126px;
+  }
+  .categories button strong {
+    left: 12px;
+    top: 12px;
+  }
+  .categories button span {
+    width: 114px;
+    bottom: -14px;
+  }
+  .eyebrow {
+    font-size: 10px;
+  }
+  article {
+    padding: 24px 18px;
+  }
+  .pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  main,
+  header,
+  article button {
+    display: none;
+  }
+  dialog[open] {
+    position: static;
+    width: 100%;
+    max-height: none;
+    overflow: visible;
+    border: none;
+    background: white;
+    color: black;
+  }
+  article p,
+  li,
+  small {
+    color: black;
+  }
+  body:has(dialog[open]) {
+    overflow: visible;
+  }
+}
+@media (min-width: 851px) and (max-width: 1699px) {
+  .art {
+    background-image:
+      linear-gradient(to top, var(--bg) 4%, transparent 30%),
+      linear-gradient(to right, #090a0c 46%, transparent 60%), url(/car.svg);
+    background-size:
+      auto,
+      auto,
+      56vw auto;
+    background-position:
+      center,
+      center,
+      right -2vw top -4vw;
+  }
+  h1 {
+    font-size: clamp(55px, 6.1vw, 101px);
+  }
+}
+@media (min-width: 641px) and (max-width: 850px) {
+  .art {
+    background-image:
+      linear-gradient(to top, var(--bg), transparent 30%),
+      linear-gradient(to right, #090a0c 42%, transparent 65%), url(/car.svg);
+  }
+}
+@media (max-width: 640px) {
+  .intro {
+    padding-bottom: 53vw;
+  }
+  .art {
+    background:
+      linear-gradient(to top, var(--bg), transparent 15%),
+      linear-gradient(#090a0c 42%, transparent 59%),
+      url(/car.svg) center bottom -3vw/100vw auto no-repeat,
+      #090a0c;
+  }
+}
+.example {
+  margin-top: 24px;
+  color: var(--orange);
+  text-align: left;
+}
+.entry span {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+article select {
+  max-width: 100%;
+}
