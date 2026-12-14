@@ -19,5 +19,33 @@
     "variant": "S213 T-Modell · 09/2016",
     "year": 2016,
     "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf"
+  },
+  {
+    "model": "GLA",
+    "variant": "H247 SUV · 09/2020",
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-iq/pdf/mercedes-gla-suv-2020-september-h247-mbux-owners-manual-1.pdf",
+    "year": 2020,
+    "digest": "94be52921665d9e9294cd3116646a9789ea27861d111ac2b82a13576b74a40e0"
+  },
+  {
+    "model": "GLB",
+    "variant": "X247 SUV · 09/2020",
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ab/pdf/mercedes-glb-suv-2020-september-x247-mbux-owners-manual-1.pdf",
+    "year": 2020,
+    "digest": "66bf6da6ace921a617972f7c8da3cda48677ed1e9709a0f6abd42a718e287bc6"
+  },
+  {
+    "model": "GLC",
+    "variant": "X253 SUV · 10/2020",
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-glc-suv-2020-october-x253-mbux-owners-manual-1.pdf",
+    "year": 2020,
+    "digest": "47b1c4aa3eeecc30dae93df2b6d6f8d4032d314fdd45c0b2480a8c563e872496"
+  },
+  {
+    "model": "CLA",
+    "variant": "C118 Coupé · 09/2020",
+    "source": "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-du/pdf/mercedes-cla-coupe-2020-september-c118-mbux-owners-manual-1.pdf",
+    "year": 2020,
+    "digest": "959ffdff572f09012a807c362346e42d5baacd929ca5e1342b34442c09e16bbc"
   }
 ]

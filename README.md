@@ -16,7 +16,7 @@ Node 24, npm ci, npm run dev. Für den Offline-Test npm run build und npm start 
 
 ## Daten und Betrieb
 
-Die SQL-Dateien unter supabase wurden im eigenen Projekt Repair-Fix bereits ausgeführt. Bei einer neuen Installation zuerst init.sql, danach example.sql, phase1.sql, mercedes.sql und editor-access.sql anwenden und die URL sowie den öffentlichen Schlüssel in app/db.ts ersetzen. Niemals einen Service-Schlüssel im Frontend einsetzen. Gastdaten bleiben im Browser und werden bei der Anmeldung nicht automatisch übertragen. Der Offline-Cache enthält nur die Anwendung und veröffentlichte Anleitungen. Bei Offline-Nutzung können ältere Fassungen angezeigt werden.
+Die SQL-Dateien unter supabase wurden im eigenen Projekt Repair-Fix bereits ausgeführt. Bei einer neuen Installation zuerst init.sql, danach example.sql, phase1.sql, mercedes.sql, editor-access.sql und expansion.sql anwenden und die URL sowie den öffentlichen Schlüssel in app/db.ts ersetzen. Niemals einen Service-Schlüssel im Frontend einsetzen. Gastdaten bleiben im Browser und werden bei der Anmeldung nicht automatisch übertragen. Der Offline-Cache enthält nur die Anwendung und veröffentlichte Anleitungen. Bei Offline-Nutzung können ältere Fassungen angezeigt werden.
 
 Vor dem Livebetrieb die Site URL und zulässigen Auth-Weiterleitungen im Supabase-Dashboard auf die eigene Domain setzen. Google und Apple benötigen dort Anbieter-Konfiguration und anschließend NEXT_PUBLIC_GOOGLE bzw. NEXT_PUBLIC_APPLE mit Wert 1 beim Build. Für die Redaktion die bestätigte Zieladresse in der privaten Tabelle rf_private.editor_invites reservieren. Beim nächsten Login löst rf_editor_access die Einladung einmalig für das verifizierte E-Mail-Konto ein. Die Rolle bleibt an die Benutzer-UUID gebunden. Kein Konto erhält automatisch diese Rechte. PDFs im privaten Bucket manuals sind nur für die Redaktion bestimmt. Die Redaktion prüft Quellen, Nutzungsrechte, Varianten und alle Schritte vor Freigabe. Der Import liest Textseiten lokal mit PDF.js. Nur die ausdrückliche Archivierung überträgt das PDF in den privaten Bucket. Beim Speichern werden die Zuordnung, der SHA-256-Wert und die Seitenzahl hinterlegt. Keine personenbezogenen Daten in Beiträge eintragen.
 
@@ -29,7 +29,7 @@ Vor dem Livebetrieb die Site URL und zulässigen Auth-Weiterleitungen im Supabas
 
 ## Grenzen
 
-Fünf bebilderte Abläufe mit 13 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Sprachwahl übersetzt die Hauptnavigation und wichtige Bedienelemente. Fachinhalte sind deutsch. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
+Sieben bebilderte Abläufe mit 31 Fahrzeugzuordnungen und drei allgemeine Checklisten. Keine vollständige Fahrzeugdatenbank. Die Sprachwahl übersetzt die Hauptnavigation und wichtige Bedienelemente. Fachinhalte sind deutsch. Fotos, Audio und Videos bleiben in der lokalen Vorschau. KI, Teilekatalog, automatische Fahrzeugidentifikation, 3D-Ansicht und Abonnements sind noch offen. Die externe Werkstattsuche öffnet Google Maps.
 
 ## Mercedes-Import
 
@@ -42,3 +42,5 @@ Regeln erkennen deutsche Handlungsanweisungen und Werkzeugbegriffe. Die Redaktio
 ## Test und Veröffentlichung
 
 npm run check prüft den Textentwurf und die Zuordnungen. npm run pages schreibt auch die lokalen OCR-Module und Sprachdateien in public. Das OCR-Modul benötigt die Apache-2.0-lizenzierten Tesseract.js-Pakete und die deutschen und englischen Daten von tessdata_fast aus den im Lockfile fixierten Sprachpaketen. Das Format der Sprachdateien ist Base64. recognize.js dekodiert sie nur bei Bedarf. npm run build prüft die Next.js-Version. Für GitHub Pages im Hauptordner die Ausgabe von npm run pages veröffentlichen.
+
+Für E-Mail-Bestätigungen die öffentliche Pages-Adresse inklusive Projektpfad und letztem Schrägstrich in app/db.ts und in Supabase unter Authentication → URL Configuration als Site URL und zulässiges Weiterleitungsziel eintragen.

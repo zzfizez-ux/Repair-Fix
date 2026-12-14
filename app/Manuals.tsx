@@ -86,6 +86,19 @@ export function ManualReader({
   );
   const edition = editions.find((e) => e.digest === digest);
   const available = expandGuides(guides);
+  const [filter, setFilter] = useState("");
+  const terms = filter.trim().toLowerCase().split(/\s+/);
+  const matches = available.filter(
+    (g) =>
+      g.brand === "Mercedes-Benz" &&
+      terms.every((t) =>
+        [g.model, g.variant, g.year_start, g.title, g.category]
+          .join(" ")
+          .toLowerCase()
+          .includes(t),
+      ),
+  );
+  const models = Array.from(new Set(matches.map((g) => g.model))).sort();
   const hit = known[digest],
     match =
       hit &&
@@ -241,13 +254,26 @@ export function ManualReader({
       {!file && open && (
         <>
           <h3>Mercedes-Benz · Bildanleitungen</h3>
-          {["A-Klasse", "B-Klasse", "C-Klasse", "E-Klasse"].map((model) => (
-            <details key={model} open={model === "A-Klasse"}>
+          <input
+            type="search"
+            aria-label="Bildanleitungen durchsuchen"
+            placeholder="Modell, Baujahr oder Aufgabe"
+            value={filter}
+            onChange={(e) => setFilter(e.target.value)}
+          />
+          {models.length === 0 && (
+            <p>
+              Keine passende Bildanleitung. Versuche es mit weniger
+              Suchbegriffen.
+            </p>
+          )}
+          {models.map((model) => (
+            <details key={model} open={!!filter.trim() || model === models[0]}>
               <summary>
-                {model} · {available.filter((g) => g.model === model).length}{" "}
+                {model} · {matches.filter((g) => g.model === model).length}{" "}
                 Zuordnungen
               </summary>
-              {available
+              {matches
                 .filter((g) => g.model === model)
                 .map((g) => (
                   <button

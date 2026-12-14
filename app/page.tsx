@@ -28,7 +28,7 @@ import { expandGuides } from "./data";
 import { Toolbox } from "./tools";
 import { Illustrated } from "./Wiper";
 import sample from "./example.json";
-import { db } from "./db";
+import { db, emailReturn, confirmationURL, returnedSession } from "./db";
 const empty = {
   brand: "",
   model: "",
@@ -70,6 +70,7 @@ export default function Home() {
   const [guide, H] = useState(basics[0]),
     [step, S] = useState(0),
     [level, D] = useState(0);
+  const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const illustratedGuide =
     (guide.illustration === "rear-two-clips" && guide.steps.length === 6) ||
@@ -98,6 +99,39 @@ export default function Home() {
     }
   }
   useEffect(() => {
+    let mounted = true;
+    if (emailReturn !== "none") {
+      if (emailReturn === "signup") {
+        go("checking");
+        db.auth
+          .getSession()
+          .then(async ({ data }) => {
+            const session = data.session;
+            const verified =
+              session &&
+              (await returnedSession(session.access_token)) &&
+              (await db.auth.getUser()).data.user;
+            if (!mounted) return;
+            history.replaceState(null, "", location.pathname);
+            go(
+              verified &&
+                verified.id === session?.user.id &&
+                verified.email_confirmed_at
+                ? "verified"
+                : "invalid",
+            );
+          })
+          .catch(() => {
+            if (mounted) {
+              history.replaceState(null, "", location.pathname);
+              go("invalid");
+            }
+          });
+      } else {
+        history.replaceState(null, "", location.pathname);
+        go(emailReturn);
+      }
+    }
     Light(localStorage.rf_theme === "light");
     L(labels[Number(localStorage.rf_lang)] ? Number(localStorage.rf_lang) : 0);
     if (process.env.NODE_ENV === "production" && "serviceWorker" in navigator)
@@ -106,7 +140,10 @@ export default function Home() {
       U(s?.user.id || "");
       E(s?.user.email || "");
     });
-    return () => data.subscription.unsubscribe();
+    return () => {
+      mounted = false;
+      data.subscription.unsubscribe();
+    };
   }, []);
   useEffect(() => {
     document.documentElement.lang = langs[l].toLowerCase();
@@ -815,6 +852,119 @@ export default function Home() {
           {panel === "tools" && (
             <Toolbox t={t} all={[...basics, ...matches]} open={open} />
           )}
+          {[
+            "expired",
+            "invalid",
+            "verified",
+            "checking",
+            "resend",
+            "sent",
+          ].includes(panel) && (
+            <section className="confirmBox">
+              <div className="eyebrow">REPAIR&amp;FIX · KONTO</div>
+              {panel === "checking" ? (
+                <h2>Bestätigung wird geprüft …</h2>
+              ) : panel === "verified" ? (
+                <>
+                  <h2>E-Mail-Adresse bestätigt</h2>
+                  <p>
+                    Dein Konto ist bereit. Jetzt kannst du deine Fahrzeuge
+                    speichern und Wartungen planen.
+                  </p>
+                  <button
+                    className="hot"
+                    onClick={() => go(admin ? "admin" : "garage")}
+                  >
+                    {admin ? "Redaktion öffnen" : "Meine Garage"}
+                  </button>
+                  <button onClick={() => go("")}>Zur Fahrzeugsuche</button>
+                </>
+              ) : panel === "sent" ? (
+                <>
+                  <h2>Prüfe dein Postfach</h2>
+                  <p>
+                    Falls deine Adresse noch bestätigt werden muss, öffne den
+                    neuesten Link aus deiner E-Mail. Schau auch im Spam-Ordner
+                    nach.
+                  </p>
+                  <button className="hot" onClick={() => go("login")}>
+                    Zur Anmeldung
+                  </button>
+                  <button onClick={() => go("resend")}>
+                    Link erneut anfordern
+                  </button>
+                </>
+              ) : (
+                <>
+                  <h2>
+                    {panel === "expired"
+                      ? "Link abgelaufen oder schon verwendet"
+                      : panel === "invalid"
+                        ? "Bestätigung nicht möglich"
+                        : "Neuen Link anfordern"}
+                  </h2>
+                  {panel !== "resend" && (
+                    <>
+                      <p>
+                        Hast du deine E-Mail-Adresse schon bestätigt? Dann
+                        kannst du dich direkt anmelden.
+                      </p>
+                      <button
+                        className="hot"
+                        onClick={() => go(uid ? "garage" : "login")}
+                      >
+                        {uid ? "Meine Garage" : "Anmelden"}
+                      </button>
+                    </>
+                  )}
+                  {!uid && (
+                    <form
+                      onSubmit={async (e) => {
+                        e.preventDefault();
+                        if (resending) return;
+                        const address = String(
+                          new FormData(e.currentTarget).get("email") || "",
+                        ).trim();
+                        Resending(true);
+                        try {
+                          const { error } = await db.auth.resend({
+                            type: "signup",
+                            email: address,
+                            options: { emailRedirectTo: confirmationURL },
+                          });
+                          if (error)
+                            M(
+                              error.status === 429
+                                ? "Bitte warte einen Moment, bevor du es erneut versuchst."
+                                : "Versand nicht möglich. Bitte versuche es später erneut.",
+                            );
+                          else go("sent");
+                        } catch {
+                          M("Keine Verbindung. Bitte erneut versuchen.");
+                        } finally {
+                          Resending(false);
+                        }
+                      }}
+                    >
+                      <label>
+                        Bestätigungslink per E-Mail erhalten
+                        <input
+                          name="email"
+                          type="email"
+                          required
+                          autoComplete="email"
+                          placeholder="E-Mail-Adresse"
+                        />
+                      </label>
+                      <button disabled={resending}>
+                        {resending ? "Wird gesendet …" : "Neuen Link senden"}
+                      </button>
+                    </form>
+                  )}
+                </>
+              )}
+            </section>
+          )}
           {panel === "login" && (
             <>
               <h2>{email || t[4]}</h2>
@@ -849,18 +999,20 @@ export default function Home() {
                         ? await db.auth.signUp({
                             ...creds,
                             options: {
-                              emailRedirectTo: new URL("./", location.href)
-                                .href,
+                              emailRedirectTo: confirmationURL,
                             },
                           })
                         : await db.auth.signInWithPassword(creds);
-                      if (error) M(error.message);
+                      if (error?.code === "email_not_confirmed") go("resend");
+                      else if (error)
+                        M(
+                          error.code === "invalid_credentials"
+                            ? "E-Mail oder Passwort stimmt nicht."
+                            : error.message,
+                        );
                       else if (data.session)
                         go(location.hash === "#konto" ? "login" : "garage");
-                      else
-                        M(
-                          "Bestätige deine Adresse über die E-Mail und melde dich danach hier mit deinem Passwort an.",
-                        );
+                      else go("sent");
                     }}
                   >
                     <input
@@ -878,6 +1030,9 @@ export default function Home() {
                     />
                     <button className="hot">{t[4]}</button>
                     <button id="register">{t[34]}</button>
+                    <button type="button" onClick={() => go("resend")}>
+                      Bestätigungsmail fehlt?
+                    </button>
                   </form>
                   {(["google", "apple"] as const).map((provider) => (
                     <button

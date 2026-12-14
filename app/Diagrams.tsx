@@ -1,5 +1,18 @@
 import { useId } from "react";
 export const series: Record<string, string[]> = {
+  "front-slider": [
+    "Aufnahme vergleichen",
+    "Wechselposition anfahren",
+    "Blatt ausschwenken",
+    "Schieber entriegeln",
+    "Neues Blatt sichern",
+    "Arme zurücklegen",
+  ],
+  "air-inlet": [
+    "Wischer ausschalten",
+    "Einlass finden",
+    "Öffnungen freihalten",
+  ],
   "stud-mat": [
     "Fußraum freimachen",
     "Matte lösen",
@@ -79,6 +92,123 @@ export function Diagram({ kind, n }: { kind: string; n: number }) {
         </marker>
       </defs>
       <g stroke="#c1ccd9" strokeWidth="2" fill={fill} strokeLinejoin="round">
+        {(kind === "air-inlet" ||
+          (kind === "front-slider" && (n === 1 || n === 5))) && (
+          <>
+            <path
+              d="M56 133 L103 26 Q220 12 337 26 L384 133 Z"
+              fill="#263441"
+            />
+            <path d="M43 168 L56 133 H384 L397 168" />
+            <path
+              d="M68 115 H372 L379 132 H61Z"
+              fill={kind === "air-inlet" && n !== 0 ? accent : "#222a34"}
+            />
+            {Array.from({ length: 29 }, (_, i) => (
+              <path
+                key={i}
+                d={"M" + (80 + i * 10) + " 119l-3 9"}
+                stroke="#263441"
+              />
+            ))}
+            <path
+              d={
+                kind === "front-slider" && n === 1
+                  ? "M182 107l-39-68m156 68l-39-68"
+                  : "M193 108l-99-9m230 9l-99-9"
+              }
+              strokeWidth="6"
+            />
+            {kind === "air-inlet" ? (
+              n === 0 ? (
+                text(220, 67, "Zündung und Wischer aus")
+              ) : n === 1 ? (
+                <>
+                  {[139, 201, 275].map((x) => (
+                    <path
+                      key={x}
+                      d={"M" + x + " 122q-15-19 18-25q2 21-18 25"}
+                      fill="#dd9d4f"
+                    />
+                  ))}
+                  {arrow("M220 53v49")}
+                  {text(220, 159, "Zwischen Haube und Scheibe")}
+                </>
+              ) : (
+                <>
+                  {arrow("M148 87L96 64")}
+                  {arrow("M290 87l52-23")}
+                  {text(220, 157, "Einlass frei")}
+                </>
+              )
+            ) : n === 1 ? (
+              <>
+                {arrow("M238 95Q215 83 209 46")}
+                {text(220, 157, "Innerhalb von 15 s · ca. 3 s halten")}
+              </>
+            ) : (
+              <>
+                {arrow("M165 42Q200 46 206 87")}
+                {text(220, 158, "Beide Arme auf dem Glas")}
+              </>
+            )}
+          </>
+        )}
+        {kind === "front-slider" && [0, 2, 3, 4].includes(n) && (
+          <>
+            <path d="M45 119 L193 89 H265 V107 H196 L49 138Z" />
+            <g
+              transform={
+                n === 2
+                  ? "rotate(-30 220 92)"
+                  : n === 3
+                    ? "translate(0 -35)"
+                    : ""
+              }
+            >
+              <path
+                d="M82 85 Q220 58 358 85 V94 Q220 73 82 94Z"
+                fill="#222b37"
+              />
+              <rect x="177" y="58" width="94" height="33" rx="6" />
+              <rect
+                x={n === 3 ? 244 : 207}
+                y="56"
+                width="54"
+                height="36"
+                rx="5"
+                fill={accent}
+              />
+              {[0, 8, 16].map((k) => (
+                <path
+                  key={k}
+                  d={"M" + ((n === 3 ? 262 : 225) + k) + " 65v17"}
+                  stroke="#503124"
+                />
+              ))}
+            </g>
+            {n === 0 && arrow("M233 15v31")}
+            {n === 2 && arrow("M354 96Q366 62 336 31")}
+            {n === 3 && arrow("M315 55h63")}
+            {n === 4 && (
+              <>
+                {arrow("M292 34h-68")}
+                {check}
+              </>
+            )}
+            {text(
+              220,
+              174,
+              [
+                "Schiebeverschluss",
+                "",
+                "Arm festhalten",
+                "Entriegeln und abnehmen",
+                "Einrasten und Sitz prüfen",
+              ][n],
+            )}
+          </>
+        )}
         {kind === "stud-mat" && (
           <>
             <path d="M99 164L127 28H276L321 164Z" fill="#1e252d" />

@@ -980,3 +980,12 @@ dialog:has(.illustrated) {
 article summary {
   cursor: pointer;
 }
+.confirmBox .eyebrow {
+  margin: 5px 0 20px;
+}
+.confirmBox p {
+  font-size: 15px;
+}
+.confirmBox form {
+  margin-top: 20px;
+}
