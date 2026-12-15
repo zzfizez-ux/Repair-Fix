@@ -50,3 +50,7 @@ Für E-Mail-Bestätigungen die öffentliche Pages-Adresse inklusive Projektpfad 
 Für jede neue Ausgabe in app/editions.json SHA-256, exakte Quelle, Baureihe und Ausgabe erfassen. Titelblatt prüfen. Das Jahr bezeichnet die Ausgabe und garantiert keine Kompatibilität. Ausrüstung und Motorvarianten direkt im Handbuch abgleichen. Nur identische Verfahren als weitere guide_fitments anhängen. Änderungen einzelner Schritte in changes mit einsbasierter Nummer erfassen. Die zugehörigen Skizzen müssen weiter passen. Gemeinsame PDF-Seiten dürfen mehrere Anleitungen belegen.
 
 Vor dem Commit die letzte veröffentlichte app/example.json als Vergleich sichern. Mit node scripts/catalog-delta.mjs PFAD_ZUR_VORVERSION die zusätzlichen SQL-Einträge ausgeben, prüfen und als eigene Migration anwenden. Das Skript bricht bei entfernten oder geänderten Bestandsdaten ab. Vor jeder Freigabe die Katalogzahlen und Variantenfälle in scripts/check.mjs aktualisieren und npm run check sowie npm run pages ausführen.
+
+## Mercedes-Recherche
+
+[Modellliste, Quellen und offene Prüfungen](redaktion/README.md)
