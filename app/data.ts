@@ -1,7 +1,7 @@
 export const vehicles: Record<string, string> = {
   "Alfa Romeo": "Giulia|Giulietta|Stelvio",
-  Audi: "A1|A2|A3|A4|A5|A6|A7|A8|Q2|Q3|Q4 e-tron|Q5|Q7|Q8|TT|e-tron",
-  BMW: "1er|2er|3er|4er|5er|6er|7er|8er|X1|X2|X3|X4|X5|X6|X7|i3|i4|iX|R 1250 GS|S 1000 RR",
+  Audi: "A1|A2|A3|A4|A5|A6|A7|A8|Q2|Q3|Q4 e-tron|Q5|Q7|Q8|Q6 e-tron|Q8 e-tron|TT|R8|e-tron",
+  BMW: "1er|2er|3er|4er|5er|6er|7er|8er|X1|X2|X3|X4|X5|X6|X7|i3|i4|i5|i7|i8|iX1|iX2|iX3|iX|Z3|Z4|R 1250 GS|S 1000 RR",
   Citroën: "C1|C3|C4|C5|Berlingo|Jumper",
   Cupra: "Born|Formentor|Leon",
   Dacia: "Duster|Logan|Sandero|Spring",
@@ -12,11 +12,11 @@ export const vehicles: Record<string, string> = {
   KTM: "Duke|Adventure",
   "Land Rover": "Defender|Discovery|Range Rover",
   "Mercedes-Benz":
-    "A-Klasse|B-Klasse|C-Klasse|E-Klasse|G-Klasse|S-Klasse|V-Klasse|190|CLA|CLK|CLS|GLA|GLB|GLC|GLE|SL|SLC|SLK|EQA|EQB|EQC|EQS|Sprinter|Vito|Citan",
+    "A-Klasse|B-Klasse|C-Klasse|E-Klasse|G-Klasse|S-Klasse|V-Klasse|190|CLA|CLK|CLS|GLA|GLB|GLC|GLE|SL|SLC|SLK|EQA|EQB|EQC|EQS|EQE|EQV|EQT|AMG GT|CLE|CLC|GL|GLK|GLS|ML|R-Klasse|T-Klasse|X-Klasse|SLS|SLR|Sprinter|eSprinter|Vito|eVito|Viano|Citan|Vaneo|Marco Polo|Vario",
   MINI: "Cooper|Countryman",
-  Opel: "Astra|Corsa|Insignia|Zafira|Vivaro|Movano",
+  Opel: "Astra|Corsa|Insignia|Zafira|Adam|Mokka|Meriva|Vectra|Combo|Grandland|Vivaro|Movano",
   Peugeot: "206|207|208|308|508|2008|3008|Boxer",
-  Porsche: "911|Cayenne|Macan|Taycan",
+  Porsche: "911|Boxster|Cayman|Panamera|Cayenne|Macan|Taycan",
   Renault: "Clio|Mégane|Twingo|Zoe|Master|Trafic",
   SEAT: "Ibiza|Leon|Ateca",
   Škoda: "Fabia|Octavia|Superb|Enyaq",
@@ -24,7 +24,7 @@ export const vehicles: Record<string, string> = {
   Triumph: "Bonneville|Tiger",
   Vespa: "GTS|Primavera",
   Volkswagen:
-    "Golf|Polo|Passat|Tiguan|Touareg|Touran|Caddy|Transporter|Crafter|ID.3|ID.4|ID. Buzz|up!",
+    "Golf|T-Roc|T-Cross|Arteon|Sharan|Multivan|Amarok|Polo|Passat|Tiguan|Touareg|Touran|Caddy|Transporter|Crafter|ID.3|ID.4|ID. Buzz|up!",
   Volvo: "V40|V60|V70|XC40|XC60|XC90",
 };
 export const langs = ["DE", "EN", "FR", "PL", "RO"];

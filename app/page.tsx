@@ -24,6 +24,7 @@ import {
   Hexagon,
 } from "lucide-react";
 import { vehicles, langs, labels, basics, Guide } from "./data";
+import { Identify } from "./Identify";
 import { Admin, ManualReader } from "./Manuals";
 import { expandGuides } from "./data";
 import { Toolbox } from "./tools";
@@ -39,6 +40,7 @@ const empty = {
   date: "",
   notes: "",
   power: "",
+  engine: "",
   hsn: "",
   tsn: "",
 };
@@ -343,6 +345,16 @@ export default function Home() {
       {x}
     </button>
   ));
+  const engine = (
+    <label>
+      {tr("Motorisierung / Handelsname")}
+      <input
+        value={v.engine || ""}
+        placeholder="C 220 · 120 kW"
+        onChange={(e) => change("engine", e.target.value)}
+      />
+    </label>
+  );
   const extras = (
     <>
       <label>
@@ -486,6 +498,7 @@ export default function Home() {
                         autoFocus
                         required
                         placeholder={t[11]}
+                        id="model"
                         value={v.model}
                         onChange={(e) => change("model", e.target.value)}
                       />
@@ -500,13 +513,32 @@ export default function Home() {
                             const x = e.target.value;
                             I("");
                             if (i === 0) {
-                              Custom(false);
-                              V({ ...empty, brand: x });
+                              Custom(!!x && !vehicles[x]);
+                              V({
+                                ...empty,
+                                ...((!v.brand || !vehicles[v.brand]) && v.engine
+                                  ? {
+                                      engine: v.engine,
+                                      hsn: v.hsn,
+                                      tsn: v.tsn,
+                                      power: v.power,
+                                    }
+                                  : {}),
+                                brand: x,
+                              });
                             } else if (i === 1) {
                               Custom(x === "*");
                               V({
                                 ...empty,
                                 brand: v.brand,
+                                ...(!v.model && v.engine
+                                  ? {
+                                      engine: v.engine,
+                                      hsn: v.hsn,
+                                      tsn: v.tsn,
+                                      power: v.power,
+                                    }
+                                  : {}),
                                 model: x === "*" ? "" : x,
                               });
                             } else V({ ...v, variant: "", year: x });
@@ -514,11 +546,16 @@ export default function Home() {
                         >
                           <option value="">{t[13]}</option>
                           {(i === 0
-                            ? Object.keys(vehicles)
+                            ? [
+                                ...Object.keys(vehicles),
+                                ...(v.brand && !vehicles[v.brand]
+                                  ? [v.brand]
+                                  : []),
+                              ]
                             : i === 1
                               ? vehicles[v.brand]?.split("|")
                               : Array.from({ length: 87 }, (_, i) =>
-                                  String(2026 - i),
+                                  String(new Date().getFullYear() - i),
                                 )
                           )?.map((x) => (
                             <option key={x} value={x}>
@@ -537,6 +574,18 @@ export default function Home() {
                   {t[14]}
                 </button>
               </form>
+              <div className="idlinks">
+                <button onClick={() => go("identify")}>
+                  <ScanLine size={17} />
+                  HSN / TSN · {tr("FIN")} · {tr("Fahrzeugschein")}
+                </button>
+                <details>
+                  <summary>
+                    {v.engine || tr("Motorisierung / Handelsname")}
+                  </summary>
+                  {engine}
+                </details>
+              </div>
             </section>
             <div className="sectionTitle">
               <h2>{t[15]}</h2>
@@ -603,9 +652,34 @@ export default function Home() {
               <X />
             </button>
             {panel === "menu" && <div className="stack">{nav}</div>}
+            {panel === "identify" && (
+              <Identify
+                apply={(choice) => {
+                  I("");
+                  Custom(!!choice.brand && !vehicles[choice.brand]);
+                  V({ ...empty, ...choice });
+                  go("");
+                  requestAnimationFrame(() =>
+                    document
+                      .getElementById(
+                        !choice.brand
+                          ? "brand"
+                          : !choice.model
+                            ? "model"
+                            : "year",
+                      )
+                      ?.focus(),
+                  );
+                }}
+              />
+            )}
             {panel === "scan" && (
               <>
                 <h2>{t[9]}</h2>
+                <button className="entry" onClick={() => go("identify")}>
+                  {tr("Fahrzeugschein scannen")}
+                  <ScanLine />
+                </button>
                 <p>
                   {tr(
                     "Lokale Vorschau für Foto, Video oder Ton. Die KI-Erkennung ist noch nicht aktiv. Deine Datei bleibt auf diesem Gerät.",
@@ -655,6 +729,11 @@ export default function Home() {
                     <h3>
                       {v.brand} {tr(v.model)} · {v.year}
                     </h3>
+                    {v.engine && (
+                      <small>
+                        {v.engine} · {tr("Motorisierung manuell prüfen")}
+                      </small>
+                    )}
                     {candidates.length ? (
                       <>
                         <label>
@@ -750,6 +829,7 @@ export default function Home() {
                     save();
                   }}
                 >
+                  {engine}
                   {extras}
                   <div className="pair">
                     <label>

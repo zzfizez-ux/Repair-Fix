@@ -6,6 +6,7 @@ const assets = [
   "./pages.css?v=BUILD_VERSION",
   "./public/car.svg",
   "./public/parts.svg",
+  "./public/fz2-2026.json",
 ].map((x) => new URL(x, base).href);
 self.addEventListener("install", (e) =>
   e.waitUntil(

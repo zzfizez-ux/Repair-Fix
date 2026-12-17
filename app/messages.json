@@ -2962,5 +2962,527 @@
     "Classe V",
     "Klasa V",
     "Clasa V"
+  ],
+  "Fahrzeug erkennen": [
+    "Identify vehicle",
+    "Identifier le véhicule",
+    "Rozpoznaj pojazd",
+    "Identifică vehiculul"
+  ],
+  "FIN": [
+    "VIN",
+    "VIN",
+    "VIN",
+    "VIN"
+  ],
+  "Handelsname": [
+    "Trade name",
+    "Nom commercial",
+    "Nazwa handlowa",
+    "Denumire comercială"
+  ],
+  "Fahrzeugschein": [
+    "Registration certificate",
+    "Carte grise",
+    "Dowód rejestracyjny",
+    "Certificat de înmatriculare"
+  ],
+  "Fahrzeugschein scannen": [
+    "Scan German registration certificate",
+    "Scanner la carte grise allemande",
+    "Zeskanuj niemiecki dowód rejestracyjny",
+    "Scanează certificatul german de înmatriculare"
+  ],
+  "Nur auf diesem Gerät. Fotografiere den Ausschnitt mit 2.1 und 2.2 oder E.": [
+    "On this device only. Photograph fields 2.1 and 2.2 or E.",
+    "Sur cet appareil uniquement. Photographiez les champs 2.1 et 2.2 ou E.",
+    "Tylko na tym urządzeniu. Zrób zdjęcie pól 2.1 i 2.2 lub E.",
+    "Doar pe acest dispozitiv. Fotografiază câmpurile 2.1 și 2.2 sau E."
+  ],
+  "Erkannte Angaben bitte prüfen.": [
+    "Check the detected details.",
+    "Vérifiez les données détectées.",
+    "Sprawdź odczytane dane.",
+    "Verifică datele detectate."
+  ],
+  "Keine Daten erkannt. Bitte manuell eingeben.": [
+    "No data detected. Enter details manually.",
+    "Aucune donnée détectée. Saisie manuelle requise.",
+    "Brak danych. Wpisz je ręcznie.",
+    "Nu s-au detectat date. Introdu-le manual."
+  ],
+  "Scan fehlgeschlagen. Bild bis 15 MB verwenden.": [
+    "Scan failed. Use an image up to 15 MB.",
+    "Échec de la lecture. Image de 15 Mo maximum.",
+    "Skanowanie nie powiodło się. Maksymalnie 15 MB.",
+    "Scanare eșuată. Imagine de maximum 15 MB."
+  ],
+  "Die ersten drei Zeichen geben einen Herstellerhinweis. Modell und Baujahr bitte ergänzen.": [
+    "The first three characters suggest a manufacturer. Add the model and year.",
+    "Les trois premiers caractères indiquent un constructeur possible. Ajoutez le modèle et l’année.",
+    "Pierwsze trzy znaki sugerują producenta. Podaj model i rok produkcji.",
+    "Primele trei caractere sugerează producătorul. Adaugă modelul și anul."
+  ],
+  "FIN ungültig oder Hersteller unbekannt.": [
+    "Invalid VIN or unknown manufacturer.",
+    "VIN incorrect ou constructeur inconnu.",
+    "Nieprawidłowy VIN lub nieznany producent.",
+    "VIN nevalid sau producător necunoscut."
+  ],
+  "Vorschläge aus Herstellergruppen. Typ, Leistung und Baujahr selbst abgleichen.": [
+    "Suggestions by manufacturer group. Check type, power and year.",
+    "Suggestions par groupe de constructeurs. Vérifiez le type, la puissance et l’année.",
+    "Sugestie według grup producentów. Sprawdź typ, moc i rok.",
+    "Sugestii pe grupuri de producători. Verifică tipul, puterea și anul."
+  ],
+  "Katalog nicht verfügbar.": [
+    "Catalogue unavailable.",
+    "Catalogue indisponible.",
+    "Katalog niedostępny.",
+    "Catalog indisponibil."
+  ],
+  "Kein Treffer. Bitte Marke und Modell manuell wählen.": [
+    "No match. Select make and model manually.",
+    "Aucun résultat. Sélectionnez la marque et le modèle manuellement.",
+    "Brak wyników. Wybierz markę i model ręcznie.",
+    "Niciun rezultat. Alege manual marca și modelul."
+  ],
+  "Erste 40 Treffer. Suche eingrenzen.": [
+    "First 40 results. Refine your search.",
+    "40 premiers résultats. Affinez la recherche.",
+    "Pierwsze 40 wyników. Zawęź wyszukiwanie.",
+    "Primele 40 de rezultate. Restrânge căutarea."
+  ],
+  "Auszug, bearbeitet": [
+    "Adapted extract",
+    "Extrait adapté",
+    "Opracowany wyciąg",
+    "Extras adaptat"
+  ],
+  "Motorisierung / Handelsname": [
+    "Engine / trade name",
+    "Motorisation / nom commercial",
+    "Silnik / nazwa handlowa",
+    "Motorizare / denumire comercială"
+  ],
+  "Motorisierung manuell prüfen": [
+    "Check the engine manually",
+    "Vérifiez la motorisation",
+    "Sprawdź wersję silnika",
+    "Verifică motorizarea"
+  ],
+  "Redaktion": [
+    "Editorial dashboard",
+    "Tableau de bord éditorial",
+    "Panel redakcyjny",
+    "Panou editorial"
+  ],
+  "Freigegeben": [
+    "Approved",
+    "Validé",
+    "Zatwierdzone",
+    "Aprobate"
+  ],
+  "Prüfung offen": [
+    "Pending review",
+    "À vérifier",
+    "Do sprawdzenia",
+    "De verificat"
+  ],
+  "Konflikt / Lücke": [
+    "Conflict / gap",
+    "Conflit / lacune",
+    "Konflikt / brak",
+    "Conflict / lacună"
+  ],
+  "Fahrzeugdaten fehlen": [
+    "Missing vehicle data",
+    "Données véhicule manquantes",
+    "Brak danych pojazdu",
+    "Lipsesc date auto"
+  ],
+  "Quellen prüfen": [
+    "Review sources",
+    "Vérifier les sources",
+    "Sprawdź źródła",
+    "Verifică sursele"
+  ],
+  "Rechercheliste · Originaltitel auf Deutsch. Kompatibilität offen.": [
+    "Research list · German source titles. Compatibility unverified.",
+    "Liste de recherche · Titres originaux en allemand. Compatibilité à vérifier.",
+    "Lista źródeł · Niemieckie tytuły. Zgodność do sprawdzenia.",
+    "Lista de surse · Titluri în germană. Compatibilitate neverificată."
+  ],
+  "Modell oder Arbeit suchen": [
+    "Search model or task",
+    "Rechercher un modèle ou une opération",
+    "Szukaj modelu lub czynności",
+    "Caută model sau operațiune"
+  ],
+  "Mögliches Duplikat": [
+    "Possible duplicate",
+    "Doublon possible",
+    "Możliwy duplikat",
+    "Posibil duplicat"
+  ],
+  "Veröffentlicht je Marke": [
+    "Published by make",
+    "Publications par marque",
+    "Opublikowane według marki",
+    "Publicate pe marcă"
+  ],
+  "Anteil am erfassten Bestand": [
+    "Share of recorded entries",
+    "Part des entrées enregistrées",
+    "Udział w zapisanych pozycjach",
+    "Proporția din înregistrări"
+  ],
+  "Pkw": [
+    "Car",
+    "Voiture",
+    "Samochód",
+    "Autoturism"
+  ],
+  "Kraftrad": [
+    "Motorcycle",
+    "Moto",
+    "Motocykl",
+    "Motocicletă"
+  ],
+  "Nutzfahrzeug": [
+    "Commercial vehicle",
+    "Véhicule utilitaire",
+    "Pojazd użytkowy",
+    "Vehicul utilitar"
+  ],
+  "Bei weiteren Marken bitte Hersteller und Modell ergänzen.": [
+    "For other makes, add the manufacturer and model.",
+    "Pour les autres marques, renseignez le constructeur et le modèle.",
+    "Dla innych marek podaj producenta i model.",
+    "Pentru alte mărci, completează producătorul și modelul."
+  ],
+  "Andere Marke": [
+    "Other make",
+    "Autre marque",
+    "Inna marka",
+    "Altă marcă"
+  ],
+  "Blinker": [
+    "Indicator",
+    "Clignotant",
+    "Kierunkowskaz",
+    "Semnalizator"
+  ],
+  "Bremsbeläge hinten": [
+    "Rear brake pads",
+    "Plaquettes arrière",
+    "Tylne klocki hamulcowe",
+    "Plăcuțe spate"
+  ],
+  "Bremsbeläge vorne": [
+    "Front brake pads",
+    "Plaquettes avant",
+    "Przednie klocki hamulcowe",
+    "Plăcuțe față"
+  ],
+  "Belagverschleißsensor hinten": [
+    "Rear pad wear sensor",
+    "Capteur d’usure arrière",
+    "Tylny czujnik zużycia klocków",
+    "Senzor uzură spate"
+  ],
+  "Belagverschleißsensor vorne": [
+    "Front pad wear sensor",
+    "Capteur d’usure avant",
+    "Przedni czujnik zużycia klocków",
+    "Senzor uzură față"
+  ],
+  "Bremssattel hinten": [
+    "Rear brake caliper",
+    "Étrier arrière",
+    "Tylny zacisk",
+    "Etrier spate"
+  ],
+  "Bremssattel-Reparatursatz hinten": [
+    "Rear caliper repair kit",
+    "Kit de réparation d’étrier arrière",
+    "Zestaw naprawczy tylnego zacisku",
+    "Kit reparație etrier spate"
+  ],
+  "Bremssattel-Reparatursatz vorne": [
+    "Front caliper repair kit",
+    "Kit de réparation d’étrier avant",
+    "Zestaw naprawczy przedniego zacisku",
+    "Kit reparație etrier față"
+  ],
+  "Bremssattel vorne": [
+    "Front brake caliper",
+    "Étrier avant",
+    "Przedni zacisk",
+    "Etrier față"
+  ],
+  "Bremsscheiben hinten": [
+    "Rear brake discs",
+    "Disques arrière",
+    "Tylne tarcze hamulcowe",
+    "Discuri spate"
+  ],
+  "Bremsscheiben vorne": [
+    "Front brake discs",
+    "Disques avant",
+    "Przednie tarcze hamulcowe",
+    "Discuri față"
+  ],
+  "Domlager vorne": [
+    "Front strut mount",
+    "Coupelle avant",
+    "Przednie mocowanie kolumny",
+    "Flanșă amortizor față"
+  ],
+  "Federbein vorne": [
+    "Front strut",
+    "Jambe de suspension avant",
+    "Przednia kolumna",
+    "Jambă față"
+  ],
+  "Federn hinten": [
+    "Rear springs",
+    "Ressorts arrière",
+    "Tylne sprężyny",
+    "Arcuri spate"
+  ],
+  "Federn vorne": [
+    "Front springs",
+    "Ressorts avant",
+    "Przednie sprężyny",
+    "Arcuri față"
+  ],
+  "Fensterheber hinten": [
+    "Rear window regulator",
+    "Lève-vitre arrière",
+    "Tylny podnośnik szyby",
+    "Macara geam spate"
+  ],
+  "Fensterheber vorne": [
+    "Front window regulator",
+    "Lève-vitre avant",
+    "Przedni podnośnik szyby",
+    "Macara geam față"
+  ],
+  "Glühkerzen": [
+    "Glow plugs",
+    "Bougies de préchauffage",
+    "Świece żarowe",
+    "Bujii incandescente"
+  ],
+  "Feststellbremsbeläge": [
+    "Parking brake shoes",
+    "Garnitures de frein de stationnement",
+    "Okładziny hamulca postojowego",
+    "Garnituri frână de parcare"
+  ],
+  "Handbremsseil": [
+    "Parking brake cable",
+    "Câble de frein à main",
+    "Linka hamulca ręcznego",
+    "Cablu frână de mână"
+  ],
+  "Heckklappendämpfer": [
+    "Tailgate struts",
+    "Vérins de hayon",
+    "Siłowniki klapy",
+    "Amortizoare hayon"
+  ],
+  "Lenker hinten unten": [
+    "Rear lower arm",
+    "Bras inférieur arrière",
+    "Tylny dolny wahacz",
+    "Braț inferior spate"
+  ],
+  "Innenraumfilter": [
+    "Cabin filter",
+    "Filtre d’habitacle",
+    "Filtr kabinowy",
+    "Filtru habitaclu"
+  ],
+  "Keilriemen": [
+    "V-belt",
+    "Courroie trapézoïdale",
+    "Pasek klinowy",
+    "Curea trapezoidală"
+  ],
+  "Koppelstange hinten": [
+    "Rear stabiliser link",
+    "Biellette stabilisatrice arrière",
+    "Tylny łącznik stabilizatora",
+    "Bieletă antiruliu spate"
+  ],
+  "Koppelstange vorne": [
+    "Front stabiliser link",
+    "Biellette stabilisatrice avant",
+    "Przedni łącznik stabilizatora",
+    "Bieletă antiruliu față"
+  ],
+  "Kraftstofffilter": [
+    "Fuel filter",
+    "Filtre à carburant",
+    "Filtr paliwa",
+    "Filtru combustibil"
+  ],
+  "Kühler": [
+    "Radiator",
+    "Radiateur",
+    "Chłodnica",
+    "Radiator"
+  ],
+  "Ladeluftschlauch": [
+    "Boost hose",
+    "Durite de suralimentation",
+    "Przewód doładowania",
+    "Furtun de supraalimentare"
+  ],
+  "Lambdasonde": [
+    "Oxygen sensor",
+    "Sonde lambda",
+    "Sonda lambda",
+    "Sondă lambda"
+  ],
+  "Luftfilter": [
+    "Air filter",
+    "Filtre à air",
+    "Filtr powietrza",
+    "Filtru de aer"
+  ],
+  "Luftmassenmesser": [
+    "Mass airflow sensor",
+    "Débitmètre d’air",
+    "Przepływomierz",
+    "Debitmetru de aer"
+  ],
+  "Motorlager links": [
+    "Left engine mount",
+    "Support moteur gauche",
+    "Lewa poduszka silnika",
+    "Suport motor stânga"
+  ],
+  "Motoröl und Ölfilter": [
+    "Engine oil and filter",
+    "Huile moteur et filtre",
+    "Olej silnikowy i filtr",
+    "Ulei motor și filtru"
+  ],
+  "Radlager hinten": [
+    "Rear wheel bearing",
+    "Roulement arrière",
+    "Tylne łożysko koła",
+    "Rulment roată spate"
+  ],
+  "Radlager vorne": [
+    "Front wheel bearing",
+    "Roulement avant",
+    "Przednie łożysko koła",
+    "Rulment roată față"
+  ],
+  "Scheibenwischer hinten": [
+    "Rear wiper",
+    "Essuie-glace arrière",
+    "Tylna wycieraczka",
+    "Ștergător spate"
+  ],
+  "Scheibenwischer vorne": [
+    "Front wipers",
+    "Essuie-glaces avant",
+    "Przednie wycieraczki",
+    "Ștergătoare față"
+  ],
+  "Scheinwerferlampen": [
+    "Headlight bulbs",
+    "Ampoules de phare",
+    "Żarówki reflektorów",
+    "Becuri faruri"
+  ],
+  "Spiegelglas": [
+    "Mirror glass",
+    "Glace de rétroviseur",
+    "Szkło lusterka",
+    "Sticlă oglindă"
+  ],
+  "Spurstangenkopf": [
+    "Tie rod end",
+    "Rotule de direction",
+    "Końcówka drążka kierowniczego",
+    "Cap de bară"
+  ],
+  "Stoßdämpfer hinten": [
+    "Rear shock absorbers",
+    "Amortisseurs arrière",
+    "Tylne amortyzatory",
+    "Amortizoare spate"
+  ],
+  "Temperatursensor und Thermostat": [
+    "Temperature sensor and thermostat",
+    "Capteur de température et thermostat",
+    "Czujnik temperatury i termostat",
+    "Senzor temperatură și termostat"
+  ],
+  "Thermostat": [
+    "Thermostat",
+    "Thermostat",
+    "Termostat",
+    "Termostat"
+  ],
+  "Traggelenk vorne": [
+    "Front ball joint",
+    "Rotule de suspension avant",
+    "Przedni sworzeń wahacza",
+    "Pivot față"
+  ],
+  "Umluftfilter": [
+    "Recirculation filter",
+    "Filtre de recyclage d’air",
+    "Filtr recyrkulacji",
+    "Filtru de recirculare"
+  ],
+  "Längslenker hinten unten": [
+    "Rear lower trailing arm",
+    "Bras longitudinal inférieur arrière",
+    "Tylny dolny wahacz wzdłużny",
+    "Braț longitudinal inferior spate"
+  ],
+  "Querlenker hinten unten": [
+    "Rear lower control arm",
+    "Bras transversal inférieur arrière",
+    "Tylny dolny wahacz poprzeczny",
+    "Braț transversal inferior spate"
+  ],
+  "Lenker vorne unten": [
+    "Front lower arm",
+    "Bras inférieur avant",
+    "Przedni dolny wahacz",
+    "Braț inferior față"
+  ],
+  "Zündkabel": [
+    "Ignition leads",
+    "Câbles d’allumage",
+    "Przewody zapłonowe",
+    "Cabluri de aprindere"
+  ],
+  "Zündkerzen": [
+    "Spark plugs",
+    "Bougies d’allumage",
+    "Świece zapłonowe",
+    "Bujii"
+  ],
+  "Zündspule": [
+    "Ignition coil",
+    "Bobine d’allumage",
+    "Cewka zapłonowa",
+    "Bobină de aprindere"
+  ],
+  "Zusatzblinkleuchte": [
+    "Side repeater",
+    "Répétiteur",
+    "Kierunkowskaz boczny",
+    "Semnalizator lateral"
   ]
 }

@@ -1,11 +1,12 @@
-const key = "repair-fix-pages-42ed74dbdd31";
+const key = "repair-fix-pages-76ebad218d4f";
 const base = self.registration.scope;
 const assets = [
   "./",
-  "./pages.js?v=42ed74dbdd31",
-  "./pages.css?v=42ed74dbdd31",
+  "./pages.js?v=76ebad218d4f",
+  "./pages.css?v=76ebad218d4f",
   "./public/car.svg",
   "./public/parts.svg",
+  "./public/fz2-2026.json",
 ].map((x) => new URL(x, base).href);
 self.addEventListener("install", (e) =>
   e.waitUntil(

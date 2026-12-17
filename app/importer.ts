@@ -26,16 +26,7 @@ export async function collect(
     scans = 0;
   async function recognize(p: any) {
     if (!worker) {
-      const lib = path("ocr.mjs");
-      const tess = (await import(/* webpackIgnore: true */ lib)).default;
-      worker = await tess.createWorker(lang, 1, {
-        langPath: root.href,
-        workerPath: path("recognize.js"),
-        corePath: path("ocr-core.js"),
-        workerBlobURL: false,
-        cacheMethod: "none",
-        errorHandler: () => {},
-      });
+      worker = await makeWorker(lang);
     }
     signal.throwIfAborted();
     const normal = p.getViewport({ scale: 1 }),
@@ -253,4 +244,19 @@ export function draft(text: string) {
     tools: toolsIn(source).join(" · "),
     blocked,
   };
+}
+
+export async function makeWorker(lang: string) {
+  const root = new URL("./public/", location.href);
+  const path = (n: string) => new URL(n, root).href;
+  const lib = path("ocr.mjs");
+  const tess = (await import(/* webpackIgnore: true */ lib)).default;
+  return await tess.createWorker(lang, 1, {
+    langPath: root.href,
+    workerPath: path("recognize.js"),
+    corePath: path("ocr-core.js"),
+    workerBlobURL: false,
+    cacheMethod: "none",
+    errorHandler: () => {},
+  });
 }

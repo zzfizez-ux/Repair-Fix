@@ -1,3 +1,5 @@
+import { Review } from "./Review";
+import { reference, normalizeKey } from "./audit";
 import { useLanguage } from "./locale";
 import editions from "./editions.json";
 import { collect, Manual, Mode, draft } from "./importer";
@@ -243,7 +245,17 @@ export function ManualReader({
           </select>
         </label>
       </div>
-      <label className="upload">
+      <label
+        className="upload"
+        onDragOver={(e) => e.preventDefault()}
+        onDrop={(e) => {
+          e.preventDefault();
+          const files = Array.from(e.dataTransfer.files).filter((f) =>
+            /\.pdf$/i.test(f.name),
+          );
+          if (!busy && files.length) read(files);
+        }}
+      >
         <FileSearch size={20} /> {tr("PDFs wählen · je bis 80 MB lokal")}
         <input
           type="file"
@@ -498,11 +510,13 @@ export function ManualReader({
                       digest,
                       page,
                       text: pages[page - 1],
-                      url: edition
-                        ? edition.source + "#page=" + page
-                        : match && page === hit[1]
-                          ? match.source
-                          : "",
+                      url:
+                        reference(digest, page)?.source ||
+                        (edition
+                          ? edition.source + "#page=" + page
+                          : match && page === hit[1]
+                            ? match.source
+                            : ""),
                     })
                   }
                 >
@@ -606,8 +620,10 @@ export function Admin({
     if (current !== revision.current) return;
     const ids = (data ?? []).map((d) => d.guide_id);
     Linked(ids);
-    const similar =
-      !s.url && rear.test(s.text)
+    const hint = reference(s.digest, s.page)?.illustration;
+    const similar = hint
+      ? guides.find((g) => g.illustration === hint)
+      : !s.url && rear.test(s.text)
         ? guides.find(
             (g) =>
               g.illustration ===
@@ -653,6 +669,7 @@ export function Admin({
   }
   return (
     <>
+      <Review guides={guides} />
       <ManualReader
         guides={guides}
         pick={choose}
@@ -751,15 +768,16 @@ export function Admin({
             (g) =>
               [g, ...(g.guide_fitments || [])].some(
                 (f) =>
-                  normalize(f.brand || "") === normalize(base.brand) &&
-                  normalize(f.model || "") === normalize(base.model) &&
-                  normalize(f.variant || "") === normalize(base.variant) &&
+                  normalizeKey(f.brand || "") === normalizeKey(base.brand) &&
+                  normalizeKey(f.model || "") === normalizeKey(base.model) &&
+                  normalizeKey(f.variant || "") ===
+                    normalizeKey(base.variant) &&
                   f.year_start! <= base.year_end &&
                   f.year_end! >= base.year_start,
               ) &&
               (selected
                 ? g.id === selected.id
-                : normalize(g.title) === normalize(get("title"))),
+                : normalizeKey(g.title) === normalizeKey(get("title"))),
           );
           if (same)
             return N(
@@ -836,7 +854,8 @@ export function Admin({
           page: tr("PDF-Seite"),
           printed: tr("Gedruckte Seite"),
         }).map(([k, v]) => {
-          const ed = editions.find((e) => e.digest === src?.digest);
+          const recent = src && reference(src.digest, src.page);
+          const ed = recent || editions.find((e) => e.digest === src?.digest);
           const hit = src && known[src.digest],
             year = ed?.year || hit?.[0].slice(-4);
           const defaults: Record<string, string | number | undefined> = {
@@ -849,7 +868,11 @@ export function Admin({
               (hit ? "S205 T-Modell · Handbuch " + hit[0] + " · " : undefined),
             source: src?.url.split("#")[0],
             page: src?.page,
-            printed: (ed || hit) && src ? src.page - 3 : undefined,
+            printed: recent
+              ? src?.page
+              : (ed || hit) && src
+                ? src.page - 3
+                : undefined,
           };
           return (
             <label key={k}>

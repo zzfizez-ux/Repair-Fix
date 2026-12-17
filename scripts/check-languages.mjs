@@ -51,6 +51,8 @@ for (const [key, row] of Object.entries(words)) {
 }
 for (const f of [
   "Wiper.tsx",
+  "Identify.tsx",
+  "Review.tsx",
   "Manuals.tsx",
   "tools.tsx",
   "page.tsx",

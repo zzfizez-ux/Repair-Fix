@@ -68,6 +68,7 @@ const version = createHash("sha256")
   .update(css)
   .update(read("public/car.svg"))
   .update(read("public/parts.svg"))
+  .update(read("public/fz2-2026.json"))
   .digest("hex")
   .slice(0, 12);
 write("pages.js", bundle.contents);
