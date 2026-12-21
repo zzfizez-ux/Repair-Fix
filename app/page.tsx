@@ -92,7 +92,13 @@ export default function Home() {
   const isBasic = carBasics.some((x) => x.id === guide.id);
   const choices = editionsFor(v);
 
-  const comparison = guide.source.startsWith("https://club.autodoc.de/");
+  const autodoc = guide.source.startsWith("https://club.autodoc.de/");
+  const comparison =
+    autodoc ||
+    (guide.id.startsWith("svc-") &&
+      !/^https:\/\/(public-servicebox.opel.com|static.oneweb.mercedes-benz.com|cdn.manual.smart.com)\//.test(
+        guide.source,
+      ));
   const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const illustratedGuide =
@@ -1062,17 +1068,29 @@ export default function Home() {
                         </a>
                       </p>
                     )}
+                    {guide.id.startsWith("svc-") &&
+                      guide.source.startsWith(
+                        "https://static.oneweb.mercedes-benz.com/",
+                      ) && (
+                        <p className="sourcepage">
+                          {tr(
+                            "Prüfe zuerst die Abbildung im Handbuch. Nur bei gleicher Ausführung fortfahren.",
+                          )}
+                        </p>
+                      )}
                     {comparison && (
                       <p className="sourcepage">
                         {tr(
-                          "Vergleichsanleitung von AUTODOC. Prüfe vor dem Ausbau Baureihe, Anschlüsse und Filterform am Fahrzeug.",
+                          "Vergleichsanleitung. Prüfe vor dem Start die Bilder der Quelle und die Ausführung am Fahrzeug. Bei Abweichungen stoppen.",
                         )}
                       </p>
                     )}
                     {guide.source.startsWith("https://") ? (
                       <a target="_blank" rel="noreferrer" href={guide.source}>
                         {comparison
-                          ? "AUTODOC ↗"
+                          ? autodoc
+                            ? "AUTODOC ↗"
+                            : tr("Quelle öffnen ↗")
                           : isBasic
                             ? tr("Quelle öffnen ↗")
                             : tr("Herstellerhandbuch ↗")}

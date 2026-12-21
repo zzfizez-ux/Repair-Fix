@@ -143,6 +143,7 @@ const core = [
 let models = 0,
   editionsChecked = 0;
 const allCare = [...carBasics];
+const counts = {};
 for (const brand of core) {
   assert.match(handbooks[brand], /^https:/);
   const list = vehicles[brand].split("|");
@@ -177,6 +178,33 @@ for (const brand of core) {
               (g) => g.variant,
             ),
           );
+        if (profile.from === y && profile.litres) {
+          for (const g of rows) {
+            counts[g.id] = (counts[g.id] || 0) + 1;
+            assert(g.steps.length >= 3 && !g.steps.includes(undefined));
+            if (g.id === "svc-intake")
+              assert(
+                profile.fuel === "Diesel"
+                  ? profile.label.includes("TDI")
+                  : /[13]20i/.test(profile.label),
+              );
+            if (g.id === "svc-beam")
+              assert(
+                /^W(204|212)/.test(profile.label) &&
+                  g.steps[0].includes("Xenon"),
+              );
+            if (g.id === "svc-key" && profile.brand === "BMW")
+              assert(g.tools.includes("Komfortzugang"));
+            if (g.id === "svc-key" && profile.label.startsWith("W169"))
+              assert.equal(g.tools, "2 × CR2025");
+            if (g.id === "svc-intake" && profile.label.startsWith("Passat"))
+              assert(
+                g.tools.includes(
+                  profile.label.includes("Variant") ? "T27" : "T25",
+                ),
+              );
+          }
+        }
         allCare.push(...rows);
       }
       for (const [series, edition, url, w, p] of editionsFor(car)) {
@@ -197,6 +225,14 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+assert.deepEqual(counts, {
+  "svc-cabin": 40,
+  "svc-intake": 13,
+  "svc-key": 33,
+  "svc-front": 36,
+  "svc-lamp": 7,
+  "svc-beam": 3,
+});
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,

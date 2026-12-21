@@ -63,6 +63,14 @@ const drawings: Record<string, React.ReactNode> = {
       <path d="M116 57L140 103M213 57L237 103" />
     </>
   ),
+  "svc-beam": (
+    <>
+      <path d="M66 45H122L146 58V78L122 91H66Q48 68 66 45ZM146 40H160V96H146ZM160 55H195V81H160M195 61H220M195 75H220" />
+      <g stroke={accent}>
+        <path d="M76 68H132M180 31Q206 15 235 36L237 21M235 36L217 37M180 105Q206 121 235 100L237 115M235 100L217 99" />
+      </g>
+    </>
+  ),
   "svc-lamp": (
     <>
       <rect x="81" y="76" width="158" height="42" rx="5" />

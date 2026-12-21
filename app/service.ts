@@ -128,6 +128,212 @@ const cabin = (
   tools = t.filterTool,
   steps = underDash,
 ) => guide(label, url, "cabin", t.cabin, tools, steps, "Innenraum");
+// Access depends on the body and hardware. Intake routes also require an engine match.
+const sources = {
+  m0: "https://club.autodoc.de/pdf-manuals/club/golf/vii-5g1/air-filter/pdf/DE-anleitung-vw-golf-7-luftfilter-wechseln.pdf",
+  m1: "https://club.autodoc.de/pdf-manuals/club/vw/passat-b8-variant-3g5-cb5/air-filter/pdf/DE-anleitung-vw-passat-b8-variant-3g5-cb5-luftfilter-wechseln.pdf",
+  m2: "https://club.autodoc.de/pdf-manuals/club/audi/a3-sportback-8va-8vf/air-filter/pdf/DE-anleitung-audi-a3-sportback-8va-8vf-luftfilter-wechseln.pdf",
+  m4: "https://club.autodoc.de/pdf-manuals/club/bmw/1-schragheck-e87/air-filter/pdf/DE-anleitung-bmw-1-schragheck-e87-luftfilter-wechseln.pdf",
+  m5: "https://club.autodoc.de/pdf-manuals/club/e-90/saloon/engine-air-filter/pdf/DE-anleitung-bmw-e90-luftfilter-wechseln.pdf",
+  k7: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-du/pdf/mercedes-a-class-hatchback-2008-w169-owners-manual-01.pdf",
+  k8: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-c-class-saloon-2013-w204-owners-manual-1.pdf",
+  k9: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-e-class-saloon-2012-w212-owners-manual-01.pdf",
+  m22: "https://club.autodoc.de/pdf-manuals/club/audi/a3-limousine-8vs-8vm/air-filter/pdf/DE-anleitung-audi-a3-limousine-8vs-8vm-luftfilter-wechseln.pdf",
+  w0: "https://workshop-manuals.com/volkswagen/golf-mk7/electrical_system/windscreen_wiper_system/removing_and_installing_wiper_blade_2/",
+  w1: "https://club.autodoc.de/pdf-manuals/club/vw/passat-b8-limousine-3g2-cb2/wiper-blades/pdf/DE-anleitung-vw-passat-b8-limousine-3g2-cb2-scheibenwischer-vorne-wechseln.pdf",
+  w2: "https://club.autodoc.de/pdf-manuals/club/audi/a3-limousine-8vs-8vm/wiper-blades/pdf/DE-anleitung-audi-a3-limousine-8vs-8vm-scheibenwischer-vorne-wechseln.pdf",
+  w4: "https://club.autodoc.de/pdf-manuals/club/bmw/1-schragheck-e87/wiper-blades/pdf/DE-anleitung-bmw-1-schragheck-e87-scheibenwischer-vorne-wechseln.pdf",
+  w5: "https://club.autodoc.de/pdf-manuals/club/3-e90/saloon/front-wiper-blades/pdf/DE-anleitung-bmw-e90-scheibenwischer-vorne-wechseln.pdf",
+  w6: "https://club.autodoc.de/pdf-manuals/club/5-e60/saloon/front-wiper-blades/pdf/DE-anleitung-bmw-e60-scheibenwischer-vorne-wechseln.pdf",
+  a2: "https://club.autodoc.de/pdf-manuals/club/vw/passat-variant-3g5-cb5/wiper-blades/pdf/DE-anleitung-vw-passat-variant-3g5-cb5-scheibenwischer-vorne-wechseln.pdf",
+  golf: "https://motoriefaidate.it/guida-auto/come-cambiare-batteria-chiave-volkswagen-golf-7/",
+  bmw: "https://www.e90post.com/goodiesforyou/manual-german.pdf",
+  audi: "https://sb952effb4c14a0dc.jimcontent.com/download/version/1703856943/module/9694138482/name/Audi%2520A4%2520B8%2520Owner%2527s%2520Manual.pdf",
+  m11: "https://club.autodoc.de/manuals/anleitung-vw-passat-limousine-3g2-cb2-luftfilter-wechseln-37770",
+  y01: "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=25",
+  y10: "https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-bmw/",
+  a3: "https://motoriefaidate.it/guida-auto/sostituzione-batteria-chiave-audi-a3/",
+};
+const intakeSteps = [
+  t.fit,
+  t.cool,
+  t.hose,
+  t.clean,
+  t.seal,
+  t.reconnect,
+  t.endBox,
+];
+function extras(label: string): Guide[] {
+  const [body, engine] = label.split(" · ");
+  const rows: Guide[] = [];
+  const key = (url: string, tool: string, ...steps: string[]) =>
+    rows.push(
+      guide(
+        label,
+        url,
+        "key",
+        t.remote,
+        tool,
+        [t.child, ...steps, t.checkCell],
+        "Elektrik",
+      ),
+    );
+  const front = (
+    url: string,
+    start: string,
+    remove: string,
+    tool = "Passende Frontwischer · dickes Handtuch",
+  ) =>
+    rows.push(
+      guide(label, url, "front", t.front, tool, [
+        t.park,
+        start,
+        t.hold,
+        remove,
+        t.finishArm,
+      ]),
+    );
+  const plate = (url: string, release: string) =>
+    rows.push(
+      guide(
+        label,
+        url,
+        "lamp",
+        t.lamp,
+        t.plateTools,
+        [t.plateSafe, release, t.plateEnd],
+        "Elektrik",
+      ),
+    );
+  const intake = (url: string) =>
+    rows.push(
+      guide(label, url, "intake", t.intake, t.intakeTool, intakeSteps, "Motor"),
+    );
+  const book = (url: string, p: number) => url + "#page=" + p;
+  switch (body) {
+    case "Golf VII Variant BA5":
+    case "Golf VII 5G1":
+      key(sources.golf, t.flipTool, t.pry, t.flipIn);
+      front(sources.w0, t.position, t.clip);
+      if (engine.includes("TDI") && body.includes("BA5"))
+        intake(book(sources.m0, 2));
+      break;
+    case "Passat B8 3G2":
+    case "Passat B8 Variant 3G5": {
+      const wagon = body.endsWith("3G5");
+      front(
+        book(wagon ? sources.a2 : sources.w1, 2),
+        t.position,
+        t.passClip,
+        t.passTool,
+      );
+      if (!wagon && engine.includes("TDI")) intake(sources.m11);
+      if (wagon && engine === "2.0 TDI")
+        rows.push(
+          guide(
+            label,
+            book(sources.m1, 2),
+            "intake",
+            t.intake,
+            t.tool27,
+            [t.fit, t.cool, t.t27, t.seal, t.fasten, t.endBox],
+            "Motor",
+          ),
+        );
+      break;
+    }
+    case "A3 8VS":
+    case "A3 Sportback 8VA":
+      key(sources.a3, t.matchCell, t.drawer, t.trayIn);
+      if (body === "A3 8VS") front(book(sources.w2, 2), t.position, t.clip);
+      if (engine.includes("TDI"))
+        intake(book(body === "A3 8VS" ? sources.m22 : sources.m2, 2));
+      break;
+    case "A4 B8 8K2":
+    case "A4 B8 Avant 8K5":
+      key(book(sources.audi, 47), "CR2032", t.drawer, t.down);
+      front(book(sources.audi, 69), t.audiPos, t.audiClip);
+      if (body.endsWith("8K2")) plate(book(sources.audi, 317), t.plateAudi);
+      break;
+    case "E60":
+    case "E87":
+    case "E90":
+    case "E91 Touring": {
+      const three = body.startsWith("E9");
+      key(
+        three
+          ? book(sources.bmw, 35)
+          : body === "E60"
+            ? sources.y10
+            : sources.y01,
+        t.comfort,
+        t.bmKey,
+        t.up,
+        t.closeKey,
+      );
+      if (three)
+        front(
+          body === "E90" ? book(sources.bmw, 188) : book(sources.w5, 2),
+          t.position,
+          t.pivot,
+        );
+      else
+        front(
+          book(body === "E60" ? sources.w6 : sources.w4, 2),
+          t.offArm,
+          t.clip,
+        );
+      if (body === "E90") plate(book(sources.bmw, 192), t.plateBmw);
+      if (engine === "120i 2.0" || engine === "320i 2.0")
+        rows.push(
+          guide(
+            label,
+            book(body === "E87" ? sources.m4 : sources.m5, 2),
+            "intake",
+            t.air,
+            t.boxTool,
+            [
+              t.fit,
+              t.cool,
+              t.boxPipe,
+              t.boxOut,
+              t.boxSwap,
+              t.boxBack,
+              t.endBox,
+            ],
+            "Motor",
+          ),
+        );
+      break;
+    }
+    case "W169":
+      key(book(sources.k7, 247), "2 × CR2025", t.double, t.doubleIn);
+      front(book(sources.k7, 254), t.offArm, t.twoClip);
+      plate(book(sources.k7, 253), t.plateMb);
+      break;
+    case "W204":
+    case "W212": {
+      const c = body === "W204",
+        url = c ? sources.k8 : sources.k9;
+      key(book(url, c ? 94 : 88), "CR2025", t.mbKey, t.up, t.closeKey);
+      front(book(url, c ? 145 : 142), t.offArm, t.mbClip);
+      rows.push(
+        guide(
+          label,
+          book(url, c ? 140 : 139),
+          "beam",
+          t.beam,
+          t.beamTool,
+          [t.beamSafe, t.beamOpen, t.beamIn],
+          "Elektrik",
+        ),
+      );
+      break;
+    }
+  }
+  return rows;
+}
+
 const vwGuides = (label: string) => [
   cabin(label, golf),
   guide(
@@ -136,7 +342,7 @@ const vwGuides = (label: string) => [
     "intake",
     t.intake,
     t.intakeTool,
-    [t.fit, t.cool, t.hose, t.clean, t.seal, t.reconnect],
+    intakeSteps,
     "Motor",
   ),
 ];
@@ -159,7 +365,16 @@ function profile(
   make: (label: string) => Guide[],
   fuel = litres ? "Diesel" : "Elektro",
 ) {
-  return { fuel, brand, model, from, to, label, litres, guides: make(label) };
+  return {
+    fuel,
+    brand,
+    model,
+    from,
+    to,
+    label,
+    litres,
+    guides: [...make(label), ...extras(label)],
+  };
 }
 const footwell = [t.fit, t.a4Open, t.airflow, t.insert, t.a4Close, t.fan];
 const sill = [

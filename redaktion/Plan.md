@@ -28,3 +28,9 @@ Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](G
 ### Innenraumfilter
 
 34 zusätzliche Ausführungen in zehn Modellreihen. Gemeinsame Zugänge werden in app/service.ts gruppiert. Separate Abläufe gelten unter anderem für die zwei Gehäuse im E60 und den Zugang über die Einstiegsleiste bei W204 und W212. Die Varianten sind Vergleichsfälle mit manueller Bestätigung. Neue Zuordnungen brauchen einen eigenen Bildvergleich, einen Test für widersprüchliche Fahrzeugdaten und einen Eintrag in der generierten Liste.
+
+### Schlüssel, Frontwischer, Luftfilter und Licht
+
+Im Bestand der 40 Filtervarianten gibt es jetzt 33 Zuordnungen für Schlüssel, 36 für Frontwischer, 13 für Motorluftfilter (davon zwei bereits vorhanden), sieben für Kennzeichenlampen und drei für das rechte Halogen-Abblendlicht. Nicht als Anzahl eigenständiger Anleitungen zählen. Bei BMW gilt der Batteriewechsel nur für Komfortzugang mit Batteriedeckel. Quellen anderer Handbuchjahre dienen ausschließlich zum Abgleich der abgebildeten Bauart.
+
+Offen bleiben insbesondere der Passat-B8-Schlüssel wegen widersprüchlicher Zelltypen, A3-Sportback-Frontwischer, weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.

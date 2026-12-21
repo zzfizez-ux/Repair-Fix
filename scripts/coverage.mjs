@@ -31,7 +31,7 @@ const report = [
   "",
   "Ein Haken bedeutet, dass die gemeinsame Sammlung erreichbar ist. Die Jahreszahlen rechts nennen ausschließlich vorhandene Einzelbelege. Leere Felder bleiben für die Handbuchprüfung offen. Freie Eingaben werden nicht mitgezählt.",
   "",
-  "Bei AUTODOC sind die Zeiträume Suchfenster für Vergleichsanleitungen. Ausführung und Zugang müssen am Fahrzeug bestätigt werden. Die Links führen zur jeweiligen Bildfolge.",
+  "Die Zeiträume sind Suchfenster. Auch bei Handbüchern sind abweichende Ausstattungen möglich. Externe Vergleichsquellen sind mit ihrer Domain angegeben. Ausführung und Zugang müssen am Fahrzeug bestätigt werden. Die Links führen zur jeweiligen Bildfolge.",
   "",
   "## Gemeinsam gepflegte Anleitungen",
   "",
@@ -78,7 +78,20 @@ for (const brand of [
               (p.from === p.to ? p.from : p.from + "–" + p.to) +
               ") " +
               (p.litres ? "AUTODOC · Vergleich " : "") +
-              links(p.guides),
+              links(p.guides.slice(0, 1)) +
+              p.guides
+                .slice(1)
+                .map(
+                  (g) =>
+                    " · [" +
+                    g.title +
+                    " · " +
+                    new URL(g.source).hostname +
+                    "](" +
+                    g.source +
+                    ")",
+                )
+                .join(""),
           );
       }
     }
