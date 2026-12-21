@@ -3850,5 +3850,431 @@
     "Autres bases",
     "Więcej porad",
     "Alte noțiuni de bază"
+  ],
+  "Schlüsselbatterie wechseln · Klappschlüssel": [
+    "Replace flip key battery",
+    "Changer la pile de la clé pliante",
+    "Wymień baterię kluczyka składanego",
+    "Schimbă bateria cheii pliabile"
+  ],
+  "CR2032 · kleiner Schlitzschraubendreher": [
+    "CR2032 · small flat screwdriver",
+    "CR2032 · petit tournevis plat",
+    "CR2032 · mały płaski wkrętak",
+    "CR2032 · șurubelniță plată mică"
+  ],
+  "Knopfzellen von Kindern fernhalten. Bei Verdacht auf Verschlucken sofort medizinische Hilfe holen. Nur für den abgebildeten Klappschlüssel.": [
+    "Keep cells away from children. Get immediate medical help if swallowing is suspected. Only for the flip key shown.",
+    "Garde les piles hors de portée des enfants. En cas d’ingestion présumée, consulte immédiatement les urgences. Uniquement pour la clé pliante illustrée.",
+    "Trzymaj baterie z dala od dzieci. Przy podejrzeniu połknięcia natychmiast wezwij pomoc medyczną. Tylko dla pokazanego kluczyka składanego.",
+    "Ține bateriile departe de copii. La suspiciune de înghițire cere imediat ajutor medical. Doar pentru cheia pliabilă ilustrată."
+  ],
+  "Klappe den Bart aus. Setze die flache Spitze am vorgesehenen Schlitz an und löse vorsichtig die Rückseite.": [
+    "Unfold the key blade. Insert the flat tip in the designated slot and gently release the back.",
+    "Déplie la lame. Insère la pointe plate dans la fente prévue et dégage doucement le dos.",
+    "Rozłóż grot. Wsuń płaską końcówkę w szczelinę i ostrożnie odepnij tył.",
+    "Deschide lama. Introdu vârful plat în fantă și desprinde ușor capacul din spate."
+  ],
+  "Klappe den Schlüsselbart aus und öffne das Gehäuse seitlich wie im Handbuch.": [
+    "Unfold the blade and open the case from the side as shown in the manual.",
+    "Déplie la lame et ouvre le boîtier par le côté comme illustré.",
+    "Rozłóż grot i otwórz obudowę z boku jak w instrukcji.",
+    "Deschide lama și deschide carcasa din lateral conform manualului."
+  ],
+  "Merke dir die Plusseite. Entnimm die Zelle, vergleiche die Typnummer und setze die neue CR2032 entsprechend der Polmarkierung ein.": [
+    "Note the positive side. Remove the cell, check the type and insert the new CR2032 according to the polarity marking.",
+    "Repère le côté positif. Retire la pile, vérifie le type et insère la CR2032 selon la polarité indiquée.",
+    "Zapamiętaj położenie plusa. Wyjmij baterię, porównaj oznaczenie i włóż nową CR2032 zgodnie z biegunowością.",
+    "Observă poziția plusului. Scoate bateria, verifică tipul și introdu noua CR2032 conform polarității marcate."
+  ],
+  "Hänge die Rückseite zuerst am Schlüsselbart ein und klappe sie zu.": [
+    "Engage the back at the blade end first, then fold it shut.",
+    "Engage le dos côté lame puis rabats-le.",
+    "Zaczep tył od strony grotu i zamknij.",
+    "Prinde capacul întâi lângă lamă și închide-l."
+  ],
+  "Schließe das Gehäuse. Entriegle die Fahrertür mechanisch und schalte zur Synchronisierung die Zündung ein.": [
+    "Close the case. Unlock the driver’s door mechanically and switch the ignition on to synchronise.",
+    "Referme le boîtier. Déverrouille la porte conducteur avec la lame et mets le contact pour synchroniser.",
+    "Zamknij obudowę. Otwórz drzwi kierowcy grotem i włącz zapłon, aby zsynchronizować kluczyk.",
+    "Închide carcasa. Descuie mecanic ușa șoferului și pune contactul pentru sincronizare."
+  ],
+  "Schließe das Gehäuse. Beachte den Hinweis zur Synchronisierung im Handbuch. Bei Problemen den Opel-Service fragen.": [
+    "Close the case. Check the manual’s synchronisation note. Contact Opel service if needed.",
+    "Ferme le boîtier. Consulte la note sur la synchronisation. En cas de problème, contacte Opel.",
+    "Zamknij obudowę. Sprawdź uwagę o synchronizacji w instrukcji. W razie problemów skontaktuj się z Oplem.",
+    "Închide carcasa. Verifică nota despre sincronizare din manual. Dacă apar probleme, contactează Opel."
+  ],
+  "Prüfe Verschluss und Tasten. Bei losem Deckel den Schlüssel sicher weglegen. Altzelle zur Batteriesammlung bringen.": [
+    "Check the cover and buttons. If loose, store the key safely. Recycle the old cell at a collection point.",
+    "Teste le couvercle et les boutons. Si le couvercle tient mal, range la clé en sécurité. Dépose la pile au point de collecte.",
+    "Sprawdź pokrywę i przyciski. Przy luźnej pokrywie zabezpiecz kluczyk. Oddaj baterię do punktu zbiórki.",
+    "Verifică închiderea și butoanele. Dacă e slăbit capacul, pune cheia în siguranță. Du bateria la colectare."
+  ],
+  "Heckwischerblatt wechseln": [
+    "Replace rear wiper blade",
+    "Changer le balai arrière",
+    "Wymień tylną wycieraczkę",
+    "Schimbă lamela spate"
+  ],
+  "Passendes Heckwischerblatt · Handtuch": [
+    "Matching rear blade · towel",
+    "Balai arrière adapté · serviette",
+    "Pasujące pióro tylne · ręcznik",
+    "Lamelă spate compatibilă · prosop"
+  ],
+  "Stelle das Auto sicher ab. Schalte Wischer und Fahrzeug aus. Vergleiche die Aufnahme mit dem Originalbild und schütze die Scheibe mit dem Handtuch.": [
+    "Park securely. Switch off wipers and vehicle. Match the connector to the original picture and protect the glass with the towel.",
+    "Immobilise la voiture. Coupe les essuie-glaces et le contact. Compare la fixation au dessin original et protège la vitre avec la serviette.",
+    "Zabezpiecz auto. Wyłącz wycieraczki i zapłon. Porównaj mocowanie z ilustracją i osłoń szybę ręcznikiem.",
+    "Imobilizează mașina. Oprește ștergătoarele și contactul. Compară prinderea cu imaginea originală și protejează geamul cu prosopul."
+  ],
+  "Hebe den Heckwischerarm an und halte ihn fest. Löse das Blatt in der im Handbuch gezeigten Richtung. Bei Widerstand nicht hebeln.": [
+    "Raise and hold the rear arm. Release the blade in the direction shown in the manual. Do not pry if it resists.",
+    "Lève et maintiens le bras arrière. Déclipse le balai dans le sens illustré. Ne force pas.",
+    "Unieś i przytrzymaj tylne ramię. Odepnij pióro w kierunku pokazanym w instrukcji. Nie podważaj na siłę.",
+    "Ridică și ține brațul din spate. Desprinde lamela în direcția indicată în manual. Nu forța."
+  ],
+  "Setze das Blatt leicht schräg an und drücke es in die Halterung, bis es einrastet.": [
+    "Fit the blade at a slight angle and press it into the holder until it clicks.",
+    "Présente le balai légèrement incliné et pousse-le jusqu’au clic.",
+    "Wsuń pióro pod niewielkim kątem i dociśnij do zatrzaśnięcia.",
+    "Așază lamela ușor înclinată și apasă până se fixează."
+  ],
+  "Prüfe den Halt, entferne das Tuch und senke den Arm langsam ab. Teste auf nasser Scheibe.": [
+    "Check the fit, remove the towel and lower the arm slowly. Test on wet glass.",
+    "Vérifie la fixation, retire la serviette et repose le bras doucement. Teste sur vitre mouillée.",
+    "Sprawdź mocowanie, usuń ręcznik i powoli opuść ramię. Sprawdź na mokrej szybie.",
+    "Verifică prinderea, scoate prosopul și coboară lent brațul. Testează pe geam ud."
+  ],
+  "Führe die beiden Laschen in die Halterung. Schiebe das Blatt in Pfeilrichtung bis zum Einrasten.": [
+    "Fit both tabs into the holder. Slide along the arrow until locked.",
+    "Engage les deux languettes et pousse dans le sens de la flèche jusqu’au verrouillage.",
+    "Wprowadź oba zaczepy w uchwyt. Przesuń zgodnie ze strzałką do zatrzaśnięcia.",
+    "Introdu ambele urechi în suport. Glisează în sensul săgeții până se fixează."
+  ],
+  "Schalte die Frontwischer aus. Aktiviere in den Fahrzeugeinstellungen unter Servicestellung die Frontwischerposition. Warte auf Stillstand.": [
+    "Switch off the front wipers. In vehicle settings, activate the front wiper service position. Wait until they stop.",
+    "Coupe les essuie-glaces avant. Active leur position de service dans les réglages du véhicule. Attends l’arrêt.",
+    "Wyłącz przednie wycieraczki. W ustawieniach auta włącz ich pozycję serwisową. Poczekaj na zatrzymanie.",
+    "Oprește ștergătoarele față. Activează poziția lor de service în setările mașinii. Așteaptă oprirea."
+  ],
+  "Hebe den Arm an und halte ihn fest. Drücke den Clip nach innen und ziehe das Blatt wie abgebildet heraus.": [
+    "Raise and hold the arm. Press the clip inwards and pull the blade out as pictured.",
+    "Lève et tiens le bras. Presse le clip vers l’intérieur et retire le balai selon le dessin.",
+    "Unieś i przytrzymaj ramię. Wciśnij zatrzask do środka i wysuń pióro według rysunku.",
+    "Ridică și ține brațul. Apasă clema spre interior și extrage lamela ca în imagine."
+  ],
+  "Schiebe das neue Blatt bis zur Verriegelung ein. Prüfe den Sitz und lege beide Arme vorsichtig auf die Scheibe. Erst dann das Fahrzeug einschalten und die Servicestellung beenden.": [
+    "Slide the new blade in until locked. Check the fit and lower both arms gently onto the glass. Only then power up and exit service mode.",
+    "Glisse le balai jusqu’au verrouillage. Vérifie et repose les deux bras sur la vitre. Ensuite seulement, mets le contact et quitte le mode entretien.",
+    "Wsuń pióro do zatrzaśnięcia. Sprawdź mocowanie i opuść oba ramiona na szybę. Dopiero wtedy włącz auto i wyłącz tryb serwisowy.",
+    "Glisează lamela până se fixează. Verifică și coboară ambele brațe pe geam. Abia apoi pornește mașina și ieși din modul de service."
+  ],
+  "Kennzeichenleuchte · Glühlampe wechseln": [
+    "Number plate light · replace bulb",
+    "Éclairage de plaque · changer l’ampoule",
+    "Oświetlenie tablicy · wymiana żarówki",
+    "Iluminare număr · schimbă becul"
+  ],
+  "Passende Stecklampe · flacher Schraubendreher · Handschuhe": [
+    "Matching push-in bulb · flat screwdriver · gloves",
+    "Ampoule enfichable adaptée · tournevis plat · gants",
+    "Pasująca żarówka wciskana · płaski wkrętak · rękawice",
+    "Bec compatibil cu soclu prin apăsare · șurubelniță plată · mănuși"
+  ],
+  "Licht und Zündung ausschalten, Lampe abkühlen lassen. Nur für die abgebildete Fassung mit Feder. LED-Module in der Werkstatt prüfen lassen.": [
+    "Switch off lights and ignition. Let the bulb cool. Only for the pictured spring fitting. Have LED modules checked professionally.",
+    "Coupe les feux et le contact. Laisse refroidir. Uniquement pour le montage à ressort illustré. Confie les modules LED à un atelier.",
+    "Wyłącz światła i zapłon. Poczekaj na ostygnięcie. Tylko do pokazanej oprawki ze sprężyną. Moduły LED zleć warsztatowi.",
+    "Oprește luminile și contactul. Lasă becul să se răcească. Doar pentru prinderea cu arc ilustrată. Pentru LED mergi la service."
+  ],
+  "Drücke die Feder durch die Aussparung seitlich weg. Halte die Leuchte beim Absenken am Gehäuse, nie am Kabel.": [
+    "Push the spring sideways through the notch. Lower the light by its housing, never by the wire.",
+    "Repousse le ressort latéralement par l’encoche. Descends le bloc par le boîtier, jamais par le fil.",
+    "Odsuń sprężynę w bok przez wycięcie. Opuszczaj lampkę za obudowę, nigdy za przewód.",
+    "Împinge arcul lateral prin crestătură. Coboară lampa ținând carcasa, niciodată cablul."
+  ],
+  "Drehe die Fassung nach links heraus. Ziehe die Lampe gerade ab und stecke eine typgleiche ein.": [
+    "Twist the holder anticlockwise. Pull the bulb straight out and insert an identical type.",
+    "Tourne la douille vers la gauche. Tire l’ampoule tout droit et insère le même type.",
+    "Przekręć oprawkę w lewo. Wyciągnij żarówkę prosto i włóż taką samą.",
+    "Rotește soclul spre stânga. Extrage becul drept și introdu unul identic."
+  ],
+  "Drehe die Fassung rechtsherum fest. Raste das Gehäuse im Stoßfänger ein und prüfe das Licht.": [
+    "Turn the holder clockwise to secure it. Clip the housing into the bumper and test the light.",
+    "Verrouille la douille vers la droite. Clipse le bloc dans le pare-chocs et teste le feu.",
+    "Zablokuj oprawkę w prawo. Zatrzaśnij lampkę w zderzaku i sprawdź światło.",
+    "Fixează soclul spre dreapta. Prinde carcasa în bara de protecție și verifică lumina."
+  ],
+  "Betriebsanleitung · Taschenlampe": [
+    "Manual · torch",
+    "Manuel · lampe",
+    "Instrukcja · latarka",
+    "Manual · lanternă"
+  ],
+  "Sicherung für einen Stromkreis finden": [
+    "Find a circuit fuse",
+    "Identifier le fusible d’un circuit",
+    "Znajdź bezpiecznik obwodu",
+    "Identifică siguranța unui circuit"
+  ],
+  "Notiere die ausgefallene Funktion. Schalte Verbraucher und Zündung aus. Die Kästen bleiben geschlossen.": [
+    "Note the failed function. Switch off equipment and ignition. Leave the boxes closed.",
+    "Note la fonction en panne. Coupe les appareils et le contact. Laisse les boîtes fermées.",
+    "Zapisz niedziałającą funkcję. Wyłącz odbiorniki i zapłon. Nie otwieraj skrzynek.",
+    "Notează funcția defectă. Oprește consumatorii și contactul. Lasă cutiile închise."
+  ],
+  "Im Astra K gibt es drei Bereiche. Prüfe im Original die Tabellen für Motorraum, Instrumententafel und Laderaum.": [
+    "Check the three Astra K charts for the engine bay, instrument panel and boot.",
+    "Consulte les trois tableaux de l’Astra K pour le compartiment moteur, le tableau de bord et le coffre.",
+    "Sprawdź trzy tabele Astry K dla komory silnika, deski rozdzielczej i bagażnika.",
+    "Verifică cele trei tabele Astra K pentru compartimentul motor, bord și portbagaj."
+  ],
+  "Ein Kasten sitzt vorne links im Motorraum. Der zweite liegt beim Linkslenker hinter dem Lichtschalter, beim Rechtslenker hinter dem Handschuhfach.": [
+    "One box is at the front left of the engine bay. The other is behind the light switch on left-hand drive cars or the glove box on right-hand drive cars.",
+    "Une boîte se trouve à l’avant gauche du compartiment moteur. L’autre est derrière la commande des feux si le volant est à gauche, sinon derrière la boîte à gants.",
+    "Jedna skrzynka jest z przodu po lewej w komorze silnika. Druga jest za włącznikiem świateł przy kierownicy z lewej lub za schowkiem przy kierownicy z prawej.",
+    "O cutie e în stânga față în compartimentul motor. A doua e după comutatorul de lumini la volan pe stânga sau după torpedou la volan pe dreapta."
+  ],
+  "Suche die Funktion auf den Folgeseiten. Notiere Kasten und alle zugehörigen Nummern. Nie überbrücken. Vor dem Austausch die Fehlerursache klären lassen.": [
+    "Look up the function on the following pages. Record the box and all relevant numbers. Never bridge a fuse. Have the cause checked before replacement.",
+    "Cherche la fonction aux pages suivantes. Note la boîte et tous les numéros associés. Ne ponte jamais un fusible. Fais vérifier la cause avant remplacement.",
+    "Znajdź funkcję na kolejnych stronach. Zapisz skrzynkę i wszystkie numery. Nie mostkuj bezpiecznika. Przed wymianą ustal przyczynę w warsztacie.",
+    "Caută funcția pe paginile următoare. Notează cutia și toate numerele asociate. Nu scurtcircuita siguranța. Cere verificarea cauzei înainte de înlocuire."
+  ],
+  "Serviceanzeige · Ölrestlebensdauer ablesen": [
+    "Service display · check remaining oil life",
+    "Entretien · consulter la durée de vie de l’huile",
+    "Serwis · sprawdź pozostałą trwałość oleju",
+    "Service · verifică durata rămasă a uleiului"
+  ],
+  "Blinkerhebel mit MENU und Einstellrad": [
+    "Indicator stalk with MENU and wheel",
+    "Commodo avec MENU et molette",
+    "Dźwignia kierunkowskazów z MENU i pokrętłem",
+    "Manetă cu MENU și rotiță"
+  ],
+  "Parke sicher. Schalte die Zündung ein, ohne den Motor zu starten. Prüfe, ob dein Hebel die gezeigten Bedienelemente hat.": [
+    "Park securely. Switch on the ignition without starting the engine. Check that the stalk matches the illustration.",
+    "Stationne en sécurité. Mets le contact sans démarrer. Vérifie que le commodo correspond à l’image.",
+    "Bezpiecznie zaparkuj. Włącz zapłon bez uruchamiania silnika. Porównaj dźwignię z rysunkiem.",
+    "Parchează în siguranță. Pune contactul fără să pornești motorul. Compară maneta cu ilustrația."
+  ],
+  "Nur beim Midlevel-Display. Öffne mit MENU am Blinkerhebel die Einstellungen.": [
+    "Midlevel display only. Use MENU on the indicator stalk to open settings.",
+    "Écran Midlevel uniquement. Ouvre les réglages avec MENU sur le commodo.",
+    "Tylko ekran Midlevel. Otwórz ustawienia przyciskiem MENU na dźwigni.",
+    "Doar pentru afișajul Midlevel. Deschide setările cu MENU pe manetă."
+  ],
+  "Wähle mit MENU am Blinkerhebel die Fahrzeuginformationen.": [
+    "Select vehicle information with MENU on the stalk.",
+    "Sélectionne les informations véhicule avec MENU sur le commodo.",
+    "Wybierz informacje o pojeździe przyciskiem MENU na dźwigni.",
+    "Selectează informațiile mașinii cu MENU pe manetă."
+  ],
+  "Drehe das Rad zur Ölrestlebensdauer. Notiere den Prozentwert und schalte die Zündung aus. Nichts zurücksetzen. Der Wert zeigt keinen Ölstand an.": [
+    "Turn the wheel to remaining oil life. Note the percentage and switch off the ignition. Do not reset. This is not the oil level.",
+    "Tourne la molette jusqu’à la durée de vie de l’huile. Note le pourcentage et coupe le contact. Ne réinitialise rien. Ce chiffre ne mesure pas le niveau.",
+    "Pokrętłem wybierz trwałość oleju. Zapisz procent i wyłącz zapłon. Niczego nie resetuj. To nie jest poziom oleju.",
+    "Rotește până la durata rămasă a uleiului. Notează procentul și oprește contactul. Nu reseta. Valoarea nu indică nivelul uleiului."
+  ],
+  "12-V-Starthilfepunkte erkennen": [
+    "Identify 12 V jump points",
+    "Repérer les points de dépannage 12 V",
+    "Znajdź punkty rozruchowe 12 V",
+    "Identifică punctele de pornire 12 V"
+  ],
+  "Nur Sichtprüfung, keine Kabel anschließen. Sichere das Auto und schalte die Zündung aus. Bei beschädigter, undichter oder gefrorener Batterie Abstand halten und Pannenhilfe rufen.": [
+    "Visual check only. Do not connect cables. Secure the car and switch off ignition. If the battery is damaged, leaking or frozen, stand clear and call roadside assistance.",
+    "Contrôle visuel seul, sans câbles. Immobilise la voiture et coupe le contact. Si la batterie est endommagée, fuit ou est gelée, éloigne-toi et appelle l’assistance.",
+    "Tylko oględziny, bez podłączania przewodów. Zabezpiecz auto i wyłącz zapłon. Przy uszkodzonej, nieszczelnej lub zamarzniętej baterii oddal się i wezwij pomoc.",
+    "Doar inspecție vizuală, fără cabluri. Imobilizează mașina și oprește contactul. Dacă bateria e deteriorată, curge sau e înghețată, păstrează distanța și cheamă asistența."
+  ],
+  "Suche in der Abbildung die geschützte Plusklemme neben dem Sicherungskasten im Motorraum. Vergleiche die Markierung am Fahrzeug.": [
+    "Find the protected positive terminal beside the engine bay fuse box in the diagram. Compare the vehicle marking.",
+    "Repère sur le schéma la borne positive protégée près des fusibles du compartiment moteur. Compare le marquage du véhicule.",
+    "Znajdź na rysunku osłonięty plus obok skrzynki w komorze silnika. Porównaj oznaczenie w aucie.",
+    "Caută în desen borna pozitivă protejată de lângă siguranțele din compartimentul motor. Compară marcajul mașinii."
+  ],
+  "Vergleiche die Abbildung mit deiner 12-V-Batterie. Suche das Pluszeichen am geschützten Batteriepol. Die Farbe allein reicht nicht.": [
+    "Compare the diagram with your 12 V battery. Look for the plus sign on the covered terminal. Colour alone is insufficient.",
+    "Compare le dessin à ta batterie 12 V. Repère le signe plus sur la borne protégée. Ne te fie pas à la couleur seule.",
+    "Porównaj rysunek z akumulatorem 12 V. Szukaj plusa przy osłoniętym zacisku. Sam kolor nie wystarczy.",
+    "Compară imaginea cu bateria de 12 V. Caută semnul plus la borna protejată. Culoarea nu e suficientă."
+  ],
+  "Ordne den Massepunkt anhand der passenden Zeichnung und Beschreibung zu. Bei Abweichungen abbrechen. Für Starthilfe das gesamte Herstellerkapitel beachten.": [
+    "Identify the ground point using the matching diagram and text. Stop if anything differs. Read the entire manufacturer section before jump starting.",
+    "Repère la masse avec le dessin et le texte correspondants. En cas d’écart, arrête. Lis tout le chapitre avant un dépannage.",
+    "Znajdź masę według właściwego rysunku i opisu. Przy różnicach przerwij. Przed rozruchem przeczytaj cały rozdział producenta.",
+    "Identifică punctul de masă după desen și descriere. Oprește-te la diferențe. Citește întregul capitol înainte de pornire asistată."
+  ],
+  "Innenraumfilter wechseln": [
+    "Replace cabin filter",
+    "Changer le filtre d’habitacle",
+    "Wymień filtr kabinowy",
+    "Schimbă filtrul de habitaclu"
+  ],
+  "Vergleiche Fahrzeug, Filter und Halter mit der verlinkten Anleitung. Bei Abweichungen stoppen. Motor, Zündung und Gebläse ausschalten.": [
+    "Compare vehicle, filter and fasteners with the linked guide. Stop if different. Switch off engine, ignition and fan.",
+    "Compare le véhicule, le filtre et les fixations au guide. Arrête en cas de différence. Coupe moteur, contact et ventilation.",
+    "Porównaj auto, filtr i mocowania z instrukcją. Przy różnicach przerwij. Wyłącz silnik, zapłon i nawiew.",
+    "Compară mașina, filtrul și prinderile cu ghidul. Oprește-te la diferențe. Oprește motorul, contactul și ventilația."
+  ],
+  "Passender Innenraumfilter · Handschuhe": [
+    "Matching cabin filter · gloves",
+    "Filtre compatible · gants",
+    "Odpowiedni filtr kabinowy · rękawice",
+    "Filtru compatibil · mănuși"
+  ],
+  "Leere und öffne das Handschuhfach. Stütze es ab, drücke die Anschläge nach unten und löse das Halteband wie abgebildet.": [
+    "Empty and open the glove box. Support it, press the stops down and release the retaining strap as shown.",
+    "Vide et ouvre la boîte à gants. Soutiens-la, abaisse les butées et détache la sangle comme illustré.",
+    "Opróżnij i otwórz schowek. Podtrzymaj go, wciśnij ograniczniki w dół i odepnij taśmę jak na zdjęciu.",
+    "Golește și deschide torpedoul. Susține-l, apasă opritoarele în jos și eliberează banda ca în imagine."
+  ],
+  "Löse die Clips und nimm den Filterdeckel ab.": [
+    "Release the clips and remove the filter cover.",
+    "Déclipse et retire le couvercle du filtre.",
+    "Zwolnij zatrzaski i zdejmij pokrywę filtra.",
+    "Eliberează clemele și scoate capacul filtrului."
+  ],
+  "Notiere die Luftstromrichtung am Gehäuse. Ziehe den Filter vorsichtig heraus. Vergleiche Form und Maße. Bei unklarer Richtung nachschlagen.": [
+    "Note the airflow direction on the housing. Pull out the filter carefully. Compare shape and size. Check instructions if direction is unclear.",
+    "Repère le sens du flux sur le boîtier. Retire le filtre doucement. Compare forme et dimensions. Vérifie la notice en cas de doute.",
+    "Zanotuj kierunek przepływu na obudowie. Ostrożnie wyjmij filtr. Porównaj kształt i wymiary. W razie wątpliwości sprawdź instrukcję.",
+    "Notează sensul aerului de pe carcasă. Extrage atent filtrul. Compară forma și dimensiunile. Verifică instrucțiunile dacă sensul e neclar."
+  ],
+  "Setze den Filter ohne Knicke ein. AIR FLOW zeigt in Strömungsrichtung, UP nach oben. Prüfe den umlaufenden Sitz.": [
+    "Fit without creasing. AIR FLOW follows the air stream, UP points upwards. Check all edges.",
+    "Pose sans plier. AIR FLOW suit le flux, UP indique le haut. Vérifie tous les bords.",
+    "Włóż bez zaginania. AIR FLOW wskazuje przepływ, UP górę. Sprawdź wszystkie krawędzie.",
+    "Montează fără îndoire. AIR FLOW indică fluxul, UP partea de sus. Verifică toate marginile."
+  ],
+  "Raste den Deckel ein. Hänge das Band ein, setze die Anschläge zurück und prüfe, ob das Fach sauber schließt.": [
+    "Clip the cover on. Refit the strap and stops. Check the glove box closes properly.",
+    "Reclipse le couvercle. Remets la sangle et les butées. Vérifie la fermeture de la boîte.",
+    "Zatrzaśnij pokrywę. Załóż taśmę i ograniczniki. Sprawdź zamykanie schowka.",
+    "Fixează capacul. Montează banda și opritoarele. Verifică închiderea torpedoului."
+  ],
+  "Teste das Gebläse im Stand. Bei ungewöhnlichen Geräuschen ausschalten und den Sitz prüfen.": [
+    "Test the fan while parked. If noisy, switch it off and check the fit.",
+    "Teste la ventilation à l’arrêt. En cas de bruit inhabituel, coupe-la et vérifie le montage.",
+    "Sprawdź nawiew na postoju. Przy nietypowym hałasie wyłącz i sprawdź montaż.",
+    "Testează ventilația pe loc. La zgomote neobișnuite oprește și verifică montajul."
+  ],
+  "Lass den Motor abkühlen, sichere die Haube und schütze den Lack. Halte Abstand zu Lüftern, die selbst anlaufen können.": [
+    "Let the engine cool, secure the bonnet and protect the paint. Stay clear of fans that may start automatically.",
+    "Laisse refroidir le moteur, sécurise le capot et protège la peinture. Évite les ventilateurs à démarrage automatique.",
+    "Poczekaj na ostygnięcie silnika, zabezpiecz maskę i lakier. Omijaj wentylatory uruchamiane automatycznie.",
+    "Lasă motorul să se răcească, fixează capota și protejează vopseaua. Evită ventilatoarele automate."
+  ],
+  "Löse am Innenraumfiltergehäuse alle sechs Schrauben mit der 8-mm-Nuss. Hebe den Deckel ab und löse die Filterclips.": [
+    "Undo all six cabin filter housing screws with the 8 mm socket. Lift the cover and release the filter clips.",
+    "Dévisse les six vis du boîtier avec la douille de 8 mm. Soulève le couvercle et libère les clips.",
+    "Odkręć sześć śrub obudowy nasadką 8 mm. Unieś pokrywę i odepnij zatrzaski.",
+    "Desfă cele șase șuruburi cu tubulara de 8 mm. Ridică capacul și eliberează clemele."
+  ],
+  "Verriegle die Clips. Lege den Deckel bündig auf und befestige alle sechs Schrauben nach Herstellervorgabe. Räume Werkzeug weg und schließe die Haube.": [
+    "Lock the clips. Seat the cover flush and secure all six screws to manufacturer specifications. Remove tools and close the bonnet.",
+    "Verrouille les clips. Pose le couvercle à plat et fixe les six vis selon le constructeur. Range les outils et ferme le capot.",
+    "Zatrzaśnij zaczepy. Osadź pokrywę i dokręć sześć śrub według zaleceń producenta. Usuń narzędzia i zamknij maskę.",
+    "Fixează clemele. Așază capacul drept și strânge cele șase șuruburi conform producătorului. Strânge uneltele și închide capota."
+  ],
+  "Schiebe den Beifahrersitz zurück. Löse die Verkleidung unter dem Handschuhfach mit T20. Bei angeschlossenen Leitungen nicht ziehen.": [
+    "Slide the passenger seat back. Release the panel below the glove box with T20. Do not pull on attached wires.",
+    "Recule le siège passager. Dépose le panneau sous la boîte à gants avec T20. Ne tire pas sur les fils.",
+    "Cofnij fotel pasażera. Odkręć osłonę pod schowkiem kluczem T20. Nie ciągnij za przewody.",
+    "Mută scaunul pasagerului în spate. Desfă panoul sub torpedou cu T20. Nu trage de cabluri."
+  ],
+  "Stütze den Deckel und löse seine Schrauben mit der 5,5-mm-Nuss. Nimm ihn ab.": [
+    "Support the cover and remove its screws with a 5.5 mm socket. Lift it off.",
+    "Tiens le couvercle et retire ses vis avec une douille de 5,5 mm. Retire-le.",
+    "Podtrzymaj pokrywę i odkręć śruby nasadką 5,5 mm. Zdejmij pokrywę.",
+    "Susține capacul și desfă șuruburile cu tubulara de 5,5 mm. Scoate capacul."
+  ],
+  "Befestige zuerst den Filterdeckel, dann die Verkleidung nach Herstellervorgabe. Klemme keine Kabel ein. Stelle den Sitz zurück.": [
+    "Secure the filter cover, then the panel as specified. Keep wires clear. Restore the seat position.",
+    "Fixe le couvercle puis le panneau selon les consignes. Ne pince aucun fil. Remets le siège en place.",
+    "Zamocuj pokrywę i osłonę zgodnie z instrukcją. Nie przytrzaśnij przewodów. Przywróć ustawienie fotela.",
+    "Fixează capacul, apoi panoul conform instrucțiunilor. Nu prinde cablurile. Readu scaunul în poziție."
+  ],
+  "Motorluftfilter wechseln · TDI": [
+    "Replace engine air filter · TDI",
+    "Changer le filtre à air moteur · TDI",
+    "Wymień filtr powietrza silnika · TDI",
+    "Schimbă filtrul de aer motor · TDI"
+  ],
+  "Passender Motorluftfilter · Torx T25 · Ratsche · fusselfreies Tuch": [
+    "Matching engine air filter · Torx T25 · ratchet · lint-free cloth",
+    "Filtre à air adapté · Torx T25 · cliquet · chiffon non pelucheux",
+    "Odpowiedni filtr silnika · Torx T25 · grzechotka · ściereczka bezpyłowa",
+    "Filtru motor compatibil · Torx T25 · clichet · lavetă fără scame"
+  ],
+  "Nur bei den gezeigten Anschlüssen. Fotografiere die Schlauchführung. Löse Kurbelgehäuseentlüftung und Unterdruckleitung am Filterkasten ohne Gewalt.": [
+    "Only for the connections shown. Photograph hose routing. Gently disconnect the crankcase breather and vacuum line at the air box.",
+    "Uniquement pour les raccords illustrés. Photographie le cheminement. Débranche sans forcer le reniflard et la conduite de dépression du boîtier.",
+    "Tylko dla pokazanych złączy. Zrób zdjęcie przebiegu przewodów. Ostrożnie odłącz odmę i podciśnienie przy obudowie.",
+    "Doar pentru racordurile ilustrate. Fotografiază traseul. Decuplează fără forțare ventilația carterului și furtunul de vacuum de la carcasă."
+  ],
+  "Löse die Deckelschrauben mit T25. Hebe Deckel und Filter heraus. Decke die Ansaugöffnung außen ab und entferne losen Schmutz aus dem Gehäuse.": [
+    "Undo the lid screws with T25. Lift out lid and filter. Cover the intake opening from outside and remove loose dirt from the housing.",
+    "Dévisse le couvercle avec T25. Retire couvercle et filtre. Couvre l’entrée d’air de l’extérieur et retire les saletés du boîtier.",
+    "Odkręć pokrywę T25. Wyjmij pokrywę i filtr. Osłoń wlot od zewnątrz i usuń luźny brud z obudowy.",
+    "Desfă șuruburile cu T25. Scoate capacul și filtrul. Acoperă admisia din exterior și elimină murdăria din carcasă."
+  ],
+  "Entferne das Tuch vollständig. Vergleiche die Filterform und lege den neuen Einsatz mit rundum anliegender Dichtung ein.": [
+    "Remove the cloth completely. Compare filter shape and seat the new element with the seal flush all round.",
+    "Retire entièrement le chiffon. Compare la forme et place le filtre avec le joint bien à plat partout.",
+    "Usuń całą ściereczkę. Porównaj kształt i osadź nowy filtr z uszczelką przylegającą na całym obwodzie.",
+    "Îndepărtează complet laveta. Compară forma și așază filtrul cu garnitura etanșă pe tot conturul."
+  ],
+  "Verschraube den Deckel nach Herstellervorgabe. Schließe Unterdruckleitung und Entlüftung wieder an. Vergleiche mit dem Foto. Bei losem Anschluss nicht starten.": [
+    "Secure the cover as specified. Reconnect vacuum and breather lines. Compare with the photo. Do not start with a loose connection.",
+    "Fixe le couvercle selon le constructeur. Rebranche dépression et reniflard. Compare à la photo. Ne démarre pas si un raccord est lâche.",
+    "Przykręć pokrywę zgodnie z instrukcją. Podłącz podciśnienie i odmę. Porównaj ze zdjęciem. Przy luźnym przewodzie nie uruchamiaj silnika.",
+    "Fixează capacul conform producătorului. Reconectează vacuumul și ventilația. Compară cu poza. Nu porni cu racorduri slăbite."
+  ],
+  "Baureihe und Ausführung bestätigen": [
+    "Confirm series and variant",
+    "Confirmer la série et la version",
+    "Potwierdź serię i wersję",
+    "Confirmă seria și versiunea"
+  ],
+  "Vergleichsanleitung von AUTODOC. Prüfe vor dem Ausbau Baureihe, Anschlüsse und Filterform am Fahrzeug.": [
+    "AUTODOC reference guide. Check the series, connections and filter shape on the vehicle before removal.",
+    "Guide indicatif AUTODOC. Vérifie la série, les raccords et la forme du filtre sur le véhicule avant la dépose.",
+    "Poradnik poglądowy AUTODOC. Przed demontażem sprawdź serię, złącza i kształt filtra w samochodzie.",
+    "Ghid orientativ AUTODOC. Verifică seria, racordurile și forma filtrului pe vehicul înainte de demontare."
+  ],
+  "Frontwischer wechseln · Servicestellung": [
+    "Replace front wipers · Service position",
+    "Remplacer les essuie-glaces avant · Position de service",
+    "Wymiana przednich wycieraczek · Pozycja serwisowa",
+    "Schimbă ștergătoarele față · Poziția de service"
+  ],
+  "Schütze die Scheibe mit einem Tuch. Entferne es vor dem Absenken.": [
+    "Protect the glass with a towel. Remove it before lowering the arm.",
+    "Protège la vitre avec un chiffon. Retire-le avant de rabattre le bras.",
+    "Osłoń szybę ręcznikiem. Usuń go przed opuszczeniem ramienia.",
+    "Protejează geamul cu un prosop. Îndepărtează-l înainte de a coborî brațul."
+  ],
+  "Passender Innenraumfilter · Handschuhe · 8 mm": [
+    "Matching cabin filter · gloves · 8 mm",
+    "Filtre compatible · gants · 8 mm",
+    "Odpowiedni filtr kabinowy · rękawice · 8 mm",
+    "Filtru compatibil · mănuși · 8 mm"
+  ],
+  "Passender Innenraumfilter · Handschuhe · T20 · 5,5 mm": [
+    "Matching cabin filter · gloves · T20 · 5,5 mm",
+    "Filtre compatible · gants · T20 · 5,5 mm",
+    "Odpowiedni filtr kabinowy · rękawice · T20 · 5,5 mm",
+    "Filtru compatibil · mănuși · T20 · 5,5 mm"
+  ],
+  "CR2032": [
+    "CR2032",
+    "CR2032",
+    "CR2032",
+    "CR2032"
   ]
 }

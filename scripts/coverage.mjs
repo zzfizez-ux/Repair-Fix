@@ -14,6 +14,8 @@ const built = await build({
 const {
   vehicles,
   editionsFor,
+  profilesFor,
+  careFor,
   handbooks,
   carBasics,
   basics,
@@ -63,6 +65,23 @@ for (const brand of [
       ),
     ].sort();
     const refs = [];
+    const links = (rows) =>
+      rows.map((g) => "[" + g.title + "](" + g.source + ")").join(" ");
+    for (let y = 1886; y <= new Date().getFullYear(); y++) {
+      for (const p of profilesFor({ brand, model, year: String(y) })) {
+        if (p.from === y)
+          refs.push(
+            p.label +
+              " (" +
+              p.from +
+              "–" +
+              p.to +
+              ") " +
+              (p.litres ? "AUTODOC · Vergleich " : "") +
+              links(p.guides),
+          );
+      }
+    }
     for (let year = 1886; year <= new Date().getFullYear(); year++)
       for (const [series, issue, url, w, p] of editionsFor({
         brand,
@@ -73,11 +92,13 @@ for (const brand of [
           series +
             " " +
             issue +
-            " [Wischer](" +
-            url +
-            "#page=" +
-            w +
-            ") [Reifendruck](" +
+            " " +
+            links(
+              careFor({ brand, model, year: String(year) }, url, []).filter(
+                (g) => g.variant,
+              ),
+            ) +
+            " [Reifendruck](" +
             url +
             "#page=" +
             p +

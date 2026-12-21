@@ -1,3 +1,5 @@
+import { opelServices, profilesFor } from "./service";
+export { profilesFor };
 import care from "./care.json";
 import type { Guide } from "./data";
 export const handbooks: Record<string, string> = {
@@ -100,6 +102,10 @@ export function careFor(v: Car, edition: string, exact: Guide[]) {
       source: url + "#page=" + w,
       variant: model + " · " + year,
     });
+    rows.splice(1, 0, ...opelServices(model, year, url, w));
+  } else if (edition) {
+    const profile = profilesFor(v).find((p) => p.label === edition);
+    if (profile) rows.unshift(...profile.guides);
   }
   return rows;
 }

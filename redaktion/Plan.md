@@ -20,3 +20,7 @@ Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start
 6. **Statistik.** Zunächst klären, welche anonymen Besuchszahlen sinnvoll und kostenfrei messbar sind. Keine FIN, Bilder oder Suchbegriffe erfassen.
 
 Kostenpflichtige Dienste bleiben deaktiviert. Vor einer kostenpflichtigen Änderung Aufwand und kostenlose Alternative angeben und die Entscheidung abwarten.
+
+## Ausbau der Grundlagen
+
+Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](Grundlagen.md) verlinkt. Starthilfe beschränkt sich auf das Erkennen der Anschlüsse. Filter mit AUTODOC als Vergleichsquelle bleiben separat gekennzeichnet. Als Nächstes Herstellerbelege für die Filter suchen und weitere Befestigungsvarianten anhand der Originalabbildungen prüfen. Gemeinsame Schritte in app/service.json pflegen, Unterschiede in app/service.ts zuordnen und die Liste mit `node scripts/coverage.mjs --write` aktualisieren.

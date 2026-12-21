@@ -6,6 +6,7 @@ import {
   careFor,
   pressureNote,
   editionsFor,
+  profilesFor,
 } from "./careCatalog";
 import { locales, Language } from "./locale";
 import { series } from "./Diagrams";
@@ -90,6 +91,8 @@ export default function Home() {
   const note = guide.id === "pressure" ? pressureNote(v, opEdition) : undefined;
   const isBasic = carBasics.some((x) => x.id === guide.id);
   const choices = editionsFor(v);
+  const profiles = profilesFor(v);
+  const comparison = guide.source.startsWith("https://club.autodoc.de/");
   const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const illustratedGuide =
@@ -290,6 +293,7 @@ export default function Home() {
         ? "|" + g.source + "|" + g.variant
         : g.id === "push" ||
             g.id === "tabs" ||
+            g.id.startsWith("svc-") ||
             carBasics.some((x) => x.id === g.id)
           ? JSON.stringify([v.brand, v.model, v.year, opEdition])
           : "")
@@ -354,8 +358,10 @@ export default function Home() {
         <span>
           {tr(g.title)}
           <small>
-            {variant(g.variant) ||
-              (g.source.startsWith("https://") ? tr(g.tools) : tr(g.source))}
+            {g.id.startsWith("svc-")
+              ? tr(g.tools)
+              : variant(g.variant) ||
+                (g.source.startsWith("https://") ? tr(g.tools) : tr(g.source))}
           </small>
         </span>
         <ChevronRight />
@@ -854,6 +860,22 @@ export default function Home() {
                         </select>
                       </label>
                     )}
+                    {profiles.length > 0 && (
+                      <label>
+                        {tr("Baureihe und Ausführung bestätigen")}
+                        <select
+                          value={opEdition}
+                          onChange={(e) => setEdition(e.target.value)}
+                        >
+                          <option value="">{t[13]}</option>
+                          {profiles.map((p) => (
+                            <option key={p.label} value={p.label}>
+                              {p.label}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                    )}
                     {cards(specific)}
                     {candidates.length ? (
                       <>
@@ -1029,11 +1051,20 @@ export default function Home() {
                         </a>
                       </p>
                     )}
+                    {comparison && (
+                      <p className="sourcepage">
+                        {tr(
+                          "Vergleichsanleitung von AUTODOC. Prüfe vor dem Ausbau Baureihe, Anschlüsse und Filterform am Fahrzeug.",
+                        )}
+                      </p>
+                    )}
                     {guide.source.startsWith("https://") ? (
                       <a target="_blank" rel="noreferrer" href={guide.source}>
-                        {isBasic
-                          ? tr("Quelle öffnen ↗")
-                          : tr("Herstellerhandbuch ↗")}
+                        {comparison
+                          ? "AUTODOC ↗"
+                          : isBasic
+                            ? tr("Quelle öffnen ↗")
+                            : tr("Herstellerhandbuch ↗")}
                       </a>
                     ) : (
                       <small>{guide.source}</small>

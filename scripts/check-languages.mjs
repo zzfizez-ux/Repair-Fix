@@ -127,6 +127,7 @@ const {
   carBasics,
   handbooks,
   editionsFor,
+  profilesFor,
   pressureNote,
   CareSketch,
 } = module.exports;
@@ -154,6 +155,30 @@ for (const brand of core) {
       const general = careFor(car, "", []);
       assert.equal(new Set([...basics, ...general].map((g) => g.id)).size, 10);
       assert(general.every((g) => !g.variant));
+      for (const profile of profilesFor(car)) {
+        const rows = careFor(car, profile.label, []).filter((g) => g.variant);
+        assert(
+          rows.length &&
+            rows.every(
+              (g) =>
+                g.variant === profile.label && g.source.startsWith("https://"),
+            ),
+        );
+        assert.equal(new Set(rows.map((g) => g.id)).size, rows.length);
+        for (const invalid of [
+          { year: String(profile.to + 1) },
+          { year: String(profile.from - 1) },
+          { power: "Benzin" },
+          { model: "other" },
+          { engine: "4.8" },
+        ])
+          assert(
+            !careFor({ ...car, ...invalid }, profile.label, []).some(
+              (g) => g.variant,
+            ),
+          );
+        allCare.push(...rows);
+      }
       for (const [series, edition, url, w, p] of editionsFor(car)) {
         editionsChecked++;
         const specific = careFor(car, url, [])[0];
@@ -163,12 +188,24 @@ for (const brand of core) {
         assert.equal(pressureNote(car, url).url, url + "#page=" + p);
         assert.equal(careFor({ ...car, model: "other" }, url, []).length, 7);
         assert.equal(careFor({ ...car, year: "2001" }, url, []).length, 7);
-        allCare.push(specific);
+        const additions = careFor(car, url, []).filter((g) => g.variant);
+        assert.equal(new Set(additions.map((g) => g.id)).size, 7);
+        assert(additions.every((g) => g.source.startsWith(url + "#page=")));
+        allCare.push(...additions);
       }
     }
   }
 }
 assert.equal(editionsChecked, 6);
+assert.equal(
+  new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
+    .size,
+  13,
+);
+const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
+assert.equal(profilesFor(golf).length, 2);
+assert.equal(profilesFor({ ...golf, engine: "1,6 TDI 110 kW" }).length, 0);
+assert.equal(profilesFor({ ...golf, engine: "2.0 TDI" }).length, 1);
 assert(
   !careFor({ brand: "Mercedes-Benz" }, "", [
     { illustration: "wash-fill" },

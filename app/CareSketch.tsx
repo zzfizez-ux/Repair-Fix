@@ -16,7 +16,101 @@ const screen = (
   <path d="M52 96L73 36Q77 24 97 24H223Q243 24 247 36L268 96Q165 84 52 96Z" />
 );
 const accent = "var(--orange)";
+const filterElement = (
+  <>
+    <rect x="64" y="46" width="190" height="70" rx="5" />
+    <path d="M75 52H244V109H75Z" />
+    {Array.from({ length: 16 }, (_, i) => (
+      <path
+        key={i}
+        transform={"translate(" + (81 + i * 10) + " 0)"}
+        d="M0 54L5 107"
+        opacity=".65"
+      />
+    ))}
+    <path
+      stroke={accent}
+      d="M130 35V9M120 19L130 9L140 19M190 35V9M180 19L190 9L200 19"
+    />
+  </>
+);
 const drawings: Record<string, React.ReactNode> = {
+  "svc-cabin": filterElement,
+  "svc-intake": filterElement,
+  "svc-key": (
+    <>
+      <rect x="56" y="35" width="112" height="67" rx="21" />
+      <path d="M56 59H13V77H23V70H34V77H56" />
+      <circle cx="127" cy="68" r="26" strokeDasharray="4 6" />
+      <g stroke={accent}>
+        <circle cx="249" cy="68" r="32" />
+        <path d="M249 56V80M237 68H261M207 68H178L188 58M178 68L188 78" />
+      </g>
+    </>
+  ),
+  "svc-rear": (
+    <>
+      <path d="M58 103L73 29Q160 14 247 29L262 103Z" />
+      <circle cx="160" cy="94" r="6" />
+      <path d="M160 88L112 62" />
+      <path stroke={accent} strokeWidth="6" d="M82 64Q144 51 203 59" />
+    </>
+  ),
+  "svc-front": (
+    <>
+      {screen}
+      <path stroke={accent} strokeWidth="5" d="M120 32L111 86M217 32L208 86" />
+      <path d="M116 57L140 103M213 57L237 103" />
+    </>
+  ),
+  "svc-lamp": (
+    <>
+      <rect x="81" y="76" width="158" height="42" rx="5" />
+      <path d="M65 47H255M131 47V31H189V47M145 31V21H175V31" />
+      <path stroke={accent} d="M138 55L120 68M160 55V68M182 55L200 68" />
+    </>
+  ),
+  "svc-fuse": (
+    <>
+      <rect x="52" y="24" width="128" height="88" rx="6" />
+      {Array.from({ length: 12 }, (_, i) => (
+        <rect
+          key={i}
+          x={64 + (i % 4) * 28}
+          y={34 + Math.floor(i / 4) * 24}
+          width="19"
+          height="18"
+          stroke={i === 6 ? accent : undefined}
+        />
+      ))}
+      <path d="M221 76V102H230V76M246 76V102H255V76" />
+      <path
+        stroke={accent}
+        d="M213 37H263V76H213ZM225 68V51Q238 71 251 51V68"
+      />
+    </>
+  ),
+  "svc-oil": (
+    <>
+      <rect x="77" y="25" width="166" height="86" rx="16" />
+      <path d="M122 44Q91 87 122 90Q153 87 122 44Z" />
+      <g stroke={accent}>
+        <circle cx="168" cy="55" r="8" />
+        <circle cx="200" cy="81" r="8" />
+        <path d="M166 90L202 46" />
+      </g>
+    </>
+  ),
+  "svc-jump": (
+    <>
+      <path d="M83 43H237V111H83ZM75 31H245V43H75ZM102 31V19H124V31M196 31V19H218V31" />
+      <path
+        stroke={accent}
+        strokeWidth="5"
+        d="M102 74H124M113 63V85M196 74H218"
+      />
+    </>
+  ),
   pressure: (
     <>
       {wheel}
