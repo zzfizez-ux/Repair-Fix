@@ -77,3 +77,4 @@ for (const g of guides) {
 await import("./check-languages.mjs");
 await import("./research.mjs");
 await import("./check-vehicles.mjs");
+await import("./coverage.mjs");

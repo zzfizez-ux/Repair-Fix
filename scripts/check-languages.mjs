@@ -6,6 +6,9 @@ const require = createRequire(import.meta.url);
 const { outputFiles } = await build({
   stdin: {
     contents: `
+    export {CareSketch} from "./app/CareSketch"
+    export * from "./app/careCatalog"
+    export {vehicles} from "./app/data"
     export {locales, Language} from "./app/locale"
     export {labels, basics, expandGuides} from "./app/data"
     export {Illustrated} from "./app/Wiper"
@@ -117,3 +120,67 @@ for (const lang of locales) {
     "catalog, illustrations, tools, reader and editor OK",
   );
 }
+
+const {
+  vehicles,
+  careFor,
+  carBasics,
+  handbooks,
+  editionsFor,
+  pressureNote,
+  CareSketch,
+} = module.exports;
+const core = [
+  "Audi",
+  "BMW",
+  "Mercedes-Benz",
+  "Opel",
+  "Porsche",
+  "Volkswagen",
+  "Smart",
+];
+let models = 0,
+  editionsChecked = 0;
+const allCare = [...carBasics];
+for (const brand of core) {
+  assert.match(handbooks[brand], /^https:/);
+  const list = vehicles[brand].split("|");
+  assert.equal(new Set(list).size, list.length);
+  for (const model of list) {
+    if (["R 1250 GS", "S 1000 RR"].includes(model)) continue;
+    models++;
+    for (let y = 1886; y <= new Date().getFullYear(); y++) {
+      const car = { brand, model, year: String(y) };
+      const general = careFor(car, "", []);
+      assert.equal(new Set([...basics, ...general].map((g) => g.id)).size, 10);
+      assert(general.every((g) => !g.variant));
+      for (const [series, edition, url, w, p] of editionsFor(car)) {
+        editionsChecked++;
+        const specific = careFor(car, url, [])[0];
+        assert.equal(specific.variant, series + " · " + edition);
+        assert.equal(specific.steps.length, 5);
+        assert.equal(specific.source, url + "#page=" + w);
+        assert.equal(pressureNote(car, url).url, url + "#page=" + p);
+        assert.equal(careFor({ ...car, model: "other" }, url, []).length, 7);
+        assert.equal(careFor({ ...car, year: "2001" }, url, []).length, 7);
+        allCare.push(specific);
+      }
+    }
+  }
+}
+assert.equal(editionsChecked, 6);
+assert(
+  !careFor({ brand: "Mercedes-Benz" }, "", [
+    { illustration: "wash-fill" },
+  ]).some((g) => g.id === "washer"),
+);
+for (const g of allCare) {
+  assert(render(h(CareSketch, { id: g.id })).includes("svg"));
+  for (const text of [g.title, g.tools, ...g.steps]) assert(has(text), text);
+}
+console.log(
+  models,
+  "car model labels,",
+  editionsChecked,
+  "Opel editions, shared basics, illustrations and translations OK",
+);

@@ -3484,5 +3484,371 @@
     "Répétiteur",
     "Kierunkowskaz boczny",
     "Semnalizator lateral"
+  ],
+  "Reifendruck prüfen und anpassen": [
+    "Check and adjust tyre pressure",
+    "Contrôler et ajuster la pression des pneus",
+    "Sprawdź i skoryguj ciśnienie w oponach",
+    "Verifică și reglează presiunea în anvelope"
+  ],
+  "Reifenfüllgerät mit Manometer · Drucktabelle": [
+    "Tyre inflator with gauge · pressure chart",
+    "Gonfleur avec manomètre · tableau des pressions",
+    "Pompka z manometrem · tabela ciśnień",
+    "Compresor cu manometru · tabel de presiuni"
+  ],
+  "Lies am Fahrzeug oder im Handbuch den Sollwert für Reifengröße, Achse und Beladung ab. Fehlt er, nicht schätzen.": [
+    "Find the target for tyre size, axle and load on the vehicle label or in the manual. Never guess.",
+    "Relève la valeur selon la taille, l’essieu et la charge sur l’étiquette ou dans le manuel. Ne devine pas.",
+    "Odczytaj wartość dla rozmiaru, osi i obciążenia z naklejki lub instrukcji. Nie zgaduj.",
+    "Citește valoarea pentru dimensiune, punte și sarcină de pe etichetă sau din manual. Nu ghici."
+  ],
+  "Miss vor der Fahrt an kalten Reifen. Schraube die Ventilkappe ab und setze den Anschluss gerade und dicht auf.": [
+    "Before driving, check cold tyres. Unscrew the valve cap and seat the connector straight and airtight.",
+    "Avant de rouler, contrôle les pneus à froid. Dévisse le bouchon et place l’embout droit, sans fuite.",
+    "Sprawdź zimne opony przed jazdą. Odkręć kapturek i szczelnie nałóż końcówkę prosto na zawór.",
+    "Verifică anvelopele reci înainte de drum. Scoate capacul și montează racordul drept, fără pierderi."
+  ],
+  "Vergleiche in derselben Einheit. Korrigiere in kleinen Schritten und miss erneut. Lass bei warmen Reifen keine Luft ab.": [
+    "Use matching units. Adjust gradually and recheck. Never bleed warm tyres.",
+    "Utilise la même unité. Ajuste par petites touches et vérifie. Ne dégonfle pas un pneu chaud.",
+    "Porównaj w tych samych jednostkach. Koryguj stopniowo i zmierz ponownie. Nie spuszczaj powietrza z ciepłych opon.",
+    "Compară în aceeași unitate. Reglează treptat și măsoară din nou. Nu scoate aer din anvelope calde."
+  ],
+  "Kappe aufschrauben und alle Räder prüfen. Bei erneutem Druckverlust stehen bleiben und Hilfe holen.": [
+    "Refit the cap and check all wheels. If pressure drops again, stop and get help.",
+    "Revisse le bouchon et contrôle chaque roue. Si la pression baisse à nouveau, arrête-toi et demande de l’aide.",
+    "Załóż kapturek i sprawdź wszystkie koła. Jeśli ciśnienie znowu spada, zatrzymaj się i wezwij pomoc.",
+    "Pune capacul și verifică toate roțile. Dacă presiunea scade din nou, oprește și cere ajutor."
+  ],
+  "Profiltiefe der Reifen messen": [
+    "Measure tyre tread depth",
+    "Mesurer la profondeur des sculptures",
+    "Zmierz głębokość bieżnika",
+    "Măsoară adâncimea profilului"
+  ],
+  "Profiltiefenmesser · Taschenlampe": [
+    "Tread depth gauge · torch",
+    "Jauge de profondeur · lampe",
+    "Głębokościomierz · latarka",
+    "Profundimetru · lanternă"
+  ],
+  "Parke eben und sichere das Auto gegen Wegrollen. Suche die breiten Hauptrillen zwischen den Profilblöcken.": [
+    "Park on level ground and secure the car against rolling. Locate the broad main grooves between the tread blocks.",
+    "Gare la voiture à plat et immobilise-la. Repère les rainures principales entre les pavés.",
+    "Zaparkuj na równym terenie i zabezpiecz auto przed stoczeniem. Znajdź główne rowki między klockami bieżnika.",
+    "Parchează pe teren drept și imobilizează mașina. Găsește canelurile principale dintre blocurile profilului."
+  ],
+  "Setze die Messfläche flach auf. Schiebe den Stift bis zum Rillengrund, neben den erhöhten Verschleißstegen.": [
+    "Rest the gauge flat. Lower the pin to the base of the groove, clear of the raised wear bars.",
+    "Pose la jauge à plat. Descends la tige au fond de la rainure, à côté des témoins d’usure.",
+    "Oprzyj przyrząd płasko. Wsuń trzpień do dna rowka obok wypukłych wskaźników zużycia.",
+    "Așază baza drept. Coboară tija până la fundul canelurii, lângă martorii de uzură."
+  ],
+  "Miss innen, mittig und außen an mehreren erreichbaren Stellen pro Reifen. Notiere jeweils den kleinsten Wert.": [
+    "Measure inner, central and outer grooves at several accessible points on each tyre. Record each minimum.",
+    "Mesure à l’intérieur, au centre et à l’extérieur en plusieurs points accessibles. Note le minimum de chaque pneu.",
+    "Zmierz od środka, pośrodku i od zewnątrz w kilku dostępnych miejscach każdej opony. Zapisz minima.",
+    "Măsoară pe interior, centru și exterior în mai multe puncte accesibile. Notează minimul fiecărei anvelope."
+  ],
+  "Vergleiche mit den örtlichen Vorgaben. Bei einseitigem Abrieb oder erreichten Verschleißstegen vor der Fahrt fachlich prüfen lassen.": [
+    "Check local requirements. If wear is uneven or level with the wear bars, get a professional check before driving.",
+    "Vérifie les règles locales. En cas d’usure inégale ou au niveau des témoins, fais contrôler avant de rouler.",
+    "Sprawdź lokalne wymagania. Przy nierównym zużyciu lub osiągnięciu wskaźników zleć kontrolę przed jazdą.",
+    "Verifică cerințele locale. Dacă uzura e inegală sau atinge martorii, cere o verificare înainte de drum."
+  ],
+  "Reifen auf Schäden prüfen": [
+    "Inspect tyres for damage",
+    "Inspecter les flancs des pneus",
+    "Sprawdź opony pod kątem uszkodzeń",
+    "Verifică anvelopele pentru deteriorări"
+  ],
+  "Taschenlampe · optional Kamera": [
+    "Torch · optional camera",
+    "Lampe · appareil photo facultatif",
+    "Latarka · opcjonalnie aparat",
+    "Lanternă · cameră opțională"
+  ],
+  "Sichere das geparkte Auto. Leuchte die sichtbaren Reifenflanken von der Felge bis zur Lauffläche ab.": [
+    "Secure the parked car. Shine a light along the visible sidewalls from the rim to the tread.",
+    "Immobilise la voiture. Éclaire les flancs visibles de la jante à la bande de roulement.",
+    "Zabezpiecz zaparkowane auto. Oświetl widoczne boki opon od felgi do bieżnika.",
+    "Imobilizează mașina. Luminează flancurile vizibile de la jantă la banda de rulare."
+  ],
+  "Suche nach Beulen, Schnitten und sichtbaren Fasern. Stecken Fremdkörper im Reifen, lass sie stecken.": [
+    "Look for bulges, cuts and exposed cords. Leave any embedded objects in place.",
+    "Cherche des bosses, coupures ou fils visibles. Ne retire pas les objets plantés dans le pneu.",
+    "Szukaj wybrzuszeń, przecięć i widocznych włókien. Nie wyciągaj wbitych przedmiotów.",
+    "Caută umflături, tăieturi și fibre expuse. Nu scoate obiectele înfipte."
+  ],
+  "Bei Beulen, tiefen Schnitten oder Luftverlust nicht weiterfahren. Rufe Pannenhilfe. Eine Sichtprüfung erfasst keine inneren Schäden.": [
+    "Do not drive with bulges, deep cuts or air loss. Call roadside assistance. A visual check cannot rule out internal damage.",
+    "En cas de bosse, coupure profonde ou fuite, ne roule pas. Appelle l’assistance. Les dégâts internes peuvent rester invisibles.",
+    "Przy wybrzuszeniu, głębokim cięciu lub utracie powietrza nie jedź. Wezwij pomoc. Uszkodzenia wewnętrzne mogą być niewidoczne.",
+    "Nu circula cu umflături, tăieturi adânci sau pierderi de aer. Cheamă asistența. Daunele interne pot rămâne ascunse."
+  ],
+  "Außenbeleuchtung und Blinker testen": [
+    "Test exterior lights and indicators",
+    "Tester les feux et clignotants",
+    "Sprawdź światła i kierunkowskazy",
+    "Testează luminile și semnalizatoarele"
+  ],
+  "Zweite Person · Betriebsanleitung": [
+    "Helper · owner’s manual",
+    "Une autre personne · manuel",
+    "Druga osoba · instrukcja",
+    "O persoană care să ajute · manual"
+  ],
+  "Stelle das Auto abseits des Verkehrs ab und sichere es gegen Wegrollen. Der Motor bleibt aus.": [
+    "Park away from traffic and secure the car against rolling. Keep the engine off.",
+    "Gare la voiture hors circulation et immobilise-la. Laisse le moteur arrêté.",
+    "Zaparkuj poza ruchem i zabezpiecz auto przed stoczeniem. Silnik pozostaw wyłączony.",
+    "Parchează în afara traficului și imobilizează mașina. Lasă motorul oprit."
+  ],
+  "Schalte Standlicht und Abblendlicht einzeln ein. Lass die zweite Person vorne, hinten und am Kennzeichen prüfen, welche Lampen leuchten.": [
+    "Select position lights and then dipped beams. Ask the helper to check the front, rear and number plate lights.",
+    "Active les feux de position puis de croisement. Fais vérifier les feux avant, arrière et de plaque.",
+    "Włącz kolejno światła pozycyjne i mijania. Poproś o sprawdzenie przodu, tyłu i oświetlenia tablicy.",
+    "Aprinde pe rând pozițiile și faza scurtă. Cere verificarea luminilor din față, spate și de la număr."
+  ],
+  "Teste beide Blinker und die Warnblinkanlage. Drücke im Stand das Bremspedal und lass die Bremsleuchten von der Seite kontrollieren.": [
+    "Test both indicators and the hazard lights. While stationary, press the brake pedal and have the brake lights checked from the side.",
+    "Teste les deux clignotants et les feux de détresse. À l’arrêt, appuie sur le frein et fais vérifier les feux stop depuis le côté.",
+    "Sprawdź oba kierunkowskazy i światła awaryjne. Na postoju naciśnij hamulec i poproś o kontrolę świateł stop z boku.",
+    "Testează ambele semnalizatoare și avariile. Pe loc, apasă frâna și cere verificarea stopurilor din lateral."
+  ],
+  "Schalte alles aus. Defekte vor der Fahrt beheben lassen. Die korrekte Scheinwerfereinstellung erfordert einen Lichttest.": [
+    "Switch everything off. Have faults fixed before driving. Headlamp alignment requires a beam test.",
+    "Éteins tout. Fais réparer les défauts avant de rouler. Le réglage des phares nécessite un contrôle dédié.",
+    "Wyłącz wszystko. Usuń usterki przed jazdą. Ustawienie reflektorów wymaga osobnego badania.",
+    "Oprește totul. Remediază defectele înainte de drum. Reglajul farurilor necesită un test separat."
+  ],
+  "Wischerblätter reinigen und prüfen": [
+    "Clean and inspect wiper blades",
+    "Nettoyer et contrôler les balais",
+    "Wyczyść i sprawdź wycieraczki",
+    "Curăță și verifică ștergătoarele"
+  ],
+  "Weiches Tuch · Wasser · Handtuch": [
+    "Soft cloth · water · towel",
+    "Chiffon doux · eau · serviette",
+    "Miękka ściereczka · woda · ręcznik",
+    "Lavetă moale · apă · prosop"
+  ],
+  "Prüfe im Handbuch, ob die Wischer eine Servicestellung brauchen. Vor dem Anfassen Wischer, Regensensor und Fahrzeug ausschalten.": [
+    "Check the manual for a required service position. Switch off the wipers, rain sensor and vehicle before touching them.",
+    "Vérifie si une position de service est requise. Coupe les essuie-glaces, le capteur de pluie et le contact avant de les toucher.",
+    "Sprawdź w instrukcji pozycję serwisową. Przed dotknięciem wyłącz wycieraczki, czujnik deszczu i zapłon.",
+    "Verifică în manual poziția de service. Oprește ștergătoarele, senzorul de ploaie și contactul înainte să le atingi."
+  ],
+  "Hebe nur frei bewegliche Arme an. Halte den Arm fest und schütze die Scheibe mit dem Handtuch.": [
+    "Only lift arms that move freely. Hold the arm and protect the glass with the towel.",
+    "Ne soulève que les bras dégagés. Tiens le bras et protège la vitre avec la serviette.",
+    "Unieś tylko ramiona mające swobodę ruchu. Przytrzymaj ramię i osłoń szybę ręcznikiem.",
+    "Ridică doar brațele care se mișcă liber. Ține brațul și protejează geamul cu prosopul."
+  ],
+  "Wische die Gummilippe sanft mit dem feuchten Tuch ab. Bei Rissen oder abgelösten Kanten das Blatt ersetzen.": [
+    "Gently wipe the rubber edge with the damp cloth. Replace blades with split or detached edges.",
+    "Essuie délicatement la lèvre en caoutchouc avec le chiffon humide. Remplace le balai si elle se déchire ou se décolle.",
+    "Delikatnie przetrzyj gumę wilgotną ściereczką. Wymień pióro z pękniętą lub odklejoną krawędzią.",
+    "Șterge ușor cauciucul cu laveta umedă. Înlocuiește lamela dacă are margini rupte sau desprinse."
+  ],
+  "Entferne das Handtuch und senke den Arm behutsam ab. Stelle die Wischer laut Handbuch zurück und teste auf nasser Scheibe.": [
+    "Remove the towel and lower the arm gently. Reset the wipers as instructed and test on wet glass.",
+    "Retire la serviette et repose le bras doucement. Rétablis la position selon le manuel et teste sur vitre mouillée.",
+    "Usuń ręcznik i delikatnie opuść ramię. Przywróć pozycję według instrukcji i przetestuj na mokrej szybie.",
+    "Scoate prosopul și coboară ușor brațul. Revino la poziția normală conform manualului și testează pe geam ud."
+  ],
+  "Scheibenwaschwasser auffüllen": [
+    "Top up washer fluid",
+    "Faire l’appoint de lave-glace",
+    "Uzupełnij płyn do spryskiwaczy",
+    "Completează lichidul de parbriz"
+  ],
+  "Passende Fertigmischung · sauberer Trichter": [
+    "Compatible premixed washer fluid · clean funnel",
+    "Lave-glace compatible prêt à l’emploi · entonnoir propre",
+    "Odpowiedni gotowy płyn · czysty lejek",
+    "Lichid compatibil gata preparat · pâlnie curată"
+  ],
+  "Sichere das Auto, schalte es aus und lass heiße Teile abkühlen. Halte Abstand zu Lüftern, die selbsttätig anlaufen können.": [
+    "Secure and switch off the car. Let hot parts cool. Keep clear of fans that may start automatically.",
+    "Immobilise et éteins la voiture. Laisse refroidir les pièces chaudes. Évite les ventilateurs à démarrage automatique.",
+    "Zabezpiecz i wyłącz auto. Poczekaj na ostygnięcie części. Omijaj wentylatory, które mogą ruszyć samoczynnie.",
+    "Imobilizează și oprește mașina. Lasă piesele să se răcească. Evită ventilatoarele care pot porni automat."
+  ],
+  "Suche den Einfüllstutzen laut Handbuch. Prüfe das Scheiben-Sprühsymbol. Bei unklarer Zuordnung keinen Deckel öffnen.": [
+    "Find the filler in the manual. Confirm the windscreen spray symbol. If unsure, leave all caps closed.",
+    "Repère l’orifice dans le manuel. Vérifie le symbole du pare-brise avec jets. En cas de doute, n’ouvre aucun bouchon.",
+    "Znajdź wlew według instrukcji. Sprawdź symbol szyby z natryskiem. W razie wątpliwości nie otwieraj żadnego korka.",
+    "Găsește gura de umplere în manual. Verifică simbolul parbrizului cu jeturi. Dacă ai dubii, nu deschide capacele."
+  ],
+  "Verwende nur ein mit dem Rest verträgliches Mittel für die Außentemperatur. Bei gefrorener Anlage erst auftauen lassen.": [
+    "Use fluid compatible with the existing fill and outside temperature. Let a frozen system thaw first.",
+    "Utilise un produit compatible avec le liquide restant et la température. Laisse dégeler le système si nécessaire.",
+    "Dobierz płyn zgodny z pozostałym płynem i temperaturą. Poczekaj, aż zamarznięty układ odmarznie.",
+    "Folosește lichid compatibil cu cel existent și temperatura exterioară. Lasă sistemul înghețat să se dezghețe."
+  ],
+  "Fülle langsam nach Herstellervorgabe auf. Schließe Deckel und Haube. Prüfe im Stand kurz das Sprühbild.": [
+    "Fill slowly as directed. Close the cap and bonnet. Briefly test the spray while parked.",
+    "Remplis lentement selon le manuel. Ferme le bouchon et le capot. Teste brièvement les jets à l’arrêt.",
+    "Dolewaj powoli zgodnie z instrukcją. Zamknij korek i maskę. Na postoju krótko sprawdź natrysk.",
+    "Completează încet conform manualului. Închide capacul și capota. Testează scurt jeturile pe loc."
+  ],
+  "Türdichtungen reinigen und pflegen": [
+    "Clean and care for door seals",
+    "Entretenir les joints de porte",
+    "Wyczyść i zabezpiecz uszczelki drzwi",
+    "Curăță și întreține garniturile ușilor"
+  ],
+  "Weiche Tücher · freigegebene Gummipflege": [
+    "Soft cloths · approved seal care product",
+    "Chiffons doux · soin pour joints homologué",
+    "Miękkie ściereczki · zalecany preparat do gumy",
+    "Lavete moi · produs aprobat pentru garnituri"
+  ],
+  "Öffne die Tür und prüfe die umlaufende Dichtung auf Risse und lose Stellen. Ziehe sie nicht aus der Führung.": [
+    "Open the door and inspect the seal for splits and loose sections. Leave it in its channel.",
+    "Ouvre la porte et cherche les fissures ou zones décollées. Laisse le joint dans sa rainure.",
+    "Otwórz drzwi i sprawdź uszczelkę pod kątem pęknięć i luzów. Nie wyciągaj jej z rowka.",
+    "Deschide ușa și caută fisuri sau zone desprinse. Nu scoate garnitura din canal."
+  ],
+  "Entferne Schmutz mit einem feuchten Tuch. Wische auch die Kontaktfläche am Rahmen ab und trockne beides.": [
+    "Remove dirt with a damp cloth. Wipe the mating surface on the frame and dry both.",
+    "Enlève la saleté avec un chiffon humide. Nettoie aussi la surface de contact du cadre et sèche les deux.",
+    "Usuń brud wilgotną ściereczką. Przetrzyj powierzchnię styku na ramie i osusz oba miejsca.",
+    "Îndepărtează murdăria cu o lavetă umedă. Șterge și zona de contact de pe ramă și usucă ambele suprafețe."
+  ],
+  "Falls freigegeben, trage die Pflege dünn auf glattes Gummi auf. Beflockte Flächen aussparen. Lass das Mittel nach Etikett einwirken.": [
+    "If approved, apply a thin coat to smooth rubber. Avoid felted areas. Follow the label for drying time.",
+    "Si autorisé, applique une fine couche sur le caoutchouc lisse. Évite les parties floquées. Respecte le temps indiqué.",
+    "Jeśli dozwolone, nałóż cienką warstwę na gładką gumę. Omiń powierzchnie pokryte meszkiem. Odczekaj czas z etykiety.",
+    "Dacă este permis, aplică un strat fin pe cauciucul neted. Evită zonele catifelate. Respectă timpul indicat."
+  ],
+  "Frontwischer wechseln · Entriegelungstaste": [
+    "Replace front wipers · release button",
+    "Changer les balais avant · bouton",
+    "Wymień przednie pióra · przycisk",
+    "Schimbă lamelele față · buton"
+  ],
+  "Passende Frontwischer · dickes Handtuch": [
+    "Matching front blades · thick towel",
+    "Balais avant adaptés · serviette épaisse",
+    "Pasujące pióra przednie · gruby ręcznik",
+    "Lamele față compatibile · prosop gros"
+  ],
+  "Vergleiche Baureihe und Anschluss mit der Abbildung im Handbuch. Nur bei gleicher Aufnahme fortfahren. Fahrzeug und Wischer ausschalten.": [
+    "Compare the series and connector with the manual illustration. Proceed only if they match. Switch off the vehicle and wipers.",
+    "Compare la série et la fixation avec le dessin du manuel. Continue uniquement si elles correspondent. Coupe le contact et les essuie-glaces.",
+    "Porównaj serię i mocowanie z ilustracją w instrukcji. Kontynuuj tylko przy zgodności. Wyłącz zapłon i wycieraczki.",
+    "Compară seria și prinderea cu desenul din manual. Continuă doar dacă se potrivesc. Oprește contactul și ștergătoarele."
+  ],
+  "Hebe den Arm an, bis er selbst steht. Halte ihn fest und schütze die Scheibe mit dem Handtuch.": [
+    "Raise the arm until it stays up. Hold it securely and protect the glass with the towel.",
+    "Lève le bras jusqu’à ce qu’il tienne seul. Maintiens-le et protège la vitre avec la serviette.",
+    "Unieś ramię, aż samo się utrzyma. Przytrzymaj je i osłoń szybę ręcznikiem.",
+    "Ridică brațul până stă singur. Ține-l ferm și protejează geamul cu prosopul."
+  ],
+  "Drücke die Taste am Anschluss. Nimm das alte Blatt ohne Gewalt ab.": [
+    "Press the connector button. Remove the old blade without forcing it.",
+    "Appuie sur le bouton de la fixation. Retire le balai sans forcer.",
+    "Naciśnij przycisk mocowania. Zdejmij stare pióro bez używania siły.",
+    "Apasă butonul prinderii. Scoate lamela veche fără să forțezi."
+  ],
+  "Setze das neue Blatt leicht schräg an. Drücke es bis zum Einrasten ein und prüfe den Halt.": [
+    "Offer the new blade at a slight angle. Press until it clicks and check it is secure.",
+    "Présente le balai légèrement incliné. Pousse jusqu’au clic et vérifie la fixation.",
+    "Ustaw nowe pióro lekko pod kątem. Dociśnij do zatrzaśnięcia i sprawdź mocowanie.",
+    "Așază lamela ușor înclinată. Apasă până se fixează și verifică prinderea."
+  ],
+  "Entferne das Tuch und senke den Arm vorsichtig ab. Teste erst mit beiden Armen auf der nassen Scheibe.": [
+    "Remove the towel and lower the arm gently. Test only with both arms resting on wet glass.",
+    "Retire la serviette et repose le bras doucement. Teste avec les deux bras sur la vitre mouillée.",
+    "Zdejmij ręcznik i ostrożnie opuść ramię. Testuj z oboma ramionami na mokrej szybie.",
+    "Scoate prosopul și coboară ușor brațul. Testează doar cu ambele brațe pe geamul ud."
+  ],
+  "Frontwischer wechseln · seitliche Rastnasen": [
+    "Replace front wipers · side clips",
+    "Changer les balais avant · clips latéraux",
+    "Wymień przednie pióra · boczne zaczepy",
+    "Schimbă lamelele față · cleme laterale"
+  ],
+  "Drücke beide seitlichen Arretierungen. Drehe das Blatt im rechten Winkel zum Arm und ziehe es nach oben ab.": [
+    "Press both side catches. Turn the blade to 90° to the arm and pull it upwards to remove.",
+    "Presse les deux clips latéraux. Place le balai à 90° du bras et retire-le vers le haut.",
+    "Ściśnij oba zaczepy. Ustaw pióro pod kątem 90° do ramienia i zdejmij je w górę.",
+    "Apasă ambele cleme. Rotește lamela la 90° față de braț și trage-o în sus."
+  ],
+  "Führe das neue Blatt im selben Winkel ein. Drehe es zurück und prüfe, ob beide Seiten eingerastet sind.": [
+    "Insert the new blade at the same angle. Rotate it back and check both sides are locked.",
+    "Insère le balai au même angle. Ramène-le en position et vérifie les deux clips.",
+    "Wsuń nowe pióro pod tym samym kątem. Obróć je z powrotem i sprawdź oba zaczepy.",
+    "Introdu lamela nouă la același unghi. Rotește-o înapoi și verifică ambele cleme."
+  ],
+  "Pkw-Grundlagen": [
+    "Car basics",
+    "Bases pour voitures",
+    "Podstawy obsługi auta",
+    "Noțiuni de bază pentru autoturisme"
+  ],
+  "Allgemeine Schritte für Pkw. Prüfe Ausstattung und Herstellervorgaben vor dem Start.": [
+    "General car procedures. Check equipment and manufacturer instructions first.",
+    "Conseils généraux pour voitures. Vérifie l’équipement et les consignes du constructeur.",
+    "Ogólne czynności dla aut. Sprawdź wyposażenie i zalecenia producenta.",
+    "Pași generali pentru autoturisme. Verifică echiparea și instrucțiunile producătorului."
+  ],
+  "Betriebsanleitung suchen ↗": [
+    "Find owner’s manual ↗",
+    "Trouver le manuel ↗",
+    "Znajdź instrukcję ↗",
+    "Caută manualul ↗"
+  ],
+  "Quelle öffnen ↗": [
+    "Open source ↗",
+    "Voir la source ↗",
+    "Otwórz źródło ↗",
+    "Deschide sursa ↗"
+  ],
+  "Baureihe und Handbuchausgabe bestätigen": [
+    "Confirm series and manual edition",
+    "Confirmer la série et l’édition du manuel",
+    "Potwierdź serię i wydanie instrukcji",
+    "Confirmă seria și ediția manualului"
+  ],
+  "Am linken vorderen Türrahmen nachsehen.": [
+    "Check the front left door frame.",
+    "Vérifie le cadre de la porte avant gauche.",
+    "Sprawdź ramę lewych przednich drzwi.",
+    "Verifică rama ușii din stânga față."
+  ],
+  "Am rechten Türrahmen nachsehen.": [
+    "Check the right door frame.",
+    "Vérifie le cadre de porte droit.",
+    "Sprawdź prawą ramę drzwi.",
+    "Verifică rama ușii din dreapta."
+  ],
+  "Audi nennt die Stirnseite der Fahrertür oder die B-Säule daneben.": [
+    "Audi suggests the end face of the driver’s door or the adjacent B-pillar.",
+    "Audi indique le chant de la porte conducteur ou le montant central voisin.",
+    "Audi wskazuje krawędź drzwi kierowcy lub sąsiedni słupek B.",
+    "Audi indică muchia ușii șoferului sau montantul central alăturat."
+  ],
+  "VW empfiehlt bei Fahrzeugen mit Tankklappe auch einen Blick auf deren Innenseite.": [
+    "On vehicles with a fuel flap, VW also suggests checking inside it.",
+    "Sur les véhicules avec trappe à carburant, VW conseille aussi de vérifier son intérieur.",
+    "W autach z klapką paliwa VW zaleca też sprawdzić jej wewnętrzną stronę.",
+    "La modelele cu clapetă de carburant, VW recomandă și verificarea interiorului ei."
+  ],
+  "Keine Anleitung zu diesem Filter.": [
+    "No guide matches this filter.",
+    "Aucun guide pour ce filtre.",
+    "Brak instrukcji dla tego filtra.",
+    "Niciun ghid pentru acest filtru."
+  ],
+  "Weitere Grundlagen": [
+    "More basics",
+    "Autres bases",
+    "Więcej porad",
+    "Alte noțiuni de bază"
   ]
 }

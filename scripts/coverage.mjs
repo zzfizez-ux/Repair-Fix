@@ -1,0 +1,102 @@
+import { build } from "esbuild";
+import { readFileSync, writeFileSync } from "node:fs";
+import assert from "node:assert/strict";
+const built = await build({
+  stdin: {
+    contents:
+      'export * from "./app/careCatalog"; export * from "./app/data"; export {default as catalog} from "./app/example.json"',
+    resolveDir: process.cwd(),
+  },
+  bundle: true,
+  format: "esm",
+  write: false,
+});
+const {
+  vehicles,
+  editionsFor,
+  handbooks,
+  carBasics,
+  basics,
+  catalog,
+  expandGuides,
+} = await import(
+  "data:text/javascript;base64," +
+    Buffer.from(built.outputFiles[0].contents).toString("base64")
+);
+const checked = expandGuides(catalog);
+const report = [
+  "# Pkw-Grundlagen nach Marke",
+  "",
+  "Ein Haken bedeutet, dass die gemeinsame Sammlung erreichbar ist. Die Jahreszahlen rechts nennen ausschließlich vorhandene Einzelbelege. Leere Felder bleiben für die Handbuchprüfung offen. Freie Eingaben werden nicht mitgezählt.",
+  "",
+  "## Gemeinsam gepflegte Anleitungen",
+  "",
+  ...basics.map((g) => "- " + g.title),
+  ...carBasics.map((g) => "- [" + g.title + "](" + g.source + ")"),
+  "",
+];
+for (const brand of [
+  "Audi",
+  "BMW",
+  "Mercedes-Benz",
+  "Opel",
+  "Porsche",
+  "Smart",
+  "Volkswagen",
+  "Alpina",
+  "Maybach",
+  "Trabant",
+  "Wartburg",
+]) {
+  const models = vehicles[brand]
+    .split("|")
+    .filter((m) => !["R 1250 GS", "S 1000 RR"].includes(m));
+  report.push("## " + brand + " · " + models.length, "");
+  if (handbooks[brand])
+    report.push("[Herstellerportal](" + handbooks[brand] + ")", "");
+  for (const model of models) {
+    const years = [
+      ...new Set(
+        checked
+          .filter((g) => g.brand === brand && g.model === model)
+          .map((g) => g.year_start),
+      ),
+    ].sort();
+    const refs = [];
+    for (let year = 1886; year <= new Date().getFullYear(); year++)
+      for (const [series, issue, url, w, p] of editionsFor({
+        brand,
+        model,
+        year: String(year),
+      })) {
+        refs.push(
+          series +
+            " " +
+            issue +
+            " [Wischer](" +
+            url +
+            "#page=" +
+            w +
+            ") [Reifendruck](" +
+            url +
+            "#page=" +
+            p +
+            ")",
+        );
+      }
+    report.push(
+      "- [x] " +
+        model +
+        (years.length ? " · Katalog " + years.join(", ") : "") +
+        (refs.length ? " · " + refs.join(" · ") : ""),
+    );
+  }
+  report.push("");
+}
+const file = "redaktion/Grundlagen.md";
+if (process.argv.includes("--write")) writeFileSync(file, report.join("\n"));
+else
+  assert(
+    readFileSync(file, "utf8") === report.join("\n"),
+    "node scripts/coverage.mjs --write",
+  );

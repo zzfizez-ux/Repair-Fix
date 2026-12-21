@@ -1,4 +1,12 @@
 "use client";
+import { CareSketch } from "./CareSketch";
+import {
+  carBasics,
+  handbooks,
+  careFor,
+  pressureNote,
+  editionsFor,
+} from "./careCatalog";
 import { locales, Language } from "./locale";
 import { series } from "./Diagrams";
 import { useLayoutEffect, useEffect, useRef, useState } from "react";
@@ -76,7 +84,12 @@ export default function Home() {
   const [rawGuide, H] = useState(basics[0]),
     [step, S] = useState(0),
     [level, D] = useState(0);
+  const [freeBrand, free] = useState(false);
+  const [opEdition, setEdition] = useState("");
   const guide = localGuide(rawGuide);
+  const note = guide.id === "pressure" ? pressureNote(v, opEdition) : undefined;
+  const isBasic = carBasics.some((x) => x.id === guide.id);
+  const choices = editionsFor(v);
   const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const illustratedGuide =
@@ -236,6 +249,7 @@ export default function Home() {
     V({ ...v, [k]: x });
   }
   function search(category = -1) {
+    setEdition("");
     C(category);
     Q("");
     go("results");
@@ -243,6 +257,7 @@ export default function Home() {
   function reset() {
     I("");
     V(empty);
+    free(false);
     Custom(false);
     go("");
     document.querySelector("main")?.scrollIntoView();
@@ -271,7 +286,13 @@ export default function Home() {
       "step" +
       uid +
       g.id +
-      (g.illustration ? "|" + g.source + "|" + g.variant : "")
+      (g.illustration
+        ? "|" + g.source + "|" + g.variant
+        : g.id === "push" ||
+            g.id === "tabs" ||
+            carBasics.some((x) => x.id === g.id)
+          ? JSON.stringify([v.brand, v.model, v.year, opEdition])
+          : "")
     );
   }
   function open(g: Guide) {
@@ -304,21 +325,38 @@ export default function Home() {
             fold(field).includes(fold(word)),
         ),
       );
-  const candidates = all.filter(
+  const compatible = all.filter(
     (g) =>
       g.brand === v.brand &&
       g.model?.toLowerCase() === v.model.trim().toLowerCase() &&
       g.year_start! <= +v.year &&
-      g.year_end! >= +v.year &&
-      filter(g),
+      g.year_end! >= +v.year,
   );
+  const candidates = compatible.filter(filter);
   const matches = candidates.filter((g) => g.variant === v.variant);
+  const isBike =
+    ["Ducati", "Vespa", "KTM", "Triumph"].includes(v.brand) ||
+    ["R 1250 GS", "S 1000 RR"].includes(v.model);
+  const shared = isBike
+    ? []
+    : careFor(
+        v,
+        opEdition,
+        compatible.filter((g) => g.variant === v.variant),
+      );
+  const general = [...shared.filter((g) => !g.variant), ...basics].filter(
+    filter,
+  );
+  const specific = shared.filter((g) => g.variant && filter(g));
   const cards = (list: Guide[]) =>
     list.map((g) => (
       <button className="entry" key={g.id} onClick={() => open(g)}>
         <span>
           {tr(g.title)}
-          <small>{variant(g.variant) || tr(g.source)}</small>
+          <small>
+            {variant(g.variant) ||
+              (g.source.startsWith("https://") ? tr(g.tools) : tr(g.source))}
+          </small>
         </span>
         <ChevronRight />
       </button>
@@ -493,9 +531,38 @@ export default function Home() {
                 {(["brand", "model", "year"] as const).map((field, i) => (
                   <label key={field}>
                     {t[i + 10]}
-                    {i === 1 && custom ? (
+                    {i === 0 && freeBrand ? (
+                      <div className="freeBrand">
+                        <input
+                          autoFocus
+                          required
+                          maxLength={70}
+                          pattern=".*\S.*"
+                          id="brand"
+                          placeholder={tr("Andere Marke")}
+                          value={v.brand}
+                          onChange={(e) => {
+                            V({ ...empty, brand: e.target.value });
+                            I("");
+                          }}
+                        />
+                        <button
+                          type="button"
+                          aria-label={t[28]}
+                          onClick={() => {
+                            free(false);
+                            Custom(false);
+                            V(empty);
+                          }}
+                        >
+                          <X size={16} />
+                        </button>
+                      </div>
+                    ) : i === 1 && custom ? (
                       <input
-                        autoFocus
+                        autoFocus={!freeBrand}
+                        pattern=".*\S.*"
+                        maxLength={90}
                         required
                         placeholder={t[11]}
                         id="model"
@@ -513,7 +580,13 @@ export default function Home() {
                             const x = e.target.value;
                             I("");
                             if (i === 0) {
-                              Custom(!!x && !vehicles[x]);
+                              if (x === "*") {
+                                free(true);
+                                Custom(true);
+                                V(empty);
+                                return;
+                              }
+                              Custom(!!x && !Object.hasOwn(vehicles, x));
                               V({
                                 ...empty,
                                 ...((!v.brand || !vehicles[v.brand]) && v.engine
@@ -548,20 +621,27 @@ export default function Home() {
                           {(i === 0
                             ? [
                                 ...Object.keys(vehicles),
-                                ...(v.brand && !vehicles[v.brand]
+                                ...(v.brand && !Object.hasOwn(vehicles, v.brand)
                                   ? [v.brand]
                                   : []),
                               ]
                             : i === 1
-                              ? vehicles[v.brand]?.split("|")
-                              : Array.from({ length: 87 }, (_, i) =>
-                                  String(new Date().getFullYear() - i),
+                              ? Object.hasOwn(vehicles, v.brand)
+                                ? vehicles[v.brand].split("|")
+                                : []
+                              : Array.from(
+                                  { length: new Date().getFullYear() - 1885 },
+                                  (_, i) =>
+                                    String(new Date().getFullYear() - i),
                                 )
                           )?.map((x) => (
                             <option key={x} value={x}>
                               {tr(x)}
                             </option>
                           ))}
+                          {i === 0 && (
+                            <option value="*">{tr("Andere Marke")}</option>
+                          )}
                           {i === 1 && <option value="*">{t[36]}</option>}
                         </select>
                         <ChevronDown size={18} />
@@ -613,6 +693,7 @@ export default function Home() {
               className="example"
               onClick={() => {
                 I("");
+                free(false);
                 Custom(false);
                 V({
                   ...empty,
@@ -634,6 +715,17 @@ export default function Home() {
               <h2>{t[39]}</h2>
             </div>
             {cards(basics)}
+            <details className="moreCare">
+              <summary>
+                {tr("Weitere Grundlagen")} · {carBasics.length}
+              </summary>
+              <small>
+                {tr(
+                  "Allgemeine Schritte für Pkw. Prüfe Ausstattung und Herstellervorgaben vor dem Start.",
+                )}
+              </small>
+              {cards(carBasics)}
+            </details>
             <footer>
               Repair&amp;Fix · Beta{" "}
               <button onClick={() => go("glossary")}>{t[44]}</button>
@@ -656,6 +748,7 @@ export default function Home() {
               <Identify
                 apply={(choice) => {
                   I("");
+                  free(false);
                   Custom(!!choice.brand && !vehicles[choice.brand]);
                   V({ ...empty, ...choice });
                   go("");
@@ -734,6 +827,34 @@ export default function Home() {
                         {v.engine} · {tr("Motorisierung manuell prüfen")}
                       </small>
                     )}
+                    {Object.hasOwn(handbooks, v.brand) && !isBike && (
+                      <a
+                        className="manualHome"
+                        href={handbooks[v.brand]}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <BookOpen size={16} />
+                        {v.brand} · {tr("Betriebsanleitung suchen ↗")}
+                      </a>
+                    )}
+                    {choices.length > 0 && (
+                      <label>
+                        {tr("Baureihe und Handbuchausgabe bestätigen")}
+                        <select
+                          value={opEdition}
+                          onChange={(e) => setEdition(e.target.value)}
+                        >
+                          <option value="">{t[13]}</option>
+                          {choices.map(([model, y, url]) => (
+                            <option key={url} value={url}>
+                              {model} · {y}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                    )}
+                    {cards(specific)}
                     {candidates.length ? (
                       <>
                         <label>
@@ -763,7 +884,7 @@ export default function Home() {
                         )}
                       </>
                     ) : (
-                      <p>{t[32]}</p>
+                      !general.length && !specific.length && <p>{t[32]}</p>
                     )}
                     <div className="row">
                       <button onClick={() => go("edit")}>
@@ -778,9 +899,23 @@ export default function Home() {
                     {t[8]}
                   </button>
                 )}
-                <h3>{t[39]}</h3>
-                {cards(basics.filter(filter))}
-                {!basics.some(filter) && <p>–</p>}
+                {general.length > 0 ? (
+                  <>
+                    <h3>
+                      {isBike ? t[39] : tr("Pkw-Grundlagen")} · {general.length}
+                    </h3>
+                    {!isBike && (
+                      <small>
+                        {tr(
+                          "Allgemeine Schritte für Pkw. Prüfe Ausstattung und Herstellervorgaben vor dem Start.",
+                        )}
+                      </small>
+                    )}
+                    {cards(general)}
+                  </>
+                ) : (
+                  !complete && <p>{tr("Keine Anleitung zu diesem Filter.")}</p>
+                )}
                 <button onClick={() => search()}>{t[16]}</button>
               </>
             )}
@@ -794,11 +929,13 @@ export default function Home() {
                     className="entry"
                     onClick={() => {
                       I(c.id);
+                      free(false);
                       V(c.vehicle);
                       Custom(
-                        !vehicles[c.vehicle.brand]
-                          ?.split("|")
-                          .includes(c.vehicle.model),
+                        !Object.hasOwn(vehicles, c.vehicle.brand) ||
+                          !vehicles[c.vehicle.brand]
+                            ?.split("|")
+                            .includes(c.vehicle.model),
                       );
                       go("edit");
                     }}
@@ -880,10 +1017,23 @@ export default function Home() {
                 {!illustratedGuide && (
                   <>
                     <h2>{guide.title}</h2>
-                    <small>{guide.variant}</small>
+                    <small>
+                      {guide.variant || (isBasic ? tr("Pkw-Grundlagen") : "")}
+                    </small>
+                    <CareSketch id={guide.id} />
+                    {note && (
+                      <p className="sourcepage">
+                        {tr(note.label)}{" "}
+                        <a href={note.url} target="_blank" rel="noreferrer">
+                          {tr("Original öffnen ↗")}
+                        </a>
+                      </p>
+                    )}
                     {guide.source.startsWith("https://") ? (
                       <a target="_blank" rel="noreferrer" href={guide.source}>
-                        {tr("Herstellerhandbuch ↗")}
+                        {isBasic
+                          ? tr("Quelle öffnen ↗")
+                          : tr("Herstellerhandbuch ↗")}
                       </a>
                     ) : (
                       <small>{guide.source}</small>
@@ -937,6 +1087,8 @@ export default function Home() {
                 </select>
                 <progress value={step + 1} max={guide.steps.length} />
                 {step + 1} / {guide.steps.length}
+                <CareSketch id={guide.id} />
+                {step === 0 && note && <p>{tr(note.label)}</p>}
                 <h2>
                   {level
                     ? guide.steps[step]?.split(". ")[0]
@@ -981,7 +1133,7 @@ export default function Home() {
               <Toolbox
                 initialTab={panel === "glossary" ? 44 : 40}
                 t={t}
-                all={[...basics, ...matches]}
+                all={[...basics, ...shared, ...matches]}
                 open={open}
               />
             )}

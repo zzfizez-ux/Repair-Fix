@@ -1034,3 +1034,11 @@ article summary {
 .reviewList{max-height:42vh;overflow:auto;background:var(--bg);border-radius:12px;padding:12px}
 .reviewList input{position:sticky;top:0;background:var(--surface)}
 .reviewList details{font-size:14px;padding-bottom:10px;border-bottom:1px solid var(--edge)}
+.careSketch{display:block;width:100%;height:clamp(112px,20vh,170px);background:var(--bg);border:1px solid var(--edge);border-radius:15px;padding:12px;margin:14px 0}
+.moreCare summary,.manualHome{cursor:pointer;display:flex;align-items:center;gap:8px;color:var(--orange);font-weight:600;margin:16px 0}
+.moreCare summary::before{content:"+"}
+.moreCare[open] summary::before{content:"−"}
+.manualHome{font-size:14px;text-decoration:none}
+.freeBrand{position:relative}
+.freeBrand button{position:absolute;right:4px;bottom:5px;height:40px;width:32px;color:var(--muted)}
+.freeBrand input{padding-right:36px}

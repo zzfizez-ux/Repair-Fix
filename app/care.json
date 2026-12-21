@@ -1,0 +1,112 @@
+{
+  "pressure": {
+    "category": "Fahrwerk",
+    "source": "https://presse.adac.de/meldungen/adac-ev/technik/beim-reifenwechsel-richtig-druck-machen.html",
+    "text": [
+      "Reifendruck prüfen und anpassen",
+      "Reifenfüllgerät mit Manometer · Drucktabelle",
+      "Lies am Fahrzeug oder im Handbuch den Sollwert für Reifengröße, Achse und Beladung ab. Fehlt er, nicht schätzen.",
+      "Miss vor der Fahrt an kalten Reifen. Schraube die Ventilkappe ab und setze den Anschluss gerade und dicht auf.",
+      "Vergleiche in derselben Einheit. Korrigiere in kleinen Schritten und miss erneut. Lass bei warmen Reifen keine Luft ab.",
+      "Kappe aufschrauben und alle Räder prüfen. Bei erneutem Druckverlust stehen bleiben und Hilfe holen."
+    ]
+  },
+  "tread": {
+    "category": "Fahrwerk",
+    "source": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/reifen/sicherheit/reifenprofil/",
+    "text": [
+      "Profiltiefe der Reifen messen",
+      "Profiltiefenmesser · Taschenlampe",
+      "Parke eben und sichere das Auto gegen Wegrollen. Suche die breiten Hauptrillen zwischen den Profilblöcken.",
+      "Setze die Messfläche flach auf. Schiebe den Stift bis zum Rillengrund, neben den erhöhten Verschleißstegen.",
+      "Miss innen, mittig und außen an mehreren erreichbaren Stellen pro Reifen. Notiere jeweils den kleinsten Wert.",
+      "Vergleiche mit den örtlichen Vorgaben. Bei einseitigem Abrieb oder erreichten Verschleißstegen vor der Fahrt fachlich prüfen lassen."
+    ]
+  },
+  "sidewall": {
+    "category": "Fahrwerk",
+    "source": "https://www.michelin.de/auto/tipps/reifen-wechseln/beschaedigte-reifenflanke",
+    "text": [
+      "Reifen auf Schäden prüfen",
+      "Taschenlampe · optional Kamera",
+      "Sichere das geparkte Auto. Leuchte die sichtbaren Reifenflanken von der Felge bis zur Lauffläche ab.",
+      "Suche nach Beulen, Schnitten und sichtbaren Fasern. Stecken Fremdkörper im Reifen, lass sie stecken.",
+      "Bei Beulen, tiefen Schnitten oder Luftverlust nicht weiterfahren. Rufe Pannenhilfe. Eine Sichtprüfung erfasst keine inneren Schäden."
+    ]
+  },
+  "lights": {
+    "category": "Elektrik",
+    "source": "https://www.tuev-nord.de/de/dienstleistungen/pruefung-und-gutachten/lichttest/",
+    "text": [
+      "Außenbeleuchtung und Blinker testen",
+      "Zweite Person · Betriebsanleitung",
+      "Stelle das Auto abseits des Verkehrs ab und sichere es gegen Wegrollen. Der Motor bleibt aus.",
+      "Schalte Standlicht und Abblendlicht einzeln ein. Lass die zweite Person vorne, hinten und am Kennzeichen prüfen, welche Lampen leuchten.",
+      "Teste beide Blinker und die Warnblinkanlage. Drücke im Stand das Bremspedal und lass die Bremsleuchten von der Seite kontrollieren.",
+      "Schalte alles aus. Defekte vor der Fahrt beheben lassen. Die korrekte Scheinwerfereinstellung erfordert einen Lichttest."
+    ]
+  },
+  "rubber": {
+    "category": "Pflege",
+    "source": "https://presse.adac.de/regionalclubs/sachsen/gute-sicht.html",
+    "text": [
+      "Wischerblätter reinigen und prüfen",
+      "Weiches Tuch · Wasser · Handtuch",
+      "Prüfe im Handbuch, ob die Wischer eine Servicestellung brauchen. Vor dem Anfassen Wischer, Regensensor und Fahrzeug ausschalten.",
+      "Hebe nur frei bewegliche Arme an. Halte den Arm fest und schütze die Scheibe mit dem Handtuch.",
+      "Wische die Gummilippe sanft mit dem feuchten Tuch ab. Bei Rissen oder abgelösten Kanten das Blatt ersetzen.",
+      "Entferne das Handtuch und senke den Arm behutsam ab. Stelle die Wischer laut Handbuch zurück und teste auf nasser Scheibe."
+    ]
+  },
+  "washer": {
+    "category": "Wartung",
+    "source": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/wartung-inspektion/scheibenwischwasser-nachfuellen/",
+    "text": [
+      "Scheibenwaschwasser auffüllen",
+      "Passende Fertigmischung · sauberer Trichter",
+      "Sichere das Auto, schalte es aus und lass heiße Teile abkühlen. Halte Abstand zu Lüftern, die selbsttätig anlaufen können.",
+      "Suche den Einfüllstutzen laut Handbuch. Prüfe das Scheiben-Sprühsymbol. Bei unklarer Zuordnung keinen Deckel öffnen.",
+      "Verwende nur ein mit dem Rest verträgliches Mittel für die Außentemperatur. Bei gefrorener Anlage erst auftauen lassen.",
+      "Fülle langsam nach Herstellervorgabe auf. Schließe Deckel und Haube. Prüfe im Stand kurz das Sprühbild."
+    ]
+  },
+  "seal": {
+    "category": "Karosserie",
+    "source": "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/autoaufbereitung/",
+    "text": [
+      "Türdichtungen reinigen und pflegen",
+      "Weiche Tücher · freigegebene Gummipflege",
+      "Öffne die Tür und prüfe die umlaufende Dichtung auf Risse und lose Stellen. Ziehe sie nicht aus der Führung.",
+      "Entferne Schmutz mit einem feuchten Tuch. Wische auch die Kontaktfläche am Rahmen ab und trockne beides.",
+      "Falls freigegeben, trage die Pflege dünn auf glattes Gummi auf. Beflockte Flächen aussparen. Lass das Mittel nach Etikett einwirken."
+    ]
+  },
+  "push": {
+    "category": "Wartung",
+    "source": "Opel",
+    "text": [
+      "Frontwischer wechseln · Entriegelungstaste",
+      "Drücke die Taste am Anschluss. Nimm das alte Blatt ohne Gewalt ab.",
+      "Setze das neue Blatt leicht schräg an. Drücke es bis zum Einrasten ein und prüfe den Halt."
+    ]
+  },
+  "tabs": {
+    "category": "Wartung",
+    "source": "Opel",
+    "text": [
+      "Frontwischer wechseln · seitliche Rastnasen",
+      "Drücke beide seitlichen Arretierungen. Drehe das Blatt im rechten Winkel zum Arm und ziehe es nach oben ab.",
+      "Führe das neue Blatt im selben Winkel ein. Drehe es zurück und prüfe, ob beide Seiten eingerastet sind."
+    ]
+  },
+  "wiperCommon": {
+    "text": [
+      "Passende Frontwischer · dickes Handtuch",
+      "Vergleiche Baureihe und Anschluss mit der Abbildung im Handbuch. Nur bei gleicher Aufnahme fortfahren. Fahrzeug und Wischer ausschalten.",
+      "Hebe den Arm an, bis er selbst steht. Halte ihn fest und schütze die Scheibe mit dem Handtuch.",
+      "Entferne das Tuch und senke den Arm vorsichtig ab. Teste erst mit beiden Armen auf der nassen Scheibe."
+    ],
+    "source": "Opel",
+    "category": "Wartung"
+  }
+}
