@@ -68,5 +68,19 @@
   "smartWiper": "Frontwischer wechseln · Servicestellung",
   "towel": "Schütze die Scheibe mit einem Tuch. Entferne es vor dem Absenken.",
   "bmw": "Passender Innenraumfilter · Handschuhe · 8 mm",
-  "cayenne": "Passender Innenraumfilter · Handschuhe · T20 · 5,5 mm"
+  "cayenne": "Passender Innenraumfilter · Handschuhe · T20 · 5,5 mm",
+  "a4Open": "Schiebe den Beifahrersitz zurück. Löse die Befestigungen unter dem Handschuhfach und klappe die Verkleidung vorsichtig hoch. Nimm den Filterdeckel ab.",
+  "a4Close": "Lass den Deckel einrasten. Befestige die Verkleidung an allen Punkten und stelle den Sitz zurück.",
+  "pairTool": "Filterpaar · 13-mm-Nuss · Ratsche · Mikrofasertuch · Handschuhe",
+  "pairOpen": "Fotografiere beide Gehäuse. Löse an der Seite mit Klimasensoren die Befestigung mit der 13-mm-Nuss und öffne die Clips. Entriegle die Sensorstecker am Gehäuse, ziehe nie am Kabel.",
+  "pairOut": "Hebe den Deckel ab. Merke dir Seite und Luftstromrichtung des Filters und nimm ihn heraus. Wiederhole das Öffnen und Entnehmen am zweiten Gehäuse ohne Sensorstecker.",
+  "pairClean": "Schütze die Luftkanäle beim Reinigen mit dem Tuch. Entferne losen Schmutz und nimm das Tuch wieder heraus. Vergleiche beide Einsätze und beachte beim Einbau die jeweilige Seite.",
+  "pairClose": "Setze beide Deckel auf. Stecke die Sensoren wie auf dem Foto wieder an. Schließe alle Clips und sichere beide Deckel nach Herstellervorgabe. Prüfe Kabel und Stecker, räume Werkzeug weg und schließe die Haube.",
+  "aTool": "Innenraumfilter · flacher Schraubendreher · Handschuhe",
+  "aLift": "Falls nötig, löse den Filterrand vorsichtig mit der flachen Spitze wie im Bild. Nicht ins Gehäuse stechen.",
+  "aClose": "Lass den Deckel beidseitig einrasten. Entferne Werkzeug und Schutzabdeckung und schließe die Haube.",
+  "mbTool": "Innenraumfilter · Torx T20 · Kunststoffkeil · Handschuhe",
+  "mbOpen": "Entferne die Beifahrermatte. Hebe die innere Einstiegsleiste mit dem Kunststoffkeil an den Clips ab. Löse die Türdichtung nur im Arbeitsbereich und nimm die Seitenverkleidung ab.",
+  "mbSlide": "Löse die T20-Schrauben unter dem Handschuhfach. Stütze die Abdeckung und schiebe sie zur Seite, ohne Kabel zu spannen. Schiebe den Filterriegel wie abgebildet auf.",
+  "mbClose": "Schiebe den Riegel ganz zurück. Befestige die untere Abdeckung mit den T20-Schrauben. Setze Seitenverkleidung, Türdichtung und Einstiegsleiste ein. Prüfe den Sitz und lege die Matte zurück."
 }

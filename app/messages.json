@@ -4276,5 +4276,89 @@
     "CR2032",
     "CR2032",
     "CR2032"
+  ],
+  "Schiebe den Beifahrersitz zurück. Löse die Befestigungen unter dem Handschuhfach und klappe die Verkleidung vorsichtig hoch. Nimm den Filterdeckel ab.": [
+    "Move the passenger seat back. Release the fasteners under the glovebox and gently fold up the trim. Remove the filter cover.",
+    "Recule le siège passager. Libère les fixations sous la boîte à gants et relève doucement la garniture. Retire le couvercle du filtre.",
+    "Cofnij fotel pasażera. Zwolnij mocowania pod schowkiem i delikatnie odchyl osłonę do góry. Zdejmij pokrywę filtra.",
+    "Dă scaunul pasagerului în spate. Desfă prinderile de sub torpedou și ridică ușor panoul. Scoate capacul filtrului."
+  ],
+  "Lass den Deckel einrasten. Befestige die Verkleidung an allen Punkten und stelle den Sitz zurück.": [
+    "Snap the lid into place. Refit all trim fasteners and return the seat to its position.",
+    "Enclenche le couvercle. Remets toutes les fixations de la garniture et replace le siège.",
+    "Zatrzaśnij pokrywę. Zamocuj osłonę we wszystkich punktach i ustaw fotel jak wcześniej.",
+    "Fixează capacul până face clic. Prinde panoul în toate punctele și readu scaunul la loc."
+  ],
+  "Filterpaar · 13-mm-Nuss · Ratsche · Mikrofasertuch · Handschuhe": [
+    "Filter pair · 13 mm socket · ratchet · microfibre cloth · gloves",
+    "Deux filtres · douille de 13 mm · cliquet · chiffon microfibre · gants",
+    "Para filtrów · nasadka 13 mm · grzechotka · mikrofibra · rękawice",
+    "Două filtre · tubulară de 13 mm · clichet · lavetă din microfibră · mănuși"
+  ],
+  "Fotografiere beide Gehäuse. Löse an der Seite mit Klimasensoren die Befestigung mit der 13-mm-Nuss und öffne die Clips. Entriegle die Sensorstecker am Gehäuse, ziehe nie am Kabel.": [
+    "Photograph both housings. On the climate sensor side, release the fixing with the 13 mm socket and open the clips. Unlock the sensor plugs by their bodies, never pull the wires.",
+    "Photographie les deux boîtiers. Côté capteurs de climatisation, desserre la fixation avec la douille de 13 mm et ouvre les clips. Déverrouille les connecteurs en les tenant par le corps, sans tirer sur les fils.",
+    "Zrób zdjęcie obu obudów. Po stronie czujników klimatyzacji poluzuj mocowanie nasadką 13 mm i otwórz klipsy. Odblokuj wtyczki czujników, trzymając za obudowę, nigdy za przewody.",
+    "Fotografiază ambele carcase. Pe partea cu senzorii de climatizare, slăbește prinderea cu tubulara de 13 mm și deschide clemele. Deblochează mufele ținând de corpul lor, fără să tragi de fire."
+  ],
+  "Hebe den Deckel ab. Merke dir Seite und Luftstromrichtung des Filters und nimm ihn heraus. Wiederhole das Öffnen und Entnehmen am zweiten Gehäuse ohne Sensorstecker.": [
+    "Lift off the lid. Note the side and airflow direction of the filter and remove it. Repeat on the second housing without sensor plugs.",
+    "Enlève le couvercle. Note le côté et le sens du flux avant de retirer le filtre. Répète sur le second boîtier sans connecteurs.",
+    "Zdejmij pokrywę. Zapisz stronę i kierunek przepływu powietrza, wyjmij filtr. Powtórz przy drugiej obudowie bez wtyczek.",
+    "Ridică capacul. Notează partea și sensul fluxului de aer, apoi scoate filtrul. Repetă la a doua carcasă fără mufe."
+  ],
+  "Schütze die Luftkanäle beim Reinigen mit dem Tuch. Entferne losen Schmutz und nimm das Tuch wieder heraus. Vergleiche beide Einsätze und beachte beim Einbau die jeweilige Seite.": [
+    "Cover the air ducts with the cloth while cleaning. Remove loose dirt and the cloth. Compare both filters and fit each on its correct side.",
+    "Protège les conduits avec le chiffon. Retire les saletés puis le chiffon. Compare les deux filtres et respecte leur côté au montage.",
+    "Osłoń kanały szmatką. Usuń luźny brud i wyjmij szmatkę. Porównaj oba filtry i zamontuj każdy po właściwej stronie.",
+    "Acoperă canalele cu laveta. Îndepărtează murdăria și scoate laveta. Compară filtrele și montează fiecare filtru pe partea corectă."
+  ],
+  "Setze beide Deckel auf. Stecke die Sensoren wie auf dem Foto wieder an. Schließe alle Clips und sichere beide Deckel nach Herstellervorgabe. Prüfe Kabel und Stecker, räume Werkzeug weg und schließe die Haube.": [
+    "Refit both covers. Reconnect sensors as photographed. Close all clips and secure both covers to manufacturer specifications. Check wiring and plugs, clear tools and close the bonnet.",
+    "Replace les deux couvercles. Rebranche les capteurs comme sur la photo. Ferme les clips et fixe les couvercles selon le constructeur. Vérifie câbles et prises, range les outils et ferme le capot.",
+    "Załóż obie pokrywy. Podłącz czujniki jak na zdjęciu. Zamknij klipsy i zamocuj pokrywy według zaleceń producenta. Sprawdź przewody i wtyczki, usuń narzędzia i zamknij maskę.",
+    "Pune ambele capace. Reconectează senzorii conform fotografiei. Închide clemele și fixează capacele conform producătorului. Verifică firele și mufele, strânge sculele și închide capota."
+  ],
+  "Innenraumfilter · flacher Schraubendreher · Handschuhe": [
+    "Cabin filter · flat screwdriver · gloves",
+    "Filtre habitacle · tournevis plat · gants",
+    "Filtr kabinowy · płaski wkrętak · rękawice",
+    "Filtru de habitaclu · șurubelniță plată · mănuși"
+  ],
+  "Falls nötig, löse den Filterrand vorsichtig mit der flachen Spitze wie im Bild. Nicht ins Gehäuse stechen.": [
+    "If needed, ease the filter edge free with the flat tip as shown. Do not pierce the housing.",
+    "Si nécessaire, dégage doucement le bord du filtre avec la pointe plate comme illustré. Ne perce pas le boîtier.",
+    "W razie potrzeby delikatnie podważ krawędź filtra płaską końcówką jak na zdjęciu. Nie przebij obudowy.",
+    "Dacă este nevoie, desprinde ușor marginea filtrului cu vârful plat ca în imagine. Nu perfora carcasa."
+  ],
+  "Lass den Deckel beidseitig einrasten. Entferne Werkzeug und Schutzabdeckung und schließe die Haube.": [
+    "Clip the cover in on both sides. Remove tools and protective cover and close the bonnet.",
+    "Enclenche le couvercle des deux côtés. Retire outils et protection puis ferme le capot.",
+    "Zatrzaśnij pokrywę po obu stronach. Usuń narzędzia i osłonę ochronną, zamknij maskę.",
+    "Fixează capacul pe ambele părți. Îndepărtează sculele și protecția, apoi închide capota."
+  ],
+  "Innenraumfilter · Torx T20 · Kunststoffkeil · Handschuhe": [
+    "Cabin filter · Torx T20 · plastic trim wedge · gloves",
+    "Filtre habitacle · Torx T20 · levier plastique · gants",
+    "Filtr kabinowy · Torx T20 · plastikowy klin · rękawice",
+    "Filtru de habitaclu · Torx T20 · pană din plastic · mănuși"
+  ],
+  "Entferne die Beifahrermatte. Hebe die innere Einstiegsleiste mit dem Kunststoffkeil an den Clips ab. Löse die Türdichtung nur im Arbeitsbereich und nimm die Seitenverkleidung ab.": [
+    "Remove the passenger mat. Use the plastic wedge at the clips to lift the inner sill trim. Free the door seal only where needed and remove the side panel.",
+    "Retire le tapis passager. Soulève la garniture intérieure du seuil au niveau des clips avec le levier plastique. Dégage localement le joint de porte puis retire le panneau latéral.",
+    "Wyjmij dywanik pasażera. Unieś wewnętrzną listwę progu klinem przy klipsach. Zwolnij uszczelkę drzwi tylko w miejscu pracy i zdejmij boczną osłonę.",
+    "Scoate covorașul pasagerului. Ridică ornamentul interior al pragului cu pana în dreptul clemelor. Desprinde local garnitura ușii și scoate panoul lateral."
+  ],
+  "Löse die T20-Schrauben unter dem Handschuhfach. Stütze die Abdeckung und schiebe sie zur Seite, ohne Kabel zu spannen. Schiebe den Filterriegel wie abgebildet auf.": [
+    "Remove the T20 screws under the glovebox. Support the panel and move it aside without straining wires. Slide the filter latch open as shown.",
+    "Retire les vis T20 sous la boîte à gants. Soutiens le panneau et décale-le sans tendre les fils. Fais coulisser le verrou du filtre comme illustré.",
+    "Odkręć śruby T20 pod schowkiem. Podtrzymaj osłonę i odsuń ją bez napinania przewodów. Przesuń blokadę filtra jak na zdjęciu.",
+    "Desfă șuruburile T20 de sub torpedou. Susține panoul și mută-l lateral fără a întinde firele. Glisează blocajul filtrului ca în imagine."
+  ],
+  "Schiebe den Riegel ganz zurück. Befestige die untere Abdeckung mit den T20-Schrauben. Setze Seitenverkleidung, Türdichtung und Einstiegsleiste ein. Prüfe den Sitz und lege die Matte zurück.": [
+    "Slide the latch fully back. Secure the lower cover with the T20 screws. Refit side trim, door seal and sill trim. Check the fit and replace the mat.",
+    "Referme complètement le verrou. Fixe le cache inférieur avec les vis T20. Remets panneau latéral, joint de porte et seuil. Vérifie la tenue et repose le tapis.",
+    "Domknij blokadę. Przykręć dolną osłonę śrubami T20. Załóż panel boczny, uszczelkę drzwi i listwę progu. Sprawdź mocowanie i włóż dywanik.",
+    "Închide complet blocajul. Fixează capacul inferior cu șuruburile T20. Montează panoul lateral, garnitura și ornamentul pragului. Verifică fixarea și pune covorașul la loc."
   ]
 }

@@ -24,3 +24,7 @@ Kostenpflichtige Dienste bleiben deaktiviert. Vor einer kostenpflichtigen Änder
 ## Ausbau der Grundlagen
 
 Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](Grundlagen.md) verlinkt. Starthilfe beschränkt sich auf das Erkennen der Anschlüsse. Filter mit AUTODOC als Vergleichsquelle bleiben separat gekennzeichnet. Als Nächstes Herstellerbelege für die Filter suchen und weitere Befestigungsvarianten anhand der Originalabbildungen prüfen. Gemeinsame Schritte in app/service.json pflegen, Unterschiede in app/service.ts zuordnen und die Liste mit `node scripts/coverage.mjs --write` aktualisieren.
+
+### Innenraumfilter
+
+34 zusätzliche Ausführungen in zehn Modellreihen. Gemeinsame Zugänge werden in app/service.ts gruppiert. Separate Abläufe gelten unter anderem für die zwei Gehäuse im E60 und den Zugang über die Einstiegsleiste bei W204 und W212. Die Varianten sind Vergleichsfälle mit manueller Bestätigung. Neue Zuordnungen brauchen einen eigenen Bildvergleich, einen Test für widersprüchliche Fahrzeugdaten und einen Eintrag in der generierten Liste.

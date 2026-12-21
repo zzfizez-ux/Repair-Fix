@@ -168,7 +168,7 @@ for (const brand of core) {
         for (const invalid of [
           { year: String(profile.to + 1) },
           { year: String(profile.from - 1) },
-          { power: "Benzin" },
+          { power: profile.fuel === "Benzin" ? "Diesel" : "Benzin" },
           { model: "other" },
           { engine: "4.8" },
         ])
@@ -200,16 +200,57 @@ assert.equal(editionsChecked, 6);
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  13,
+  47,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
-assert.equal(profilesFor(golf).length, 2);
-assert.equal(profilesFor({ ...golf, engine: "1,6 TDI 110 kW" }).length, 0);
-assert.equal(profilesFor({ ...golf, engine: "2.0 TDI" }).length, 1);
+assert.equal(profilesFor(golf).length, 8);
+assert.equal(profilesFor({ ...golf, engine: "5G1 1,6 TDI 110 kW" }).length, 0);
+assert.equal(profilesFor({ ...golf, engine: "Variant 2.0 TDI" }).length, 1);
 assert(
   !careFor({ brand: "Mercedes-Benz" }, "", [
     { illustration: "wash-fill" },
   ]).some((g) => g.id === "washer"),
+);
+for (const [brand, model, year, engine, code] of [
+  ["Volkswagen", "Passat", "2016", "Variant 1,4 TSI", "3G5"],
+  ["Audi", "A4", "2013", "Avant 2.0 TDI 177 PS", "8K5"],
+  ["Audi", "A3", "2016", "Sportback 1.4 TFSI", "8VA"],
+  ["BMW", "1er", "2008", "118d", "E87"],
+  ["BMW", "3er", "2009", "320 i", "E90"],
+  ["BMW", "5er", "2004", "530i", "E60"],
+  ["Mercedes-Benz", "A-Klasse", "2009", "A180 CDI", "W169"],
+  ["Mercedes-Benz", "C-Klasse", "2012", "C 200 CDI", "204.001"],
+  ["Mercedes-Benz", "E-Klasse", "2012", "E250 CDI", "212.082"],
+]) {
+  const hits = profilesFor({ brand, model, year, engine });
+  assert.equal(hits.length, 1, engine);
+  assert(hits[0].label.includes(code));
+}
+assert.equal(
+  profilesFor({ ...golf, engine: "Variant 2.0 TDI", power: "Benzin" }).length,
+  0,
+);
+for (const engine of [
+  "Golf 6",
+  "Golf VIII",
+  "Variant 1.6 TSI",
+  "5G1 2.0 TDI 90 kW",
+  "5G1 Variant",
+])
+  assert.equal(profilesFor({ ...golf, engine }).length, 0, engine);
+assert.equal(
+  profilesFor({ brand: "BMW", model: "3er", year: "2009", engine: "F30 320d" })
+    .length,
+  0,
+);
+assert.equal(
+  profilesFor({
+    brand: "Audi",
+    model: "A4",
+    year: "2013",
+    engine: "B9 2.0 TDI",
+  }).length,
+  0,
 );
 for (const g of allCare) {
   assert(render(h(CareSketch, { id: g.id })).includes("svg"));

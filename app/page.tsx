@@ -91,7 +91,7 @@ export default function Home() {
   const note = guide.id === "pressure" ? pressureNote(v, opEdition) : undefined;
   const isBasic = carBasics.some((x) => x.id === guide.id);
   const choices = editionsFor(v);
-  const profiles = profilesFor(v);
+
   const comparison = guide.source.startsWith("https://club.autodoc.de/");
   const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
@@ -329,6 +329,12 @@ export default function Home() {
             fold(field).includes(fold(word)),
         ),
       );
+  const profiles = profilesFor(v);
+  const availableTitles = [
+    ...new Set(
+      profiles.flatMap((p) => p.guides.filter(filter).map((g) => tr(g.title))),
+    ),
+  ];
   const compatible = all.filter(
     (g) =>
       g.brand === v.brand &&
@@ -860,19 +866,22 @@ export default function Home() {
                         </select>
                       </label>
                     )}
-                    {profiles.length > 0 && (
+                    {availableTitles.length > 0 && (
                       <label>
                         {tr("Baureihe und Ausführung bestätigen")}
+                        <small>{availableTitles.join(" · ")}</small>
                         <select
-                          value={opEdition}
+                          value={specific.length ? opEdition : ""}
                           onChange={(e) => setEdition(e.target.value)}
                         >
                           <option value="">{t[13]}</option>
-                          {profiles.map((p) => (
-                            <option key={p.label} value={p.label}>
-                              {p.label}
-                            </option>
-                          ))}
+                          {profiles
+                            .filter((p) => p.guides.some(filter))
+                            .map((p) => (
+                              <option key={p.label} value={p.label}>
+                                {p.label}
+                              </option>
+                            ))}
                         </select>
                       </label>
                     )}
@@ -906,7 +915,9 @@ export default function Home() {
                         )}
                       </>
                     ) : (
-                      !general.length && !specific.length && <p>{t[32]}</p>
+                      !general.length &&
+                      !specific.length &&
+                      !availableTitles.length && <p>{t[32]}</p>
                     )}
                     <div className="row">
                       <button onClick={() => go("edit")}>
