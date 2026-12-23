@@ -1,5 +1,7 @@
 # Repair&Fix
 
+[Gesamtübersicht nach Marke, Modell und Baujahr](redaktion/Gesamtuebersicht.md) · [Jahresliste mit Werkzeug und Quellen](redaktion/Fahrzeuge.csv)
+
 Next.js und TypeScript mit Supabase. Frühe Beta für Fahrzeugauswahl, Serviceheft und Schrittansicht. Die Zahl der Modellvorschläge ist unabhängig von der Anzahl verfügbarer Anleitungen.
 
 ## GitHub Pages

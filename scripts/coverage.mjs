@@ -26,12 +26,21 @@ const {
     Buffer.from(built.outputFiles[0].contents).toString("base64")
 );
 const checked = expandGuides(catalog);
+const inventory = checked.map((g) => ({
+  brand: g.brand,
+  model: g.model,
+  from: g.year_start,
+  to: g.year_end,
+  label: g.variant,
+  guides: [g],
+  kind: "Mercedes-Handbuch",
+}));
 const matrix = new Map();
 const topics = ["due", "fuse", "coolant", "rear", "high"];
 const report = [
   "# Pkw-Grundlagen nach Marke",
   "",
-  "Ein Haken bedeutet, dass die gemeinsame Sammlung erreichbar ist. Die Jahreszahlen rechts nennen ausschließlich vorhandene Einzelbelege. Leere Felder bleiben für die Handbuchprüfung offen. Freie Eingaben werden nicht mitgezählt.",
+  "Ein Haken bedeutet, dass die gemeinsame Sammlung erreichbar ist. Die Zahlen rechts nennen Handbuchjahre oder Suchfenster für einzelne Ausführungen. Leere Felder bleiben für die Handbuchprüfung offen. Freie Eingaben werden nicht mitgezählt.",
   "",
   "Die Zeiträume sind Suchfenster. Auch bei Handbüchern sind abweichende Ausstattungen möglich. Externe Vergleichsquellen sind mit ihrer Domain angegeben. Ausführung und Zugang müssen am Fahrzeug bestätigt werden. Die Links führen zur jeweiligen Quelle.",
   "",
@@ -74,6 +83,7 @@ for (const brand of [
     for (let y = 1886; y <= new Date().getFullYear(); y++) {
       for (const p of profilesFor({ brand, model, year: String(y) })) {
         if (p.from !== y) continue;
+        inventory.push({ ...p, kind: "Ausführungsprofil" });
         if (p.litres) {
           const key = brand + " " + model + " · " + p.label.split(" · ")[0];
           const counts = matrix.get(key) || [0, ...topics.map(() => 0)];
@@ -88,13 +98,10 @@ for (const brand of [
             " (" +
             (p.from === p.to ? p.from : p.from + "–" + p.to) +
             ") " +
-            (p.litres ? "AUTODOC · Vergleich " : "") +
-            links(p.guides.slice(0, 1)) +
             p.guides
-              .slice(1)
               .map(
                 (g) =>
-                  " · [" +
+                  "[" +
                   g.title +
                   " · " +
                   new URL(g.source).hostname +
@@ -102,7 +109,7 @@ for (const brand of [
                   g.source +
                   ")",
               )
-              .join(""),
+              .join(" · "),
         );
       }
     }
@@ -112,6 +119,17 @@ for (const brand of [
         model,
         year: String(year),
       })) {
+        inventory.push({
+          brand,
+          model,
+          from: year,
+          to: year,
+          label: series + " · " + issue,
+          kind: "Opel-Handbuch",
+          guides: careFor({ brand, model, year: String(year) }, url, []).filter(
+            (g) => g.variant,
+          ),
+        });
         refs.push(
           series +
             " " +
@@ -142,7 +160,7 @@ const totals = [0, ...topics.map(() => 0)];
 const summary = [
   "## Wartung und Elektrik nach Ausführung",
   "",
-  "Die Zahlen zählen Fahrzeugvarianten im Filterkatalog, jede einmal für den angegebenen Zeitraum. Ein Strich bedeutet, dass es keine Zuordnung gibt. Bei Limousinen fehlt der Heckwischer häufig bauartbedingt. Die Spalte Sicherungen enthält auch Hinweise zum Auffinden des fahrzeugeigenen Plans.",
+  "Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für den angegebenen Zeitraum. Ein Strich bedeutet, dass es keine Zuordnung gibt. Bei Limousinen fehlt der Heckwischer häufig bauartbedingt. Die Spalte Sicherungen enthält auch Hinweise zum Auffinden des fahrzeugeigenen Plans.",
   "",
   "| Baureihe | Varianten | Serviceanzeige | Sicherungen | Kühlmittel | Heckwischer | Fernlicht |",
   "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
@@ -166,3 +184,150 @@ else
     readFileSync(file, "utf8") === report.join("\n"),
     "node scripts/coverage.mjs --write",
   );
+
+// Both exports use the same assignments as the vehicle selector.
+const makes = Object.keys(vehicles);
+const list = Object.entries(vehicles).flatMap(([brand, names]) =>
+  names.split("|").map((model) => ({ brand, model })),
+);
+const rowsFor = ({ brand, model }) =>
+  inventory.filter((p) => p.brand === brand && p.model === model);
+const covered = list.filter((m) => rowsFor(m).length);
+const lines = [
+  [
+    "Marke",
+    "Modell",
+    "Baujahr",
+    "Ausführung",
+    "Antrieb",
+    "Zuordnung",
+    "Bereich",
+    "Arbeit",
+    "Werkzeug / Material",
+    "Quelle",
+    "Druckseite",
+  ],
+];
+const table = [];
+const unique = new Set();
+for (const brand of makes) {
+  const models = covered.filter((m) => m.brand === brand);
+  if (!models.length) continue;
+  table.push(
+    "## " + brand,
+    "",
+    "| Modell | Baujahr | Ausführung | Arbeiten |",
+    "| --- | --- | --- | --- |",
+  );
+  for (const model of models) {
+    const groups = new Map();
+    for (const p of rowsFor(model).sort(
+      (a, b) => a.from - b.from || a.label.localeCompare(b.label, "de"),
+    )) {
+      assert(p.from && p.from <= p.to && p.guides.length);
+      const years = p.from === p.to ? p.from : p.from + "–" + p.to;
+      const key = [p.model, years, p.label].join(" | ");
+      if (!groups.has(key)) groups.set(key, new Set());
+      for (const g of p.guides) {
+        groups.get(key).add(g.title);
+        for (let year = p.from; year <= p.to; year++) {
+          const id = JSON.stringify([brand, p.model, year, p.label, g.title]);
+          assert(!unique.has(id), id);
+          unique.add(id);
+          lines.push([
+            brand,
+            p.model,
+            year,
+            p.label,
+            p.fuel || "",
+            p.kind,
+            g.category,
+            g.title,
+            g.tools,
+            g.source,
+            g.printed_page || "",
+          ]);
+        }
+      }
+    }
+    for (const [key, titles] of groups)
+      table.push("| " + key + " | " + [...titles].join(" · ") + " |");
+  }
+  table.push("", "[Zur Übersicht](#fahrzeugkatalog)", "");
+}
+assert.equal(
+  inventory.reduce((n, p) => n + p.guides.length * (p.to - p.from + 1), 0),
+  unique.size,
+);
+const overview = [
+  "# Fahrzeugkatalog",
+  "",
+  "[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)",
+  "",
+  "**" +
+    makes.length +
+    " Marken und " +
+    list.length +
+    " Modellnamen** stehen zur Auswahl. Für **" +
+    covered.length +
+    " Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.",
+  "",
+  "**" +
+    inventory.reduce((n, p) => n + p.guides.length, 0) +
+    " Zuordnungen** ergeben **" +
+    unique.size +
+    " Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.",
+  "",
+  "Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder die komplette Bauzeit noch die Passform für jedes Fahrzeug. Vor dem Start Baureihe, Karosserie, Motor und Abbildungen mit dem eigenen Fahrzeug abgleichen. Auch bei einer passenden Jahreszahl kann die Ausstattung abweichen.",
+  "",
+  "**Direkt zur Marke** · " +
+    [...new Set(covered.map((m) => m.brand))]
+      .map((b) => "[" + b + "](#" + b.toLowerCase() + ")")
+      .join(" · ") +
+    " · [Weitere Modelle](#weitere-modelle)",
+  "",
+  "## Gemeinsame Anleitungen",
+  "",
+  "Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfach. Spezifische Anleitungen können allgemeine Hinweise ersetzen.",
+  "",
+  ...basics.map((g) => "- " + g.title),
+  ...carBasics.map((g) => "- [" + g.title + "](" + g.source + ") (Pkw)"),
+  "",
+  ...table,
+  "## Weitere Modelle",
+  "",
+  "Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eingebbare Baujahre sind kein Nachweis für eine Anleitung.",
+  "",
+  "| Marke | Noch ohne eigene Zuordnung |",
+  "| --- | --- |",
+  ...makes.flatMap((b) => {
+    const names = list
+      .filter((m) => m.brand === b && !rowsFor(m).length)
+      .map((m) => m.model);
+    return names.length ? ["| " + b + " | " + names.join(", ") + " |"] : [];
+  }),
+  "",
+  "## Recherche und Pflege",
+  "",
+  "Die [Mercedes-Prüfliste](Modelle.md) und die [Recherche nach Arbeit](Arbeiten.md) enthalten auch offene Fundstellen. Sie zählen erst nach Übernahme in den ausgelieferten Katalog. Private Garagen, Community-Beiträge und unveröffentlichte Entwürfe bleiben außen vor.",
+  "",
+  "Mit `node scripts/coverage.mjs --write` beide Listen aktualisieren. `npm run check` prüft, ob die Dateien zum Katalog passen.",
+  "",
+];
+for (const [path, content] of [
+  ["redaktion/Gesamtuebersicht.md", overview.join("\n")],
+  [
+    "redaktion/Fahrzeuge.csv",
+    lines
+      .map((row) =>
+        row
+          .map((v) => '"' + String(v ?? "").replaceAll('"', '""') + '"')
+          .join(","),
+      )
+      .join("\n") + "\n",
+  ],
+]) {
+  if (process.argv.includes("--write")) writeFileSync(path, content);
+  else
+    assert(readFileSync(path, "utf8") === content, "Veraltete Datei " + path);
+}

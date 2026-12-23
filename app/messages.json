@@ -4948,5 +4948,125 @@
     "Replace le support encoche vers le haut. Fixe l’agrafe et le cache. Vérifie l’étanchéité, ferme le capot et fais contrôler le faisceau.",
     "Włóż uchwyt wycięciem do góry. Zabezpiecz zacisk i pokrywę. Sprawdź szczelność, zamknij maskę i zleć kontrolę świateł.",
     "Montează suportul cu crestătura în sus. Fixează clema și capacul. Verifică etanșarea, închide capota și cere verificarea fasciculului."
+  ],
+  "Schiebe den Beifahrersitz zurück. Löse die Befestigungen unter dem Handschuhfach und nimm die untere Verkleidung ab. Öffne den Filterdeckel wie abgebildet.": [
+    "Move the passenger seat back. Release the fasteners under the glovebox and remove the lower panel. Open the filter cover as shown.",
+    "Recule le siège passager. Libère les fixations sous la boîte à gants et retire le panneau inférieur. Ouvre le couvercle du filtre comme illustré.",
+    "Cofnij fotel pasażera. Zwolnij mocowania pod schowkiem i zdejmij dolny panel. Otwórz pokrywę filtra jak na ilustracji.",
+    "Dă scaunul pasagerului în spate. Desfă prinderile de sub torpedou și scoate panoul inferior. Deschide capacul filtrului ca în imagine."
+  ],
+  "Setze den Deckel in die Führungen und verriegle ihn. Befestige die Verkleidung und stelle den Sitz zurück.": [
+    "Fit the lid into the guides and lock it. Secure the panel and return the seat to its position.",
+    "Insère le couvercle dans les guides et verrouille-le. Fixe le panneau et replace le siège.",
+    "Wsuń pokrywę w prowadnice i zablokuj. Zamocuj panel i ustaw fotel jak wcześniej.",
+    "Pune capacul în ghidaje și blochează-l. Fixează panoul și readu scaunul la loc."
+  ],
+  "Öffne im Infotainment Menü, dann Fahrzeug und Status. Wähle Service und lies Ölwechsel und Inspektion getrennt ab.": [
+    "In the infotainment menu select Vehicle, then Status. Open Service and read oil change and inspection separately.",
+    "Dans le menu multimédia, sélectionne Véhicule puis Statut. Ouvre Service et consulte séparément vidange et inspection.",
+    "W menu multimediów wybierz Pojazd, następnie Status. Otwórz Serwis i sprawdź osobno wymianę oleju i przegląd.",
+    "În meniul multimedia selectează Vehicul, apoi Stare. Deschide Service și verifică separat schimbul de ulei și inspecția."
+  ],
+  "Nur beim flachen Schlüssel mit ausklappbarem Ring. Drücke die Entriegelung kurz und dann erneut, um den Notschlüssel herauszuziehen. Öffne damit den Deckel am Schlitz auf der Logoseite.": [
+    "Flat key with folding ring only. Press the release briefly and then again to remove the emergency key. Use it in the slot to lift the cover on the logo side.",
+    "Clé plate à anneau pliant uniquement. Presse brièvement le verrou puis de nouveau pour extraire la clé de secours. Utilise-la dans la fente côté logo pour ouvrir le cache.",
+    "Tylko płaski klucz z odchylanym uchwytem. Naciśnij krótko blokadę, potem ponownie, aby wyciągnąć klucz awaryjny. Otwórz nim pokrywę w szczelinie po stronie logo.",
+    "Doar cheia plată cu inel rabatabil. Apasă scurt butonul, apoi din nou ca să scoți cheia de urgență. Deschide cu ea capacul prin fanta de pe partea cu sigla."
+  ],
+  "Notiere Typ, Spannung und Polung der alten Zelle. Ersetze sie nur bei eindeutiger Markierung durch eine identische Zelle in gleicher Lage.": [
+    "Note the old cell’s type, voltage and polarity. Only if the markings are clear, fit an identical cell in the same orientation.",
+    "Note type, tension et polarité de la pile. Si le marquage est clair, insère une pile identique dans le même sens.",
+    "Zapisz typ, napięcie i biegunowość. Tylko przy czytelnym oznaczeniu włóż identyczną baterię tak samo.",
+    "Notează tipul, tensiunea și polaritatea. Numai dacă marcajul este clar, introdu o baterie identică în aceeași poziție."
+  ],
+  "Typgleiche Knopfzelle · Notschlüssel": [
+    "Matching cell · emergency key",
+    "Pile identique · clé de secours",
+    "Identyczna bateria · klucz awaryjny",
+    "Baterie identică · cheie de urgență"
+  ],
+  "Drücke CAR. Öffne Fahrzeugsysteme, dann Service & Kontrolle und Serviceintervalle.": [
+    "Press CAR. Open Car systems, then Servicing & checks and Service intervals.",
+    "Appuie sur CAR. Ouvre Systèmes du véhicule, puis Entretien et contrôles et Intervalles d’entretien.",
+    "Naciśnij CAR. Otwórz Systemy pojazdu, następnie Serwis i kontrola oraz Okresy serwisowe.",
+    "Apasă CAR. Deschide Sisteme vehicul, apoi Service și verificări și Intervale de service."
+  ],
+  "Bei geschlossener Haube die Wischer ausschalten. Unter CAR, Fahrzeugsysteme, Service & Kontrolle die Wischerwechselposition aktivieren. Stillstand abwarten und Zündung ausschalten.": [
+    "With bonnet closed, turn wipers off. In CAR, Car systems, Servicing & checks, enable Wiper change position. Wait for movement to stop and turn off ignition.",
+    "Capot fermé, coupe les essuie-glaces. Dans CAR, Systèmes du véhicule, Entretien et contrôles, active la position de remplacement. Attends l’arrêt puis coupe le contact.",
+    "Przy zamkniętej masce wyłącz wycieraczki. W CAR, Systemy pojazdu, Serwis i kontrola włącz pozycję wymiany wycieraczek. Poczekaj na zatrzymanie i wyłącz zapłon.",
+    "Cu capota închisă oprește ștergătoarele. În CAR, Sisteme vehicul, Service și verificări activează poziția de schimb. Așteaptă oprirea și taie contactul."
+  ],
+  "Prüfe Typ und Spannung der alten Zelle. Nur bei Plus nach unten eine identische Zelle so einsetzen. Halter einrasten und Notschlüssel zurückstecken.": [
+    "Check type and voltage. Only if positive faces down, fit an identical cell that way. Click the tray in and refit the emergency key.",
+    "Vérifie type et tension. Uniquement si le positif est en bas, insère une pile identique dans ce sens. Enclenche le tiroir et remets la clé de secours.",
+    "Sprawdź typ i napięcie. Tylko jeśli plus jest na dole, włóż taką samą baterię w tym położeniu. Zatrzaśnij uchwyt i włóż klucz awaryjny.",
+    "Verifică tipul și tensiunea. Doar dacă plusul este în jos, pune o baterie identică în aceeași poziție. Fixează sertarul și introdu cheia de urgență."
+  ],
+  "Wähle im iDrive Fahrzeuginfo, Fahrzeugstatus und Servicebedarf. Öffne einen Eintrag für die Details.": [
+    "In iDrive select Vehicle info, Vehicle status and Service required. Open an item for details.",
+    "Dans iDrive, choisis Infos véhicule, Statut véhicule puis Besoins d’entretien. Ouvre une ligne pour les détails.",
+    "W iDrive wybierz Informacje o pojeździe, Status pojazdu i Potrzeby serwisowe. Otwórz pozycję, aby zobaczyć szczegóły.",
+    "În iDrive alege Informații vehicul, Stare vehicul și Necesar service. Deschide o intrare pentru detalii."
+  ],
+  "Suche die Belegung bei den Sicherungen im Gepäckraum. Vergleiche die Abbildung und den Plan deines Fahrzeugs.": [
+    "Find the chart by the fuses in the luggage compartment. Compare the picture with your vehicle’s chart.",
+    "Cherche le plan près des fusibles du coffre. Compare l’illustration avec le plan du véhicule.",
+    "Znajdź schemat przy bezpiecznikach w bagażniku. Porównaj ilustrację ze schematem auta.",
+    "Caută schema lângă siguranțele din portbagaj. Compară imaginea cu schema vehiculului."
+  ],
+  "Entriegle den integrierten Schlüssel. Drücke damit die Raste am Batteriefach wie abgebildet ein und nimm den Deckel ab. Versiegelte Gehäuse nicht öffnen.": [
+    "Release the integrated key. Use it to press the battery latch as shown and remove the lid. Never open sealed cases.",
+    "Libère la clé intégrée. Presse avec elle le verrou du compartiment comme illustré et retire le cache. N’ouvre pas les boîtiers scellés.",
+    "Wyjmij wbudowany klucz. Naciśnij nim zatrzask jak na rysunku i zdejmij pokrywę. Nie otwieraj zgrzewanej obudowy.",
+    "Eliberează cheia integrată. Apasă cu ea clema ca în imagine și scoate capacul. Nu deschide carcase sigilate."
+  ],
+  "Suche am Sicherungskasten im Kofferraum die seitliche Aussparung mit dem Belegungsplan.": [
+    "Look for the chart in the side recess of the boot fuse box.",
+    "Cherche le plan dans le renfoncement latéral du boîtier de fusibles du coffre.",
+    "Szukaj schematu we wnęce z boku skrzynki bezpieczników w bagażniku.",
+    "Caută schema în locașul lateral al cutiei de siguranțe din portbagaj."
+  ],
+  "Der Plan sitzt unten rechts am Deckel des Sicherungskastens im Beifahrerfußraum. Vergleiche Position 4 in der Abbildung.": [
+    "The chart is at the bottom right of the fuse box cover in the passenger footwell. Compare item 4 in the picture.",
+    "Le plan est en bas à droite du cache des fusibles aux pieds du passager. Compare le repère 4 sur le dessin.",
+    "Schemat jest u dołu po prawej na pokrywie skrzynki przy nogach pasażera. Porównaj pozycję 4 na rysunku.",
+    "Schema se află jos în dreapta pe capacul siguranțelor de la picioarele pasagerului. Compară poziția 4 din imagine."
+  ],
+  "Öffne im Bordcomputer das Menü Service und bestätige es. Wähle ASSYST PLUS und öffne die Anzeige für den nächsten Termin.": [
+    "Open and confirm Service in the instrument display. Select ASSYST PLUS to view the next service date.",
+    "Ouvre et confirme Service dans l’ordinateur de bord. Choisis ASSYST PLUS pour afficher la prochaine échéance.",
+    "W komputerze pokładowym otwórz i zatwierdź Serwis. Wybierz ASSYST PLUS, aby zobaczyć następny termin.",
+    "Deschide și confirmă Service în computerul de bord. Alege ASSYST PLUS pentru următorul termen."
+  ],
+  "Drehe das Blatt bis zum Anschlag vom Arm weg. Öffne den Schieber in Pfeilrichtung und nimm das Blatt ab. Setze das neue Blatt wie abgebildet ein und verriegle den Schieber vollständig.": [
+    "Pivot the blade away from the arm to the stop. Open the slider as shown and remove the blade. Fit the new one as illustrated and fully lock the slider.",
+    "Écarte le balai du bras jusqu’en butée. Ouvre le curseur selon la flèche et retire le balai. Insère le neuf comme illustré et verrouille le curseur à fond.",
+    "Odchyl pióro od ramienia do oporu. Otwórz suwak zgodnie ze strzałką i zdejmij pióro. Załóż nowe jak na rysunku i zamknij suwak do końca.",
+    "Rotește lamela până la opritor. Deschide glisorul în sensul săgeții și scoate lamela. Montează lamela nouă ca în imagine și blochează complet glisorul."
+  ],
+  "Ziehe den Notschlüssel heraus. Halte den Entriegelungsknopf ganz gedrückt, schiebe den Deckel in Pfeilrichtung und ziehe das Batteriefach heraus.": [
+    "Remove the emergency key. Hold the release button fully down, slide the cover as shown and pull out the battery tray.",
+    "Retire la clé de secours. Maintiens le bouton enfoncé à fond, fais glisser le cache selon la flèche et retire le tiroir.",
+    "Wyjmij klucz awaryjny. Wciśnij przycisk do końca, przesuń pokrywę zgodnie ze strzałką i wysuń szufladkę.",
+    "Scoate cheia de urgență. Ține butonul apăsat complet, glisează capacul în sensul săgeții și extrage sertarul."
+  ],
+  "Schiebe das Fach zurück, raste den Deckel ein und stecke den Notschlüssel zurück.": [
+    "Slide the tray back, snap the cover shut and refit the emergency key.",
+    "Replace le tiroir, enclenche le cache et remets la clé de secours.",
+    "Wsuń szufladkę, zatrzaśnij pokrywę i włóż klucz awaryjny.",
+    "Introdu sertarul, fixează capacul și pune cheia de urgență la loc."
+  ],
+  "Nur beim Deckel mit T25 und ohne zu lösende Schläuche. Löse die Schrauben und hebe den Deckel leicht an. Entnimm den Filter. Schütze die Ansaugöffnung von außen mit dem Tuch und entferne losen Schmutz.": [
+    "Only for a T25 cover with no hoses to disconnect. Undo screws, lift the lid slightly and remove the filter. Cover the intake externally with the cloth and remove loose dirt.",
+    "Uniquement pour couvercle T25 sans flexible à débrancher. Dévisse, soulève légèrement le couvercle et retire le filtre. Protège l’entrée avec le chiffon par l’extérieur et retire les saletés.",
+    "Tylko pokrywa T25 bez konieczności odłączania węży. Odkręć śruby, lekko unieś pokrywę i wyjmij filtr. Osłoń wlot szmatką od zewnątrz i usuń luźny brud.",
+    "Doar capac T25 fără furtunuri de deconectat. Desfă șuruburile, ridică puțin capacul și scoate filtrul. Protejează admisia la exterior cu laveta și îndepărtează murdăria."
+  ],
+  "Setze den Deckel gerade auf und befestige die T25-Schrauben nach Herstellervorgabe.": [
+    "Refit the lid squarely and secure the T25 screws to manufacturer specifications.",
+    "Repose le couvercle bien droit et serre les vis T25 selon le constructeur.",
+    "Ustaw pokrywę prosto i dokręć śruby T25 zgodnie z zaleceniami producenta.",
+    "Așază capacul drept și strânge șuruburile T25 conform producătorului."
   ]
 }

@@ -348,7 +348,13 @@ export default function Home() {
       g.year_start! <= +v.year &&
       g.year_end! >= +v.year,
   );
-  const candidates = compatible.filter(filter);
+  const candidates = compatible.filter(
+    (g) =>
+      !(
+        g.variant?.startsWith("S205 ") &&
+        /w205|limousine|sedan/i.test(v.engine || "")
+      ) && filter(g),
+  );
   const matches = candidates.filter((g) => g.variant === v.variant);
   const isBike =
     ["Ducati", "Vespa", "KTM", "Triumph"].includes(v.brand) ||
@@ -892,7 +898,7 @@ export default function Home() {
                       </label>
                     )}
                     {cards(specific)}
-                    {candidates.length ? (
+                    {candidates.length && !specific.length ? (
                       <>
                         <label>
                           {tr("Fahrzeugvariante")}

@@ -163,6 +163,32 @@ const intakeSteps = [
   t.reconnect,
   t.endBox,
 ];
+const seriesSources = {
+  r0: "https://club.autodoc.de/pdf-manuals/club/vw/golf-vi-schragheck-5k1/pollen-filter/pdf/DE-anleitung-vw-golf-vi-schragheck-5k1-innenraumfilter-wechseln.pdf",
+  r1: "https://club.autodoc.de/pdf-manuals/club/vw/golf-viii-schragheck-cd1/air-filter/pdf/DE-anleitung-vw-golf-viii-schragheck-cd1-luftfilter-wechseln.pdf",
+  r2: "https://club.autodoc.de/pdf-manuals/club/b7/saloon-362/pollen-filter/pdf/DE-anleitung-vw-passat-b7-limousine-innenraumfilter-wechseln.pdf",
+  a9: "https://club.autodoc.de/pdf-manuals/club/vw/passat-b7-limousine-362/wiper-blades/pdf/DE-anleitung-vw-passat-b7-limousine-362-scheibenwischer-vorne-wechseln.pdf",
+  a10: "https://club.autodoc.de/pdf-manuals/club/6-5k1/hatchback/front-wiper-blades/pdf/DE-anleitung-vw-golf-6-scheibenwischer-vorne-wechseln.pdf",
+  j0: "https://club.autodoc.de/pdf-manuals/club/vw/golf-vi-schragheck-5k1/air-filter/pdf/DE-anleitung-vw-golf-vi-schragheck-5k1-luftfilter-wechseln.pdf",
+  j1: "https://club.autodoc.de/pdf-manuals/club/b7/saloon-362/air-filter/pdf/DE-anleitung-vw-passat-b7-limousine-luftfilter-wechseln.pdf",
+  b2: "https://www.youtube.com/watch?v=p8ISndGZ8JI",
+  y6: "https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-volkswagen/",
+  s3: "https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00513.htm",
+  a0: "https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00205.htm",
+  a1: "https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00505.htm",
+  a2: "https://www.manualesaudi.com/AudiA6/AudiA62015/en_GB/onboard/o_m00564.htm",
+  a3: "https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00157.htm",
+  s4: "https://www.kfz-handbuch.de/bmw/3er-reihe/f30-f31-f34-f80/6515bb0515727819985408?p=89",
+  s5: "https://www.kfz-handbuch.de/bmw/5er-reihe/f07-f10-f10m-f11-facelift/65b65ff723164689799093?p=94",
+  a4: "https://www.kfz-handbuch.de/bmw/3er-reihe/f30-f31-f34-f80/6515bb0515727819985408?p=228",
+  a6: "https://www.kfz-handbuch.de/bmw/3er-reihe/f30-f31-f34-f80/6515bb0515727819985408?p=239",
+  j2: "https://www.kfz-handbuch.de/bmw/3er-reihe/f30-f31-f34-f80/6515bb0515727819985408?p=33",
+  j3: "https://www.kfz-handbuch.de/bmw/5er-reihe/f07-f10-f10m-f11-facelift/65b65ff723164689799093?p=33",
+  y7: "https://www.kfz-handbuch.de/bmw/5er-reihe/f07-f10-f10m-f11-facelift/65b65ff723164689799093?p=256",
+  s6: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-mt/pdf/mercedes-a-class-hatchback-2015-june-w176-owners-manual-1.pdf",
+  s7: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-c-class-saloon-2014-may-w205-comand-owners-manual-1.pdf",
+  s8: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-e-class-saloon-2018-march-w213-comand-owners-manual-1.pdf",
+};
 function extras(label: string): Guide[] {
   const [body, engine] = label.split(" · ");
   const rows: Guide[] = [];
@@ -210,7 +236,72 @@ function extras(label: string): Guide[] {
       guide(label, url, "intake", t.intake, t.intakeTool, intakeSteps, "Motor"),
     );
   const book = (url: string, p: number) => url + "#page=" + p;
+  const b = seriesSources;
   switch (body) {
+    case "Golf VI 5K1":
+    case "Passat B7 362": {
+      const golf = body.startsWith("Golf");
+      rows.push(
+        cabin(label, book(golf ? b.r0 : b.r2, 2), t.filterTool, [
+          t.fit,
+          t.vwFoot,
+          t.airflow,
+          t.insert,
+          t.vwEnd,
+          t.fan,
+        ]),
+      );
+      front(book(golf ? b.a10 : b.a9, 2), t.position, t.passClip, t.passTool);
+      if (golf)
+        rows.push(
+          guide(
+            label,
+            book(b.j0, 2),
+            "intake",
+            t.air,
+            t.tool27,
+            [t.fit, t.cool, t.t27, t.seal, t.fasten, t.endBox],
+            "Motor",
+          ),
+        );
+      else if (engine.includes("TDI"))
+        rows.push(
+          guide(
+            label,
+            book(b.j1, 2),
+            "intake",
+            t.intake,
+            t.intakeTool,
+            [t.fit, t.cool, t.vwT25, t.seal, t.tight25, t.endBox],
+            "Motor",
+          ),
+        );
+      break;
+    }
+    case "Golf VIII CD1":
+      intake(book(b.r1, 2));
+      key(b.y6, t.sameTool, t.g8Key, t.sameCell, t.closeKey);
+      break;
+    case "A6 C7 4G2":
+      key(b.a3, t.matchCell, t.drawer, t.a6Cell);
+      front(b.a0, t.audioArm, t.clip);
+      break;
+    case "F30":
+    case "F10":
+      key(body === "F30" ? b.j2 : b.j3, t.sameTool, t.fKey, t.up, t.closeKey);
+      break;
+    case "W176":
+      key(book(b.s6, 89), "CR2025", t.mbKey, t.up, t.closeKey);
+      break;
+    case "W205":
+      key(book(b.s7, 97), "CR2025", t.mbKey, t.up, t.closeKey);
+      front(book(b.s7, 149), t.position, t.slide);
+      break;
+    case "W213":
+      key(book(b.s8, 72), "CR2032", t.slideKey, t.sameCell, t.slideClose);
+      front(book(b.s8, 145), t.position, t.slide);
+      break;
+
     case "Golf VII Variant BA5":
     case "Golf VII 5G1":
       key(sources.golf, t.flipTool, t.pry, t.flipIn);
@@ -426,7 +517,41 @@ function maintenance(label: string, body: string): Guide[] {
       ),
     );
   const r = maintenanceSources;
+  const b = seriesSources;
   switch (body) {
+    case "Golf VIII CD1":
+      due(b.b2, t.g8Menu);
+      break;
+    case "A6 C7 4G2":
+      due(b.s3, t.audio);
+      fluid(b.a1, t.external);
+      fuse(b.a2, t.a4Fuse);
+      break;
+    case "F30":
+      due(b.s4, t.idrive);
+      fuse(b.a6, t.trunk);
+      fluid(b.a4, t.external);
+      break;
+    case "F10":
+      due(b.s5, t.idrive);
+      fuse(b.y7, t.trunk);
+      break;
+    case "W176":
+      due(page(b.s6, 331), t.assyst);
+      fuse(page(b.s6, 359), t.aMap);
+      fluid(page(b.s6, 329), t.cap, t.bar);
+      back(page(b.s6, 135), t.twoClip);
+      break;
+    case "W205":
+    case "W213": {
+      const c = body === "W205",
+        url = c ? b.s7 : b.s8;
+      due(page(url, c ? 398 : 392), t.newAssyst);
+      fuse(page(url, 429), t.mbMap);
+      fluid(page(url, c ? 396 : 398), t.cap, t.bar);
+      break;
+    }
+
     case "Golf VII 5G1":
     case "Golf VII Variant BA5":
       due(page(r.golf, 11), t.vwMenu);
@@ -514,6 +639,28 @@ type Car = {
   engine?: string;
   variant?: string;
 };
+function series(
+  brand: string,
+  model: string,
+  body: string,
+  from: number,
+  to: number,
+  petrol: string[],
+  diesel: string[],
+) {
+  return [...petrol, ...diesel].map((engine) =>
+    profile(
+      brand,
+      model,
+      from,
+      to,
+      body + " · " + engine,
+      engine.match(/\d\.\d/)![0],
+      () => [],
+      petrol.includes(engine) ? "Benzin" : "Diesel",
+    ),
+  );
+}
 function profile(
   brand: string,
   model: string,
@@ -812,18 +959,75 @@ const profiles = [
     rear(label, smart + 95, t.twin),
   ]),
   ...additions,
+  ...series(
+    "Volkswagen",
+    "Golf",
+    "Golf VI 5K1",
+    2010,
+    2011,
+    ["1.4 TSI"],
+    ["1.6 TDI", "2.0 TDI"],
+  ),
+  ...series(
+    "Volkswagen",
+    "Passat",
+    "Passat B7 362",
+    2011,
+    2013,
+    ["1.4 TSI"],
+    ["1.6 TDI", "2.0 TDI"],
+  ),
+  ...series("Volkswagen", "Golf", "Golf VIII CD1", 2021, 2023, [], ["2.0 TDI"]),
+  ...series("Audi", "A6", "A6 C7 4G2", 2014, 2015, [], ["2.0 TDI", "3.0 TDI"]),
+  ...series(
+    "BMW",
+    "3er",
+    "F30",
+    2013,
+    2015,
+    ["320i 2.0"],
+    ["318d 2.0", "320d 2.0"],
+  ),
+  ...series("BMW", "5er", "F10", 2014, 2016, [], ["520d 2.0", "530d 3.0"]),
+  ...series(
+    "Mercedes-Benz",
+    "A-Klasse",
+    "W176",
+    2015,
+    2016,
+    ["A 180 1.6", "A 200 1.6"],
+    [],
+  ),
+  ...series(
+    "Mercedes-Benz",
+    "C-Klasse",
+    "W205",
+    2014,
+    2017,
+    ["C 180 1.6", "C 200 2.0"],
+    [],
+  ),
+  ...series(
+    "Mercedes-Benz",
+    "E-Klasse",
+    "W213",
+    2017,
+    2018,
+    ["E 200 2.0"],
+    ["E 220 d 2.0"],
+  ),
 ];
 export function profilesFor(v: Car) {
   const motor = [v.engine, v.variant]
     .join(" ")
     .replaceAll(",", ".")
     .toLowerCase()
-    .replace(/\b([ace])\s*(\d{3})\s*cdi/g, "$1 $2 cdi")
-    .replace(/\b(\d{3})\s+([di])\b/g, "$1$2");
+    .replace(/\b([ace])\s*(\d{3})(?=\b|d\b|cdi\b)/g, "$1 $2 ")
+    .replace(/\b([135]\d{2})\s+([di])\b/g, "$1$2");
   const sizes = motor.match(/\b\d\.\d\b/g) || [];
   const codes =
     motor.match(
-      /\b(?:[efgws]\d{2,3}|b[6789]|8[vp]|5g1|[135]\d\d[di]|[ace] \d{3}|\d{3}\.\d{3}|8v[a-z]|8k\d|3g\d|5g1|ba5|avant|touring|sportback|variant|4matic|quattro|4motion|xdrive)\b/g,
+      /\b(?:[efgws]\d{2,3}|b[6789]|8[vp]|5k1|cd1|4g2|c[678]|362|[135]\d\d[di]|[ace] \d{3}|\d{3}\.\d{3}|8v[a-z]|8k\d|3g\d|5g1|ba5|avant|touring|sportback|variant|4matic|quattro|4motion|xdrive)\b/g,
     ) || [];
   return profiles.filter((p) => {
     if (
@@ -841,22 +1045,28 @@ export function profilesFor(v: Car) {
     if (/tdi|cdi|diesel/.test(motor) && p.fuel !== "Diesel") return false;
     if (/elektro|electric/.test(motor) && p.fuel !== "Elektro") return false;
     const label = p.label.toLowerCase();
-    if (
-      /\b(?:golf|passat)\s+(?:[45678]|v|vi|vii|viii)\b/.test(motor) &&
-      !/golf (?:7|vii)\b|passat 8\b/.test(motor)
-    )
-      return false;
-
+    const generation = motor.match(
+      /\b(golf|passat)\s+(?:b)?(iv|viii|vii|vi|v|[45678])\b/,
+    );
+    if (generation) {
+      const [, model, number] = generation;
+      const expected =
+        model === "golf"
+          ? ["", "", "", "", "iv", "v", "vi", "vii", "viii"][+number] || number
+          : "b" + number;
+      if (!label.startsWith(model + " " + expected + " ")) return false;
+    }
+    if (/\b[ace] \d{3}\s*d\b/.test(motor) && p.fuel !== "Diesel") return false;
     if (
       /limousine|sedan/.test(motor) &&
-      /variant|avant|touring|sportback|5g1|e87/.test(label)
+      /variant|avant|touring|sportback|5g1|5k1|cd1|w176|e87/.test(label)
     )
       return false;
     if (/kombi|estate/.test(motor) && !/variant|avant|touring/.test(label))
       return false;
     if (
       /schrägheck|hatchback/.test(motor) &&
-      !/sportback|5g1|e87|w169/.test(label)
+      !/sportback|5g1|5k1|cd1|w176|e87|w169/.test(label)
     )
       return false;
     if (!sizes.every((size) => size === p.litres)) return false;

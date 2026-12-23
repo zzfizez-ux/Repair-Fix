@@ -143,7 +143,8 @@ const core = [
 let models = 0,
   editionsChecked = 0;
 const allCare = [...carBasics];
-const counts = {};
+const counts = {},
+  extended = {};
 for (const brand of core) {
   assert.match(handbooks[brand], /^https:/);
   const list = vehicles[brand].split("|");
@@ -166,7 +167,28 @@ for (const brand of core) {
             ),
         );
         assert.equal(new Set(rows.map((g) => g.id)).size, rows.length);
-        if (profile.litres && brand !== "Porsche") {
+        const body = profile.label.split(" · ")[0];
+        const recent = [
+          "Golf VI 5K1",
+          "Golf VIII CD1",
+          "Passat B7 362",
+          "A6 C7 4G2",
+          "F30",
+          "F10",
+          "W176",
+          "W205",
+          "W213",
+        ].includes(body);
+        if (recent) {
+          for (const row of rows) {
+            assert(
+              row.steps.length >= 3 && row.steps.every(Boolean) && row.tools,
+              profile.label,
+            );
+            if (profile.from === y) extended[body] = (extended[body] || 0) + 1;
+          }
+        }
+        if (!recent && profile.litres && brand !== "Porsche") {
           const ids = new Set(rows.map((g) => g.id));
           assert(ids.has("svc-due") && ids.has("svc-fuse"), profile.label);
           assert.equal(
@@ -197,7 +219,7 @@ for (const brand of core) {
               (g) => g.variant,
             ),
           );
-        if (profile.from === y && profile.litres) {
+        if (!recent && profile.from === y && profile.litres) {
           for (const g of rows) {
             counts[g.id] = (counts[g.id] || 0) + 1;
             assert(g.steps.length >= 3 && !g.steps.includes(undefined));
@@ -244,6 +266,17 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+assert.deepEqual(extended, {
+  "Golf VI 5K1": 9,
+  "Golf VIII CD1": 3,
+  "Passat B7 362": 8,
+  "A6 C7 4G2": 10,
+  F30: 12,
+  F10: 6,
+  W176: 10,
+  W205: 10,
+  W213: 10,
+});
 assert.deepEqual(counts, {
   "svc-cabin": 40,
   "svc-intake": 13,
@@ -260,7 +293,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  47,
+  67,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);
@@ -272,6 +305,11 @@ assert(
   ]).some((g) => g.id === "washer"),
 );
 for (const [brand, model, year, engine, code] of [
+  ["Volkswagen", "Golf", "2010", "Golf 6 1.4 TSI", "5K1"],
+  ["Volkswagen", "Golf", "2022", "Golf 8 2.0 TDI", "CD1"],
+  ["Volkswagen", "Passat", "2012", "B7 1.6 TDI", "362"],
+  ["Mercedes-Benz", "C-Klasse", "2016", "W205 C200", "W205"],
+  ["Mercedes-Benz", "E-Klasse", "2017", "E220d", "W213"],
   ["Volkswagen", "Passat", "2016", "Variant 1,4 TSI", "3G5"],
   ["Audi", "A4", "2013", "Avant 2.0 TDI 177 PS", "8K5"],
   ["Audi", "A3", "2016", "Sportback 1.4 TFSI", "8VA"],
