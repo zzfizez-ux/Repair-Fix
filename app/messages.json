@@ -4684,5 +4684,269 @@
     "Vérifie d’abord le schéma de la notice. Continue uniquement si la version correspond.",
     "Najpierw sprawdź rysunek w instrukcji. Kontynuuj tylko przy zgodnej wersji.",
     "Verifică întâi ilustrația din manual. Continuă doar dacă versiunea corespunde."
+  ],
+  "Nächsten Wartungstermin ablesen": [
+    "Check when service is due",
+    "Consulter la prochaine échéance d’entretien",
+    "Sprawdź termin przeglądu",
+    "Verifică termenul reviziei"
+  ],
+  "Fahrzeugdisplay · kein Werkzeug": [
+    "Vehicle display · no tools",
+    "Écran du véhicule · sans outil",
+    "Wyświetlacz auta · bez narzędzi",
+    "Afișajul mașinii · fără scule"
+  ],
+  "Sicher parken. Zündung einschalten, Motor aus lassen. Vergleiche die Bedienelemente mit der Quelle.": [
+    "Park safely. Switch on the ignition without starting the engine. Compare the controls with the source.",
+    "Stationne en sécurité. Mets le contact sans démarrer. Compare les commandes à la source.",
+    "Zaparkuj bezpiecznie. Włącz zapłon bez uruchamiania silnika. Porównaj przyciski ze źródłem.",
+    "Parchează în siguranță. Pune contactul fără a porni motorul. Compară comenzile cu sursa."
+  ],
+  "Notiere den angezeigten Termin oder die Reststrecke. Nichts zurücksetzen. Schalte die Zündung aus.": [
+    "Note the date or remaining distance. Do not reset anything. Turn off the ignition.",
+    "Note la date ou la distance restante. Ne réinitialise rien. Coupe le contact.",
+    "Zapisz termin lub pozostały dystans. Niczego nie zeruj. Wyłącz zapłon.",
+    "Notează termenul sau distanța rămasă. Nu reseta nimic. Oprește contactul."
+  ],
+  "Schalte das Infotainment ein. Drücke CAR und wähle Setup. Scrolle zu Service und öffne den Eintrag.": [
+    "Switch on the infotainment system. Press CAR and select Setup. Scroll to Service and open it.",
+    "Allume le système multimédia. Appuie sur CAR puis Setup. Fais défiler jusqu’à Service et ouvre la rubrique.",
+    "Włącz system multimedialny. Naciśnij CAR i wybierz Setup. Przewiń do pozycji Serwis i otwórz ją.",
+    "Pornește sistemul multimedia. Apasă CAR și alege Setup. Derulează la Service și deschide rubrica."
+  ],
+  "Im MMI unter MENU erst Car, dann Systeme wählen. Öffne Service & Kontrolle und anschließend Serviceintervalle.": [
+    "In the MMI select MENU, Car, then Systems. Open Servicing & checks, then Service intervals.",
+    "Dans le MMI, sélectionne MENU, Car puis Systèmes. Ouvre Entretien et contrôles puis Intervalles d’entretien.",
+    "W MMI wybierz MENU, Car, następnie Systemy. Otwórz Serwis i kontrola, potem Okresy serwisowe.",
+    "În MMI selectează MENU, Car, apoi Sisteme. Deschide Service și verificări, apoi Intervale de service."
+  ],
+  "Drücke CAR und öffne die Serviceintervallanzeige. Lies Ölwechsel und Inspektion getrennt ab.": [
+    "Press CAR and open Service interval display. Read oil change and inspection separately.",
+    "Appuie sur CAR et ouvre les intervalles d’entretien. Distingue la vidange de la révision.",
+    "Naciśnij CAR i wybierz wskaźnik okresów serwisowych. Odczytaj osobno wymianę oleju i przegląd.",
+    "Apasă CAR și deschide afișajul intervalelor de service. Verifică separat schimbul de ulei și inspecția."
+  ],
+  "Blättere mit der Wippe am Blinkerhebel bis SERVICE-INFO. Drücke die Taste am Hebelende kurz und blättere mit der Wippe durch die Wartungspunkte.": [
+    "Use the indicator stalk rocker to find SERVICE-INFO. Briefly press the end button, then scroll through service items with the rocker.",
+    "Avec la bascule du commodo de clignotants, cherche SERVICE-INFO. Appuie brièvement sur le bouton en bout puis parcours les opérations avec la bascule.",
+    "Przełącznikiem na dźwigni kierunkowskazów znajdź SERVICE-INFO. Naciśnij krótko przycisk na końcu i przeglądaj pozycje przełącznikiem.",
+    "Caută SERVICE-INFO cu butonul basculant de pe maneta de semnalizare. Apasă scurt butonul din capăt și parcurge lucrările cu butonul basculant."
+  ],
+  "Im iDrive mit dem Controller Einstellungen und dann Service öffnen. Unter Servicebedarf die Ansicht Status wählen und durch die Einträge drehen.": [
+    "In iDrive use the controller to open Settings, then Service. Under Service requirements select Status and turn the controller to scroll.",
+    "Dans iDrive, ouvre Réglages puis Service avec la molette. Dans Besoins d’entretien, sélectionne Statut et parcours les lignes.",
+    "W iDrive wybierz pokrętłem Ustawienia, potem Serwis. W potrzebach serwisowych wybierz Status i przewiń listę.",
+    "În iDrive deschide Setări, apoi Service cu butonul rotativ. În secțiunea necesar de service alege Stare și parcurge lista."
+  ],
+  "Rufe mit den Menütasten am Lenkrad die Standardanzeige auf. Blättere dort mit den Pfeiltasten zur Serviceinformation.": [
+    "Use the steering wheel menu buttons to open the standard display. Scroll with the arrows to service information.",
+    "Ouvre l’affichage standard avec les touches de menu du volant. Utilise les flèches pour afficher les informations d’entretien.",
+    "Przyciskami menu na kierownicy otwórz ekran standardowy. Strzałkami przejdź do informacji serwisowych.",
+    "Deschide afișajul standard cu tastele de meniu de pe volan. Mergi cu săgețile la informațiile de service."
+  ],
+  "Wähle am Lenkrad mit links oder rechts das Menü Service. Blättere zu ASSYST PLUS und bestätige mit OK.": [
+    "Use left or right on the steering wheel to select Service. Scroll to ASSYST PLUS and confirm with OK.",
+    "Au volant, sélectionne Service avec les flèches gauche ou droite. Choisis ASSYST PLUS puis OK.",
+    "Strzałkami w lewo lub prawo na kierownicy wybierz Serwis. Przewiń do ASSYST PLUS i zatwierdź OK.",
+    "Cu săgețile stânga sau dreapta de pe volan alege Service. Derulează la ASSYST PLUS și confirmă cu OK."
+  ],
+  "Lenkrad mit vier Tasten? Wähle direkt das Menü Service. Bei zwölf Tasten folge dem nächsten Schritt.": [
+    "Four-button wheel? Select Service directly. Follow the next step only for the twelve-button wheel.",
+    "Volant à quatre touches ? Ouvre directement Service. L’étape suivante concerne uniquement le volant à douze touches.",
+    "Kierownica z czterema przyciskami? Wybierz od razu Serwis. Kolejny krok dotyczy tylko wersji z dwunastoma przyciskami.",
+    "Volan cu patru butoane? Alege direct Service. Pasul următor se aplică doar volanului cu douăsprezece butoane."
+  ],
+  "Sicherungsbelegung nachschlagen": [
+    "Look up the fuse layout",
+    "Consulter le plan des fusibles",
+    "Sprawdź rozmieszczenie bezpieczników",
+    "Consultă schema siguranțelor"
+  ],
+  "12-V-Steckdose · Sicherung im Plan finden": [
+    "12 V socket · find the fuse on the chart",
+    "Prise 12 V · repérer le fusible sur le plan",
+    "Gniazdo 12 V · znajdź bezpiecznik na schemacie",
+    "Priză 12 V · identifică siguranța pe schemă"
+  ],
+  "Nur nachschlagen. Schalte Zündung und Verbraucher aus. Keine Sicherung ziehen oder überbrücken.": [
+    "Look up only. Switch off ignition and electrical loads. Do not pull or bypass any fuse.",
+    "Consultation uniquement. Coupe le contact et les appareils électriques. Ne retire ni ne ponte aucun fusible.",
+    "Tylko sprawdzenie schematu. Wyłącz zapłon i odbiorniki. Nie wyjmuj ani nie mostkuj bezpieczników.",
+    "Doar consultare. Oprește contactul și consumatorii. Nu scoate și nu șunta siguranțe."
+  ],
+  "Gleiche Funktion, Kasten und Platz mit dem Plan deines Fahrzeugs ab. Bei Abweichungen gilt der Fahrzeugplan. Bei unklarer Zuordnung die Werkstatt fragen.": [
+    "Match function, box and slot against your vehicle’s chart. Your chart takes priority. Ask a workshop if unclear.",
+    "Compare fonction, boîtier et emplacement avec le plan du véhicule. Ce plan fait foi. En cas de doute, consulte un atelier.",
+    "Porównaj funkcję, skrzynkę i pozycję ze schematem auta. Decyduje schemat pojazdu. W razie wątpliwości zapytaj w warsztacie.",
+    "Compară funcția, cutia și poziția cu schema mașinii. Aceasta are prioritate. Dacă ai dubii, întreabă la atelier."
+  ],
+  "Nur Vergleichsplan 802/50, Ausgabe 11/2012. Suche die Steckdose U5 auf Träger C. Hier steht SC42. Andere Bauzustände können abweichen.": [
+    "Reference diagram 802/50, edition 11/2012 only. Find socket U5 on panel C. This chart shows SC42. Other builds may differ.",
+    "Plan indicatif 802/50, édition 11/2012 uniquement. Cherche la prise U5 sur le support C. Ce plan indique SC42. D’autres versions peuvent différer.",
+    "Tylko schemat porównawczy 802/50 z 11/2012. Znajdź gniazdo U5 na panelu C. Tu widnieje SC42. Inne wersje mogą się różnić.",
+    "Doar schema de referință 802/50 din 11/2012. Caută priza U5 pe panoul C. Aici apare SC42. Alte versiuni pot diferi."
+  ],
+  "Nur Vergleichsplan 4/29, Ausgabe 12/2018. Verfolge U5, U18 oder U19 zum Träger C. In diesem Plan ist SC40 eingezeichnet.": [
+    "Reference diagram 4/29, edition 12/2018 only. Trace U5, U18 or U19 to panel C. This diagram shows SC40.",
+    "Plan indicatif 4/29, édition 12/2018 uniquement. Suis U5, U18 ou U19 jusqu’au support C. Ce plan indique SC40.",
+    "Tylko schemat porównawczy 4/29 z 12/2018. Prześledź U5, U18 lub U19 do panelu C. Ten schemat wskazuje SC40.",
+    "Doar schema de referință 4/29 din 12/2018. Urmărește U5, U18 sau U19 până la panoul C. În această schemă apare SC40."
+  ],
+  "Suche in der Innenraumtabelle der Ausgabe 2014 nach den Steckdosen. Dort ist F40 genannt. Prüfe die Ausstattung deines A3.": [
+    "Find the sockets in the 2014 interior fuse table. It lists F40. Check your A3’s equipment.",
+    "Cherche les prises dans le tableau habitacle de 2014. Il indique F40. Vérifie l’équipement de ton A3.",
+    "W tabeli wnętrza z 2014 roku znajdź gniazda. Wskazano F40. Sprawdź wyposażenie swojego A3.",
+    "Caută prizele în tabelul habitaclului din 2014. Acesta indică F40. Verifică echiparea mașinii."
+  ],
+  "Prüfe in der Tabelle die linke und rechte Stirnseite des Armaturenbretts sowie den Kofferraum rechts. Vergleiche den Aufkleber der jeweiligen Abdeckung.": [
+    "Check the table for both ends of the dashboard and the right side of the boot. Compare the sticker on the relevant cover.",
+    "Consulte les tableaux des deux extrémités du tableau de bord et du côté droit du coffre. Compare l’étiquette du cache concerné.",
+    "Sprawdź w tabeli oba końce deski rozdzielczej i prawą stronę bagażnika. Porównaj naklejkę odpowiedniej pokrywy.",
+    "Verifică în tabel ambele capete ale bordului și partea dreaptă a portbagajului. Compară eticheta capacului respectiv."
+  ],
+  "Hebe den Kofferraumboden an. Suche den Belegungsplan beim Bordwerkzeug im Fach darunter.": [
+    "Lift the boot floor. Look for the fuse chart with the tools underneath.",
+    "Soulève le plancher du coffre. Cherche le plan avec les outils dans le rangement dessous.",
+    "Unieś podłogę bagażnika. Poszukaj schematu przy narzędziach w schowku pod spodem.",
+    "Ridică podeaua portbagajului. Caută schema lângă sculele din compartimentul de dedesubt."
+  ],
+  "Die Abbildung zeigt den Plan am Hauptsicherungskasten im Beifahrerfußraum vor dem Sitz. Vergleiche die Position mit dem Bild auf der Folgeseite.": [
+    "The chart is at the main fuse box in the passenger footwell in front of the seat. Compare with the next page’s illustration.",
+    "Le plan se trouve au boîtier principal devant le siège passager, au niveau des pieds. Compare avec l’image de la page suivante.",
+    "Schemat jest przy głównej skrzynce przed fotelem pasażera, przy nogach. Porównaj z rysunkiem na następnej stronie.",
+    "Schema este lângă cutia principală din fața scaunului pasagerului, la picioare. Compară cu imaginea de pe pagina următoare."
+  ],
+  "Öffne das Handschuhfach. Der Belegungsplan steht auf der Rückseite der Sicherungsabdeckung. Vergleiche die Verschlüsse mit der Abbildung.": [
+    "Open the glovebox. The fuse chart is on the back of the fuse cover. Compare the catches with the picture.",
+    "Ouvre la boîte à gants. Le plan est au dos du cache des fusibles. Compare les attaches à l’image.",
+    "Otwórz schowek. Schemat jest na odwrocie pokrywy bezpieczników. Porównaj zaczepy z ilustracją.",
+    "Deschide torpedoul. Schema se află pe spatele capacului siguranțelor. Compară clemele cu imaginea."
+  ],
+  "Suche in der Abbildung den Stromverteiler hinter dem Handschuhfach. Die Belegung steht daneben. Bei abweichendem Dämpfer das Fach nicht aushängen.": [
+    "Locate the distribution board behind the glovebox in the picture. The chart is next to it. Do not detach the glovebox if the damper differs.",
+    "Repère le répartiteur derrière la boîte à gants sur le schéma. Le plan est à côté. Ne décroche pas la boîte si l’amortisseur diffère.",
+    "Na rysunku znajdź rozdzielacz za schowkiem. Schemat jest obok. Przy innym tłumiku nie odpinaj schowka.",
+    "Identifică în imagine distribuitorul din spatele torpedoului. Schema este alături. Nu demonta torpedoul dacă amortizorul diferă."
+  ],
+  "Suche die Funktion in den getrennten Tabellen für das Handschuhfach und die rechte Kofferraumseite. Achte auf den angegebenen Produktionszeitraum.": [
+    "Find the function in the separate glovebox and right-hand boot tables. Check the production dates shown.",
+    "Cherche la fonction dans les tableaux de la boîte à gants et du côté droit du coffre. Vérifie les dates de production.",
+    "Sprawdź funkcję w tabelach dla schowka i prawej strony bagażnika. Sprawdź okres produkcji.",
+    "Caută funcția în tabelele pentru torpedou și partea dreaptă a portbagajului. Verifică perioada de fabricație."
+  ],
+  "Hebe den Heckwischerarm an der Aufnahme an. Halte den Arm fest, bis er wieder auf der Scheibe liegt.": [
+    "Lift the rear arm at the mounting. Keep holding it until it rests on the glass again.",
+    "Relève le bras arrière au niveau de la fixation. Tiens-le jusqu’à son retour sur la vitre.",
+    "Unieś tylne ramię przy mocowaniu. Trzymaj je, aż znów oprze się na szybie.",
+    "Ridică brațul spate de la prindere. Ține-l până se sprijină din nou pe geam."
+  ],
+  "Schwenke das Blatt aus dem Arm. Drücke die Entriegelung und ziehe es am Halter in Pfeilrichtung ab. Schiebe das neue Blatt umgekehrt ein, bis es klickt.": [
+    "Pivot the blade out from the arm. Press the release and pull by the mount in the arrow direction. Slide the new blade in the opposite direction until it clicks.",
+    "Écarte le balai du bras. Presse le verrou et tire par la fixation dans le sens de la flèche. Insère le neuf en sens inverse jusqu’au clic.",
+    "Odchyl pióro od ramienia. Wciśnij blokadę i wysuń za uchwyt zgodnie ze strzałką. Wsuń nowe odwrotnie do kliknięcia.",
+    "Rotește lamela din braț. Apasă blocajul și trage de suport în sensul săgeții. Introdu lamela nouă invers până auzi clicul."
+  ],
+  "Ziehe das Blatt an der mittleren Aufnahme wie abgebildet ab. Stütze das Armende und drücke die neue Aufnahme fest in den Halter. Bei Widerstand nicht hebeln.": [
+    "Pull the blade out at its central mount as shown. Support the end of the arm and press the new mount into the holder. Never force it.",
+    "Retire le balai par sa fixation centrale comme illustré. Soutiens le bout du bras et presse la nouvelle fixation dans le support. Ne force pas.",
+    "Wyciągnij pióro za środkowe mocowanie jak na rysunku. Podeprzyj koniec ramienia i wciśnij nowe mocowanie w uchwyt. Nie używaj siły.",
+    "Scoate lamela de la prinderea centrală ca în imagine. Susține capătul brațului și apasă noua prindere în suport. Nu forța."
+  ],
+  "Drücke die Sicherungsfeder zusammen und klappe das Blatt ab. Ziehe es nach vorn aus der Rastung. Setze das neue Blatt umgekehrt ein und prüfe die Verriegelung.": [
+    "Squeeze the retaining spring and pivot the blade away. Pull forwards out of the catch. Reverse to fit the new blade and check the lock.",
+    "Pince le ressort et bascule le balai. Tire vers l’avant pour le dégager. Monte le neuf en sens inverse et vérifie le verrouillage.",
+    "Ściśnij sprężynę i odchyl pióro. Wysuń do przodu z zatrzasku. Zamontuj nowe odwrotnie i sprawdź blokadę.",
+    "Strânge arcul de fixare și rabatează lamela. Trage înainte din clemă. Montează invers lamela nouă și verifică blocarea."
+  ],
+  "Drehe das Blatt wie im Bild aus der Halterung und nimm es ab. Drücke das neue bis zum Einrasten auf den Arm. Richte es parallel zum Arm aus.": [
+    "Rotate the blade out of the holder as shown and remove it. Press the new blade onto the arm until it engages. Align it parallel to the arm.",
+    "Tourne le balai pour le dégager comme illustré. Presse le neuf sur le bras jusqu’au clic. Aligne-le parallèlement au bras.",
+    "Obróć pióro jak na rysunku i zdejmij je. Wciśnij nowe do zatrzaśnięcia. Ustaw je równolegle do ramienia.",
+    "Rotește lamela din suport ca în imagine și scoate-o. Apasă lamela nouă până se fixează. Aliniaz-o paralel cu brațul."
+  ],
+  "Kühlmittelstand prüfen · kalter Motor": [
+    "Check coolant level · cold engine",
+    "Contrôler le liquide de refroidissement à froid",
+    "Sprawdź poziom płynu chłodniczego na zimno",
+    "Verifică nivelul lichidului de răcire la rece"
+  ],
+  "Schutzbrille · Handschuhe · Taschenlampe": [
+    "Safety glasses · gloves · torch",
+    "Lunettes de protection · gants · lampe",
+    "Okulary ochronne · rękawice · latarka",
+    "Ochelari de protecție · mănuși · lanternă"
+  ],
+  "Eben parken, Motor und Zündung aus. Bis auf Umgebungstemperatur abkühlen lassen. Bei Wärme oder Dampf nicht öffnen. Haube sichern und Abstand zum Lüfter halten.": [
+    "Park level, engine and ignition off. Wait until the engine reaches ambient temperature. Never open while warm or steaming. Secure the bonnet and stay clear of the fan.",
+    "Stationne à plat, moteur et contact coupés. Attends la température ambiante. N’ouvre jamais à chaud ou en présence de vapeur. Cale le capot et reste loin du ventilateur.",
+    "Zaparkuj na płaskim, wyłącz silnik i zapłon. Poczekaj na ostygnięcie do temperatury otoczenia. Nie otwieraj przy cieple lub parze. Zabezpiecz maskę i unikaj wentylatora.",
+    "Parchează pe plan drept, cu motorul și contactul oprite. Lasă motorul să ajungă la temperatura ambiantă. Nu deschide la cald sau dacă apare abur. Asigură capota și evită ventilatorul."
+  ],
+  "Vergleiche den Ausgleichsbehälter mit der Abbildung. Leuchte seitlich durch die Wand und lies den Pegel zwischen den Markierungen ab. Der Deckel bleibt zu.": [
+    "Match the expansion tank to the picture. Shine a torch through the side and read the level between the marks. Keep the cap closed.",
+    "Compare le vase d’expansion à l’image. Éclaire-le de côté et lis le niveau entre les repères. Laisse le bouchon fermé.",
+    "Porównaj zbiornik wyrównawczy z rysunkiem. Podświetl ściankę z boku i odczytaj poziom między znakami. Nie odkręcaj korka.",
+    "Compară vasul de expansiune cu imaginea. Luminează prin lateral și citește nivelul între marcaje. Lasă capacul închis."
+  ],
+  "Vergleiche den Pegel mit der waagerechten Behälternaht. Liegt er darunter, prüfe die Hinweise zur MIN-Markierung in der verlinkten Wartungstabelle.": [
+    "Compare the level with the horizontal tank seam. If lower, check the MIN instructions in the linked maintenance table.",
+    "Compare le niveau à la soudure horizontale du réservoir. En dessous, consulte les indications MIN du tableau d’entretien lié.",
+    "Porównaj poziom z poziomym szwem zbiornika. Jeśli jest niżej, sprawdź wskazówki dotyczące MIN w tabeli serwisowej.",
+    "Compară nivelul cu îmbinarea orizontală a vasului. Dacă este mai jos, consultă indicațiile MIN din tabelul de întreținere."
+  ],
+  "Nur bei vollständig kaltem Motor und eindeutig erkanntem Ausgleichsbehälter. Schutzbrille und Handschuhe anlegen. Deckel langsam etwas nach links drehen. Bei Zischen stoppen, nicht weiter öffnen.": [
+    "Only with a completely cold engine and clearly identified expansion tank. Wear goggles and gloves. Slowly turn the cap slightly anticlockwise. Stop if it hisses and do not open further.",
+    "Uniquement moteur complètement froid et vase identifié. Porte lunettes et gants. Tourne lentement le bouchon un peu à gauche. Au moindre sifflement, arrête sans ouvrir davantage.",
+    "Tylko przy całkiem zimnym silniku i pewnym rozpoznaniu zbiornika. Załóż okulary i rękawice. Powoli obróć korek lekko w lewo. Przy syczeniu nie odkręcaj dalej.",
+    "Doar cu motor complet rece și vas identificat sigur. Pune ochelari și mănuși. Rotește lent capacul puțin spre stânga. Dacă auzi un șuierat, nu deschide mai mult."
+  ],
+  "Nur drucklos den Deckel abnehmen. Kalt soll die Flüssigkeit den Markierungssteg im Einfüllstutzen erreichen. Den Deckel nach rechts sicher verschließen.": [
+    "Remove the cap only when unpressurised. Cold coolant should reach the marker bar in the filler neck. Turn the cap clockwise to secure it.",
+    "Enlève le bouchon uniquement sans pression. À froid, le liquide doit atteindre la barrette dans le goulot. Referme fermement vers la droite.",
+    "Zdejmij korek tylko bez ciśnienia. Zimny płyn powinien sięgać poprzeczki we wlewie. Zakręć korek w prawo do oporu.",
+    "Scoate capacul doar fără presiune. La rece lichidul trebuie să atingă bara de reper din gâtul de umplere. Închide bine capacul spre dreapta."
+  ],
+  "Nur drucklos öffnen. Vergleiche mit der Skizze am Einfüllstutzen. Der Stand soll zwischen MIN und MAX liegen. Verschluss bis zum Klick zudrehen.": [
+    "Open only when unpressurised. Compare with the filler neck diagram. The level should be between MIN and MAX. Tighten the cap until it clicks.",
+    "Ouvre uniquement sans pression. Compare au dessin du goulot. Le niveau doit être entre MIN et MAX. Revisse jusqu’au clic.",
+    "Otwórz tylko bez ciśnienia. Porównaj z rysunkiem przy wlewie. Poziom powinien być między MIN i MAX. Zakręć do kliknięcia.",
+    "Deschide doar fără presiune. Compară cu desenul de pe gâtul de umplere. Nivelul trebuie să fie între MIN și MAX. Strânge capacul până face clic."
+  ],
+  "Bei leerem Behälter, Leck oder roter Warnung nicht starten und Pannenhilfe rufen. Abweichenden Pegel vor der Fahrt klären lassen. Keine unbekannten Mittel mischen.": [
+    "If empty, leaking or showing a red warning, do not start. Call roadside assistance. Have abnormal levels checked before driving. Never mix unknown fluids.",
+    "Si le vase est vide, fuit ou si un voyant rouge apparaît, ne démarre pas et appelle l’assistance. Fais vérifier tout écart avant de rouler. Ne mélange pas de produits inconnus.",
+    "Przy pustym zbiorniku, wycieku lub czerwonym ostrzeżeniu nie uruchamiaj silnika i wezwij pomoc. Wyjaśnij odchylenia przed jazdą. Nie mieszaj nieznanych płynów.",
+    "Dacă vasul e gol, curge sau apare o avertizare roșie, nu porni motorul și cheamă asistența. Verifică abaterile înainte de drum. Nu amesteca lichide necunoscute."
+  ],
+  "Fernlicht rechts wechseln · nur Halogen": [
+    "Replace right main beam · halogen only",
+    "Remplacer le feu de route droit · halogène uniquement",
+    "Wymiana prawego światła drogowego · tylko halogen",
+    "Schimbă faza lungă dreapta · doar halogen"
+  ],
+  "Nur für den rechten Halogen-Fernscheinwerfer mit Drehfassung. Vergleiche die Fernlichtposition im Bild. Xenon und LED nicht öffnen. Bei unklarem Zugang zur Werkstatt.": [
+    "Right halogen main beam with twist holder only. Check the high beam location in the picture. Do not open xenon or LED units. If unsure, use a workshop.",
+    "Uniquement feu de route halogène droit avec douille rotative. Vérifie sa position sur le schéma. N’ouvre ni xénon ni LED. En cas de doute, consulte un atelier.",
+    "Tylko prawe halogenowe światło drogowe z obrotową oprawką. Sprawdź położenie na rysunku. Nie otwieraj ksenonów ani LED. W razie wątpliwości skorzystaj z warsztatu.",
+    "Doar faza lungă dreapta halogen cu soclu rotativ. Verifică poziția din imagine. Nu deschide xenon sau LED. Dacă ai dubii, mergi la atelier."
+  ],
+  "Nur rechts bei Halogen-Fernlicht mit Drahtbügel. Kein Xenon oder LED. Licht und Zündung ausschalten, Schlüssel abziehen. Haube sichern, Lampe abkühlen lassen und Schutzbrille und Handschuhe anlegen.": [
+    "Right halogen main beam with wire clip only. No xenon or LED. Switch off lights and ignition, remove key. Secure bonnet, let bulb cool and wear goggles and gloves.",
+    "Feu de route halogène droit à agrafe métallique uniquement. Ni xénon ni LED. Coupe feux et contact, retire la clé. Cale le capot, laisse refroidir et mets lunettes et gants.",
+    "Tylko prawy halogen drogowy ze sprężyną drucianą. Bez ksenonu i LED. Wyłącz światła i zapłon, wyjmij klucz. Zabezpiecz maskę, poczekaj na ostygnięcie i załóż okulary i rękawice.",
+    "Doar faza lungă dreapta halogen cu clemă metalică. Fără xenon sau LED. Stinge luminile și contactul, scoate cheia. Asigură capota, lasă becul să se răcească și pune ochelari și mănuși."
+  ],
+  "Löse den Drahtbügel der Abdeckung an den Rasten und klappe die Abdeckung ab. Vergleiche Position 1 im Bild. Klappe den Haltebügel herunter und tausche die H7 am Sockel. Glas nicht berühren.": [
+    "Unhook the cover wire and fold the cover away. Check position 1 in the picture. Lower the retaining clip and replace the H7 by the base. Do not touch the glass.",
+    "Décroche le fil du cache et rabats celui-ci. Vérifie la position 1 sur le schéma. Abaisse l’agrafe et change la H7 par le culot sans toucher le verre.",
+    "Zwolnij drut pokrywy i odchyl ją. Sprawdź pozycję 1 na rysunku. Opuść zacisk i wymień H7, trzymając za trzonek. Nie dotykaj szkła.",
+    "Desprinde sârma capacului și rabatează capacul. Verifică poziția 1 din imagine. Coboară clema și schimbă H7 ținând de soclu. Nu atinge sticla."
+  ],
+  "Setze den Halter mit der Kerbe nach oben ein. Sichere Bügel und Abdeckung. Prüfe den dichten Sitz, schließe die Haube und lass das Lichtbild prüfen.": [
+    "Fit the holder notch upwards. Secure the clip and cover. Check the seal, close the bonnet and have the beam checked.",
+    "Replace le support encoche vers le haut. Fixe l’agrafe et le cache. Vérifie l’étanchéité, ferme le capot et fais contrôler le faisceau.",
+    "Włóż uchwyt wycięciem do góry. Zabezpiecz zacisk i pokrywę. Sprawdź szczelność, zamknij maskę i zleć kontrolę świateł.",
+    "Montează suportul cu crestătura în sus. Fixează clema și capacul. Verifică etanșarea, închide capota și cere verificarea fasciculului."
   ]
 }

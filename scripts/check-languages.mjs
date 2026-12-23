@@ -166,6 +166,25 @@ for (const brand of core) {
             ),
         );
         assert.equal(new Set(rows.map((g) => g.id)).size, rows.length);
+        if (profile.litres && brand !== "Porsche") {
+          const ids = new Set(rows.map((g) => g.id));
+          assert(ids.has("svc-due") && ids.has("svc-fuse"), profile.label);
+          assert.equal(
+            ids.has("svc-rear"),
+            /Golf|Variant|Sportback|Avant|E87|E91|W169/.test(profile.label),
+            profile.label,
+          );
+          assert.equal(
+            ids.has("svc-coolant"),
+            !profile.label.startsWith("E60"),
+          );
+          assert.equal(
+            ids.has("svc-high"),
+            /^(E87|W204|W212)/.test(profile.label),
+          );
+          for (const row of rows)
+            assert.equal(new URL(row.source).protocol, "https:");
+        }
         for (const invalid of [
           { year: String(profile.to + 1) },
           { year: String(profile.from - 1) },
@@ -232,6 +251,11 @@ assert.deepEqual(counts, {
   "svc-front": 36,
   "svc-lamp": 7,
   "svc-beam": 3,
+  "svc-high": 6,
+  "svc-due": 39,
+  "svc-fuse": 39,
+  "svc-rear": 22,
+  "svc-coolant": 36,
 });
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))

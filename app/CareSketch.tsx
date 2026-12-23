@@ -78,6 +78,27 @@ const drawings: Record<string, React.ReactNode> = {
       <path stroke={accent} d="M138 55L120 68M160 55V68M182 55L200 68" />
     </>
   ),
+  "svc-due": (
+    <>
+      <rect x="75" y="23" width="170" height="96" rx="11" />
+      <path d="M75 48H245M108 12V34M212 12V34" />
+      {[97, 122, 147].map((x) => (
+        <path key={x} d={`M${x} 70h10m-10 20h10`} />
+      ))}
+      <path stroke={accent} strokeWidth="5" d="M182 83l13 13 29-31" />
+    </>
+  ),
+  "svc-coolant": (
+    <>
+      <path d="M126 27H194V42L234 59V110Q234 116 228 116H92Q86 116 86 110V59L126 42ZM120 14H200V27H120ZM97 63H116M97 99H116" />
+      <path
+        stroke={accent}
+        strokeWidth="4"
+        d="M93 81q11-9 22 0t22 0t22 0t22 0t22 0t22 0"
+      />
+      <path d="M160 38Q141 61 160 65Q179 61 160 38Z" stroke={accent} />
+    </>
+  ),
   "svc-fuse": (
     <>
       <rect x="52" y="24" width="128" height="88" rx="6" />
@@ -88,7 +109,6 @@ const drawings: Record<string, React.ReactNode> = {
           y={34 + Math.floor(i / 4) * 24}
           width="19"
           height="18"
-          stroke={i === 6 ? accent : undefined}
         />
       ))}
       <path d="M221 76V102H230V76M246 76V102H255V76" />
@@ -200,6 +220,7 @@ const drawings: Record<string, React.ReactNode> = {
   ),
 };
 export function CareSketch({ id }: { id: string }) {
+  if (id === "svc-high") id = "svc-beam";
   if (!drawings[id]) return null;
   return (
     <svg

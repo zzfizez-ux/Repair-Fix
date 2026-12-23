@@ -331,6 +331,165 @@ function extras(label: string): Guide[] {
       break;
     }
   }
+  return [...rows, ...maintenance(label, body)];
+}
+const maintenanceSources = {
+  golf: "https://stefanosgarage.com/wp-content/uploads/2021/09/vw-mk-7-golf-gti-alltrack-maintenance-procedures-edition-06.2015-1.pdf",
+  golfChart:
+    "https://stefanosgarage.com/wp-content/uploads/2021/09/vw-mk-7-golf-gti-alltrack-service-manual-wiring-diagrams-and-component-locations-e28093-edition-05.2015-1.pdf",
+  golfRear:
+    "https://workshop-manuals.com/volkswagen/golf-mk7/electrical_system/rear_window_wiper_system/removing_and_installing_wiper_blade_3/",
+  passat:
+    "https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf",
+  passatChart:
+    "https://hillegom.reinderink.nl/vwpassat/vw-passat-b8-wiring-diagrams-eng.pdf",
+  passatRear:
+    "https://club.autodoc.de/pdf-manuals/club/vw/passat-b8-variant-3g5-cb5/wiper-blades/pdf/DE-anleitung-vw-passat-b8-variant-3g5-cb5-scheibenwischer-hinten-wechseln.pdf",
+  a3Menu:
+    "https://www.manualesaudi.com/AudiA3/AudiA3-2014/en_GB/onboard/o_m00568.htm",
+  a3Chart:
+    "https://www.manualesaudi.com/AudiA3/AudiA3-2014/en_GB/onboard/o_m00626.htm",
+  a3Cool:
+    "https://www.manualesaudi.com/AudiA3/AudiA3-2014/en_GB/onboard/o_m00560.htm",
+  a3Rear:
+    "https://www.manualesaudi.com/AudiA3/AudiA3-2014/en_GB/onboard/o_m00213.htm",
+  a4Rear:
+    "https://www.manualesaudi.com/AudiA4/A42014/en_GB/onboard/o_m00205.htm",
+  drive:
+    "https://www.shiftbmw.com/wp-content/uploads/2022/11/12_E60-Driver-Information.pdf",
+  e60Chart: "https://sicherungsbelegung.de/bmw/e60",
+  oneMenu:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=53",
+  oneChart:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/e81-e87-e82-e88-facelift/65300de35f61d479334764?p=188",
+  oneCool:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=104",
+  oneRear:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=107",
+  oneLamp:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=108",
+  e91Rear:
+    "https://www.kfz-handbuch.de/bmw/3er-reihe/e90-e91-e92-e93/65e1e3b18fe1e355378883?p=129",
+};
+function maintenance(label: string, body: string): Guide[] {
+  const rows: Guide[] = [];
+  const page = (url: string, p: number) => url + "#page=" + p;
+  const due = (url: string, ...path: string[]) =>
+    rows.push(
+      guide(label, url, "due", t.due, t.display, [t.parked, ...path, t.record]),
+    );
+  const fuse = (url: string, where: string, socket = false) =>
+    rows.push(
+      guide(
+        label,
+        url,
+        "fuse",
+        socket ? t.socket : t.map,
+        t.book,
+        [t.readOnly, where, t.verify],
+        "Elektrik",
+      ),
+    );
+  const fluid = (url: string, ...check: string[]) =>
+    rows.push(
+      guide(
+        label,
+        url,
+        "coolant",
+        t.coolant,
+        t.safetyTools,
+        [t.cold, ...check, t.loss],
+        "Kühlung",
+      ),
+    );
+  const back = (url: string, release: string) =>
+    rows.push(
+      guide(label, url, "rear", t.rear, t.rearTool, [
+        t.lift,
+        t.arm,
+        release,
+        t.lower,
+      ]),
+    );
+  const high = (url: string, wire = false) =>
+    rows.push(
+      guide(
+        label,
+        url,
+        "high",
+        t.high,
+        t.beamTool,
+        wire
+          ? [t.wireSafe, t.wireSwap, t.wireEnd]
+          : [t.highSafe, t.beamOpen, t.beamIn],
+        "Elektrik",
+      ),
+    );
+  const r = maintenanceSources;
+  switch (body) {
+    case "Golf VII 5G1":
+    case "Golf VII Variant BA5":
+      due(page(r.golf, 11), t.vwMenu);
+      fuse(page(r.golfChart, 685), t.gFuse, true);
+      fluid(page(r.golf, 117), t.external, t.seam);
+      back(r.golfRear, t.button);
+      break;
+    case "Passat B8 3G2":
+    case "Passat B8 Variant 3G5":
+      due(page(r.passat, 13), t.vwMenu);
+      fuse(page(r.passatChart, 122), t.pFuse, true);
+      fluid(page(r.passat, 99), t.external, t.seam);
+      if (body.endsWith("3G5")) back(page(r.passatRear, 4), t.clip);
+      break;
+    case "A3 8VS":
+    case "A3 Sportback 8VA":
+      due(r.a3Menu, t.a3Menu);
+      fuse(r.a3Chart, t.aFuse, true);
+      fluid(r.a3Cool, t.external);
+      if (body.endsWith("8VA")) back(r.a3Rear, t.rearFit);
+      break;
+    case "A4 B8 8K2":
+    case "A4 B8 Avant 8K5":
+      due(page(sources.audi, 27), t.a4Menu);
+      fuse(page(sources.audi, 302), t.a4Fuse);
+      fluid(page(sources.audi, 263), t.external);
+      if (body.endsWith("8K5")) back(r.a4Rear, t.rearFit);
+      break;
+    case "E60":
+      due(page(r.drive, 10), t.driveMenu);
+      fuse(r.e60Chart, t.fiveMap);
+      break;
+    case "E87":
+      due(r.oneMenu, t.stalk);
+      fuse(r.oneChart, t.oneMap);
+      fluid(r.oneCool, t.cap, t.neck);
+      back(r.oneRear, t.spring);
+      high(r.oneLamp, true);
+      break;
+    case "E90":
+    case "E91 Touring":
+      due(page(sources.bmw, 69), t.stalk);
+      fuse(page(sources.bmw, 194), t.gloveMap);
+      fluid(page(sources.bmw, 184), t.cap, t.neck);
+      if (body === "E91 Touring") back(r.e91Rear, t.rearFit);
+      break;
+    case "W169":
+      due(page(sources.k7, 195), t.standard);
+      fuse(page(sources.k7, 274), t.footMap);
+      fluid(page(sources.k7, 178), t.cap, t.bar);
+      back(page(sources.k7, 255), t.turnRear);
+      break;
+    case "W204":
+    case "W212": {
+      const c = body === "W204",
+        url = c ? sources.k8 : sources.k9;
+      due(page(url, c ? 337 : 352), ...(c ? [t.four] : []), t.assyst);
+      fuse(page(url, c ? 368 : 379), t.bootMap);
+      fluid(page(url, c ? 342 : 351), t.cap, t.bar);
+      high(page(url, c ? 140 : 139));
+      break;
+    }
+  }
   return rows;
 }
 

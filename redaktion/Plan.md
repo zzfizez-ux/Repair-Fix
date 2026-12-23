@@ -34,3 +34,11 @@ Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](G
 Im Bestand der 40 Filtervarianten gibt es jetzt 33 Zuordnungen für Schlüssel, 36 für Frontwischer, 13 für Motorluftfilter (davon zwei bereits vorhanden), sieben für Kennzeichenlampen und drei für das rechte Halogen-Abblendlicht. Nicht als Anzahl eigenständiger Anleitungen zählen. Bei BMW gilt der Batteriewechsel nur für Komfortzugang mit Batteriedeckel. Quellen anderer Handbuchjahre dienen ausschließlich zum Abgleich der abgebildeten Bauart.
 
 Offen bleiben insbesondere der Passat-B8-Schlüssel wegen widersprüchlicher Zelltypen, A3-Sportback-Frontwischer, weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.
+
+### Serviceanzeigen, Sicherungen, Flüssigkeiten, Heckwischer und Fernlicht
+
+Die Übersicht in [Grundlagen](Grundlagen.md) zählt Ausführungen pro Thema. Die Zuordnungen stammen aus der Funktion maintenance in app/service.ts. Zuerst Quelle und Abbildung der genauen Ausführung vergleichen. Den Zählerstand niemals als Nachweis einer vollständigen Baureihe verwenden.
+
+- VW-Stromlaufpläne sind Beispiele. Für exakte Belegungen die zum Produktionsmonat passende Ausgabe ergänzen. Sicherungen werden nur identifiziert.
+- Der E60 braucht noch einen passenden Beleg zur Kühlmittelkontrolle. Weitere Lampenfassungen erst nach Abgleich aufnehmen.
+- Beim nächsten Ausbau die fünf Themen auf neue Baureihen übertragen und abweichende Halter oder Menüfolgen getrennt testen.
