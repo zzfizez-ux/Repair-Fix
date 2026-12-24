@@ -1,3 +1,4 @@
+import { mercedesCare, opelCare } from "./handbookCare";
 import t from "./service.json";
 import type { Guide } from "./data";
 
@@ -48,6 +49,7 @@ export function opelServices(
   const astra = series === "Astra K";
   return [
     rear(name, page(wiper), t.angle),
+    ...opelCare(name, url),
     guide(
       name,
       page(key),
@@ -422,7 +424,19 @@ function extras(label: string): Guide[] {
       break;
     }
   }
-  return [...rows, ...maintenance(label, body)];
+  const bookByBody: Record<string, string> = {
+    W169: sources.k7,
+    W176: b.s6,
+    W204: sources.k8,
+    W205: b.s7,
+    W212: sources.k9,
+    W213: b.s8,
+  };
+  return [
+    ...rows,
+    ...maintenance(label, body),
+    ...(bookByBody[body] ? mercedesCare(label, bookByBody[body]) : []),
+  ];
 }
 const maintenanceSources = {
   golf: "https://stefanosgarage.com/wp-content/uploads/2021/09/vw-mk-7-golf-gti-alltrack-maintenance-procedures-edition-06.2015-1.pdf",
@@ -670,7 +684,7 @@ function profile(
   litres: string,
   make: (label: string) => Guide[],
   fuel = litres ? "Diesel" : "Elektro",
-  scope: "standard" | "edition" | "comparison" = "standard",
+  scope: "standard" | "edition" | "comparison" | "handbook" = "standard",
 ) {
   return {
     scope,
@@ -1056,7 +1070,7 @@ function editionProfiles() {
                   ],
                   "Elektrik",
                 );
-      return [remote, map(v, page(url, planPage), where)];
+      return [remote, map(v, page(url, planPage), where), ...opelCare(v, url)];
     });
   }
   for (const [model, series, year, url, keyPage, duePage, planPage, where] of [
@@ -1084,6 +1098,7 @@ function editionProfiles() {
             : [model === "GLC" ? t.newAssyst : t.assyst]),
         ),
         map(v, page(url, planPage), where),
+        ...mercedesCare(v, url),
       ],
     );
   }
@@ -1133,7 +1148,7 @@ function editionProfiles() {
       "Polo V 6R1",
       2011,
       2013,
-      ["1.2 TSI", "1.6 TDI"],
+      ["1.2 TSI", "1.6 TDI", "1.2 TDI", "1.4 MPI"],
       r.polo,
       r.poloFront,
     ],
@@ -1152,7 +1167,7 @@ function editionProfiles() {
       "Caddy IV Cargo SAA",
       2017,
       2019,
-      ["2.0 TDI"],
+      ["2.0 TDI", "1.4 TSI"],
       r.caddy,
       r.caddyFront,
     ],
@@ -1161,7 +1176,7 @@ function editionProfiles() {
       "Sharan II 7N1",
       2012,
       2014,
-      ["1.4 TSI", "2.0 TDI"],
+      ["1.4 TSI", "2.0 TDI", "2.0 TSI"],
       r.sharan,
       r.sharanRear,
     ],
@@ -1171,7 +1186,7 @@ function editionProfiles() {
       "Scirocco III 137",
       2011,
       2013,
-      ["1.4 TSI", "2.0 TDI"],
+      ["1.4 TSI", "2.0 TDI", "2.0 TSI"],
       r.scirocco,
       r.sciroccoFront,
     ],
@@ -1207,6 +1222,21 @@ function editionProfiles() {
                 t.fan,
               ]),
             ];
+            if (model === "Sharan")
+              rows.push(
+                guide(
+                  v,
+                  page(
+                    "https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/air-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-luftfilter-wechseln.pdf",
+                    2,
+                  ),
+                  "intake",
+                  t.air,
+                  t.tool27,
+                  [t.fit, t.cool, t.t27, t.seal, t.fasten, t.endBox],
+                  "Motor",
+                ),
+              );
             if (wiper) {
               const source = page(wiper, 2);
               const pry = model === "Scirocco";
@@ -1238,7 +1268,7 @@ function editionProfiles() {
             }
             return rows;
           },
-          engine.includes("TSI") ? "Benzin" : "Diesel",
+          /TSI|MPI/.test(engine) ? "Benzin" : "Diesel",
           "comparison",
         ),
       );
@@ -1247,7 +1277,140 @@ function editionProfiles() {
   return result;
 }
 
+// These additional engines get handbook procedures only. Never infer a filter fit from the chassis.
+function handbookRange(
+  brand: string,
+  model: string,
+  body: string,
+  from: number,
+  to: number,
+  petrol: string[],
+  diesel: string[],
+) {
+  return [...petrol, ...diesel].map((engine) => {
+    const label = body + " · " + engine;
+    return profile(
+      brand,
+      model,
+      from,
+      to,
+      label,
+      engine.match(/\d\.\d/)![0],
+      (v) =>
+        extras(v).filter(
+          (g) =>
+            /^(svc-)(key|front|rear|beam|high|lamp|coolant|due|fuse|mat|stick|inlet|sensors)$/.test(
+              g.id,
+            ) && !g.source.includes("autodoc."),
+        ),
+      petrol.includes(engine) ? "Benzin" : "Diesel",
+      "handbook",
+    );
+  });
+}
+const handbookEngines = [
+  ...handbookRange(
+    "Mercedes-Benz",
+    "A-Klasse",
+    "W169",
+    2008,
+    2008,
+    ["A 150 1.5", "A 170 1.7", "A 200 2.0 100 kW", "A 200 Turbo 2.0 142 kW"],
+    ["A 160 CDI 2.0"],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "A-Klasse",
+    "W176",
+    2016,
+    2016,
+    ["A 160 1.6", "A 220 4MATIC 2.0", "A 250 2.0", "A 250 4MATIC 2.0"],
+    [
+      "A 160 d 1.5",
+      "A 180 d 1.5",
+      "A 200 d 2.1",
+      "A 200 d 4MATIC 2.1",
+      "A 220 d 2.1",
+      "A 220 d 4MATIC 2.1",
+    ],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "C-Klasse",
+    "W204",
+    2011,
+    2011,
+    ["C 180 1.8"],
+    [],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "C-Klasse",
+    "W204",
+    2011,
+    2013,
+    ["C 200 1.8", "C 250 1.8", "C 350 3.5", "C 350 4MATIC 3.5"],
+    [
+      "C 220 CDI 2.1",
+      "C 250 CDI 2.1",
+      "C 250 CDI 4MATIC 2.1",
+      "C 300 CDI 4MATIC 3.0",
+    ],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "C-Klasse",
+    "W205",
+    2015,
+    2015,
+    [],
+    [
+      "C 180 BlueTEC 1.6",
+      "C 220 BlueTEC 2.1",
+      "C 250 BlueTEC 2.1",
+      "C 250 BlueTEC 4MATIC 2.1",
+    ],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "E-Klasse",
+    "W212",
+    2012,
+    2012,
+    [],
+    ["E 220 CDI 2.1", "E 250 CDI 2.1"],
+  ),
+  ...handbookRange(
+    "Mercedes-Benz",
+    "E-Klasse",
+    "W213",
+    2018,
+    2018,
+    [],
+    ["E 350 d 3.0 190 kW"],
+  ),
+  ...handbookRange(
+    "BMW",
+    "3er",
+    "E90",
+    2005,
+    2006,
+    ["320i 2.0 110 kW", "325i 2.5 160 kW", "330i 3.0 190 kW"],
+    ["320d 2.0 120 kW"],
+  ),
+  ...handbookRange(
+    "Audi",
+    "A4",
+    "A4 B8 8K2",
+    2008,
+    2008,
+    ["1.8 TFSI 118 kW", "3.2 FSI quattro 195 kW"],
+    ["2.0 TDI 105 kW", "2.7 TDI 140 kW", "3.0 TDI quattro 176 kW"],
+  ),
+];
+
 const profiles = [
+  ...handbookEngines,
   ...editionProfiles(),
   profile(
     "Volkswagen",
@@ -1373,7 +1536,9 @@ export function profilesFor(v: Car) {
     .replaceAll(",", ".")
     .toLowerCase()
     .replace(/\b([ace])\s*(\d{3})(?=\b|d\b|cdi\b)/g, "$1 $2 ")
-    .replace(/\b([135]\d{2})\s+([di])\b/g, "$1$2");
+    .replace(/\b([135]\d{2})\s+([di])\b/g, (value, number, suffix) =>
+      v.brand === "BMW" ? number + suffix : value,
+    );
   const sizes = motor.match(/\b\d\.\d\b/g) || [];
   const codes =
     motor.match(
@@ -1443,9 +1608,18 @@ export function profilesFor(v: Car) {
     if (/cabrio|coupé|coupe|hybrid|g-tron|e-tron|tgi/.test(motor)) return false;
     if (/tsi|tfsi|benzin|petrol/.test(motor) && p.fuel !== "Benzin")
       return false;
-    if (/tdi|cdi|diesel/.test(motor) && p.fuel !== "Diesel") return false;
+    if (/tdi|cdi|bluetec|diesel/.test(motor) && p.fuel !== "Diesel")
+      return false;
     if (/elektro|electric/.test(motor) && p.fuel !== "Elektro") return false;
     const label = p.label.toLowerCase();
+    if (
+      /\b(?:mpi|fsi|turbo|bluetec|cdi)\b/.test(motor) &&
+      !["mpi", "fsi", "turbo", "bluetec", "cdi"].every(
+        (k) => !motor.split(/\s+/).includes(k) || label.split(" ").includes(k),
+      )
+    )
+      return false;
+    if (/\b(?:amg|s4|rs4|m3)\b/.test(motor)) return false;
     const generation = motor.match(
       /\b(golf|passat)\s+(?:b)?(iv|viii|vii|vi|v|[45678])\b/,
     );

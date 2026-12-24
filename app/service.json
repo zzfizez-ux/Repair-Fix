@@ -229,5 +229,19 @@
   "tourIn": "Schiebe den Beifahrersitz zurück. Löse die untere Abdeckung am Handschuhfach. Hebe die Seitenverkleidung aus ihren Haltern und nimm den Filterdeckel ab.",
   "tourOut": "Verriegle den Deckel. Raste die Seitenverkleidung in die Führungen ein. Befestige die untere Abdeckung und stelle den Sitz zurück.",
   "touaregIn": "Löse den Filterdeckel mit der 5,5-mm-Nuss. Nimm ihn ab. Stoppe bei anderen Befestigungen.",
-  "touaregTools": "Innenraumfilter · Handschuhe · T20 · 5,5-mm-Nuss · Ratsche"
+  "touaregTools": "Innenraumfilter · Handschuhe · T20 · 5,5-mm-Nuss · Ratsche",
+  "sensorTitle": "Parksensoren außen reinigen",
+  "sensorTool": "Weiches Tuch · Wasser · Autoshampoo",
+  "sensorLocate": "Parke sicher und schalte die Zündung aus. Suche die runden Sensorflächen am Stoßfänger wie im Handbuch. Keine Teile ausbauen.",
+  "sensorWash": "Weiche Schmutz mit Wasser ein. Wische mit einem weichen Tuch und Autoshampoo ohne Druck über die Flächen. Nicht kratzen oder mit einem Hochdruckstrahl abspritzen.",
+  "sensorEnd": "Entferne Rückstände mit klarem Wasser. Bleibt eine Störmeldung, lass das System prüfen. Verlasse dich beim Rangieren nie allein auf die Sensoren.",
+  "dipThree": "Führe den Messstab langsam bis zum Anschlag ein. Warte etwa drei Sekunden, ziehe ihn wieder heraus und lies die Ölspur ab.",
+  "archOpen": "Vergleiche den Drehknopf im Radhaus mit dem Bild. Drehe ihn um 90° und schiebe die Abdeckung nach unten. Bei anderer Verriegelung stoppen.",
+  "archClose": "Schiebe die Abdeckung nach oben und verriegle den Drehknopf um 90°. Prüfe den Sitz und das Lichtbild vor der Fahrt. Bei Zweifeln zur Werkstatt.",
+  "archTool": "H7 55 W · saubere Handschuhe · Halogen mit 90°-Drehknopf im Radhaus",
+  "warm5": "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte mindestens fünf Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.",
+  "warm10": "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte mindestens zehn Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.",
+  "clipFront": "Frontwischer wechseln · zwei Halteclips",
+  "clipOnly": "Nur für Variante 1 im Handbuch mit zwei gegenüberliegenden Clips. Bei Schiebeverschluss stoppen.",
+  "clipTest": "Prüfe beide Clips. Entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Teste mit beiden Armen unten auf nasser Scheibe."
 }

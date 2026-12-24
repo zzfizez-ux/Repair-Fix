@@ -86,11 +86,13 @@ for (const brand of [
         inventory.push({
           ...p,
           kind:
-            p.scope === "edition"
-              ? "Handbuchausgabe"
-              : p.scope === "comparison"
-                ? "Vergleich nach Bauart und Motor"
-                : "Ausführungsprofil",
+            p.scope === "handbook"
+              ? "Motorvariante mit Handbuch"
+              : p.scope === "edition"
+                ? "Handbuchausgabe"
+                : p.scope === "comparison"
+                  ? "Vergleich nach Bauart und Motor"
+                  : "Ausführungsprofil",
         });
         if (p.litres || p.scope === "edition") {
           const key = brand + " " + model + " · " + p.label.split(" · ")[0];
@@ -267,6 +269,8 @@ assert.equal(
   inventory.reduce((n, p) => n + p.guides.length * (p.to - p.from + 1), 0),
   unique.size,
 );
+const assigned = inventory.reduce((n, p) => n + p.guides.length, 0);
+assert(assigned >= 1000, "Katalog unter 1.000 Zuordnungen");
 const overview = [
   "# Fahrzeugkatalog",
   "",
@@ -281,12 +285,12 @@ const overview = [
     " Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.",
   "",
   "**" +
-    inventory.reduce((n, p) => n + p.guides.length, 0) +
+    assigned +
     " Zuordnungen** ergeben **" +
     unique.size +
     " Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.",
   "",
-  "Bei der Zuordnung „Handbuchausgabe“ geht es um Schlüssel, Anzeigen und Sicherungspläne. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.",
+  "„Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.",
   "",
   "Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder die komplette Bauzeit noch die Passform für jedes Fahrzeug. Vor dem Start Baureihe, Karosserie, Motor und Abbildungen mit dem eigenen Fahrzeug abgleichen. Auch bei einer passenden Jahreszahl kann die Ausstattung abweichen.",
   "",
@@ -295,6 +299,30 @@ const overview = [
       .map((b) => "[" + b + "](#" + b.toLowerCase() + ")")
       .join(" · ") +
     " · [Weitere Modelle](#weitere-modelle)",
+  "",
+  "## Zuordnungen nach Marke",
+  "",
+  "| Marke | Modelle mit Einträgen | Zuordnungen | Einzelne Jahreszeilen |",
+  "| --- | ---: | ---: | ---: |",
+  ...makes.flatMap((brand) => {
+    const items = inventory.filter((p) => p.brand === brand);
+    return items.length
+      ? [
+          "| " +
+            brand +
+            " | " +
+            new Set(items.map((p) => p.model)).size +
+            " | " +
+            items.reduce((n, p) => n + p.guides.length, 0) +
+            " | " +
+            items.reduce(
+              (n, p) => n + p.guides.length * (1 + p.to - p.from),
+              0,
+            ) +
+            " |",
+        ]
+      : [];
+  }),
   "",
   "## Gemeinsame Anleitungen",
   "",
@@ -316,6 +344,12 @@ const overview = [
       .map((m) => m.model);
     return names.length ? ["| " + b + " | " + names.join(", ") + " |"] : [];
   }),
+  "",
+  "## Belege für weitere Motorvarianten",
+  "",
+  "Die Motorangaben ergänzen die Arbeitsschritte aus den Handbüchern. Für den BMW E90 stehen die Motordaten auf PDF-Seite 203, für den Audi A4 B8 auf den PDF-Seiten 325 bis 329. Die Handbücher sind bei den jeweiligen Arbeiten verlinkt.",
+  "",
+  "[W169](https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0123-mercedes-benz-a-klasse-2004-2012-bericht.pdf) · [W176](https://www.rkg.de/fileadmin/user_upload/A-Class_W176_catalogue_UP_0317_00_DEU_eMB.pdf) · [W204](https://www.gefahrgut-online.de/fm/3576/Preisliste_C_Klasse_Limousine_110211.pdf) · [W205](https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0358-mercedes-benz-c-klasse-2014-2023-diesel-bericht.pdf#page=5) · [W212](https://www.car-mbenz.com/content/media_library/retailer/product/pc/e-class-w212/e-class_w212_blueefficiency_de_6946_07-2011.pdf) · [W213](https://www.mercedes-fans.de/load/file/43142/3004982/preisliste-e-klasse-limousine-w213-160118.pdf)",
   "",
   "## Quellen zu VW-Baujahren und Motoren",
   "",

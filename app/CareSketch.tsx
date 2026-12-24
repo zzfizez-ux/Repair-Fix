@@ -35,6 +35,59 @@ const filterElement = (
   </>
 );
 const drawings: Record<string, React.ReactNode> = {
+  "svc-stick": (
+    <>
+      <path d="M66 21H254Q268 21 268 35V58Q268 71 254 71H66L35 46Z" />
+      <path d="M100 21V71M221 21V71M268 40H304V52H268" />
+      <path d="M100 82V92H221V82M160 92V108" opacity=".65" />
+      <g stroke={accent}>
+        <path d="M40 46L68 27H168V65H68Z" fill={accent} fillOpacity=".15" />
+        <path
+          d="M168 17V75M160 126C142 126 152 114 160 104C168 114 178 126 160 126Z"
+          fill={accent}
+        />
+      </g>
+      <path d="M84 110H104M214 110H234M224 100V120" />
+    </>
+  ),
+  "svc-mat": (
+    <>
+      <path d="M40 112L56 52H79L94 24H168L184 112Z M49 104L61 61H85L100 32H160L174 104Z" />
+      {[70, 77, 84].map((y) => (
+        <path key={y} d={"M79 " + y + "H147"} opacity=".4" />
+      ))}
+      <g stroke={accent}>
+        <circle cx="70" cy="96" r="6" />
+        <circle cx="154" cy="96" r="6" />
+        <path d="M161 92L209 47M247 14V42M238 33L247 42L256 33" />
+      </g>
+      <path d="M208 52H236V66H258V52H286M207 98H237V84H257V98H287M207 106H287" />
+    </>
+  ),
+  "svc-inlet": (
+    <>
+      <path d="M43 83L70 23Q162 13 250 23L277 83M32 114Q160 94 288 114M43 83Q160 62 277 83" />
+      <path d="M80 66L163 54M178 66L239 55" />
+      {Array.from({ length: 18 }, (_, i) => (
+        <path key={i} d={"M" + (59 + i * 12) + " 89l-4 9"} stroke={accent} />
+      ))}
+      <g transform="translate(158 35)" stroke={accent}>
+        <path d="M0 26Q-19 5 15 0Q15 23 0 26ZM-6 34L8 10" />
+      </g>
+    </>
+  ),
+  "svc-sensors": (
+    <>
+      <path d="M29 52L50 21H178L199 52M19 54H209L214 96H14ZM25 97V113H53V97M175 97V113H203V97M87 64H141V85H87Z" />
+      {[33, 68, 160, 195].map((x) => (
+        <circle key={x} cx={x} cy="75" r="5" stroke={accent} />
+      ))}
+      <path d="M199 70L240 34M199 80L240 107" strokeDasharray="4 5" />
+      <circle cx="267" cy="70" r="40" />
+      <circle cx="267" cy="70" r="20" stroke={accent} />
+      <circle cx="267" cy="70" r="15" opacity=".45" />
+    </>
+  ),
   "svc-cabin": filterElement,
   "svc-intake": filterElement,
   "svc-key": (

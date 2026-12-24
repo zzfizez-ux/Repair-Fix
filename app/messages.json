@@ -5260,5 +5260,89 @@
     "Filtre habitacle · gants · T20 · douille de 5,5 mm · cliquet",
     "Filtr kabinowy · rękawice · T20 · nasadka 5,5 mm · grzechotka",
     "Filtru de habitaclu · mănuși · T20 · tubulară de 5,5 mm · clichet"
+  ],
+  "Parksensoren außen reinigen": [
+    "Clean exterior parking sensors",
+    "Nettoyer les capteurs de stationnement extérieurs",
+    "Czyszczenie czujników parkowania",
+    "Curățarea senzorilor de parcare"
+  ],
+  "Weiches Tuch · Wasser · Autoshampoo": [
+    "Soft cloth · water · car shampoo",
+    "Chiffon doux · eau · shampoing auto",
+    "Miękka ściereczka · woda · szampon samochodowy",
+    "Lavetă moale · apă · șampon auto"
+  ],
+  "Parke sicher und schalte die Zündung aus. Suche die runden Sensorflächen am Stoßfänger wie im Handbuch. Keine Teile ausbauen.": [
+    "Park safely and switch off the ignition. Locate the round sensors in the bumper as shown in the manual. Leave them in place.",
+    "Gare-toi en sécurité et coupe le contact. Repère les capteurs ronds sur le pare-chocs à l’aide du manuel. Ne démonte rien.",
+    "Zaparkuj bezpiecznie i wyłącz zapłon. Znajdź okrągłe czujniki w zderzaku według instrukcji. Niczego nie demontuj.",
+    "Parchează în siguranță și oprește contactul. Identifică senzorii rotunzi de pe bară conform manualului. Nu demonta nimic."
+  ],
+  "Weiche Schmutz mit Wasser ein. Wische mit einem weichen Tuch und Autoshampoo ohne Druck über die Flächen. Nicht kratzen oder mit einem Hochdruckstrahl abspritzen.": [
+    "Soften dirt with water. Wipe gently with a soft cloth and car shampoo. Do not scrape or pressure wash.",
+    "Humidifie les saletés. Passe un chiffon doux avec du shampoing auto sans appuyer. Ne gratte pas et évite le jet haute pression.",
+    "Zwilż brud wodą. Przetrzyj miękką ściereczką z szamponem samochodowym bez naciskania. Nie skrob ani nie używaj myjki ciśnieniowej.",
+    "Înmoaie murdăria cu apă. Șterge ușor cu o lavetă moale și șampon auto. Nu răzui și nu folosi jet sub presiune."
+  ],
+  "Entferne Rückstände mit klarem Wasser. Bleibt eine Störmeldung, lass das System prüfen. Verlasse dich beim Rangieren nie allein auf die Sensoren.": [
+    "Rinse off residue with clean water. If a fault persists, have the system checked. Never rely solely on sensors when manoeuvring.",
+    "Rince à l’eau claire. Si le défaut persiste, fais contrôler le système. Ne te fie jamais uniquement aux capteurs en manœuvrant.",
+    "Spłucz resztki czystą wodą. Jeśli błąd nie ustępuje, zleć kontrolę układu. Podczas manewrów nie polegaj wyłącznie na czujnikach.",
+    "Clătește cu apă curată. Dacă eroarea persistă, cere verificarea sistemului. Nu te baza doar pe senzori în timpul manevrelor."
+  ],
+  "Führe den Messstab langsam bis zum Anschlag ein. Warte etwa drei Sekunden, ziehe ihn wieder heraus und lies die Ölspur ab.": [
+    "Slowly insert the dipstick fully. Wait about three seconds, pull it out and read the oil level.",
+    "Insère lentement la jauge à fond. Attends environ trois secondes, retire-la et lis le niveau.",
+    "Powoli wsuń bagnet do oporu. Odczekaj około trzech sekund, wyciągnij go i odczytaj poziom.",
+    "Introdu lent joja până la capăt. Așteaptă circa trei secunde, scoate-o și citește nivelul."
+  ],
+  "Vergleiche den Drehknopf im Radhaus mit dem Bild. Drehe ihn um 90° und schiebe die Abdeckung nach unten. Bei anderer Verriegelung stoppen.": [
+    "Check the wheel arch knob against the picture. Turn it 90° and push the cover down. Stop if the fastening differs.",
+    "Compare le bouton du passage de roue à l’image. Tourne-le de 90° et pousse le cache vers le bas. Arrête si la fixation diffère.",
+    "Porównaj pokrętło w nadkolu z ilustracją. Obróć je o 90° i przesuń osłonę w dół. Przerwij, jeśli mocowanie jest inne.",
+    "Compară butonul din pasajul roții cu imaginea. Rotește-l cu 90° și împinge capacul în jos. Oprește-te dacă prinderea diferă."
+  ],
+  "Schiebe die Abdeckung nach oben und verriegle den Drehknopf um 90°. Prüfe den Sitz und das Lichtbild vor der Fahrt. Bei Zweifeln zur Werkstatt.": [
+    "Slide the cover up and turn the knob 90° to lock. Check the fit and beam pattern before driving. If unsure, consult a workshop.",
+    "Remonte le cache et tourne le bouton de 90° pour le verrouiller. Vérifie la fixation et le faisceau avant de rouler. En cas de doute, consulte un atelier.",
+    "Przesuń osłonę w górę i zablokuj pokrętło obrotem o 90°. Sprawdź mocowanie i ustawienie świateł przed jazdą. W razie wątpliwości skontaktuj się z warsztatem.",
+    "Ridică capacul și blochează butonul rotindu-l cu 90°. Verifică fixarea și fasciculul înainte de plecare. Dacă ai dubii, consultă un atelier."
+  ],
+  "H7 55 W · saubere Handschuhe · Halogen mit 90°-Drehknopf im Radhaus": [
+    "H7 55 W · clean gloves · halogen with 90° wheel arch knob",
+    "H7 55 W · gants propres · halogène avec bouton à 90° dans le passage de roue",
+    "H7 55 W · czyste rękawice · halogen z pokrętłem 90° w nadkolu",
+    "H7 55 W · mănuși curate · halogen cu buton de 90° în pasajul roții"
+  ],
+  "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte mindestens fünf Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.": [
+    "Only for a compatible engine with dipstick. Park safely on level ground at operating temperature. Turn off engine, wipers and ignition. Wait at least five minutes. If oil pressure warning appears, leave engine off and call roadside assistance.",
+    "Uniquement pour moteur compatible à jauge. À température de service, stationne à plat en sécurité. Coupe moteur, essuie-glaces et contact. Attends au moins cinq minutes. En cas d’alerte de pression d’huile, laisse le moteur arrêté et appelle l’assistance.",
+    "Tylko do odpowiedniego silnika z bagnetem. Po rozgrzaniu zaparkuj bezpiecznie na równym terenie. Wyłącz silnik, wycieraczki i zapłon. Odczekaj co najmniej pięć minut. Przy alarmie ciśnienia oleju nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Doar pentru motor compatibil cu jojă. La temperatura de lucru parchează în siguranță pe teren drept. Oprește motorul, ștergătoarele și contactul. Așteaptă cel puțin cinci minute. La alertă de presiune ulei lasă motorul oprit și cheamă asistența rutieră."
+  ],
+  "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte mindestens zehn Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.": [
+    "Only for a compatible engine with dipstick. Park safely on level ground at operating temperature. Turn off engine, wipers and ignition. Wait at least ten minutes. If oil pressure warning appears, leave engine off and call roadside assistance.",
+    "Uniquement pour moteur compatible à jauge. À température de service, stationne à plat en sécurité. Coupe moteur, essuie-glaces et contact. Attends au moins dix minutes. En cas d’alerte de pression d’huile, laisse le moteur arrêté et appelle l’assistance.",
+    "Tylko do odpowiedniego silnika z bagnetem. Po rozgrzaniu zaparkuj bezpiecznie na równym terenie. Wyłącz silnik, wycieraczki i zapłon. Odczekaj co najmniej dziesięć minut. Przy alarmie ciśnienia oleju nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Doar pentru motor compatibil cu jojă. La temperatura de lucru parchează în siguranță pe teren drept. Oprește motorul, ștergătoarele și contactul. Așteaptă cel puțin zece minute. La alertă de presiune ulei lasă motorul oprit și cheamă asistența rutieră."
+  ],
+  "Frontwischer wechseln · zwei Halteclips": [
+    "Replace front wipers · two clips",
+    "Remplacer les balais avant · deux clips",
+    "Wymiana wycieraczek przednich · dwa zatrzaski",
+    "Înlocuirea ștergătoarelor față · două cleme"
+  ],
+  "Nur für Variante 1 im Handbuch mit zwei gegenüberliegenden Clips. Bei Schiebeverschluss stoppen.": [
+    "Only for version 1 in the manual with two opposing clips. Stop if you see a sliding lock.",
+    "Uniquement pour la variante 1 du manuel à deux clips opposés. Arrête en présence d’un verrou coulissant.",
+    "Tylko dla wariantu 1 w instrukcji z dwoma przeciwległymi zatrzaskami. Przerwij, jeśli mocowanie ma suwak.",
+    "Doar pentru varianta 1 din manual cu două cleme opuse. Oprește-te dacă există un glisor."
+  ],
+  "Prüfe beide Clips. Entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Teste mit beiden Armen unten auf nasser Scheibe.": [
+    "Check both clips. Remove the towel and lower the arm slowly. Repeat on the other side. Test on wet glass with both arms down.",
+    "Vérifie les deux clips. Retire la serviette et abaisse doucement le bras. Répète de l’autre côté. Teste sur le pare-brise mouillé, les deux bras baissés.",
+    "Sprawdź oba zatrzaski. Usuń ręcznik i powoli opuść ramię. Powtórz po drugiej stronie. Sprawdź na mokrej szybie z oboma ramionami opuszczonymi.",
+    "Verifică ambele cleme. Îndepărtează prosopul și coboară încet brațul. Repetă pe partea opusă. Testează pe parbrizul ud cu ambele brațe coborâte."
   ]
 }

@@ -144,7 +144,8 @@ let models = 0,
   editionsChecked = 0;
 const allCare = [...carBasics];
 const expansion = {};
-const counts = {},
+const handbook = {},
+  counts = {},
   extended = {};
 for (const brand of core) {
   assert.match(handbooks[brand], /^https:/);
@@ -168,7 +169,27 @@ for (const brand of core) {
             ),
         );
         assert.equal(new Set(rows.map((g) => g.id)).size, rows.length);
-        if (profile.scope !== "standard") {
+        if (profile.scope === "handbook") {
+          if (profile.from === y)
+            handbook[brand] = (handbook[brand] || 0) + rows.length;
+          assert(
+            rows.every(
+              (g) =>
+                !g.source.includes("autodoc") &&
+                g.source.includes("#page=") &&
+                g.steps.length >= 3 &&
+                g.steps.every(Boolean) &&
+                g.tools,
+            ),
+          );
+          assert(
+            rows.some((g) => g.id === "svc-due") &&
+              rows.some((g) => g.id === "svc-fuse"),
+          );
+          assert(!rows.some((g) => ["svc-cabin", "svc-intake"].includes(g.id)));
+          if (brand === "Mercedes-Benz")
+            assert(rows.some((g) => g.id === "svc-stick"));
+        } else if (profile.scope !== "standard") {
           if (y === profile.from)
             expansion[brand] = (expansion[brand] || 0) + rows.length;
           for (const row of rows) {
@@ -177,7 +198,19 @@ for (const brand of core) {
               profile.label,
             );
             if (profile.scope === "edition")
-              assert(["svc-key", "svc-due", "svc-fuse"].includes(row.id));
+              assert(
+                [
+                  "svc-key",
+                  "svc-due",
+                  "svc-fuse",
+                  "svc-front",
+                  "svc-rear",
+                  "svc-mat",
+                  "svc-stick",
+                  "svc-sensors",
+                  "svc-inlet",
+                ].includes(row.id),
+              );
             if (
               row.id === "svc-key" &&
               ["A1", "Q3", "X1", "X5"].includes(model)
@@ -206,7 +239,7 @@ for (const brand of core) {
           "W205",
           "W213",
         ].includes(body);
-        if (recent) {
+        if (recent && profile.scope === "standard") {
           for (const row of rows) {
             assert(
               row.steps.length >= 3 && row.steps.every(Boolean) && row.tools,
@@ -299,7 +332,7 @@ for (const brand of core) {
         assert.equal(careFor({ ...car, model: "other" }, url, []).length, 7);
         assert.equal(careFor({ ...car, year: "2001" }, url, []).length, 7);
         const additions = careFor(car, url, []).filter((g) => g.variant);
-        assert.equal(new Set(additions.map((g) => g.id)).size, 7);
+        assert.equal(new Set(additions.map((g) => g.id)).size, 9);
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
       }
@@ -307,12 +340,46 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+const byJob = (brand, model, year, engine, id) =>
+  profilesFor({ brand, model, year, engine })
+    .flatMap((p) => p.guides)
+    .find((g) => g.id === "svc-" + id);
+assert.match(
+  byJob("Opel", "Vivaro", "2019", "", "stick").steps[0],
+  /zehn Minuten/,
+);
+assert.match(
+  byJob("Opel", "Adam", "2018", "", "stick").steps[0],
+  /fünf Minuten/,
+);
+assert.match(
+  byJob("Mercedes-Benz", "A-Klasse", "2016", "A180d", "beam").tools,
+  /90°/,
+);
+assert.match(
+  byJob("Mercedes-Benz", "E-Klasse", "2018", "E350d", "stick").steps[3],
+  /drei Sekunden/,
+);
+assert.match(
+  byJob("Volkswagen", "Sharan", "2013", "2.0 TDI", "intake").tools,
+  /T27/,
+);
+assert.equal(
+  byJob("Mercedes-Benz", "C-Klasse", "2012", "C 250 CDI", "cabin"),
+  undefined,
+);
+assert.equal(
+  byJob("Mercedes-Benz", "A-Klasse", "2016", "A180d 1.6", "stick"),
+  undefined,
+);
+
+assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 8,
   BMW: 8,
-  "Mercedes-Benz": 15,
-  Opel: 20,
-  Volkswagen: 18,
+  "Mercedes-Benz": 37,
+  Opel: 46,
+  Volkswagen: 31,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],
@@ -332,11 +399,15 @@ assert.deepEqual(extended, {
   "A6 C7 4G2": 10,
   F30: 12,
   F10: 6,
-  W176: 10,
-  W205: 10,
-  W213: 10,
+  W176: 22,
+  W205: 20,
+  W213: 16,
 });
 assert.deepEqual(counts, {
+  "svc-stick": 5,
+  "svc-mat": 5,
+  "svc-inlet": 5,
+  "svc-sensors": 5,
   "svc-cabin": 40,
   "svc-intake": 13,
   "svc-key": 33,
@@ -352,7 +423,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  100,
+  145,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);
@@ -364,6 +435,12 @@ assert(
   ]).some((g) => g.id === "washer"),
 );
 for (const [brand, model, year, engine, code] of [
+  ["Mercedes-Benz", "C-Klasse", "2015", "C 250 BlueTEC 4MATIC", "W205"],
+  ["Mercedes-Benz", "A-Klasse", "2008", "A 200 Turbo", "W169"],
+  ["Mercedes-Benz", "A-Klasse", "2016", "A180d", "W176"],
+  ["BMW", "3er", "2005", "325i 160 kW", "E90"],
+  ["Audi", "A4", "2008", "2.7 TDI", "8K2"],
+  ["Volkswagen", "Polo", "2011", "1.2 TDI", "6R1"],
   ["Volkswagen", "Golf", "2010", "Golf 6 1.4 TSI", "5K1"],
   ["Volkswagen", "Golf", "2022", "Golf 8 2.0 TDI", "CD1"],
   ["Volkswagen", "Passat", "2012", "B7 1.6 TDI", "362"],
@@ -377,7 +454,7 @@ for (const [brand, model, year, engine, code] of [
   ["BMW", "5er", "2004", "530i", "E60"],
   ["Mercedes-Benz", "A-Klasse", "2009", "A180 CDI", "W169"],
   ["Mercedes-Benz", "C-Klasse", "2012", "C 200 CDI", "204.001"],
-  ["Mercedes-Benz", "E-Klasse", "2012", "E250 CDI", "212.082"],
+  ["Mercedes-Benz", "E-Klasse", "2012", "E250 CDI 4MATIC", "212.082"],
 ]) {
   const hits = profilesFor({ brand, model, year, engine });
   assert.equal(hits.length, 1, engine);
