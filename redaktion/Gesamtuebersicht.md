@@ -2,9 +2,11 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **25 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **50 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**518 Zuordnungen** ergeben **1248 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**587 Zuordnungen** ergeben **1349 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+
+Bei der Zuordnung „Handbuchausgabe“ geht es um Schlüssel, Anzeigen und Sicherungspläne. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
 Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder die komplette Bauzeit noch die Passform für jedes Fahrzeug. Vor dem Start Baureihe, Karosserie, Motor und Abbildungen mit dem eigenen Fahrzeug abgleichen. Auch bei einer passenden Jahreszahl kann die Ausstattung abweichen.
 
@@ -29,6 +31,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
+| A1 | 2010 | A1 · MMI 2010 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 | A3 | 2013–2016 | A3 Sportback 8VA · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | A3 | 2014–2016 | A3 8VS · 1.4 TFSI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
 | A3 | 2014–2016 | A3 8VS · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
@@ -41,6 +44,9 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | A4 | 2012–2014 | A4 B8 Avant 8K5 · 2.0 TDI 177 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | A6 | 2014–2015 | A6 C7 4G2 · 2.0 TDI | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Kühlmittelstand prüfen · kalter Motor · Sicherungsbelegung nachschlagen |
 | A6 | 2014–2015 | A6 C7 4G2 · 3.0 TDI | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Kühlmittelstand prüfen · kalter Motor · Sicherungsbelegung nachschlagen |
+| Q3 | 2014 | Q3 · MMI 2014 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
+| Q5 | 2018 | Q5 · MMI 2018 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
+| Q7 | 2017 | Q7 · MMI 2017 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -51,6 +57,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | 1er | 2008–2010 | E87 · 118d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
 | 1er | 2008–2010 | E87 · 120d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
 | 1er | 2008–2010 | E87 · 120i 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
+| 1er | 2022 | F40 · 02/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 | 3er | 2008–2010 | E90 · 318d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2008–2010 | E90 · 320d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2008–2010 | E90 · 320i 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
@@ -63,6 +70,9 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | 5er | 2006–2009 | E60 · 530d 3.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2014–2016 | F10 · 520d 2.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2014–2016 | F10 · 530d 3.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
+| X1 | 2022 | U11 · 06/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
+| X3 | 2016 | F25 LCI · 06/2016 | Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
+| X5 | 2021 | G05 · 06/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -78,6 +88,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | A-Klasse | 2019 | W177 Schrägheck · 03/2019 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | A-Klasse | 2019 | W177 Schrägheck · 03/2019 · Halogen mit rundem Radhausdeckel | Abblendlicht wechseln · H7 Halogen |
 | A-Klasse | 2019 | W177 Schrägheck · 03/2019 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
+| B-Klasse | 2016 | W246 · 03/2016 · en-mt | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | B-Klasse | 2019 | W247 Sports Tourer · 09/2019 | Fußmatte ausbauen und befestigen · Gepäckraumabdeckung aus- und einbauen · Heckwischer mit zwei Zapfen wechseln · Lufteinlass unter der Frontscheibe freihalten · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2032 · Scheibenwaschwasser nachfüllen |
 | B-Klasse | 2019 | W247 Sports Tourer · 09/2019 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | B-Klasse | 2019 | W247 Sports Tourer · 09/2019 · Halogen mit rundem Radhausdeckel | Abblendlicht wechseln · H7 Halogen |
@@ -108,6 +119,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | S-Klasse | 2015 | W222 Limousine · 08/2015 | Fußmatte ausbauen und befestigen · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2025 · Scheibenwaschwasser nachfüllen |
 | S-Klasse | 2015 | W222 Limousine · 08/2015 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
 | S-Klasse | 2015 | W222 Limousine · 08/2015 · Messstab · ohne S 600 und AMG | Motorölstand am Messstab prüfen |
+| CLA | 2016 | C117 · 03/2016 · en-jo | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | CLA | 2020 | C118 Coupé · 09/2020 | Fußmatte ausbauen und befestigen · Vordere Wischerblätter wechseln · Lufteinlass unter der Frontscheibe freihalten · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2032 · Scheibenwaschwasser nachfüllen |
 | CLA | 2020 | C118 Coupé · 09/2020 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | CLA | 2020 | C118 Coupé · 09/2020 · Halogen mit rundem Radhausdeckel | Abblendlicht wechseln · H7 Halogen |
@@ -118,6 +130,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | CLS | 2015 | C218 Coupé · 08/2015 | Fußmatte ausbauen und befestigen · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2025 · Scheibenwaschwasser nachfüllen |
 | CLS | 2015 | C218 Coupé · 08/2015 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
 | CLS | 2015 | C218 Coupé · 08/2015 · Messstab · ohne AMG | Motorölstand am Messstab prüfen |
+| GLA | 2016 | X156 · 03/2016 · en-do | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | GLA | 2020 | H247 SUV · 09/2020 | Fußmatte ausbauen und befestigen · Heckwischer mit zwei Zapfen wechseln · Vordere Wischerblätter wechseln · Lufteinlass unter der Frontscheibe freihalten · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2032 · Scheibenwaschwasser nachfüllen |
 | GLA | 2020 | H247 SUV · 09/2020 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | GLA | 2020 | H247 SUV · 09/2020 · Halogen mit rundem Radhausdeckel | Abblendlicht wechseln · H7 Halogen |
@@ -126,6 +139,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | GLB | 2020 | X247 SUV · 09/2020 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | GLB | 2020 | X247 SUV · 09/2020 · Halogen mit rundem Radhausdeckel | Abblendlicht wechseln · H7 Halogen |
 | GLB | 2020 | X247 SUV · 09/2020 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
+| GLC | 2016 | X253 · 04/2016 · en-do | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | GLC | 2020 | X253 SUV · 10/2020 | Fußmatte ausbauen und befestigen · Heckwischer mit zwei Zapfen wechseln · Vordere Wischerblätter wechseln · Lufteinlass unter der Frontscheibe freihalten · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2032 · Scheibenwaschwasser nachfüllen |
 | GLC | 2020 | X253 SUV · 10/2020 · elektronische Ölstandsmessung | Motorölstand im Bordcomputer prüfen |
 | GLC | 2020 | X253 SUV · 10/2020 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
@@ -139,6 +153,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | SLC | 2016 | R172 Roadster · 09/2016 | Fußmatte ausbauen und befestigen · Nächsten Servicetermin mit ASSYST PLUS ablesen · Schlüsselbatterie wechseln · CR2025 · Scheibenwaschwasser nachfüllen |
 | SLC | 2016 | R172 Roadster · 09/2016 · Kühlmittelbehälter mit Markierungssteg | Kühlmittelstand bei kaltem Motor prüfen |
 | SLC | 2016 | R172 Roadster · 09/2016 · Messstab · ohne AMG | Motorölstand am Messstab prüfen |
+| GLK | 2014 | X204 · 08/2014 · en-ca | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -152,6 +167,16 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Astra | 2019 | Astra K · 2019.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
 | Corsa | 2017 | Corsa E · 2017.5 | Frontwischer wechseln · seitliche Rastnasen · Heckwischerblatt wechseln · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
 | Corsa | 2019 | Corsa E · 2019 | Frontwischer wechseln · seitliche Rastnasen · Heckwischerblatt wechseln · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
+| Insignia | 2020 | Insignia B · 2020 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| Zafira | 2014 | Zafira Tourer C · 2014 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Adam | 2018 | ADAM · 2018.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Mokka | 2016 | Mokka A · 2016 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Meriva | 2011 | Meriva B · 2011.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Combo | 2019 | Combo E · 2019.75 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| Vivaro | 2019 | Vivaro B · 2019 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| Antara | 2014 | Antara · 2014.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Cascada | 2017 | Cascada · 2017 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
+| Karl | 2019 | KARL · 2019 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -187,6 +212,10 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Golf | 2014–2016 | Golf VII Variant BA5 · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Golf | 2014–2016 | Golf VII Variant BA5 · 2.0 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Golf | 2021–2023 | Golf VIII CD1 · 2.0 TDI | Motorluftfilter wechseln · TDI · Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen |
+| Sharan | 2012–2014 | Sharan II 7N1 · 1.4 TSI | Innenraumfilter wechseln · Heckwischerblatt wechseln |
+| Sharan | 2012–2014 | Sharan II 7N1 · 2.0 TDI | Innenraumfilter wechseln · Heckwischerblatt wechseln |
+| Polo | 2011–2013 | Polo V 6R1 · 1.2 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
+| Polo | 2011–2013 | Polo V 6R1 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Passat | 2011–2013 | Passat B7 362 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Passat | 2011–2013 | Passat B7 362 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI |
 | Passat | 2011–2013 | Passat B7 362 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI |
@@ -196,6 +225,12 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Passat | 2015–2017 | Passat B8 Variant 3G5 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| Tiguan | 2018–2019 | Tiguan II AD1 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
+| Touareg | 2008–2009 | Touareg I 7L6 · 3.0 V6 TDI | Innenraumfilter wechseln |
+| Touran | 2008–2009 | Touran I 1T2 · 2.0 TDI | Innenraumfilter wechseln |
+| Caddy | 2017–2019 | Caddy IV Cargo SAA · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
+| Scirocco | 2011–2013 | Scirocco III 137 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
+| Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -207,8 +242,8 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | --- | --- |
 | Alfa Romeo | Giulia, Giulietta, Stelvio |
 | Alpina | B3, B4, B5, B6, B7, B8, D3, D4, D5, XD3, XD4, XB7 |
-| Audi | A1, A2, A5, A7, A8, Q2, Q3, Q4 e-tron, Q5, Q7, Q8, Q6 e-tron, Q8 e-tron, TT, R8, e-tron, e-tron GT, 80, 90, 100, 200, Cabriolet, Coupé, quattro, S3, S4, S5, S6, S7, S8, RS 3, RS 4, RS 5, RS 6, RS 7, RS Q3, RS Q8 |
-| BMW | 2er, 4er, 6er, 7er, 8er, X1, X2, X3, X4, X5, X6, X7, i3, i4, i5, i7, i8, iX1, iX2, iX3, iX, Z1, Z3, Z4, Z8, M2, M3, M4, M5, M6, M8, XM, R 1250 GS, S 1000 RR |
+| Audi | A2, A5, A7, A8, Q2, Q4 e-tron, Q8, Q6 e-tron, Q8 e-tron, TT, R8, e-tron, e-tron GT, 80, 90, 100, 200, Cabriolet, Coupé, quattro, S3, S4, S5, S6, S7, S8, RS 3, RS 4, RS 5, RS 6, RS 7, RS Q3, RS Q8 |
+| BMW | 2er, 4er, 6er, 7er, 8er, X2, X4, X6, X7, i3, i4, i5, i7, i8, iX1, iX2, iX3, iX, Z1, Z3, Z4, Z8, M2, M3, M4, M5, M6, M8, XM, R 1250 GS, S 1000 RR |
 | Citroën | C1, C3, C4, C5, Berlingo, Jumper |
 | Cupra | Born, Formentor, Leon |
 | Dacia | Duster, Logan, Sandero, Spring |
@@ -218,10 +253,10 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | Jaguar | XE, XF, I-Pace |
 | KTM | Duke, Adventure |
 | Land Rover | Defender, Discovery, Range Rover |
-| Mercedes-Benz | G-Klasse, V-Klasse, 190, CLK, SLK, EQA, EQB, EQC, EQS, EQE, EQV, EQT, AMG GT, CLE, CLC, GL, GLK, GLS, ML, R-Klasse, T-Klasse, X-Klasse, SLS, SLR, Sprinter, eSprinter, Vito, eVito, Viano, Citan, Vaneo, Marco Polo, Vario |
+| Mercedes-Benz | G-Klasse, V-Klasse, 190, CLK, SLK, EQA, EQB, EQC, EQS, EQE, EQV, EQT, AMG GT, CLE, CLC, GL, GLS, ML, R-Klasse, T-Klasse, X-Klasse, SLS, SLR, Sprinter, eSprinter, Vito, eVito, Viano, Citan, Vaneo, Marco Polo, Vario |
 | Maybach | 57, 62 |
 | MINI | Cooper, Countryman |
-| Opel | Insignia, Zafira, Adam, Mokka, Meriva, Vectra, Combo, Grandland, Vivaro, Movano, Ampera, Antara, Agila, Ascona, Calibra, Cascada, Crossland, Frontera, GT, Kadett, Karl, Manta, Omega, Rekord, Signum, Tigra |
+| Opel | Vectra, Grandland, Movano, Ampera, Agila, Ascona, Calibra, Crossland, Frontera, GT, Kadett, Manta, Omega, Rekord, Signum, Tigra |
 | Peugeot | 206, 207, 208, 308, 508, 2008, 3008, Boxer |
 | Porsche | 911, Boxster, Cayman, Panamera, Macan, Taycan, 718, 924, 928, 944, 968, 356 |
 | Renault | Clio, Mégane, Twingo, Zoe, Master, Trafic |
@@ -232,8 +267,14 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | Wartburg | 311, 312, 353, 1.3 |
 | Triumph | Bonneville, Tiger |
 | Vespa | GTS, Primavera |
-| Volkswagen | T-Roc, T-Cross, Arteon, Sharan, Multivan, Amarok, Polo, Tiguan, Touareg, Touran, Caddy, Transporter, Crafter, ID.3, ID.4, ID.5, ID.7, ID. Buzz, up!, Arteon Shooting Brake, Beetle, Bora, California, CC, Corrado, Eos, Fox, Jetta, Käfer, Lupo, New Beetle, Phaeton, Scirocco, Taigo, Tayron, Vento |
+| Volkswagen | T-Roc, T-Cross, Arteon, Multivan, Amarok, Transporter, Crafter, ID.3, ID.4, ID.5, ID.7, ID. Buzz, up!, Arteon Shooting Brake, Beetle, Bora, California, CC, Corrado, Eos, Fox, Jetta, Käfer, Lupo, New Beetle, Phaeton, Taigo, Tayron, Vento |
 | Volvo | V40, V60, V70, XC40, XC60, XC90 |
+
+## Quellen zu VW-Baujahren und Motoren
+
+Diese Modellprofile und ADAC-Berichte helfen beim Einordnen der Suchfenster. Die Quellen für die Arbeitsschritte stehen separat in der [Jahresliste](Fahrzeuge.csv).
+
+[Polo](https://www.volkswagen-newsroom.com/en/vehicle-data-polo-5-profile-20046) · [Tiguan](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/294926/) · [Touran](https://www.volkswagen-newsroom.com/en/vehicle-data-touran-1-profile-19720) · [Caddy](https://assets.adac.de/Autodatenbank/GWInfo/gw0251-vw-caddy-2003-2020-diesel-bericht.pdf) · [Sharan Benzin](https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0294-vw-sharan-2010-2022-benziner-bericht.pdf) · [Sharan Diesel](https://assets.adac.de/Autodatenbank/GWInfo/gw0295-vw-sharan-2010-2022-diesel-bericht.pdf) · [Touareg](https://www.volkswagen-newsroom.com/en/vehicle-data-touareg-1-profile-19718) · [Scirocco](https://www.volkswagen-newsroom.com/en/vehicle-data-scirocco-3-profile-19655)
 
 ## Recherche und Pflege
 

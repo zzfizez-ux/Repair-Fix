@@ -670,8 +670,10 @@ function profile(
   litres: string,
   make: (label: string) => Guide[],
   fuel = litres ? "Diesel" : "Elektro",
+  scope: "standard" | "edition" | "comparison" = "standard",
 ) {
   return {
+    scope,
     fuel,
     brand,
     model,
@@ -679,7 +681,8 @@ function profile(
     to,
     label,
     litres,
-    guides: [...make(label), ...extras(label)],
+    guides:
+      scope === "standard" ? [...make(label), ...extras(label)] : make(label),
   };
 }
 const footwell = [t.fit, t.a4Open, t.airflow, t.insert, t.a4Close, t.fan];
@@ -898,7 +901,354 @@ const additions = [
     sill,
   ),
 ];
+// An edition identifies controls and fittings. It makes no claim about engine compatibility.
+const editionSources = {
+  insignia:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Insignia_B/2017_2022/2020/manual_user/ID-OINBOLSE1908-de_18_online.pdf",
+  zafira:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Zafira_C/2012_2017/2014/manual_user/om_zafira_tourer_kta-2722_4-de_eu_my14_ed0813_13_de_de_online%5BZafira_Tourer%5D.pdf",
+  mokka:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Mokka_X/2011_2016/2016/manual_user/om_mokka_kta-2749_5-de_eu_my16_ed0815_9_de_de_online%5B_mokka%5D.pdf",
+  meriva:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf",
+  adam: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Adam/2013_2019/2018_5/manual_user/ID-OADAOLSE1803-de_17_online.pdf",
+  vivaro:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Vivaro_B/2014_2019/2019/manual_user/ID-OVIBOLSE1808-de_17_online.pdf",
+  combo:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf",
+  karl: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf",
+  antara:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Antara/2011_2016/2014_5/manual_user/om_antara_kta-2648_8-de_eu_my14_ed1113_7_de_de_online%5Bantara%5D.pdf",
+  cascada:
+    "https://public-servicebox.opel.com/OVddb/OV/de_DE/Cascada/2013_2018/2017/manual_user/ID-OCAAOLSE1608-de_17_online.pdf",
+  gla: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-gla-suv-2016-march-x156-owners-manual-1.pdf",
+  glk: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-ca/pdf/mercedes-glk-suv-2014-august-x204-operators-manual-1.pdf",
+  glc: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-glc-suv-2016-april-x253-comand-owners-manual-1.pdf",
+  cla: "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-jo/pdf/mercedes-cla-coupe-2016-march-c117-owners-manual-1.pdf",
+  bclass:
+    "https://static.oneweb.mercedes-benz.com/css-oom-assets/en-mt/pdf/mercedes-b-class-hatchback-2016-march-w246-owners-manual-1.pdf",
+  a1: "https://www.manualesaudi.com/AudiA1/A12010/en_GB/onboard/o_m00061.htm",
+  q3: "https://www.manualesaudi.com/AudiQ3/AudiQ32014/en_GB/onboard/o_m00098.htm",
+  q5: "https://www.manualesaudi.com/AudiQ5/AudiQ52018/en_GB/ba/page_00717.htm",
+  q7: "https://www.manualesaudi.com/AudiQ7/AudiQ72017/en_GB/ba/page_00797.htm",
+  a1Key:
+    "https://www.manualesaudi.com/AudiA1/A12010/en_GB/onboard/o_m00073.htm",
+  q3Key:
+    "https://www.manualesaudi.com/AudiQ3/AudiQ32014/en_GB/onboard/o_m00154.htm",
+  q5Key:
+    "https://www.manualesaudi.com/AudiQ5/AudiQ52018/en_GB/ba/page_00082.htm",
+  q7Key:
+    "https://www.manualesaudi.com/AudiQ7/AudiQ72017/en_GB/ba/page_00080.htm",
+  x1: "https://www.kfz-handbuch.de/bmw/x1/u11/65143e6a75db0369846179?p=166",
+  x3: "https://www.kfz-handbuch.de/bmw/x3/f25-facelift/652028aa9822e882492239?p=105",
+  x5: "https://www.kfz-handbuch.de/bmw/x5/g05-f95/6540d80a5459c870954210?p=190",
+  f40: "https://www.kfz-handbuch.de/bmw/1er-reihe/f40/65197d6d64aa1573992747?p=182",
+  x1Key: "https://www.kfz-handbuch.de/bmw/x1/u11/65143e6a75db0369846179?p=74",
+  x3Plan:
+    "https://www.kfz-handbuch.de/bmw/x3/f25-facelift/652028aa9822e882492239?p=262",
+  x5Key:
+    "https://www.kfz-handbuch.de/bmw/x5/g05-f95/6540d80a5459c870954210?p=96",
+  f40Key:
+    "https://www.kfz-handbuch.de/bmw/1er-reihe/f40/65197d6d64aa1573992747?p=95",
+  polo: "https://club.autodoc.de/pdf-manuals/club/vw/polo-v-schragheck-6r1-6c1/pollen-filter/pdf/DE-anleitung-vw-polo-v-schragheck-6r1-6c1-innenraumfilter-wechseln.pdf",
+  tiguan:
+    "https://club.autodoc.de/pdf-manuals/club/vw/tiguan-ii-ad1/pollen-filter/pdf/DE-anleitung-vw-tiguan-ii-ad1-innenraumfilter-wechseln.pdf",
+  touran:
+    "https://club.autodoc.de/pdf-manuals/club/1/1t1-1t2/cabin-air-filter/pdf/DE-Anleitung-VW-Touran-1T1-1T2-Innenraumfilter-wechseln.pdf",
+  caddy:
+    "https://club.autodoc.de/pdf-manuals/club/vw/caddy-iv-kastenwagen-saa-sah/pollen-filter/pdf/DE-anleitung-vw-caddy-iv-kastenwagen-saa-sah-innenraumfilter-wechseln.pdf",
+  sharan:
+    "https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/pollen-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-innenraumfilter-wechseln.pdf",
+  touareg:
+    "https://club.autodoc.de/pdf-manuals/club/vw/touareg-7la-7l6-7l7/pollen-filter/pdf/DE-anleitung-vw-touareg-7la-7l6-7l7-innenraumfilter-wechseln.pdf",
+  scirocco:
+    "https://club.autodoc.de/pdf-manuals/club/vw/scirocco-iii-137-138/pollen-filter/pdf/DE-anleitung-vw-scirocco-iii-137-138-innenraumfilter-wechseln.pdf",
+  poloFront:
+    "https://club.autodoc.de/pdf-manuals/club/vw/polo-schragheck-6r1-6c1/wiper-blades/pdf/DE-anleitung-vw-polo-schragheck-6r1-6c1-scheibenwischer-vorne-wechseln.pdf",
+  tiguanFront:
+    "https://club.autodoc.de/pdf-manuals/club/vw/tiguan-ad1/wiper-blades/pdf/DE-anleitung-vw-tiguan-ad1-scheibenwischer-vorne-wechseln.pdf",
+  caddyFront:
+    "https://club.autodoc.de/pdf-manuals/club/vw/caddy-iv-kastenwagen-saa-sah/wiper-blades/pdf/DE-anleitung-vw-caddy-iv-kastenwagen-saa-sah-scheibenwischer-vorne-wechseln.pdf",
+  sharanRear:
+    "https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/wiper-blades/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-scheibenwischer-hinten-wechseln.pdf",
+  sciroccoFront:
+    "https://club.autodoc.de/pdf-manuals/club/vw/scirocco-iii-137-138/wiper-blades/pdf/DE-anleitung-vw-scirocco-iii-137-138-scheibenwischer-vorne-wechseln.pdf",
+};
+function editionProfiles() {
+  const result: ReturnType<typeof profile>[] = [];
+  const add = (
+    brand: string,
+    model: string,
+    year: number,
+    label: string,
+    make: (v: string) => Guide[],
+  ) => {
+    result.push(
+      profile(brand, model, year, year, label, "", make, "", "edition"),
+    );
+  };
+  const page = (book: string, n: number) => book + "#page=" + n;
+  const key = (v: string, url: string, tool: string, ...steps: string[]) =>
+    guide(
+      v,
+      url,
+      "key",
+      t.remote,
+      tool,
+      [t.child, ...steps, t.checkCell],
+      "Elektrik",
+    );
+  const map = (v: string, url: string, where: string) =>
+    guide(
+      v,
+      url,
+      "fuse",
+      t.map,
+      t.book,
+      [t.readOnly, where, t.slot, t.verify],
+      "Elektrik",
+    );
+  const due = (v: string, url: string, ...path: string[]) =>
+    guide(v, url, "due", t.due, t.display, [t.parked, ...path, t.record]);
+  const r = editionSources;
+  for (const [model, series, year, url, keyPage, planPage, where] of [
+    ["Insignia", "Insignia B", 2020, r.insignia, 24, 270, t.opPair],
+    ["Zafira", "Zafira Tourer C", 2014, r.zafira, 24, 253, t.opThree],
+    ["Mokka", "Mokka A", 2016, r.mokka, 23, 190, t.opThree],
+    ["Meriva", "Meriva B", 2011, r.meriva, 21, 170, t.opThree],
+    ["Adam", "ADAM", 2018, r.adam, 24, 191, t.two],
+    ["Vivaro", "Vivaro B", 2019, r.vivaro, 24, 194, t.vivMap],
+    ["Combo", "Combo E", 2019, r.combo, 25, 243, t.opPair],
+    ["Karl", "KARL", 2019, r.karl, 22, 148, t.opPair],
+    ["Antara", "Antara", 2014, r.antara, 23, 179, t.opPair],
+    ["Cascada", "Cascada", 2017, r.cascada, 24, 215, t.opThree],
+  ] as const) {
+    const issue =
+      (
+        {
+          Meriva: "2011.5",
+          Adam: "2018.5",
+          Combo: "2019.75",
+          Antara: "2014.5",
+        } as Record<string, string>
+      )[model] || year;
+    add("Opel", model, year, series + " · " + issue, (v) => {
+      const source = page(url, keyPage);
+      const remote =
+        model === "Insignia"
+          ? key(v, source, "CR2032", t.opBlade, t.cell, t.closeKey)
+          : model === "Vivaro"
+            ? key(v, source, t.vivTool, t.vivOpen, t.sameCell, t.vivClose)
+            : model === "Combo"
+              ? key(v, source, t.sameOnly, t.opBack, t.sameCell, t.snap)
+              : guide(
+                  v,
+                  source,
+                  "key",
+                  t.key,
+                  "CR2032",
+                  [
+                    t.protect,
+                    model === "Cascada" ? t.side : t.opFold,
+                    t.cell,
+                    t.syncBook,
+                    t.checkCell,
+                  ],
+                  "Elektrik",
+                );
+      return [remote, map(v, page(url, planPage), where)];
+    });
+  }
+  for (const [model, series, year, url, keyPage, duePage, planPage, where] of [
+    ["GLA", "X156", 2016, r.gla, 85, 305, 330, t.aMap],
+    ["GLK", "X204", 2014, r.glk, 91, 344, 370, t.toolMap],
+    ["GLC", "X253", 2016, r.glc, 89, 345, 370, t.mbMap],
+    ["CLA", "C117", 2016, r.cla, 82, 288, 312, t.aMap],
+    ["B-Klasse", "W246", 2016, r.bclass, 85, 294, 319, t.aMap],
+  ] as const) {
+    const issue =
+      model === "GLK" ? "08/2014" : model === "GLC" ? "04/2016" : "03/2016";
+    const locale = new URL(url).pathname.split("/")[2];
+    add(
+      "Mercedes-Benz",
+      model,
+      year,
+      series + " · " + issue + " · " + locale,
+      (v) => [
+        key(v, page(url, keyPage), "CR2025", t.mbKey, t.up, t.closeKey),
+        due(
+          v,
+          page(url, duePage),
+          ...(model === "GLK"
+            ? [t.buttons12, t.assyst]
+            : [model === "GLC" ? t.newAssyst : t.assyst]),
+        ),
+        map(v, page(url, planPage), where),
+      ],
+    );
+  }
+  for (const [model, year, menu, remote, path] of [
+    ["A1", 2010, r.a1, r.a1Key, t.a1Menu],
+    ["Q3", 2014, r.q3, r.q3Key, t.audio],
+    ["Q5", 2018, r.q5, r.q5Key, t.qMenu],
+    ["Q7", 2017, r.q7, r.q7Key, t.qMenu],
+  ] as const)
+    add("Audi", model, year, model + " · MMI " + year, (v) => [
+      due(v, menu, path),
+      model === "A1" || model === "Q3"
+        ? key(
+            v,
+            remote,
+            t.coin,
+            t.coinOpen,
+            model === "A1" ? t.coinDown : t.up,
+            t.snap,
+          )
+        : key(v, remote, t.matchCell, t.drawer, t.a6Cell),
+    ]);
+  for (const [model, series, year, menu, other, path] of [
+    ["X1", "U11", 2022, r.x1, r.x1Key, t.bmApps],
+    ["X3", "F25 LCI", 2016, r.x3, r.x3Plan, t.bmMy],
+    ["X5", "G05", 2021, r.x5, r.x5Key, t.bmCar],
+    ["1er", "F40", 2022, r.f40, r.f40Key, t.bmCar],
+  ] as const)
+    add(
+      "BMW",
+      model,
+      year,
+      series + " · " + (model === "1er" ? "02" : "06") + "/" + year,
+      (v) => [
+        due(v, menu, path, t.bmStatus),
+        model === "X3"
+          ? map(v, other, t.trunk)
+          : model === "X1"
+            ? key(v, other, "CR2032", t.bmTray, t.bmDown)
+            : key(v, other, t.bmTool, t.bmLift, t.up, t.closeKey),
+      ],
+    );
+  // VW comparison guides are restricted to the listed body and engine.
+  for (const [model, body, from, to, engines, filter, wiper] of [
+    [
+      "Polo",
+      "Polo V 6R1",
+      2011,
+      2013,
+      ["1.2 TSI", "1.6 TDI"],
+      r.polo,
+      r.poloFront,
+    ],
+    [
+      "Tiguan",
+      "Tiguan II AD1",
+      2018,
+      2019,
+      ["2.0 TDI"],
+      r.tiguan,
+      r.tiguanFront,
+    ],
+    ["Touran", "Touran I 1T2", 2008, 2009, ["2.0 TDI"], r.touran, null],
+    [
+      "Caddy",
+      "Caddy IV Cargo SAA",
+      2017,
+      2019,
+      ["2.0 TDI"],
+      r.caddy,
+      r.caddyFront,
+    ],
+    [
+      "Sharan",
+      "Sharan II 7N1",
+      2012,
+      2014,
+      ["1.4 TSI", "2.0 TDI"],
+      r.sharan,
+      r.sharanRear,
+    ],
+    ["Touareg", "Touareg I 7L6", 2008, 2009, ["3.0 V6 TDI"], r.touareg, null],
+    [
+      "Scirocco",
+      "Scirocco III 137",
+      2011,
+      2013,
+      ["1.4 TSI", "2.0 TDI"],
+      r.scirocco,
+      r.sciroccoFront,
+    ],
+  ] as const) {
+    for (const engine of engines) {
+      const polo = model === "Polo",
+        tour = model === "Touran",
+        suv = model === "Touareg";
+      result.push(
+        profile(
+          "Volkswagen",
+          model,
+          from,
+          to,
+          body + " · " + engine,
+          engine.slice(0, 3),
+          (v) => {
+            const rows = [
+              cabin(v, page(filter, 2), suv ? t.touaregTools : t.filterTool, [
+                t.fit,
+                ...(suv
+                  ? [t.foot, t.touaregIn]
+                  : [polo ? t.poloIn : tour ? t.tourIn : t.vwFoot]),
+                t.airflow,
+                t.insert,
+                suv
+                  ? t.footClose
+                  : polo
+                    ? t.poloOut
+                    : tour
+                      ? t.tourOut
+                      : t.vwEnd,
+                t.fan,
+              ]),
+            ];
+            if (wiper) {
+              const source = page(wiper, 2);
+              const pry = model === "Scirocco";
+              rows.push(
+                model === "Sharan"
+                  ? guide(v, source, "rear", t.rear, t.rearTool, [
+                      t.lift,
+                      t.arm,
+                      t.clip,
+                      t.lower,
+                    ])
+                  : guide(
+                      v,
+                      source,
+                      "front",
+                      t.front,
+                      pry
+                        ? t.passTool
+                        : "Passende Frontwischer · dickes Handtuch",
+                      [
+                        t.park,
+                        t.position,
+                        t.hold,
+                        pry ? t.passClip : t.clip,
+                        t.finishArm,
+                      ],
+                    ),
+              );
+            }
+            return rows;
+          },
+          engine.includes("TSI") ? "Benzin" : "Diesel",
+          "comparison",
+        ),
+      );
+    }
+  }
+  return result;
+}
+
 const profiles = [
+  ...editionProfiles(),
   profile(
     "Volkswagen",
     "Golf",
@@ -1038,6 +1388,57 @@ export function profilesFor(v: Car) {
       +v.year > p.to
     )
       return false;
+    if (p.scope === "edition") {
+      // No engine-specific work. Restrict explicit body codes and mismatched body styles.
+      const bodies =
+        motor.match(
+          /\b(?:[efguwxch]\d{2,3}|[ch] \d{3}|8[ux]|fy|4[ml]|8r)\b/g,
+        ) || [];
+      const editionCode =
+        ({ A1: "8x", Q3: "8u", Q5: "fy", Q7: "4m" } as Record<string, string>)[
+          p.model
+        ] || p.label.toLowerCase().split(" ")[0];
+      if (!bodies.every((code) => editionCode === code.replace(" ", "")))
+        return false;
+      if (/shooting brake|roadster|sportback/.test(motor)) return false;
+      if (
+        /cabrio|coupé|coupe/.test(motor) &&
+        !["CLA", "Cascada"].includes(p.model)
+      )
+        return false;
+      return !/\b(?:mokka b|zafira b|meriva a|vivaro [ac]|insignia a|combo d)\b/.test(
+        motor,
+      );
+    }
+    if (p.scope === "comparison") {
+      const bodyCodes =
+        motor.match(
+          /\b(?:6[rc]\d|ad\d|1t\d|sa[a-z]|7[nl][a-z0-9]|13[78]|5n\d?|2k[a-z]?)\b/g,
+        ) || [];
+      if (
+        !bodyCodes.every((code) =>
+          p.label.toLowerCase().split(" ").includes(code),
+        )
+      )
+        return false;
+      if (
+        /allspace|bifuel|sedan|limousine|crosspolo|gti|gtd|tsi.*tdi|tdi.*tsi/.test(
+          motor,
+        )
+      )
+        return false;
+      if (p.model === "Caddy" && /maxi|life|bus|mpv/.test(motor)) return false;
+      const generation = motor.match(
+        /\b(polo|tiguan|touran|sharan|caddy|scirocco|touareg)\s+([iv]+|[1-6])\b/,
+      );
+      if (generation) {
+        const [, name, number] = generation;
+        const expected =
+          ["", "i", "ii", "iii", "iv", "v", "vi"][+number] || number;
+        if (!p.label.toLowerCase().startsWith(name + " " + expected + " "))
+          return false;
+      }
+    }
     if (v.power && v.power !== p.fuel) return false;
     if (/cabrio|coupé|coupe|hybrid|g-tron|e-tron|tgi/.test(motor)) return false;
     if (/tsi|tfsi|benzin|petrol/.test(motor) && p.fuel !== "Benzin")
@@ -1066,7 +1467,7 @@ export function profilesFor(v: Car) {
       return false;
     if (
       /schrägheck|hatchback/.test(motor) &&
-      !/sportback|5g1|5k1|cd1|w176|e87|w169/.test(label)
+      !/6r1|137|sportback|5g1|5k1|cd1|w176|e87|w169/.test(label)
     )
       return false;
     if (!sizes.every((size) => size === p.litres)) return false;

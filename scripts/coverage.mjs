@@ -83,8 +83,16 @@ for (const brand of [
     for (let y = 1886; y <= new Date().getFullYear(); y++) {
       for (const p of profilesFor({ brand, model, year: String(y) })) {
         if (p.from !== y) continue;
-        inventory.push({ ...p, kind: "Ausführungsprofil" });
-        if (p.litres) {
+        inventory.push({
+          ...p,
+          kind:
+            p.scope === "edition"
+              ? "Handbuchausgabe"
+              : p.scope === "comparison"
+                ? "Vergleich nach Bauart und Motor"
+                : "Ausführungsprofil",
+        });
+        if (p.litres || p.scope === "edition") {
           const key = brand + " " + model + " · " + p.label.split(" · ")[0];
           const counts = matrix.get(key) || [0, ...topics.map(() => 0)];
           counts[0]++;
@@ -278,6 +286,8 @@ const overview = [
     unique.size +
     " Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.",
   "",
+  "Bei der Zuordnung „Handbuchausgabe“ geht es um Schlüssel, Anzeigen und Sicherungspläne. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.",
+  "",
   "Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder die komplette Bauzeit noch die Passform für jedes Fahrzeug. Vor dem Start Baureihe, Karosserie, Motor und Abbildungen mit dem eigenen Fahrzeug abgleichen. Auch bei einer passenden Jahreszahl kann die Ausstattung abweichen.",
   "",
   "**Direkt zur Marke** · " +
@@ -306,6 +316,12 @@ const overview = [
       .map((m) => m.model);
     return names.length ? ["| " + b + " | " + names.join(", ") + " |"] : [];
   }),
+  "",
+  "## Quellen zu VW-Baujahren und Motoren",
+  "",
+  "Diese Modellprofile und ADAC-Berichte helfen beim Einordnen der Suchfenster. Die Quellen für die Arbeitsschritte stehen separat in der [Jahresliste](Fahrzeuge.csv).",
+  "",
+  "[Polo](https://www.volkswagen-newsroom.com/en/vehicle-data-polo-5-profile-20046) · [Tiguan](https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/tiguan/ii/294926/) · [Touran](https://www.volkswagen-newsroom.com/en/vehicle-data-touran-1-profile-19720) · [Caddy](https://assets.adac.de/Autodatenbank/GWInfo/gw0251-vw-caddy-2003-2020-diesel-bericht.pdf) · [Sharan Benzin](https://assets.adac.de/image/upload/Autodatenbank/GWInfo/gw0294-vw-sharan-2010-2022-benziner-bericht.pdf) · [Sharan Diesel](https://assets.adac.de/Autodatenbank/GWInfo/gw0295-vw-sharan-2010-2022-diesel-bericht.pdf) · [Touareg](https://www.volkswagen-newsroom.com/en/vehicle-data-touareg-1-profile-19718) · [Scirocco](https://www.volkswagen-newsroom.com/en/vehicle-data-scirocco-3-profile-19655)",
   "",
   "## Recherche und Pflege",
   "",

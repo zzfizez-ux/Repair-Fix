@@ -5068,5 +5068,197 @@
     "Repose le couvercle bien droit et serre les vis T25 selon le constructeur.",
     "Ustaw pokrywę prosto i dokręć śruby T25 zgodnie z zaleceniami producenta.",
     "Așază capacul drept și strânge șuruburile T25 conform producătorului."
+  ],
+  "Typgleiche Knopfzelle · Münze": [
+    "Matching coin cell · coin",
+    "Pile bouton identique · pièce de monnaie",
+    "Identyczna bateria guzikowa · moneta",
+    "Baterie tip pastilă identică · monedă"
+  ],
+  "Löse den Deckel mit einer Münze am gezeigten Spalt. Nimm ihn in Pfeilrichtung ab.": [
+    "Use a coin at the gap shown. Lift the cover off in the direction of the arrow.",
+    "Utilise une pièce à la fente indiquée et retire le cache dans le sens de la flèche.",
+    "Podważ pokrywę monetą we wskazanej szczelinie i zdejmij zgodnie ze strzałką.",
+    "Desprinde capacul cu o monedă la fanta indicată și scoate-l în sensul săgeții."
+  ],
+  "Setze eine identische Zelle mit Plus nach unten in den Deckel. Bei abweichender Markierung stoppen.": [
+    "Fit an identical cell in the cover, positive side down. Stop if the markings differ.",
+    "Insère une pile identique dans le cache, pôle positif vers le bas. Arrête si le marquage diffère.",
+    "Włóż identyczną baterię do pokrywy plusem w dół. Przerwij, jeśli oznaczenia są inne.",
+    "Pune o baterie identică în capac cu plusul în jos. Oprește-te dacă marcajele diferă."
+  ],
+  "Drücke den Deckel an, bis er rundum einrastet.": [
+    "Press the cover on until it clicks into place all round.",
+    "Appuie sur le cache pour le clipser sur tout le pourtour.",
+    "Dociśnij pokrywę, aż zatrzaśnie się na całym obwodzie.",
+    "Apasă capacul până se fixează pe tot conturul."
+  ],
+  "Drücke CAR und wähle Service & Kontrolle, dann Serviceintervalle.": [
+    "Press CAR and choose Servicing & checks, then Service intervals.",
+    "Appuie sur CAR et choisis Entretien et contrôles, puis Périodicité d’entretien.",
+    "Naciśnij CAR i wybierz Serwis i kontrola, następnie Okresy międzyobsługowe.",
+    "Apasă CAR și alege Service și verificări, apoi Intervale de service."
+  ],
+  "Öffne MENU und Fahrzeug. Drücke die linke Steuerungstaste und wähle Service & Kontrolle, dann Serviceintervalle.": [
+    "Open MENU and Car. Press the left control button and choose Servicing & checks, then Service intervals.",
+    "Ouvre MENU puis Véhicule. Appuie sur la touche de commande gauche et choisis Entretien et contrôles puis Périodicité d’entretien.",
+    "Otwórz MENU i Samochód. Naciśnij lewy przycisk sterujący i wybierz Serwis i kontrola, potem Okresy międzyobsługowe.",
+    "Deschide MENU și Vehicul. Apasă butonul de comandă din stânga și alege Service și verificări, apoi Intervale de service."
+  ],
+  "Wähle Fahrzeugstatus und Servicebedarf. Öffne den gewünschten Eintrag.": [
+    "Select Vehicle status and Service requirements. Open the relevant item.",
+    "Choisis État du véhicule puis Besoins de maintenance. Ouvre la rubrique souhaitée.",
+    "Wybierz Status pojazdu i Potrzeba serwisowania. Otwórz wybraną pozycję.",
+    "Alege Stare vehicul și Necesar service. Deschide intrarea dorită."
+  ],
+  "Öffne im iDrive Mein Fahrzeug.": [
+    "Open My Vehicle in iDrive.",
+    "Ouvre Mon véhicule dans iDrive.",
+    "Otwórz Mój pojazd w iDrive.",
+    "Deschide Vehiculul meu în iDrive."
+  ],
+  "Öffne MENU und dann Fahrzeug-Apps.": [
+    "Open MENU and then Vehicle apps.",
+    "Ouvre MENU puis Applications du véhicule.",
+    "Otwórz MENU, następnie Aplikacje pojazdu.",
+    "Deschide MENU, apoi Aplicații vehicul."
+  ],
+  "Öffne im iDrive CAR.": [
+    "Open CAR in iDrive.",
+    "Ouvre CAR dans iDrive.",
+    "Otwórz CAR w iDrive.",
+    "Deschide CAR în iDrive."
+  ],
+  "Halte die Taste gedrückt, schiebe die Abdeckung nach vorn und nimm sie seitlich ab. Ziehe das Batteriefach seitlich heraus.": [
+    "Hold the button, slide the cover forwards and remove it sideways. Pull the battery tray out sideways.",
+    "Maintiens le bouton, pousse le cache en avant et retire-le par le côté. Sors le tiroir de pile latéralement.",
+    "Przytrzymaj przycisk, przesuń osłonę do przodu i zdejmij ją z boku. Wysuń szufladkę baterii na bok.",
+    "Ține butonul apăsat, împinge capacul înainte și scoate-l lateral. Extrage suportul bateriei prin lateral."
+  ],
+  "Vergleiche die Markierung. Nur bei Übereinstimmung die Zelle durch eine CR2032 mit Plus nach unten ersetzen. Fach und Abdeckung wieder einsetzen.": [
+    "Check the marking. Only if it matches, replace the cell with a CR2032, positive side down. Refit the tray and cover.",
+    "Vérifie le marquage. S’il correspond, installe une CR2032, pôle positif vers le bas. Remets le tiroir et le cache.",
+    "Sprawdź oznaczenie. Jeśli się zgadza, włóż CR2032 plusem w dół. Wsuń szufladkę i załóż osłonę.",
+    "Verifică marcajul. Numai dacă se potrivește, montează o CR2032 cu plusul în jos. Pune la loc suportul și capacul."
+  ],
+  "CR2032 · integrierter Schlüssel · schmale Kunststoffspitze": [
+    "CR2032 · integrated key · thin plastic pick",
+    "CR2032 · clé intégrée · pointe fine en plastique",
+    "CR2032 · kluczyk zintegrowany · cienki plastikowy szpikulec",
+    "CR2032 · cheie integrată · vârf subțire din plastic"
+  ],
+  "Hebe den Deckel mit dem integrierten Schlüssel an. Drücke die Zelle mit der Kunststoffspitze in Pfeilrichtung und hebe sie heraus.": [
+    "Lift the cover with the integrated key. Push the cell in the arrow direction with the plastic pick and lift it out.",
+    "Soulève le cache avec la clé intégrée. Pousse la pile avec la pointe en plastique dans le sens de la flèche et retire-la.",
+    "Podważ pokrywę zintegrowanym kluczykiem. Przesuń baterię plastikową końcówką zgodnie ze strzałką i wyjmij ją.",
+    "Ridică capacul cu cheia integrată. Împinge bateria cu vârful de plastic în sensul săgeții și scoate-o."
+  ],
+  "Suche den Belegungsplan beim Bordwerkzeug im Staufach unter dem Laderaumboden.": [
+    "Look for the fuse chart with the tools under the load compartment floor.",
+    "Cherche le plan des fusibles avec l’outillage sous le plancher du coffre.",
+    "Szukaj schematu przy narzędziach pod podłogą bagażnika.",
+    "Caută schema siguranțelor lângă trusa de scule sub podeaua portbagajului."
+  ],
+  "Nur für das Lenkrad mit zwölf Tasten.": [
+    "Only for the steering wheel with twelve buttons.",
+    "Uniquement pour le volant à douze touches.",
+    "Tylko dla kierownicy z dwunastoma przyciskami.",
+    "Doar pentru volanul cu douăsprezece butoane."
+  ],
+  "Prüfe die Tabellen für Motorraum, Instrumententafel und die linke Laderaumseite auf den folgenden Seiten.": [
+    "Check the tables for the engine bay, instrument panel and left side of the boot on the following pages.",
+    "Consulte les tableaux suivants pour le compartiment moteur, le tableau de bord et le côté gauche du coffre.",
+    "Sprawdź kolejne tabele dla komory silnika, deski rozdzielczej i lewej strony bagażnika.",
+    "Consultă tabelele următoare pentru compartimentul motor, bord și partea stângă a portbagajului."
+  ],
+  "Vergleiche die beiden Tabellen für Motorraum und Instrumententafel auf den folgenden Seiten.": [
+    "Compare the tables for the engine compartment and instrument panel on the following pages.",
+    "Compare les tableaux du compartiment moteur et du tableau de bord aux pages suivantes.",
+    "Porównaj tabele komory silnika i deski rozdzielczej na kolejnych stronach.",
+    "Compară tabelele pentru compartimentul motor și bord din paginile următoare."
+  ],
+  "Suche den Plan für den Kasten links an der Instrumententafel. Den Kasten neben der Batterie nur in der Werkstatt öffnen lassen.": [
+    "Look up the panel on the left of the dashboard. Leave the box beside the battery to a workshop.",
+    "Cherche le plan du boîtier à gauche du tableau de bord. Confie celui près de la batterie à un atelier.",
+    "Sprawdź schemat po lewej stronie deski rozdzielczej. Skrzynkę obok akumulatora zostaw warsztatowi.",
+    "Caută schema cutiei din stânga bordului. Lasă cutia de lângă baterie în grija atelierului."
+  ],
+  "Klappe den Bart aus und öffne das Gehäuse an der abgebildeten Trennfuge.": [
+    "Unfold the key blade and open the case at the seam shown.",
+    "Déplie la lame et ouvre le boîtier au niveau du joint indiqué.",
+    "Rozłóż grot i otwórz obudowę w pokazanym miejscu łączenia.",
+    "Deschide lama și separă carcasa la îmbinarea indicată."
+  ],
+  "Drücke den Knopf hinten und ziehe das Schlüsselblatt heraus. Führe es nur etwa 6 mm ein und drehe es zum Öffnen vorsichtig.": [
+    "Press the rear button and remove the blade. Insert it only about 6 mm and twist gently to open.",
+    "Appuie sur le bouton arrière et retire la lame. Insère-la sur environ 6 mm seulement et tourne doucement.",
+    "Naciśnij tylny przycisk i wyjmij grot. Wsuń go tylko na około 6 mm i delikatnie obróć.",
+    "Apasă butonul din spate și scoate lama. Introdu-o doar circa 6 mm și rotește ușor."
+  ],
+  "Nur bei der gezeigten Fernbedienung. Nimm die hintere Abdeckung ab.": [
+    "Only for the remote shown. Remove the rear cover.",
+    "Uniquement pour la télécommande illustrée. Retire le cache arrière.",
+    "Tylko dla pokazanego pilota. Zdejmij tylną pokrywę.",
+    "Doar pentru telecomanda ilustrată. Scoate capacul din spate."
+  ],
+  "CR2016 · passender Schraubendreher · Münze": [
+    "CR2016 · matching screwdriver · coin",
+    "CR2016 · tournevis adapté · pièce",
+    "CR2016 · odpowiedni wkrętak · moneta",
+    "CR2016 · șurubelniță potrivită · monedă"
+  ],
+  "Nur für die verschraubte Fernbedienung. Entferne die Schraube und öffne das Fach mit einer Münze am Schlitz.": [
+    "Only for the remote with a screw. Remove the screw and use a coin in the slot to open the compartment.",
+    "Uniquement pour la télécommande à vis. Retire la vis et ouvre le logement avec une pièce dans la fente.",
+    "Tylko dla pilota ze śrubą. Wykręć śrubę i otwórz komorę monetą w szczelinie.",
+    "Doar pentru telecomanda cu șurub. Scoate șurubul și deschide compartimentul cu o monedă în fantă."
+  ],
+  "Füge die Hälften bündig zusammen und setze die Schraube wieder ein.": [
+    "Align and close both halves and refit the screw.",
+    "Aligne les deux moitiés, referme et remets la vis.",
+    "Dopasuj i zamknij obie połówki, wkręć śrubę.",
+    "Aliniază și închide cele două jumătăți și montează șurubul."
+  ],
+  "Typgleiche Knopfzelle": [
+    "Matching coin cell",
+    "Pile bouton identique",
+    "Identyczna bateria guzikowa",
+    "Baterie tip pastilă identică"
+  ],
+  "Schiebe den Beifahrersitz zurück und löse den direkt zugänglichen Filterdeckel wie abgebildet.": [
+    "Slide the passenger seat back and release the exposed filter cover as shown.",
+    "Recule le siège passager et libère le couvercle accessible du filtre comme illustré.",
+    "Cofnij fotel pasażera i odepnij widoczną pokrywę filtra jak na ilustracji.",
+    "Dă scaunul pasagerului în spate și eliberează capacul vizibil al filtrului ca în imagine."
+  ],
+  "Raste den Filterdeckel hörbar ein und stelle den Sitz zurück.": [
+    "Click the filter cover into place and return the seat to its position.",
+    "Enclenche le couvercle du filtre et remets le siège en place.",
+    "Zatrzaśnij pokrywę filtra i przywróć ustawienie fotela.",
+    "Fixează capacul filtrului până se aude un clic și readu scaunul la loc."
+  ],
+  "Schiebe den Beifahrersitz zurück. Löse die untere Abdeckung am Handschuhfach. Hebe die Seitenverkleidung aus ihren Haltern und nimm den Filterdeckel ab.": [
+    "Move the passenger seat back. Release the lower glovebox cover. Lift the side trim from its clips and remove the filter cover.",
+    "Recule le siège passager. Libère le cache inférieur de la boîte à gants. Déclipse la garniture latérale et enlève le couvercle du filtre.",
+    "Cofnij fotel pasażera. Zdejmij dolną osłonę schowka. Wypnij boczną osłonę z uchwytów i zdejmij pokrywę filtra.",
+    "Dă scaunul pasagerului în spate. Desprinde capacul inferior al torpedoului. Ridică ornamentul lateral din cleme și scoate capacul filtrului."
+  ],
+  "Verriegle den Deckel. Raste die Seitenverkleidung in die Führungen ein. Befestige die untere Abdeckung und stelle den Sitz zurück.": [
+    "Lock the lid. Clip the side trim into its guides. Secure the lower cover and reposition the seat.",
+    "Verrouille le couvercle. Clipse la garniture latérale dans ses guides. Fixe le cache inférieur et remets le siège en place.",
+    "Zamknij pokrywę. Wepnij boczną osłonę w prowadnice. Zamocuj dolną osłonę i ustaw fotel.",
+    "Blochează capacul. Fixează ornamentul lateral în ghidaje. Montează capacul inferior și readu scaunul la loc."
+  ],
+  "Löse den Filterdeckel mit der 5,5-mm-Nuss. Nimm ihn ab. Stoppe bei anderen Befestigungen.": [
+    "Undo the filter cover with a 5.5 mm socket. Remove it. Stop if the fasteners differ.",
+    "Dévisse le couvercle du filtre avec une douille de 5,5 mm et retire-le. Arrête si les fixations diffèrent.",
+    "Odkręć pokrywę filtra nasadką 5,5 mm i zdejmij ją. Przerwij przy innych mocowaniach.",
+    "Desfă capacul filtrului cu o tubulară de 5,5 mm și scoate-l. Oprește-te dacă prinderile diferă."
+  ],
+  "Innenraumfilter · Handschuhe · T20 · 5,5-mm-Nuss · Ratsche": [
+    "Cabin filter · gloves · T20 · 5.5 mm socket · ratchet",
+    "Filtre habitacle · gants · T20 · douille de 5,5 mm · cliquet",
+    "Filtr kabinowy · rękawice · T20 · nasadka 5,5 mm · grzechotka",
+    "Filtru de habitaclu · mănuși · T20 · tubulară de 5,5 mm · clichet"
   ]
 }

@@ -143,6 +143,7 @@ const core = [
 let models = 0,
   editionsChecked = 0;
 const allCare = [...carBasics];
+const expansion = {};
 const counts = {},
   extended = {};
 for (const brand of core) {
@@ -167,6 +168,32 @@ for (const brand of core) {
             ),
         );
         assert.equal(new Set(rows.map((g) => g.id)).size, rows.length);
+        if (profile.scope !== "standard") {
+          if (y === profile.from)
+            expansion[brand] = (expansion[brand] || 0) + rows.length;
+          for (const row of rows) {
+            assert(
+              row.tools && row.steps.length >= 3 && row.steps.every(Boolean),
+              profile.label,
+            );
+            if (profile.scope === "edition")
+              assert(["svc-key", "svc-due", "svc-fuse"].includes(row.id));
+            if (
+              row.id === "svc-key" &&
+              ["A1", "Q3", "X1", "X5"].includes(model)
+            )
+              assert(
+                row.steps
+                  .join(" ")
+                  .includes(
+                    ["A1", "X1"].includes(model)
+                      ? "Plus nach unten"
+                      : "Plus nach oben",
+                  ),
+                model,
+              );
+          }
+        }
         const body = profile.label.split(" · ")[0];
         const recent = [
           "Golf VI 5K1",
@@ -188,7 +215,12 @@ for (const brand of core) {
             if (profile.from === y) extended[body] = (extended[body] || 0) + 1;
           }
         }
-        if (!recent && profile.litres && brand !== "Porsche") {
+        if (
+          profile.scope === "standard" &&
+          !recent &&
+          profile.litres &&
+          brand !== "Porsche"
+        ) {
           const ids = new Set(rows.map((g) => g.id));
           assert(ids.has("svc-due") && ids.has("svc-fuse"), profile.label);
           assert.equal(
@@ -210,16 +242,25 @@ for (const brand of core) {
         for (const invalid of [
           { year: String(profile.to + 1) },
           { year: String(profile.from - 1) },
-          { power: profile.fuel === "Benzin" ? "Diesel" : "Benzin" },
+          ...(profile.scope === "edition"
+            ? [{ engine: "X999" }]
+            : [
+                { power: profile.fuel === "Benzin" ? "Diesel" : "Benzin" },
+                { engine: "4.8" },
+              ]),
           { model: "other" },
-          { engine: "4.8" },
         ])
           assert(
             !careFor({ ...car, ...invalid }, profile.label, []).some(
               (g) => g.variant,
             ),
           );
-        if (!recent && profile.from === y && profile.litres) {
+        if (
+          profile.scope === "standard" &&
+          !recent &&
+          profile.from === y &&
+          profile.litres
+        ) {
           for (const g of rows) {
             counts[g.id] = (counts[g.id] || 0) + 1;
             assert(g.steps.length >= 3 && !g.steps.includes(undefined));
@@ -266,6 +307,24 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+assert.deepEqual(expansion, {
+  Audi: 8,
+  BMW: 8,
+  "Mercedes-Benz": 15,
+  Opel: 20,
+  Volkswagen: 18,
+});
+for (const [brand, model, year, engine] of [
+  ["Volkswagen", "Polo", "2012", "Polo VI"],
+  ["Volkswagen", "Tiguan", "2018", "Allspace"],
+  ["Volkswagen", "Caddy", "2018", "2.0 TDI Maxi"],
+  ["Mercedes-Benz", "GLA", "2016", "H247"],
+  ["Mercedes-Benz", "CLA", "2016", "Shooting Brake"],
+  ["BMW", "X1", "2022", "F48"],
+  ["Audi", "Q5", "2018", "8R"],
+])
+  assert.equal(profilesFor({ brand, model, year, engine }).length, 0, engine);
+
 assert.deepEqual(extended, {
   "Golf VI 5K1": 9,
   "Golf VIII CD1": 3,
@@ -293,7 +352,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  67,
+  100,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);
