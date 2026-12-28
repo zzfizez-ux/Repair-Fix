@@ -254,5 +254,12 @@
   "smartBoxes": "Suche im Plan nach EF für das vordere Fach oder CF für den Kasten unter der Mittelkonsole. Markt und Ausstattung können die Belegung ändern.",
   "smartCellTool": "3 V · CR2032 oder CR2032H wie im Original · passendes Werkzeug für die Nut",
   "smartOpen": "Nur beim runden Funkschlüssel mit Drehdeckel. Drehe die untere Abdeckung in Pfeilrichtung ab. Drehe den inneren Deckel mit dem Werkzeug in der Nut zur offenen Markierung und hebe ihn ab.",
-  "smartClose": "Setze den inneren Deckel auf und drehe ihn mit dem Werkzeug bis zur geschlossenen Markierung. Befestige die untere Abdeckung wieder."
+  "smartClose": "Setze den inneren Deckel auf und drehe ihn mit dem Werkzeug bis zur geschlossenen Markierung. Befestige die untere Abdeckung wieder.",
+  "brOnly": "Nur für die brasilianische Ausführung. Vergleiche Modelljahr, Handbuchausgabe und Ausstattung. Bei Abweichungen hier stoppen.",
+  "brWorkshop": "Klappschlüssel · Batteriewechsel beim VW-Service",
+  "brTech": "Lass die Zelle beim VW-Service wechseln. Die folgenden Schritte sind für die Werkstatt. Nur für den abgebildeten Klappschlüssel mit rückseitigem Deckel.",
+  "brTool": "Typgleiche Knopfzelle · passendes flaches Öffnungswerkzeug",
+  "brCover": "Klappe den Bart aus. Löse den Deckel am abgebildeten Ansatz. Hebe die Zelle mit dem Werkzeug am Rand an, ohne die Kontakte zu verbiegen.",
+  "brBlade": "Halte die Entriegelungstaste gedrückt und ziehe das Blatt in Pfeilrichtung ab. Schiebe ein Blatt gleicher Länge und Bauart umgekehrt ein, bis es einrastet.",
+  "brPanel": "Suche im Abschnitt „Painel de instrumentos“ die Abbildung und die Liste für den Sicherungskasten im Armaturenbrett. Beachte die Ausstattungsvarianten."
 }

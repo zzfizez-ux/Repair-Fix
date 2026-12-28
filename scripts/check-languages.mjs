@@ -144,6 +144,7 @@ let models = 0,
   editionsChecked = 0;
 const allCare = [...carBasics];
 const expansion = {};
+const brazil = [];
 const handbook = {},
   counts = {},
   extended = {};
@@ -160,6 +161,11 @@ for (const brand of core) {
       assert.equal(new Set([...basics, ...general].map((g) => g.id)).size, 10);
       assert(general.every((g) => !g.variant));
       for (const profile of profilesFor(car)) {
+        if (
+          profile.brand === "Volkswagen" &&
+          profile.label.includes(" · Brasil · ")
+        )
+          brazil.push(profile);
         const rows = careFor(car, profile.label, []).filter((g) => g.variant);
         assert(
           rows.length &&
@@ -404,13 +410,39 @@ for (const [model, front, back, mat, fuse] of [
     model === "#3",
   );
 }
+assert.equal(brazil.length, 16);
+for (const p of brazil) {
+  assert.equal(p.from, p.to);
+  assert(
+    p.guides.every(
+      (g) =>
+        g.steps[0].includes("brasilianische") &&
+        g.source.startsWith("https://www.vw.com.br/idhub/"),
+    ),
+  );
+  assert.equal(
+    p.guides.some((g) => g.id === "svc-rear"),
+    p.model === "T-Cross",
+  );
+  assert.equal(
+    p.guides.some((g) => g.id === "svc-fuse"),
+    ["T-Cross", "up!", "Fox"].includes(p.model),
+  );
+  assert(
+    p.guides
+      .filter((g) => g.id === "svc-key")
+      .every((g) => g.title.includes("VW-Service")),
+  );
+}
+assert.equal(byJob("Volkswagen", "Jetta", "2024", "GLI", "front"), undefined);
+assert(byJob("Volkswagen", "T-Cross", "2023", "23A.5B1.TCR.66", "front"));
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 8,
   BMW: 8,
   "Mercedes-Benz": 37,
   Opel: 78,
-  Volkswagen: 31,
+  Volkswagen: 71,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],
@@ -428,6 +460,12 @@ for (const [brand, model, year, engine] of [
   ["Smart", "#3", "2026", "Smart #1"],
   ["Smart", "#1", "2026", "HC11"],
   ["Smart", "#3", "2026", "PHEV"],
+  ["Volkswagen", "T-Cross", "2023", "EU"],
+  ["Volkswagen", "Fox", "2018", "CrossFox"],
+  ["Volkswagen", "Amarok", "2025", "Amarok II"],
+  ["Volkswagen", "Jetta", "2024", "1.4 TSI"],
+  ["Volkswagen", "up!", "2021", "e-up!"],
+  ["Volkswagen", "T-Cross", "2023", "21C.5B1.TCR.66"],
   ["BMW", "X1", "2022", "F48"],
   ["Audi", "Q5", "2018", "8R"],
 ])
@@ -464,7 +502,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  156,
+  172,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

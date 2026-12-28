@@ -1,3 +1,4 @@
+import { vwBrasil } from "./vwBrasil";
 import { mercedesCare, smartMat, opelBooks, opelCare } from "./handbookCare";
 import t from "./service.json";
 import type { Guide } from "./data";
@@ -1135,6 +1136,60 @@ function editionProfiles() {
       return list;
     });
   }
+  for (const {
+    model,
+    year,
+    issue,
+    book,
+    key: cell,
+    front,
+    rear: back,
+    plan,
+  } of vwBrasil) {
+    add(
+      "Volkswagen",
+      model,
+      year,
+      model + " · Brasil · MY" + year + " · " + issue,
+      (v) => {
+        const list: Guide[] = [];
+        if (front)
+          list.push(
+            guide(
+              v,
+              page(book, front),
+              "front",
+              t.front,
+              "Passende Frontwischer · dickes Handtuch",
+              [t.position, t.hold, t.brBlade, t.finishArm],
+            ),
+          );
+        if (back)
+          list.push(
+            guide(v, page(book, back), "rear", t.rear, t.rearTool, [
+              t.lift,
+              t.arm,
+              t.brBlade,
+              t.lower,
+            ]),
+          );
+        if (cell)
+          list.push(
+            guide(
+              v,
+              page(book, cell),
+              "key",
+              t.brWorkshop,
+              t.brTool,
+              [t.brTech, t.child, t.brCover, t.sameCell, t.snap, t.checkCell],
+              "Elektrik",
+            ),
+          );
+        if (plan) list.push(map(v, page(book, plan), t.brPanel));
+        return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
+      },
+    );
+  }
   const r = editionSources;
   for (const [model, series, year, url, keyPage, planPage, where] of [
     ["Insignia", "Insignia B", 2020, r.insignia, 24, 270, t.opPair],
@@ -1655,6 +1710,39 @@ export function profilesFor(v: Car) {
     )
       return false;
     if (p.scope === "edition") {
+      if (p.brand === "Volkswagen" && p.label.includes(" · Brasil · ")) {
+        if (
+          /\b(?:eu|europa|europe|european|de|deutschland|germany|uk|usa|mexico|canada|argentina|hybrid|electric|elektro|ev|e-up|variant|sportwagen|crossfox|spacefox)\b/.test(
+            motor,
+          )
+        )
+          return false;
+        if (v.power && !["Benzin", "Diesel"].includes(v.power)) return false;
+        if (
+          p.model === "Amarok"
+            ? v.power === "Benzin" ||
+              /\b(?:tsi|petrol|benzin|amarok ii)\b/.test(motor)
+            : v.power === "Diesel" || /\b(?:tdi|diesel)\b/.test(motor)
+        )
+          return false;
+        if (
+          p.model === "Jetta" &&
+          ((/\bgli\b/.test(motor) && !p.label.includes("GLI")) ||
+            (p.label.includes("GLI") &&
+              /\b(?:comfortline|highline|1\.4|250 tsi)\b/.test(motor)))
+        )
+          return false;
+        const editions =
+          motor.match(
+            /\b(?:my\s*\d{4}|\w{3}\.\w{3}\.\w{3}\.\d{2}|\w{3}012766\w{2})\b/g,
+          ) || [];
+        if (
+          editions.some(
+            (x) => !p.label.toLowerCase().includes(x.replace(/\s/g, "")),
+          )
+        )
+          return false;
+      }
       if (p.brand === "Opel" && opelBooks.some((e) => e.label === p.label)) {
         if (
           /\b(?:agila a|movano [ac]|frontera [ab]|grandland [ab]|crossland (?:a|b)|ampera[ -]?e)\b/.test(

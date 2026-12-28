@@ -61,7 +61,9 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Volkswagen Golf · Golf VII 5G1 | 4 | 4 | 4 | 4 | 4 | – |
 | Volkswagen Golf · Golf VII Variant BA5 | 4 | 4 | 4 | 4 | 4 | – |
 | Volkswagen Golf · Golf VIII CD1 | 1 | 1 | – | – | – | – |
+| Volkswagen T-Cross · T-Cross | 3 | – | 3 | – | 3 | – |
 | Volkswagen Sharan · Sharan II 7N1 | 3 | – | – | – | 3 | – |
+| Volkswagen Amarok · Amarok | 2 | – | – | – | – | – |
 | Volkswagen Polo · Polo V 6R1 | 4 | – | – | – | – | – |
 | Volkswagen Passat · Passat B7 362 | 3 | – | – | – | – | – |
 | Volkswagen Passat · Passat B8 3G2 | 3 | 3 | 3 | 3 | – | – |
@@ -70,8 +72,12 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Volkswagen Touareg · Touareg I 7L6 | 1 | – | – | – | – | – |
 | Volkswagen Touran · Touran I 1T2 | 1 | – | – | – | – | – |
 | Volkswagen Caddy · Caddy IV Cargo SAA | 2 | – | – | – | – | – |
+| Volkswagen up! · up! | 3 | – | 3 | – | – | – |
+| Volkswagen CC · CC | 2 | – | – | – | – | – |
+| Volkswagen Fox · Fox | 2 | – | 2 | – | – | – |
+| Volkswagen Jetta · Jetta | 4 | – | – | – | – | – |
 | Volkswagen Scirocco · Scirocco III 137 | 3 | – | – | – | – | – |
-| **Gesamt** | 148 | 106 | 111 | 87 | 44 | 17 |
+| **Gesamt** | 164 | 106 | 119 | 87 | 47 | 17 |
 
 ## Gemeinsam gepflegte Anleitungen
 
@@ -423,6 +429,9 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
   - Golf VIII CD1 · 2.0 TDI (2021–2023) [Motorluftfilter wechseln · TDI · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/golf-viii-schragheck-cd1/air-filter/pdf/DE-anleitung-vw-golf-viii-schragheck-cd1-luftfilter-wechseln.pdf#page=2) · [Schlüsselbatterie wechseln · rundumauto.com](https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-volkswagen/) · [Nächsten Wartungstermin ablesen · www.youtube.com](https://www.youtube.com/watch?v=p8ISndGZ8JI)
 - [x] T-Roc
 - [x] T-Cross
+  - T-Cross · Brasil · MY2020 · 20C.5B1.TCR.66 (2020) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf#page=174) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf#page=174) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf#page=67) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf#page=181)
+  - T-Cross · Brasil · MY2021 · 21C.5B1.TCR.66 (2021) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf#page=185) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf#page=185) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf#page=68) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf#page=192)
+  - T-Cross · Brasil · MY2023 · 23A.5B1.TCR.66 (2023) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf#page=249) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf#page=249) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf#page=72) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf#page=256)
 - [x] Arteon
 - [x] Sharan
   - Sharan II 7N1 · 1.4 TSI (2012–2014) [Innenraumfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/pollen-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-innenraumfilter-wechseln.pdf#page=2) · [Motorluftfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/air-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-luftfilter-wechseln.pdf#page=2) · [Heckwischerblatt wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/wiper-blades/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-scheibenwischer-hinten-wechseln.pdf#page=2)
@@ -430,6 +439,8 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
   - Sharan II 7N1 · 2.0 TSI (2012–2014) [Innenraumfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/pollen-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-innenraumfilter-wechseln.pdf#page=2) · [Motorluftfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/air-filter/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-luftfilter-wechseln.pdf#page=2) · [Heckwischerblatt wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/sharan-ii-7n1-7n2/wiper-blades/pdf/DE-anleitung-vw-sharan-ii-7n1-7n2-scheibenwischer-hinten-wechseln.pdf#page=2)
 - [x] Multivan
 - [x] Amarok
+  - Amarok · Brasil · MY2025 · 06/2024 (2025) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/MY25/Manual_de_instrucoes_Amarok_MY25.pdf#page=184) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/MY25/Manual_de_instrucoes_Amarok_MY25.pdf#page=66)
+  - Amarok · Brasil · MY2026 · 26A.5B1.AMK.66 (2026) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/my26/Manual%20de%20instru%C3%A7%C3%B5es_Amarok_MY26_Brasil.pdf#page=188) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/my26/Manual%20de%20instru%C3%A7%C3%B5es_Amarok_MY26_Brasil.pdf#page=66)
 - [x] Polo
   - Polo V 6R1 · 1.2 TSI (2011–2013) [Innenraumfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/polo-v-schragheck-6r1-6c1/pollen-filter/pdf/DE-anleitung-vw-polo-v-schragheck-6r1-6c1-innenraumfilter-wechseln.pdf#page=2) · [Frontwischerblätter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/polo-schragheck-6r1-6c1/wiper-blades/pdf/DE-anleitung-vw-polo-schragheck-6r1-6c1-scheibenwischer-vorne-wechseln.pdf#page=2)
   - Polo V 6R1 · 1.6 TDI (2011–2013) [Innenraumfilter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/polo-v-schragheck-6r1-6c1/pollen-filter/pdf/DE-anleitung-vw-polo-v-schragheck-6r1-6c1-innenraumfilter-wechseln.pdf#page=2) · [Frontwischerblätter wechseln · club.autodoc.de](https://club.autodoc.de/pdf-manuals/club/vw/polo-schragheck-6r1-6c1/wiper-blades/pdf/DE-anleitung-vw-polo-schragheck-6r1-6c1-scheibenwischer-vorne-wechseln.pdf#page=2)
@@ -462,15 +473,26 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] ID.7
 - [x] ID. Buzz
 - [x] up!
+  - up! · Brasil · MY2017 · 172.5B1.BUP.66 (2017) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/MY%202017_172.5B1.BUP.66.pdf#page=160) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/MY%202017_172.5B1.BUP.66.pdf#page=28) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/MY%202017_172.5B1.BUP.66.pdf#page=214)
+  - up! · Brasil · MY2020 · 20C.5B1.BUP.66 (2020) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_G12EVO_20C.5B1.BUP.66.pdf#page=156) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_G12EVO_20C.5B1.BUP.66.pdf#page=61) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_G12EVO_20C.5B1.BUP.66.pdf#page=166)
+  - up! · Brasil · MY2021 · 21A.5B1.BUP.66 (2021) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_MY%202021_21A.5B1.BUP.66.pdf#page=154) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_MY%202021_21A.5B1.BUP.66.pdf#page=61) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_MY%202021_21A.5B1.BUP.66.pdf#page=163)
 - [x] Arteon Shooting Brake
 - [x] Beetle
 - [x] Bora
 - [x] California
 - [x] CC
+  - CC · Brasil · MY2016 · 161.5R1.PCC.66 (2016) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2016_161-5r1-pcc-66.pdf#page=348)
+  - CC · Brasil · MY2017 · 05/2016 (2017) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2017_cc_manual-de-instru--es-.pdf#page=273)
 - [x] Corrado
 - [x] Eos
 - [x] Fox
+  - Fox · Brasil · MY2018 · 181.5B1.FOX.66 (2018) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf#page=181) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf#page=60) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf#page=194)
+  - Fox · Brasil · MY2020 · 20B.5B1.FOX.66 (2020) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf#page=164) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf#page=56) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf#page=177)
 - [x] Jetta
+  - Jetta · Brasil · MY2017 · 5C6012766AN (2017) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/my-2017_jetta_manual-de-instru--es.pdf#page=325) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/my-2017_jetta_manual-de-instru--es.pdf#page=76)
+  - Jetta · Brasil · MY2018 · 5C6012766AQ (2018) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/Jetta%20MY%202018.pdf#page=229) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/Jetta%20MY%202018.pdf#page=66)
+  - Jetta · Brasil · MY2023 · GLI · 17A012766AK (2023) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my23/Manual_de_Instrucoeses_Jetta_MY_23.pdf#page=217) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my23/Manual_de_Instrucoeses_Jetta_MY_23.pdf#page=66)
+  - Jetta · Brasil · MY2024 · GLI · 17A012766AM (2024) [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my24/Manual_de_instrucoes_Jetta_MY24.pdf#page=65)
 - [x] Käfer
 - [x] Lupo
 - [x] New Beetle

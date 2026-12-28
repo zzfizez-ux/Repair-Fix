@@ -5410,5 +5410,47 @@
     "Replace le couvercle intérieur et tourne-le avec l’outil jusqu’au repère fermé. Remonte le cache inférieur.",
     "Załóż wewnętrzną pokrywę i obróć ją narzędziem do oznaczenia zamknięcia. Zamocuj dolną osłonę.",
     "Pune capacul interior la loc și rotește-l cu unealta până la marcajul de închidere. Montează la loc capacul inferior."
+  ],
+  "Nur für die brasilianische Ausführung. Vergleiche Modelljahr, Handbuchausgabe und Ausstattung. Bei Abweichungen hier stoppen.": [
+    "Brazilian version only. Check the model year, manual edition and equipment. Stop if anything differs.",
+    "Version brésilienne uniquement. Vérifie le millésime, l’édition du manuel et l’équipement. Arrête-toi en cas de différence.",
+    "Tylko wersja brazylijska. Porównaj rok modelowy, wydanie instrukcji i wyposażenie. W razie różnic przerwij pracę.",
+    "Doar pentru versiunea braziliană. Verifică anul de model, ediția manualului și echiparea. Oprește-te dacă există diferențe."
+  ],
+  "Klappschlüssel · Batteriewechsel beim VW-Service": [
+    "Folding key · battery replacement at a VW service centre",
+    "Clé pliante · remplacement de la pile chez Volkswagen",
+    "Kluczyk składany · wymiana baterii w serwisie VW",
+    "Cheie pliabilă · înlocuirea bateriei la un service VW"
+  ],
+  "Lass die Zelle beim VW-Service wechseln. Die folgenden Schritte sind für die Werkstatt. Nur für den abgebildeten Klappschlüssel mit rückseitigem Deckel.": [
+    "Have a VW service centre replace the cell. The following steps are for workshop staff. Only for the illustrated folding key with a rear cover.",
+    "Confie le remplacement de la pile au service Volkswagen. Les étapes suivantes sont réservées à l’atelier et à la clé pliante illustrée avec couvercle arrière.",
+    "Zleć wymianę baterii serwisowi VW. Kolejne kroki są dla pracowników warsztatu i dotyczą wyłącznie pokazanego kluczyka składanego z tylną pokrywą.",
+    "Solicită înlocuirea bateriei la un service VW. Pașii următori sunt pentru personalul atelierului și se aplică numai cheii pliabile ilustrate cu capac pe spate."
+  ],
+  "Typgleiche Knopfzelle · passendes flaches Öffnungswerkzeug": [
+    "Matching coin cell · suitable flat opening tool",
+    "Pile bouton de même type · outil plat adapté à l’ouverture",
+    "Bateria guzikowa tego samego typu · odpowiednie płaskie narzędzie do otwierania",
+    "Baterie tip pastilă de același tip · unealtă plată adecvată pentru deschidere"
+  ],
+  "Klappe den Bart aus. Löse den Deckel am abgebildeten Ansatz. Hebe die Zelle mit dem Werkzeug am Rand an, ohne die Kontakte zu verbiegen.": [
+    "Unfold the blade. Release the cover at the point shown. Lift the cell by its edge with the tool without bending the contacts.",
+    "Déplie la lame. Dégage le couvercle au point indiqué. Soulève la pile par le bord avec l’outil sans plier les contacts.",
+    "Rozłóż grot. Zwolnij pokrywę we wskazanym miejscu. Unieś krawędź baterii narzędziem bez wyginania styków.",
+    "Deschide lama. Desprinde capacul în punctul indicat. Ridică bateria de margine cu unealta fără a îndoi contactele."
+  ],
+  "Halte die Entriegelungstaste gedrückt und ziehe das Blatt in Pfeilrichtung ab. Schiebe ein Blatt gleicher Länge und Bauart umgekehrt ein, bis es einrastet.": [
+    "Hold the release button and pull the blade off in the direction shown. Slide in a blade of the same length and type in the opposite direction until it clicks.",
+    "Maintiens le bouton de déverrouillage enfoncé et retire le balai dans le sens de la flèche. Insère un balai de même longueur et de même type en sens inverse jusqu’au clic.",
+    "Przytrzymaj przycisk zwalniający i wysuń pióro zgodnie ze strzałką. Wsuń pióro tej samej długości i typu w przeciwnym kierunku, aż się zatrzaśnie.",
+    "Ține apăsat butonul de deblocare și scoate lamela în sensul săgeții. Introdu în sens invers o lamelă de același tip și lungime până se fixează."
+  ],
+  "Suche im Abschnitt „Painel de instrumentos“ die Abbildung und die Liste für den Sicherungskasten im Armaturenbrett. Beachte die Ausstattungsvarianten.": [
+    "In the “Painel de instrumentos” section, find the diagram and list for the dashboard fuse box. Check the equipment options.",
+    "Dans la section « Painel de instrumentos », repère le schéma et la liste du boîtier de fusibles du tableau de bord. Vérifie les options.",
+    "W sekcji „Painel de instrumentos” znajdź schemat i wykaz bezpieczników w desce rozdzielczej. Sprawdź wersję wyposażenia.",
+    "În secțiunea „Painel de instrumentos”, caută schema și lista siguranțelor din bord. Verifică varianta de echipare."
   ]
 }
