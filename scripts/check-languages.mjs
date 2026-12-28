@@ -511,9 +511,56 @@ assert(
     .steps.join(" ")
     .includes("Plus nach oben"),
 );
+const fortwo = (year, engine = "", power = "") =>
+  profilesFor({
+    brand: "Smart",
+    model: "fortwo",
+    year: String(year),
+    engine,
+    power,
+  });
+for (let year = 2009; year <= 2018; year++) {
+  const profiles = fortwo(year);
+  assert.equal(profiles.length, year >= 2013 && year <= 2015 ? 2 : 1);
+  for (const p of profiles) {
+    assert.equal(p.guides.length, 4);
+    assert(
+      p.guides.every(
+        (g) =>
+          g.source.includes("/manuals/" + year + "/") &&
+          g.steps[0].includes("US-Coupé"),
+      ),
+    );
+    assert.equal(fortwo(year, "", p.fuel).length, 1);
+  }
+}
+for (const [year, engine] of [
+  [2014, "453"],
+  [2014, "cabrio"],
+  [2017, "EQ"],
+  [2015, "EU"],
+  [2016, "electric"],
+  [2017, "petrol"],
+  [2018, "forfour"],
+  [2013, "CDI"],
+])
+  assert.equal(fortwo(year, engine).length, 0);
+assert.equal(
+  fortwo(2015, "electric")[0]
+    .guides.find((g) => g.id === "svc-fuse")
+    .source.split("#page=")[1],
+  "210",
+);
+assert.equal(
+  fortwo(2015, "petrol")[0]
+    .guides.find((g) => g.id === "svc-fuse")
+    .source.split("#page=")[1],
+  "209",
+);
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 69,
+  Smart: 16,
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 78,
@@ -577,7 +624,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  205,
+  209,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

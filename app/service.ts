@@ -1664,6 +1664,165 @@ const handbookEngines = [
   ),
 ];
 
+// PDF indices include covers. A change of edition changes the citation, not
+// the number of assignments. Only US coupés with these fittings are covered.
+type FortwoBook = {
+  key?: number;
+  front?: number;
+  rear: number;
+  fuse: number;
+  due?: number;
+};
+type FortwoRange = {
+  series: "451" | "453";
+  electric: boolean;
+  years: Record<number, FortwoBook>;
+};
+const fortwoRanges: FortwoRange[] = [
+  {
+    series: "451",
+    electric: false,
+    years: {
+      2009: { key: 169, front: 177, rear: 178, fuse: 198 },
+      2010: { key: 165, front: 173, rear: 174, fuse: 194 },
+      2011: { key: 181, front: 189, rear: 190, fuse: 209 },
+      2012: { key: 179, front: 187, rear: 188, fuse: 210 },
+      2013: { key: 179, front: 187, rear: 188, fuse: 210 },
+      2014: { key: 179, front: 187, rear: 188, fuse: 209 },
+      2015: { key: 179, front: 187, rear: 188, fuse: 209 },
+    },
+  },
+  {
+    series: "451",
+    electric: true,
+    years: {
+      2013: { key: 173, front: 181, rear: 182, fuse: 203 },
+      2014: { key: 180, front: 188, rear: 189, fuse: 210 },
+      2015: { key: 180, front: 188, rear: 189, fuse: 210 },
+    },
+  },
+  {
+    series: "453",
+    electric: false,
+    years: { 2016: { key: 54, rear: 78, fuse: 177, due: 156 } },
+  },
+  {
+    series: "453",
+    electric: true,
+    years: {
+      2017: { front: 150, rear: 150, fuse: 190, due: 88 },
+      2018: { front: 160, rear: 160, fuse: 202, due: 97 },
+    },
+  },
+];
+function fortwoProfiles(year: number) {
+  return fortwoRanges
+    .filter((r) => r.years[year])
+    .map(({ series, electric, years }) => {
+      const pages = years[year];
+      const old = series === "451";
+      const file = !electric
+        ? "owners_manual"
+        : old
+          ? "ev_owners_manual"
+          : year === 2017
+            ? "smart_owners_manual"
+            : "eq_smart_owners_manual";
+      const page = (i: number) =>
+        "https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/" +
+        year +
+        "/" +
+        file +
+        ".pdf#page=" +
+        i;
+      const range = Object.keys(years).map(Number);
+      return {
+        yearlySources: true,
+        ...profile(
+          "Smart",
+          "fortwo",
+          Math.min(...range),
+          Math.max(...range),
+          series + " · Coupé · " + (electric ? "Elektro" : "Benzin") + " · US",
+          "",
+          (label) => {
+            const list: Guide[] = [];
+            if (pages.key)
+              list.push(
+                guide(
+                  label,
+                  page(pages.key),
+                  "key",
+                  t.remote,
+                  old ? t.ftCR2016 : t.ftCR2032,
+                  [
+                    t.usFortwo,
+                    t.child,
+                    old ? t.ftOpen : t.coinOpen,
+                    t.ftClean,
+                    old ? t.sameCell : t.up,
+                    old ? t.ftClose : t.snap,
+                    t.checkCell,
+                  ],
+                  "Elektrik",
+                ),
+              );
+            if (pages.front)
+              list.push(
+                guide(
+                  label,
+                  page(pages.front),
+                  "front",
+                  t.front,
+                  "Passende Frontwischer · dickes Handtuch",
+                  [
+                    t.usFortwo,
+                    t.offArm,
+                    t.hold,
+                    ...(old ? [t.ftSpring, t.ftTab] : [t.ftHook, t.ftFit]),
+                    t.auLower,
+                  ],
+                ),
+              );
+            list.push(
+              guide(label, page(pages.rear), "rear", t.rear, t.rearTool, [
+                t.usFortwo,
+                t.lift,
+                t.offArm,
+                ...(old || electric ? [t.arm, t.ftBack] : [t.unclip, t.ftFit]),
+                ...(old || !electric ? [t.ftAlign] : []),
+                t.lower,
+              ]),
+            );
+            list.push(
+              guide(
+                label,
+                page(pages.fuse),
+                "fuse",
+                t.map,
+                t.book,
+                [t.usFortwo, t.readOnly, t.ftChart, t.verify],
+                "Elektrik",
+              ),
+            );
+            if (pages.due)
+              list.push(
+                guide(label, page(pages.due), "due", t.due, t.display, [
+                  t.usFortwo,
+                  t.parked,
+                  t.ftDue,
+                  t.record,
+                ]),
+              );
+            return list;
+          },
+          electric ? "Elektro" : "Benzin",
+          "edition",
+        ),
+      };
+    });
+}
+
 const profiles = [
   ...handbookEngines,
   ...editionProfiles(),
@@ -1789,7 +1948,11 @@ export function profilesFor(v: Car) {
     motor.match(
       /\b(?:[efgws]\d{2,3}|b[6789]|8[vp]|5k1|cd1|4g2|c[678]|362|[135]\d\d[di]|[ace] \d{3}|\d{3}\.\d{3}|8v[a-z]|8k\d|3g\d|5g1|ba5|avant|touring|sportback|variant|4matic|quattro|4motion|xdrive)\b/g,
     ) || [];
-  return profiles.filter((p) => {
+  const candidates =
+    v.brand === "Smart" && v.model === "fortwo"
+      ? fortwoProfiles(+v.year)
+      : profiles;
+  return candidates.filter((p) => {
     if (
       p.brand !== v.brand ||
       p.model !== v.model ||
@@ -1798,6 +1961,34 @@ export function profilesFor(v: Car) {
       +v.year > p.to
     )
       return false;
+    if (p.brand === "Smart" && p.model === "fortwo") {
+      if (v.power && v.power !== p.fuel) return false;
+      if (
+        /cabrio|roadster|forfour|diesel|cdi|hybrid|\beu\b|europe|germany|deutschland|\buk\b|\bx\d{3}\b|\b450\b/.test(
+          motor,
+        )
+      )
+        return false;
+      if (
+        (motor.match(/\b(?:451|453)\b/g) || []).some(
+          (code) => !p.label.startsWith(code),
+        )
+      )
+        return false;
+      if (
+        /\b(?:electric|elektro|ev|ed|eq)\b/.test(motor) &&
+        p.fuel !== "Elektro"
+      )
+        return false;
+      if (/\b(?:eq)\b/.test(motor) && +v.year !== 2018) return false;
+      if (/benzin|petrol|gasoline|turbo/.test(motor) && p.fuel !== "Benzin")
+        return false;
+      return sizes.every(
+        (n) =>
+          p.fuel === "Benzin" &&
+          n === (p.label.startsWith("451") ? "1.0" : "0.9"),
+      );
+    }
     if (p.scope === "edition") {
       if (p.brand === "Volkswagen" && p.label.includes(" · Brasil · ")) {
         if (

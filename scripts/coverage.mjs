@@ -82,7 +82,20 @@ for (const brand of [
       rows.map((g) => "[" + g.title + "](" + g.source + ")").join(" ");
     for (let y = 1886; y <= new Date().getFullYear(); y++) {
       for (const p of profilesFor({ brand, model, year: String(y) })) {
-        if (p.from !== y) continue;
+        if (p.from !== y) {
+          if (p.yearlySources) {
+            refs.push(
+              p.label +
+                " (" +
+                y +
+                ") " +
+                p.guides
+                  .map((g) => "[" + g.title + "](" + g.source + ")")
+                  .join(" · "),
+            );
+          }
+          continue;
+        }
         inventory.push({
           ...p,
           kind:
@@ -106,7 +119,9 @@ for (const brand of [
         refs.push(
           p.label +
             " (" +
-            (p.from === p.to ? p.from : p.from + "–" + p.to) +
+            (p.from === p.to || p.yearlySources
+              ? p.from
+              : p.from + "–" + p.to) +
             ") " +
             p.guides
               .map(
@@ -244,6 +259,12 @@ for (const brand of makes) {
           const id = JSON.stringify([brand, p.model, year, p.label, g.title]);
           assert(!unique.has(id), id);
           unique.add(id);
+          const yearly = p.yearlySources
+            ? profilesFor({ brand, model: p.model, year: String(year) })
+                .find((a) => a.label === p.label)
+                ?.guides.find((item) => item.id === g.id)
+            : g;
+          assert(yearly && yearly.title === g.title);
           lines.push([
             brand,
             p.model,
@@ -254,8 +275,8 @@ for (const brand of makes) {
             g.category,
             g.title,
             g.tools,
-            g.source,
-            g.printed_page || "",
+            yearly.source,
+            yearly.printed_page || "",
           ]);
         }
       }

@@ -287,5 +287,19 @@
   "auDriver": "Die Tabelle gilt nur für die Fahrerseite des Armaturenbretts.",
   "auInside": "Verwende den Plan für den Innenraum. Die F-Nummern gelten nur für diesen Kasten.",
   "auFoot": "Der Plan zeigt den vorderen Fußraum links. Vergleiche die Abbildung für Links- oder Rechtslenker.",
-  "auTable": "Suche die Funktion in der Tabelle. Notiere den Sicherungsträger und die Platznummer zusammen. Bei abweichender Ausstattung keine Nummer übernehmen."
+  "auTable": "Suche die Funktion in der Tabelle. Notiere den Sicherungsträger und die Platznummer zusammen. Bei abweichender Ausstattung keine Nummer übernehmen.",
+  "usFortwo": "Nur für das US-Coupé. Vergleiche Modelljahr, Antrieb und Abbildung mit dem Fahrzeug. Bei Abweichungen stoppen.",
+  "ftOpen": "Stecke die Münze in den Schlitz an der Schlüsselöse. Drehe sie vorsichtig, bis sich die obere Hälfte löst. Klappe sie seitlich auf.",
+  "ftClean": "Fasse die neue Zelle mit einem fusselfreien Tuch an. Halte sie sauber und fettfrei.",
+  "ftClose": "Drücke die beiden Gehäusehälften bündig zusammen. Wechsle die Zelle spätestens nach zwei Jahren.",
+  "ftSpring": "Drücke die Federn auf beiden Seiten des Blatts zusammen. Klappe das Blatt vom Arm weg und nimm es in Pfeilrichtung ab.",
+  "ftTab": "Führe die Lasche des passenden neuen Blatts in die Öffnung. Klappe das Blatt zum Arm, bis beide Federn hörbar einrasten.",
+  "ftHook": "Drücke die Clips an der Aufnahme zur Scheibe. Schiebe das Blatt in Pfeilrichtung, bis der Haken frei liegt, und nimm es ab.",
+  "ftFit": "Schiebe das passende Blatt wie abgebildet auf die Aufnahme, bis es einrastet.",
+  "ftBack": "Löse das Blatt durch Schwenken in Pfeilrichtung und nimm es ab. Drücke das passende neue Blatt bis zum Einrasten auf den Arm.",
+  "ftAlign": "Richte das Blatt parallel zum Arm aus.",
+  "ftDue": "Blättere mit kurzen Druckimpulsen auf die Pfeiltasten links am Lenkrad zu „Messages and Service“. Lies den nächsten Servicetermin ab.",
+  "ftChart": "Suche den Verbraucher in der Belegungstabelle. Notiere Platznummer und Stromstärke zusammen. Verlasse dich nicht allein auf die Farbe.",
+  "ftCR2016": "CR2016 · Münze · fusselfreies Tuch",
+  "ftCR2032": "CR2032 · Münze · fusselfreies Tuch"
 }

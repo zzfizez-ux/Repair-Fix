@@ -5608,5 +5608,89 @@
     "Repère la fonction dans le tableau. Note le support et le numéro d’emplacement ensemble. Si l’équipement diffère, n’utilise pas ce numéro.",
     "Znajdź funkcję w tabeli. Zapisz oznaczenie uchwytu i numer gniazda razem. Przy innym wyposażeniu nie stosuj tego numeru.",
     "Caută funcția în tabel. Notează împreună suportul și numărul poziției. Nu folosi numărul dacă echiparea diferă."
+  ],
+  "Nur für das US-Coupé. Vergleiche Modelljahr, Antrieb und Abbildung mit dem Fahrzeug. Bei Abweichungen stoppen.": [
+    "US coupé only. Check the model year, powertrain and illustration against the car. Stop if anything differs.",
+    "Coupé américain uniquement. Vérifie le millésime, la motorisation et l’illustration par rapport au véhicule. Arrête-toi en cas de différence.",
+    "Tylko coupé na rynek USA. Porównaj rok modelowy, napęd i ilustrację z pojazdem. W razie różnic przerwij pracę.",
+    "Doar pentru coupé destinat pieței SUA. Compară anul de model, motorizarea și ilustrația cu mașina. Oprește-te dacă diferă."
+  ],
+  "Stecke die Münze in den Schlitz an der Schlüsselöse. Drehe sie vorsichtig, bis sich die obere Hälfte löst. Klappe sie seitlich auf.": [
+    "Insert the coin in the slot by the key ring hole. Twist gently to release the upper half and open it sideways.",
+    "Glisse la pièce dans la fente près de l’œillet de la clé. Tourne doucement pour libérer la partie supérieure et ouvre-la sur le côté.",
+    "Włóż monetę w szczelinę przy uchwycie na kółko kluczyka. Obróć delikatnie, aż górna część się zwolni. Odchyl ją na bok.",
+    "Introdu moneda în fanta de lângă orificiul pentru inelul cheii. Rotește ușor până se desprinde partea de sus și deschide-o lateral."
+  ],
+  "Fasse die neue Zelle mit einem fusselfreien Tuch an. Halte sie sauber und fettfrei.": [
+    "Handle the new cell with a lint-free cloth. Keep it clean and free of grease.",
+    "Manipule la pile neuve avec un chiffon non pelucheux. Garde-la propre et sans graisse.",
+    "Chwyć nowe ogniwo przez niestrzępiącą się ściereczkę. Chroń je przed brudem i tłuszczem.",
+    "Prinde bateria nouă cu o lavetă fără scame. Păstreaz-o curată și fără grăsime."
+  ],
+  "Drücke die beiden Gehäusehälften bündig zusammen. Wechsle die Zelle spätestens nach zwei Jahren.": [
+    "Press the two halves of the case together until flush. Replace the cell at least every two years.",
+    "Emboîte les deux parties du boîtier sans laisser de jeu. Change la pile au moins tous les deux ans.",
+    "Dociśnij obie połówki obudowy, aby równo przylegały. Wymieniaj baterię co najmniej raz na dwa lata.",
+    "Îmbină cele două jumătăți ale carcasei fără a lăsa spații. Schimbă bateria cel puțin o dată la doi ani."
+  ],
+  "Drücke die Federn auf beiden Seiten des Blatts zusammen. Klappe das Blatt vom Arm weg und nimm es in Pfeilrichtung ab.": [
+    "Squeeze the springs on both sides of the blade. Pivot the blade away from the arm and remove it in the direction shown.",
+    "Pince les ressorts de chaque côté du balai. Écarte le balai du bras et retire-le dans le sens de la flèche.",
+    "Ściśnij sprężyny po obu stronach pióra. Odchyl pióro od ramienia i zdejmij zgodnie ze strzałką.",
+    "Strânge arcurile de pe ambele părți ale lamelei. Rabatează lamela dinspre braț și scoate-o în sensul săgeții."
+  ],
+  "Führe die Lasche des passenden neuen Blatts in die Öffnung. Klappe das Blatt zum Arm, bis beide Federn hörbar einrasten.": [
+    "Fit the guide tab of the matching blade into the opening. Pivot the blade towards the arm until both springs click into place.",
+    "Insère la languette du balai adapté dans l’ouverture. Rabats le balai vers le bras jusqu’au clic des deux ressorts.",
+    "Wsuń wypust pasującego pióra w otwór. Złóż pióro w stronę ramienia, aż obie sprężyny słyszalnie się zatrzasną.",
+    "Introdu limba de ghidare a lamelei potrivite în orificiu. Rabatează lamela spre braț până auzi ambele arcuri fixându-se."
+  ],
+  "Drücke die Clips an der Aufnahme zur Scheibe. Schiebe das Blatt in Pfeilrichtung, bis der Haken frei liegt, und nimm es ab.": [
+    "Press the mounting clips towards the glass. Slide the blade as shown until the hook is exposed and remove the blade.",
+    "Pousse les clips de fixation vers le pare-brise. Fais glisser le balai dans le sens de la flèche pour dégager le crochet, puis retire le balai.",
+    "Naciśnij zaczepy mocowania w stronę szyby. Przesuń pióro zgodnie ze strzałką, aż odsłonisz hak, i zdejmij pióro.",
+    "Apasă clemele suportului spre parbriz. Glisează lamela în sensul săgeții până când cârligul este vizibil și scoate lamela."
+  ],
+  "Schiebe das passende Blatt wie abgebildet auf die Aufnahme, bis es einrastet.": [
+    "Slide the matching blade onto the mount as shown until it clicks.",
+    "Glisse le balai adapté sur le support comme illustré jusqu’au clic.",
+    "Wsuń pasujące pióro na uchwyt jak na rysunku, aż się zatrzaśnie.",
+    "Glisează lamela potrivită pe suport ca în imagine până se fixează."
+  ],
+  "Löse das Blatt durch Schwenken in Pfeilrichtung und nimm es ab. Drücke das passende neue Blatt bis zum Einrasten auf den Arm.": [
+    "Pivot the blade in the direction shown to release it and remove it. Press the matching blade onto the arm until it clicks.",
+    "Fais pivoter le balai dans le sens de la flèche pour le libérer et retire-le. Presse le balai adapté sur le bras jusqu’au clic.",
+    "Odchyl pióro zgodnie ze strzałką, aż się zwolni, i zdejmij je. Wciśnij pasujące pióro na ramię aż do kliknięcia.",
+    "Rotește lamela în sensul săgeții pentru a o elibera și scoate-o. Apasă lamela potrivită pe braț până se fixează."
+  ],
+  "Richte das Blatt parallel zum Arm aus.": [
+    "Align the blade parallel to the arm.",
+    "Aligne le balai parallèlement au bras.",
+    "Ustaw pióro równolegle do ramienia.",
+    "Așază lamela paralel cu brațul."
+  ],
+  "Blättere mit kurzen Druckimpulsen auf die Pfeiltasten links am Lenkrad zu „Messages and Service“. Lies den nächsten Servicetermin ab.": [
+    "Briefly press the arrow buttons on the left of the steering wheel to reach “Messages and Service”. Read the next service due date.",
+    "Appuie brièvement sur les flèches à gauche du volant pour atteindre « Messages and Service ». Relève la prochaine échéance d’entretien.",
+    "Naciskaj krótko strzałki po lewej stronie kierownicy, aż pojawi się „Messages and Service”. Sprawdź termin kolejnego przeglądu.",
+    "Apasă scurt săgețile din stânga volanului până la „Messages and Service”. Citește data următoarei revizii."
+  ],
+  "Suche den Verbraucher in der Belegungstabelle. Notiere Platznummer und Stromstärke zusammen. Verlasse dich nicht allein auf die Farbe.": [
+    "Look up the circuit in the allocation table. Note the slot number and current rating together. Do not rely on colour alone.",
+    "Repère le circuit dans le tableau. Note le numéro d’emplacement et l’intensité ensemble. Ne te fie pas à la seule couleur.",
+    "Odszukaj obwód w tabeli. Zapisz numer gniazda i natężenie znamionowe. Nie kieruj się wyłącznie kolorem.",
+    "Caută circuitul în tabel. Notează numărul poziției și curentul nominal. Nu te baza doar pe culoare."
+  ],
+  "CR2016 · Münze · fusselfreies Tuch": [
+    "CR2016 · Coin · lint-free cloth",
+    "CR2016 · Pièce de monnaie · chiffon non pelucheux",
+    "CR2016 · Moneta · niestrzępiąca się ściereczka",
+    "CR2016 · Monedă · lavetă fără scame"
+  ],
+  "CR2032 · Münze · fusselfreies Tuch": [
+    "CR2032 · Coin · lint-free cloth",
+    "CR2032 · Pièce de monnaie · chiffon non pelucheux",
+    "CR2032 · Moneta · niestrzępiąca się ściereczka",
+    "CR2032 · Monedă · lavetă fără scame"
   ]
 }
