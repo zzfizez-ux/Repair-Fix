@@ -5452,5 +5452,77 @@
     "Dans la section « Painel de instrumentos », repère le schéma et la liste du boîtier de fusibles du tableau de bord. Vérifie les options.",
     "W sekcji „Painel de instrumentos” znajdź schemat i wykaz bezpieczników w desce rozdzielczej. Sprawdź wersję wyposażenia.",
     "În secțiunea „Painel de instrumentos”, caută schema și lista siguranțelor din bord. Verifică varianta de echipare."
+  ],
+  "Öffne MENU, Fahrzeug-Apps, Live Vehicle und dann Inhalt.": [
+    "Open MENU, Vehicle apps, Live Vehicle, then Content.",
+    "Ouvre MENU, Applications véhicule, Live Vehicle, puis Contenu.",
+    "Otwórz MENU, Aplikacje pojazdu, Live Vehicle, a następnie Zawartość.",
+    "Deschide MENU, Aplicații automobil, Live Vehicle, apoi Conținut."
+  ],
+  "Öffne das Apps-Menü und wähle Fahrzeug.": [
+    "Open the apps menu and select Vehicle.",
+    "Ouvre le menu des applications et sélectionne Véhicule.",
+    "Otwórz menu aplikacji i wybierz Pojazd.",
+    "Deschide meniul de aplicații și selectează Automobil."
+  ],
+  "Wähle im Apps-Menü die Fahrzeug-Apps.": [
+    "Select Vehicle apps in the apps menu.",
+    "Dans le menu des applications, choisis Applications véhicule.",
+    "W menu aplikacji wybierz Aplikacje pojazdu.",
+    "În meniul de aplicații selectează Aplicații automobil."
+  ],
+  "Halte die Taste gedrückt und nimm die Abdeckung seitlich ab. Ziehe den Batteriehalter seitlich heraus.": [
+    "Hold the button and remove the cover sideways. Pull the battery holder out to the side.",
+    "Maintiens le bouton enfoncé et retire le cache par le côté. Sors le porte-pile latéralement.",
+    "Przytrzymaj przycisk i zdejmij osłonę z boku. Wysuń uchwyt baterii na bok.",
+    "Ține apăsat butonul și scoate capacul lateral. Trage suportul bateriei în lateral."
+  ],
+  "Nur bei der gezeigten Fernbedienung mit abnehmbarem Deckel. Entriegle den mechanischen Schlüssel und ziehe ihn heraus. Geschlossene Akkuschlüssel nicht öffnen.": [
+    "Only for the remote shown with a removable cover. Release and pull out the mechanical key. Do not open sealed rechargeable keys.",
+    "Uniquement pour la télécommande illustrée à couvercle amovible. Déverrouille et retire la clé mécanique. N’ouvre pas les clés rechargeables scellées.",
+    "Tylko do pokazanego pilota ze zdejmowaną pokrywą. Odblokuj i wyjmij kluczyk mechaniczny. Nie otwieraj zamkniętych fabrycznie kluczyków z akumulatorem.",
+    "Doar pentru telecomanda ilustrată cu capac detașabil. Deblochează și scoate cheia mecanică. Nu deschide cheile sigilate cu acumulator."
+  ],
+  "Drücke die Taste und ziehe das Blatt in Pfeilrichtung ab. Drücke das passende neue Blatt in den Halter, bis es hörbar einrastet.": [
+    "Press the button and pull the blade off in the direction shown. Press the matching new blade into the holder until it clicks.",
+    "Appuie sur le bouton et retire le balai dans le sens de la flèche. Presse le balai adapté dans le support jusqu’au clic.",
+    "Naciśnij przycisk i wyciągnij pióro zgodnie ze strzałką. Wciśnij pasujące nowe pióro w uchwyt aż do kliknięcia.",
+    "Apasă butonul și scoate lamela în sensul săgeții. Apasă lamela nouă potrivită în suport până auzi un clic."
+  ],
+  "Drücke die Sicherungsfeder an beiden Seiten zusammen. Klappe das Blatt weg und ziehe es nach vorn heraus. Setze das passende neue Blatt in umgekehrter Reihenfolge ein, bis es einrastet.": [
+    "Squeeze both sides of the retaining spring. Pivot the blade away and pull it out towards the front. Fit the matching blade in reverse order until it clicks.",
+    "Pince les deux côtés du ressort de retenue. Bascule le balai et tire-le vers l’avant. Monte le balai adapté dans l’ordre inverse jusqu’au clic.",
+    "Ściśnij sprężynę zabezpieczającą z obu stron. Odchyl pióro i wysuń je do przodu. Załóż pasujące pióro w odwrotnej kolejności aż do zatrzaśnięcia.",
+    "Strânge arcul de fixare din ambele părți. Rabatează lamela și trage-o înainte. Montează lamela potrivită în ordine inversă până se fixează."
+  ],
+  "Drücke die Taste und drehe das Blatt wie abgebildet leicht im Uhrzeigersinn. Ziehe es nach vorn ab. Drücke das passende neue Blatt in die Aufnahme, bis es hörbar einrastet.": [
+    "Press the button and turn the blade slightly clockwise as shown. Pull it out towards the front. Press the matching new blade into the mount until it clicks.",
+    "Appuie sur le bouton et tourne légèrement le balai dans le sens horaire comme illustré. Tire-le vers l’avant. Enfonce le balai adapté dans le support jusqu’au clic.",
+    "Naciśnij przycisk i lekko obróć pióro zgodnie z ruchem wskazówek zegara jak na rysunku. Wyciągnij je do przodu. Wciśnij pasujące pióro w uchwyt aż do kliknięcia.",
+    "Apasă butonul și rotește ușor lamela în sens orar ca în imagine. Trage-o înainte. Apasă lamela potrivită în suport până auzi un clic."
+  ],
+  "Drücke die Taste und drehe das Blatt in Richtung des zweiten Pfeils. Ziehe es nach vorn heraus. Setze das passende Blatt umgekehrt ein, bis es einrastet.": [
+    "Press the button and turn the blade as indicated by the second arrow. Pull it out towards the front. Fit the matching blade in reverse order until it clicks.",
+    "Appuie sur le bouton et tourne le balai dans le sens de la deuxième flèche. Tire-le vers l’avant. Monte le balai adapté dans l’ordre inverse jusqu’au clic.",
+    "Naciśnij przycisk i obróć pióro zgodnie z drugą strzałką. Wyciągnij je do przodu. Zamontuj pasujące pióro w odwrotnej kolejności aż do zatrzaśnięcia.",
+    "Apasă butonul și rotește lamela în sensul celei de-a doua săgeți. Trage-o înainte. Montează lamela potrivită în ordine inversă până se fixează."
+  ],
+  "Schwenke das Blatt waagerecht und nimm es seitlich ab. Setze das passende neue Blatt in umgekehrter Reihenfolge ein, bis es einrastet.": [
+    "Turn the blade horizontal and remove it sideways. Fit the matching new blade in reverse order until it clicks.",
+    "Place le balai à l’horizontale et retire-le par le côté. Monte le balai adapté dans l’ordre inverse jusqu’au clic.",
+    "Obróć pióro do poziomu i zdejmij je z boku. Załóż pasujące nowe pióro w odwrotnej kolejności aż do zatrzaśnięcia.",
+    "Rotește lamela în poziție orizontală și scoate-o lateral. Montează lamela nouă potrivită în ordine inversă până se fixează."
+  ],
+  "Halte den Arm am Ende fest. Drücke den kleinen Hebel nach unten und ziehe das Blatt wie abgebildet ab. Setze das passende Blatt bis zum hörbaren Einrasten ein.": [
+    "Hold the end of the arm. Press the small lever down and pull off the blade as shown. Fit the matching blade until it clicks.",
+    "Maintiens l’extrémité du bras. Abaisse le petit levier et retire le balai comme illustré. Insère le balai adapté jusqu’au clic.",
+    "Przytrzymaj koniec ramienia. Naciśnij dźwignię w dół i zdejmij pióro jak na rysunku. Wsuń pasujące pióro aż do kliknięcia.",
+    "Ține capătul brațului. Apasă maneta mică în jos și scoate lamela ca în imagine. Introdu lamela potrivită până auzi un clic."
+  ],
+  "Nur bei Aufnahme am Armende. Hebe den Arm ganz an und halte ihn fest. Ziehe das Blatt in Pfeilrichtung ab und setze das passende neue Blatt bis zum hörbaren Einrasten ein.": [
+    "Only for an end mount. Fully raise and hold the arm. Pull the blade off in the direction shown and fit the matching blade until it clicks.",
+    "Uniquement pour une fixation en bout de bras. Lève complètement le bras et maintiens-le. Retire le balai dans le sens de la flèche et insère le balai adapté jusqu’au clic.",
+    "Tylko do mocowania na końcu ramienia. Unieś całkowicie ramię i przytrzymaj je. Zdejmij pióro zgodnie ze strzałką i wsuń pasujące pióro aż do kliknięcia.",
+    "Doar pentru prindere la capătul brațului. Ridică complet brațul și ține-l ferm. Scoate lamela în sensul săgeții și introdu lamela potrivită până auzi un clic."
   ]
 }

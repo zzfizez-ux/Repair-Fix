@@ -261,5 +261,17 @@
   "brTool": "Typgleiche Knopfzelle · passendes flaches Öffnungswerkzeug",
   "brCover": "Klappe den Bart aus. Löse den Deckel am abgebildeten Ansatz. Hebe die Zelle mit dem Werkzeug am Rand an, ohne die Kontakte zu verbiegen.",
   "brBlade": "Halte die Entriegelungstaste gedrückt und ziehe das Blatt in Pfeilrichtung ab. Schiebe ein Blatt gleicher Länge und Bauart umgekehrt ein, bis es einrastet.",
-  "brPanel": "Suche im Abschnitt „Painel de instrumentos“ die Abbildung und die Liste für den Sicherungskasten im Armaturenbrett. Beachte die Ausstattungsvarianten."
+  "brPanel": "Suche im Abschnitt „Painel de instrumentos“ die Abbildung und die Liste für den Sicherungskasten im Armaturenbrett. Beachte die Ausstattungsvarianten.",
+  "bmLive": "Öffne MENU, Fahrzeug-Apps, Live Vehicle und dann Inhalt.",
+  "bmVehicle": "Öffne das Apps-Menü und wähle Fahrzeug.",
+  "bmXM": "Wähle im Apps-Menü die Fahrzeug-Apps.",
+  "bmSide": "Halte die Taste gedrückt und nimm die Abdeckung seitlich ab. Ziehe den Batteriehalter seitlich heraus.",
+  "bmTake": "Nur bei der gezeigten Fernbedienung mit abnehmbarem Deckel. Entriegle den mechanischen Schlüssel und ziehe ihn heraus. Geschlossene Akkuschlüssel nicht öffnen.",
+  "bmPress": "Drücke die Taste und ziehe das Blatt in Pfeilrichtung ab. Drücke das passende neue Blatt in den Halter, bis es hörbar einrastet.",
+  "bmSpring": "Drücke die Sicherungsfeder an beiden Seiten zusammen. Klappe das Blatt weg und ziehe es nach vorn heraus. Setze das passende neue Blatt in umgekehrter Reihenfolge ein, bis es einrastet.",
+  "bmTwist": "Drücke die Taste und drehe das Blatt wie abgebildet leicht im Uhrzeigersinn. Ziehe es nach vorn ab. Drücke das passende neue Blatt in die Aufnahme, bis es hörbar einrastet.",
+  "bmRotate": "Drücke die Taste und drehe das Blatt in Richtung des zweiten Pfeils. Ziehe es nach vorn heraus. Setze das passende Blatt umgekehrt ein, bis es einrastet.",
+  "bmHorizontal": "Schwenke das Blatt waagerecht und nimm es seitlich ab. Setze das passende neue Blatt in umgekehrter Reihenfolge ein, bis es einrastet.",
+  "bmLever": "Halte den Arm am Ende fest. Drücke den kleinen Hebel nach unten und ziehe das Blatt wie abgebildet ab. Setze das passende Blatt bis zum hörbaren Einrasten ein.",
+  "bmEnd": "Nur bei Aufnahme am Armende. Hebe den Arm ganz an und halte ihn fest. Ziehe das Blatt in Pfeilrichtung ab und setze das passende neue Blatt bis zum hörbaren Einrasten ein."
 }

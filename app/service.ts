@@ -1,3 +1,4 @@
+import { bmwEditions } from "./bmwEditions";
 import { vwBrasil } from "./vwBrasil";
 import { mercedesCare, smartMat, opelBooks, opelCare } from "./handbookCare";
 import t from "./service.json";
@@ -1307,6 +1308,46 @@ function editionProfiles() {
             : key(v, other, t.bmTool, t.bmLift, t.up, t.closeKey),
       ],
     );
+  for (const entry of bmwEditions) {
+    const { model, year, code, issue, book, kind, menu } = entry;
+    add("BMW", model, year, code + " · " + model + " · " + issue, (v) => {
+      const source = (n: number) => book + "?p=" + n;
+      const remote = source(entry.key);
+      const list = [
+        due(v, source(entry.due), t[menu], t.bmStatus),
+        kind === "lift"
+          ? key(v, remote, t.bmTool, t.bmTake, t.bmLift, t.up, t.closeKey)
+          : key(
+              v,
+              remote,
+              "CR2032",
+              kind === "side" ? t.bmSide : t.bmTray,
+              t.bmDown,
+            ),
+      ];
+      if (entry.front)
+        list.push(
+          guide(
+            v,
+            source(entry.front),
+            "front",
+            t.front,
+            "Passende Frontwischer · dickes Handtuch",
+            [t.position, t.hold, t[entry.wiper], t.finishArm],
+          ),
+        );
+      if (entry.back)
+        list.push(
+          guide(v, source(entry.back), "rear", t.rear, t.rearTool, [
+            t.lift,
+            ...(entry.rear === "rearFit" ? [t.arm] : []),
+            t[entry.rear],
+            t.lower,
+          ]),
+        );
+      return list;
+    });
+  }
   // VW comparison guides are restricted to the listed body and engine.
   for (const [model, body, from, to, engines, filter, wiper] of [
     [
@@ -1768,6 +1809,52 @@ export function profilesFor(v: Car) {
         ] || p.label.toLowerCase().split(" ")[0];
       if (!bodies.every((code) => editionCode === code.replace(" ", "")))
         return false;
+      if (p.brand === "BMW" && bmwEditions.some((b) => b.model === p.model)) {
+        const electric = p.model.startsWith("i");
+        if (
+          electric &&
+          ((v.power && v.power !== "Elektro") ||
+            /\b(?:benzin|diesel|petrol|hybrid|phev|rex|range extender)\b/.test(
+              motor,
+            ))
+        )
+          return false;
+        if (
+          !electric &&
+          (v.power === "Elektro" || /\b(?:elektro|electric|bev)\b/.test(motor))
+        )
+          return false;
+        if (p.model === "XM" && v.power && !v.power.includes("Hybrid"))
+          return false;
+        if (
+          ["M2", "Z4"].includes(p.model) &&
+          ((v.power && v.power !== "Benzin") || /diesel|hybrid/.test(motor))
+        )
+          return false;
+        if (
+          /touring|cabrio|sportback|shooting brake|active tourer|gran tourer/.test(
+            motor,
+          )
+        )
+          return false;
+        if (/roadster/.test(motor) && p.model !== "Z4") return false;
+        if (/gran coup[eé]/.test(motor) && !["2er", "i4"].includes(p.model))
+          return false;
+        if (
+          /coup[eé]/.test(motor) &&
+          !["2er", "4er", "i4", "M2", "X2", "X4", "X6", "iX2"].includes(p.model)
+        )
+          return false;
+        const names =
+          motor.match(
+            /\b(?:ix[123]?|x[1-7]|i[34578]|xm|m[234568]|z4|[1-8]er)\b/g,
+          ) || [];
+        if (names.some((name) => name !== p.model.toLowerCase())) return false;
+        const chassis = motor.match(/\bi\d{2}\b/g) || [];
+        if (chassis.some((c) => c !== editionCode)) return false;
+        const issue = motor.match(/\b\d{2}\/\d{4}\b/g) || [];
+        return issue.every((x) => p.label.endsWith(x));
+      }
       if (/shooting brake|roadster|sportback/.test(motor)) return false;
       if (
         /cabrio|coupé|coupe/.test(motor) &&

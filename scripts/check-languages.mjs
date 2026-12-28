@@ -436,10 +436,46 @@ for (const p of brazil) {
 }
 assert.equal(byJob("Volkswagen", "Jetta", "2024", "GLI", "front"), undefined);
 assert(byJob("Volkswagen", "T-Cross", "2023", "23A.5B1.TCR.66", "front"));
+for (const [model, year, engine, power] of [
+  ["iX2", "2024", "X2 U10", ""],
+  ["iX3", "2021", "G08", "Diesel"],
+  ["i5", "2023", "G61 Touring", ""],
+  ["2er", "2024", "F45", ""],
+  ["M2", "2023", "G87", "Diesel"],
+  ["4er", "2020", "Gran Coupé", ""],
+  ["i4", "2021", "G26 06/2022", ""],
+  ["iX", "2022", "I01", ""],
+  ["X2", "2024", "U10", "Elektro"],
+])
+  assert.equal(
+    profilesFor({ brand: "BMW", model, year, engine, power }).length,
+    0,
+    model,
+  );
+assert.equal(byJob("BMW", "iX", "2022", "I20", "front"), undefined);
+for (const [model, year, engine, polarity] of [
+  ["iX2", "2024", "U10", "unten"],
+  ["i4", "2021", "G26 Gran Coupé", "oben"],
+  ["Z4", "2020", "G29 Roadster", "oben"],
+  ["2er", "2024", "F44 Gran Coupé", "oben"],
+]) {
+  assert(
+    byJob("BMW", model, year, engine, "key")
+      .steps.join(" ")
+      .includes("Plus nach " + polarity),
+  );
+}
+const bmwPages = allCare.filter(
+  (g) =>
+    g.source.includes("kfz-handbuch.de/bmw/") &&
+    / · (?:[24]er|i[3457]|i?X[2467M]?|iX[13]|Z4|M2) · /.test(g.variant || ""),
+);
+assert.equal(bmwPages.length, 55);
+for (const g of bmwPages) assert.match(g.source, /\?p=\d+$/);
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 8,
-  BMW: 8,
+  BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 78,
   Volkswagen: 71,
@@ -502,7 +538,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  172,
+  189,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);
