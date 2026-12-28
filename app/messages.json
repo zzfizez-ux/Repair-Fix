@@ -5524,5 +5524,89 @@
     "Uniquement pour une fixation en bout de bras. Lève complètement le bras et maintiens-le. Retire le balai dans le sens de la flèche et insère le balai adapté jusqu’au clic.",
     "Tylko do mocowania na końcu ramienia. Unieś całkowicie ramię i przytrzymaj je. Zdejmij pióro zgodnie ze strzałką i wsuń pasujące pióro aż do kliknięcia.",
     "Doar pentru prindere la capătul brațului. Ridică complet brațul și ține-l ferm. Scoate lamela în sensul săgeții și introdu lamela potrivită până auzi un clic."
+  ],
+  "Schließe die Haube und stelle die Wischer auf Aus. Wähle MENU, Fahrzeug, linke Steuerungstaste, Service & Kontrolle und Wischerwechselposition. Warte auf Stillstand und schalte die Zündung aus.": [
+    "Close the bonnet and switch off the wipers. Select MENU, Car, left control button, Servicing & checks, then Wiper change position. Wait for the wipers to stop and turn off the ignition.",
+    "Ferme le capot et coupe les essuie-glaces. Choisis MENU, Véhicule, touche de commande gauche, Entretien et contrôles, puis Position de remplacement des essuie-glaces. Attends l’arrêt et coupe le contact.",
+    "Zamknij maskę i wyłącz wycieraczki. Wybierz MENU, Samochód, lewy przycisk sterujący, Serwis i kontrola, a następnie pozycję wymiany wycieraczek. Poczekaj na zatrzymanie i wyłącz zapłon.",
+    "Închide capota și oprește ștergătoarele. Alege MENU, Automobil, butonul de comandă din stânga, Service și verificări, apoi poziția de schimbare a ștergătoarelor. Așteaptă oprirea și ia contactul."
+  ],
+  "Bei geschlossener Haube Wischer und Zündung ausschalten. Bewege den Hebel kurz in Stellung 4 aus der Handbuchabbildung. Warte, bis die Arme in Wechselposition stehen.": [
+    "With the bonnet closed, switch off the wipers and ignition. Briefly move the stalk to position 4 in the manual diagram. Wait for the arms to stop in the service position.",
+    "Capot fermé, coupe les essuie-glaces et le contact. Place brièvement le commodo en position 4 du schéma du manuel. Attends l’arrêt des bras en position de service.",
+    "Przy zamkniętej masce wyłącz wycieraczki i zapłon. Przesuń na chwilę dźwignię do pozycji 4 z ilustracji w instrukcji. Poczekaj, aż ramiona zatrzymają się w pozycji serwisowej.",
+    "Cu capota închisă, oprește ștergătoarele și ia contactul. Du scurt maneta în poziția 4 din desenul manualului. Așteaptă oprirea brațelor în poziția de service."
+  ],
+  "Schließe die Haube und schalte Wischer und Zündung aus. Halte den Hebel mindestens zwei Sekunden in Stellung 4 aus Abb. 45. Warte auf Stillstand.": [
+    "Close the bonnet and turn off the wipers and ignition. Hold the stalk in position 4 in Fig. 45 for at least two seconds. Wait for the arms to stop.",
+    "Ferme le capot, coupe les essuie-glaces et le contact. Maintiens le commodo en position 4 de la figure 45 pendant au moins deux secondes. Attends l’arrêt des bras.",
+    "Zamknij maskę, wyłącz wycieraczki i zapłon. Przytrzymaj dźwignię w pozycji 4 z rys. 45 przez co najmniej dwie sekundy. Poczekaj na zatrzymanie ramion.",
+    "Închide capota, oprește ștergătoarele și ia contactul. Ține maneta în poziția 4 din fig. 45 cel puțin două secunde. Așteaptă oprirea brațelor."
+  ],
+  "Prüfe den Halt, entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Beide Arme müssen auf der Scheibe liegen.": [
+    "Check the fit, remove the towel and lower the arm slowly. Repeat on the other side. Both arms must rest on the glass.",
+    "Vérifie la fixation, retire la serviette et abaisse doucement le bras. Répète de l’autre côté. Les deux bras doivent reposer sur le pare-brise.",
+    "Sprawdź mocowanie, usuń ręcznik i powoli opuść ramię. Powtórz po drugiej stronie. Oba ramiona muszą leżeć na szybie.",
+    "Verifică fixarea, îndepărtează prosopul și coboară încet brațul. Repetă pe partea opusă. Ambele brațe trebuie să stea pe parbriz."
+  ],
+  "Befeuchte die Scheibe. Schalte die Zündung ein und halte den Hebel zum Zurückstellen mindestens zwei Sekunden in Stellung 4.": [
+    "Wet the glass. Switch on the ignition and hold the stalk in position 4 for at least two seconds to return the wipers.",
+    "Mouille le pare-brise. Mets le contact et maintiens le commodo en position 4 au moins deux secondes pour ramener les essuie-glaces.",
+    "Zwilż szybę. Włącz zapłon i przytrzymaj dźwignię w pozycji 4 przez co najmniej dwie sekundy, aby wycieraczki wróciły.",
+    "Umezește parbrizul. Pune contactul și ține maneta în poziția 4 cel puțin două secunde pentru revenirea ștergătoarelor."
+  ],
+  "Befeuchte die Scheibe, schalte die Zündung ein und bewege den Hebel zum Zurückstellen in Stellung 4.": [
+    "Wet the glass, turn on the ignition and move the stalk to position 4 to return the wipers.",
+    "Mouille le pare-brise, mets le contact et place le commodo en position 4 pour ramener les essuie-glaces.",
+    "Zwilż szybę, włącz zapłon i przesuń dźwignię do pozycji 4, aby wycieraczki wróciły.",
+    "Umezește parbrizul, pune contactul și du maneta în poziția 4 pentru revenirea ștergătoarelor."
+  ],
+  "Drücke die beiden Entriegelungen und ziehe den Notschlüssel heraus. Drücke beide Laschen am Batteriehalter zusammen und ziehe ihn in Pfeilrichtung heraus.": [
+    "Press both releases and pull out the emergency key. Squeeze both tabs on the battery holder and pull it out in the direction shown.",
+    "Appuie sur les deux loquets et retire la clé de secours. Pince les deux languettes du porte-pile et retire-le dans le sens de la flèche.",
+    "Naciśnij oba zatrzaski i wyjmij kluczyk awaryjny. Ściśnij oba zaczepy uchwytu baterii i wysuń go zgodnie ze strzałką.",
+    "Apasă ambele cleme și scoate cheia de urgență. Strânge cele două cleme ale suportului bateriei și trage-l în sensul săgeții."
+  ],
+  "Nur beim Schlüssel mit Kappe. Drücke die Laschen A und nimm die Kappe ab. Drücke die Laschen C am Batteriehalter und ziehe ihn heraus.": [
+    "Only for the capped key. Press tabs A and remove the cap. Press tabs C on the battery holder and pull it out.",
+    "Uniquement pour la clé avec capuchon. Appuie sur les languettes A et retire le capuchon. Presse les languettes C du porte-pile et retire-le.",
+    "Tylko do kluczyka z nasadką. Naciśnij zaczepy A i zdejmij nasadkę. Naciśnij zaczepy C uchwytu baterii i wysuń go.",
+    "Doar pentru cheia cu capac. Apasă clemele A și scoate capacul. Apasă clemele C ale suportului bateriei și scoate-l."
+  ],
+  "Prüfe Typ und Spannung. Nur bei Plus nach unten eine identische Zelle so einsetzen. Schiebe den Halter ein und setze die Kappe auf.": [
+    "Check the type and voltage. Only if positive faces down, fit an identical cell that way. Slide in the holder and refit the cap.",
+    "Vérifie le type et la tension. Si le plus est en bas, insère une pile identique dans ce sens. Réinsère le support et remets le capuchon.",
+    "Sprawdź typ i napięcie. Tylko jeśli plus jest na dole, włóż identyczną baterię tak samo. Wsuń uchwyt i załóż nasadkę.",
+    "Verifică tipul și tensiunea. Doar dacă plusul este în jos, introdu o baterie identică la fel. Introdu suportul și pune capacul."
+  ],
+  "Die Tabelle gilt nur für die linke Seite des Armaturenbretts.": [
+    "This chart covers only the left side of the dashboard.",
+    "Ce tableau concerne uniquement le côté gauche du tableau de bord.",
+    "Tabela dotyczy tylko lewej strony deski rozdzielczej.",
+    "Tabelul se referă doar la partea stângă a bordului."
+  ],
+  "Die Tabelle gilt nur für die Fahrerseite des Armaturenbretts.": [
+    "This chart covers only the driver's side of the dashboard.",
+    "Ce tableau concerne uniquement le côté conducteur du tableau de bord.",
+    "Tabela dotyczy tylko strony kierowcy na desce rozdzielczej.",
+    "Tabelul se referă doar la partea șoferului din bord."
+  ],
+  "Verwende den Plan für den Innenraum. Die F-Nummern gelten nur für diesen Kasten.": [
+    "Use the cabin chart. The F numbers apply only to this box.",
+    "Utilise le schéma de l’habitacle. Les numéros F ne valent que pour ce boîtier.",
+    "Użyj schematu kabiny. Numery F dotyczą tylko tej skrzynki.",
+    "Folosește schema habitaclului. Numerele F se aplică doar acestei cutii."
+  ],
+  "Der Plan zeigt den vorderen Fußraum links. Vergleiche die Abbildung für Links- oder Rechtslenker.": [
+    "The chart covers the front left footwell. Check the diagram for left- or right-hand drive.",
+    "Le schéma concerne le plancher avant gauche. Vérifie l’illustration pour la conduite à gauche ou à droite.",
+    "Schemat dotyczy miejsca na nogi z przodu po lewej. Sprawdź rysunek dla kierownicy z lewej lub prawej strony.",
+    "Schema arată zona picioarelor din stânga față. Verifică desenul pentru volan pe stânga sau pe dreapta."
+  ],
+  "Suche die Funktion in der Tabelle. Notiere den Sicherungsträger und die Platznummer zusammen. Bei abweichender Ausstattung keine Nummer übernehmen.": [
+    "Find the function in the chart. Record the fuse carrier and slot number together. Do not use the number if the equipment differs.",
+    "Repère la fonction dans le tableau. Note le support et le numéro d’emplacement ensemble. Si l’équipement diffère, n’utilise pas ce numéro.",
+    "Znajdź funkcję w tabeli. Zapisz oznaczenie uchwytu i numer gniazda razem. Przy innym wyposażeniu nie stosuj tego numeru.",
+    "Caută funcția în tabel. Notează împreună suportul și numărul poziției. Nu folosi numărul dacă echiparea diferă."
   ]
 }

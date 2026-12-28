@@ -1,0 +1,239 @@
+// English Audi handbooks. Each source refers to one topic, not a whole generation.
+type AudiEdition = {
+  model: string;
+  year: number;
+  label: string;
+  due: string;
+  menu: "audio" | "qMenu";
+  front: string;
+  pos: "audioArm" | "auMenu" | "auTap" | "auHold";
+  finish?: "auReturn" | "auQuick";
+} & (
+  | { key: string; opening: "drawer" | "auCap" | "auPair" | "coinOpen" }
+  | { key?: never; opening?: never }
+) &
+  (
+    | { plan: string; location: "auLeft" | "auDriver" | "auInside" | "auFoot" }
+    | { plan?: never; location?: never }
+  );
+export const audiEditions: AudiEdition[] = [
+  {
+    model: "A5",
+    year: 2012,
+    label: "A5 · 2012 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00069.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00117.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00075.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00472.htm",
+    location: "auLeft",
+  },
+  {
+    model: "A5",
+    year: 2014,
+    label: "A5 · 2014 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00468.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00202.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00153.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00524.htm",
+    location: "auLeft",
+  },
+  {
+    model: "A5",
+    year: 2014,
+    label: "A5 Cabriolet · 2014 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00147.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00210.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00153.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00530.htm",
+    location: "auLeft",
+  },
+  {
+    model: "A5",
+    year: 2016,
+    label: "A5 · 2016 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00809.htm",
+    menu: "qMenu",
+    front: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00151.htm",
+    pos: "auMenu",
+    plan: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00864.htm",
+    location: "auFoot",
+  },
+  {
+    model: "A5",
+    year: 2017,
+    label: "A5 · 2017 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00750.htm",
+    menu: "qMenu",
+    front: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00146.htm",
+    pos: "auMenu",
+    key: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00086.htm",
+    opening: "auPair",
+    plan: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00811.htm",
+    location: "auFoot",
+  },
+  {
+    model: "A7",
+    year: 2010,
+    label: "A7 Sportback · 2010 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00054.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00101.htm",
+    pos: "audioArm",
+    plan: "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00484.htm",
+    location: "auDriver",
+  },
+  {
+    model: "A7",
+    year: 2015,
+    label: "A7 Sportback · 2015 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00484.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00196.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00154.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00540.htm",
+    location: "auDriver",
+  },
+  {
+    model: "A8",
+    year: 2013,
+    label: "A8 · 2013 · en-GB",
+    due: "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00137.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00194.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00148.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00589.htm",
+    location: "auDriver",
+  },
+  {
+    model: "R8",
+    year: 2015,
+    label: "R8 Coupé · 2015 · en-GB",
+    due: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00460.htm",
+    menu: "qMenu",
+    front: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00098.htm",
+    pos: "auTap",
+    finish: "auReturn",
+    key: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00062.htm",
+    opening: "drawer",
+  },
+  {
+    model: "RS 5",
+    year: 2014,
+    label: "RS 5 · 2014 · en-GB",
+    due: "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00416.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00193.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00150.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00467.htm",
+    location: "auLeft",
+  },
+  {
+    model: "RS 6",
+    year: 2015,
+    label: "RS 6 Avant · 2015 · en-GB",
+    due: "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00479.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00202.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00158.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00537.htm",
+    location: "auDriver",
+  },
+  {
+    model: "RS 7",
+    year: 2014,
+    label: "RS 7 Sportback · 2014 · en-GB",
+    due: "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00456.htm",
+    menu: "audio",
+    front:
+      "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00197.htm",
+    pos: "audioArm",
+    key: "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00155.htm",
+    opening: "drawer",
+    plan: "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00514.htm",
+    location: "auDriver",
+  },
+  {
+    model: "TT",
+    year: 2014,
+    label: "TT Coupé · 2014 · en-GB",
+    due: "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00538.htm",
+    menu: "qMenu",
+    front:
+      "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00104.htm",
+    pos: "auTap",
+    finish: "auQuick",
+    key: "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00068.htm",
+    opening: "auCap",
+    plan: "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00592.htm",
+    location: "auInside",
+  },
+  {
+    model: "TT",
+    year: 2017,
+    label: "TT Coupé · 2017 · en-GB",
+    due: "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00551.htm",
+    menu: "qMenu",
+    front:
+      "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00110.htm",
+    pos: "auTap",
+    finish: "auReturn",
+    key: "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00074.htm",
+    opening: "auPair",
+    plan: "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00613.htm",
+    location: "auInside",
+  },
+  {
+    model: "TT",
+    year: 2016,
+    label: "TT Roadster · 2016 · en-GB",
+    due: "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00546.htm",
+    menu: "qMenu",
+    front:
+      "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00121.htm",
+    pos: "auTap",
+    finish: "auReturn",
+    key: "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00072.htm",
+    opening: "auPair",
+    plan: "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00608.htm",
+    location: "auInside",
+  },
+  {
+    model: "Q2",
+    year: 2016,
+    label: "Q2 · 81A012720AB · 11/2016 · en-GB",
+    due: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=308",
+    menu: "qMenu",
+    front: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58",
+    pos: "auHold",
+    finish: "auReturn",
+    key: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=40",
+    opening: "coinOpen",
+    plan: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=337",
+    location: "auInside",
+  },
+];

@@ -1,3 +1,4 @@
+import { audiEditions } from "./audiEditions";
 import { bmwEditions } from "./bmwEditions";
 import { vwBrasil } from "./vwBrasil";
 import { mercedesCare, smartMat, opelBooks, opelCare } from "./handbookCare";
@@ -1103,6 +1104,53 @@ function editionProfiles() {
     );
   const due = (v: string, url: string, ...path: string[]) =>
     guide(v, url, "due", t.due, t.display, [t.parked, ...path, t.record]);
+  for (const a of audiEditions) {
+    add("Audi", a.model, a.year, a.label, (v) => {
+      const list = [
+        due(v, a.due, t[a.menu]),
+        guide(
+          v,
+          a.front,
+          "front",
+          t.front,
+          "Passende Frontwischer · dickes Handtuch",
+          [
+            t[a.pos],
+            t.hold,
+            t.bmPress,
+            ...(a.finish ? [t.auLower, t[a.finish]] : [t.finishArm]),
+          ],
+        ),
+      ];
+      if (a.key) {
+        if (a.opening === "coinOpen")
+          list.push(key(v, a.key, t.coin, t.coinOpen, t.up, t.snap));
+        else
+          list.push(
+            key(
+              v,
+              a.key,
+              t.matchCell,
+              t[a.opening],
+              a.opening === "auCap" ? t.auCapFit : t.a6Cell,
+            ),
+          );
+      }
+      if (a.plan)
+        list.push(
+          guide(
+            v,
+            a.plan,
+            "fuse",
+            t.map,
+            t.book,
+            [t.readOnly, t[a.location], t.auTable, t.verify],
+            "Elektrik",
+          ),
+        );
+      return list;
+    });
+  }
   for (const edition of opelBooks) {
     const { model, year, label, book, remote, plan } = edition;
     add("Opel", model, year, label, (v) => {
@@ -1854,6 +1902,39 @@ export function profilesFor(v: Car) {
         if (chassis.some((c) => c !== editionCode)) return false;
         const issue = motor.match(/\b\d{2}\/\d{4}\b/g) || [];
         return issue.every((x) => p.label.endsWith(x));
+      }
+      if (p.brand === "Audi" && p.label.endsWith(" · en-GB")) {
+        const body = p.label.toLowerCase();
+        if (
+          /\b(?:e-tron|electric|elektro|bev|spyder|tts|tt rs|shooting brake)\b/.test(
+            motor,
+          ) ||
+          v.power === "Elektro"
+        )
+          return false;
+        if (/cabrio|convertible/.test(motor) && !body.includes("cabriolet"))
+          return false;
+        if (/roadster/.test(motor) && !body.includes("roadster")) return false;
+        if (/coup[eé]/.test(motor) && !body.includes("coupé")) return false;
+        if (/sportback/.test(motor) && !body.includes("sportback"))
+          return false;
+        if (/avant|estate|kombi/.test(motor) && !body.includes("avant"))
+          return false;
+        if (
+          (p.model.startsWith("RS ") || p.model === "R8") &&
+          ((v.power && v.power !== "Benzin") || /diesel|tdi|hybrid/.test(motor))
+        )
+          return false;
+        const models = motor.match(/\b(?:rs\s?[3-7]|[asqr][1-8]|tt)\b/g) || [];
+        if (
+          models.some(
+            (name) =>
+              name.replace(" ", "") !== p.model.toLowerCase().replace(" ", ""),
+          )
+        )
+          return false;
+        const years = motor.match(/\b20\d{2}\b/g) || [];
+        return years.every((y) => +y === p.from);
       }
       if (/shooting brake|roadster|sportback/.test(motor)) return false;
       if (

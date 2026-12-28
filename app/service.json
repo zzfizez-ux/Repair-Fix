@@ -273,5 +273,19 @@
   "bmRotate": "Drücke die Taste und drehe das Blatt in Richtung des zweiten Pfeils. Ziehe es nach vorn heraus. Setze das passende Blatt umgekehrt ein, bis es einrastet.",
   "bmHorizontal": "Schwenke das Blatt waagerecht und nimm es seitlich ab. Setze das passende neue Blatt in umgekehrter Reihenfolge ein, bis es einrastet.",
   "bmLever": "Halte den Arm am Ende fest. Drücke den kleinen Hebel nach unten und ziehe das Blatt wie abgebildet ab. Setze das passende Blatt bis zum hörbaren Einrasten ein.",
-  "bmEnd": "Nur bei Aufnahme am Armende. Hebe den Arm ganz an und halte ihn fest. Ziehe das Blatt in Pfeilrichtung ab und setze das passende neue Blatt bis zum hörbaren Einrasten ein."
+  "bmEnd": "Nur bei Aufnahme am Armende. Hebe den Arm ganz an und halte ihn fest. Ziehe das Blatt in Pfeilrichtung ab und setze das passende neue Blatt bis zum hörbaren Einrasten ein.",
+  "auMenu": "Schließe die Haube und stelle die Wischer auf Aus. Wähle MENU, Fahrzeug, linke Steuerungstaste, Service & Kontrolle und Wischerwechselposition. Warte auf Stillstand und schalte die Zündung aus.",
+  "auTap": "Bei geschlossener Haube Wischer und Zündung ausschalten. Bewege den Hebel kurz in Stellung 4 aus der Handbuchabbildung. Warte, bis die Arme in Wechselposition stehen.",
+  "auHold": "Schließe die Haube und schalte Wischer und Zündung aus. Halte den Hebel mindestens zwei Sekunden in Stellung 4 aus Abb. 45. Warte auf Stillstand.",
+  "auLower": "Prüfe den Halt, entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Beide Arme müssen auf der Scheibe liegen.",
+  "auReturn": "Befeuchte die Scheibe. Schalte die Zündung ein und halte den Hebel zum Zurückstellen mindestens zwei Sekunden in Stellung 4.",
+  "auQuick": "Befeuchte die Scheibe, schalte die Zündung ein und bewege den Hebel zum Zurückstellen in Stellung 4.",
+  "auPair": "Drücke die beiden Entriegelungen und ziehe den Notschlüssel heraus. Drücke beide Laschen am Batteriehalter zusammen und ziehe ihn in Pfeilrichtung heraus.",
+  "auCap": "Nur beim Schlüssel mit Kappe. Drücke die Laschen A und nimm die Kappe ab. Drücke die Laschen C am Batteriehalter und ziehe ihn heraus.",
+  "auCapFit": "Prüfe Typ und Spannung. Nur bei Plus nach unten eine identische Zelle so einsetzen. Schiebe den Halter ein und setze die Kappe auf.",
+  "auLeft": "Die Tabelle gilt nur für die linke Seite des Armaturenbretts.",
+  "auDriver": "Die Tabelle gilt nur für die Fahrerseite des Armaturenbretts.",
+  "auInside": "Verwende den Plan für den Innenraum. Die F-Nummern gelten nur für diesen Kasten.",
+  "auFoot": "Der Plan zeigt den vorderen Fußraum links. Vergleiche die Abbildung für Links- oder Rechtslenker.",
+  "auTable": "Suche die Funktion in der Tabelle. Notiere den Sicherungsträger und die Platznummer zusammen. Bei abweichender Ausstattung keine Nummer übernehmen."
 }

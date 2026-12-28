@@ -472,9 +472,48 @@ const bmwPages = allCare.filter(
 );
 assert.equal(bmwPages.length, 55);
 for (const g of bmwPages) assert.match(g.source, /\?p=\d+$/);
+const audiRows = allCare.filter(
+  (g) =>
+    g.variant?.endsWith(" · en-GB") && g.source.includes("manualesaudi.com/"),
+);
+assert.equal(audiRows.length, 61);
+assert.equal(new Set(audiRows.map((g) => g.variant)).size, 16);
+assert(
+  audiRows.every((g) =>
+    /\/en_GB\/(ba|onboard)\/.*\.htm$|\.pdf#page=\d+$/.test(g.source),
+  ),
+);
+for (const [model, year, engine] of [
+  ["TT", "2016", "Coupé"],
+  ["TT", "2017", "Roadster"],
+  ["R8", "2015", "Spyder"],
+  ["RS 6", "2015", "TDI"],
+  ["A7", "2010", "A8"],
+  ["A5", "2014", "2017"],
+]) {
+  assert.equal(profilesFor({ brand: "Audi", model, year, engine }).length, 0);
+}
+assert.equal(
+  profilesFor({ brand: "Audi", model: "A5", year: "2014", engine: "Cabriolet" })
+    .length,
+  1,
+);
+assert(
+  byJob("Audi", "TT", "2014", "Coupé", "key").steps.join(" ").includes("Kappe"),
+);
+assert(
+  byJob("Audi", "TT", "2017", "Coupé", "key")
+    .steps.join(" ")
+    .includes("Notschlüssel"),
+);
+assert(
+  byJob("Audi", "Q2", "2016", "", "key")
+    .steps.join(" ")
+    .includes("Plus nach oben"),
+);
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
-  Audi: 8,
+  Audi: 69,
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 78,
@@ -538,7 +577,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  189,
+  205,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

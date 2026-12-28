@@ -2,9 +2,9 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **80 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **89 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1230 Zuordnungen** ergeben **2326 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1291 Zuordnungen** ergeben **2387 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -16,7 +16,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 
 | Marke | Modelle mit Einträgen | Zuordnungen | Einzelne Jahreszeilen |
 | --- | ---: | ---: | ---: |
-| Audi | 7 | 116 | 269 |
+| Audi | 16 | 177 | 330 |
 | BMW | 23 | 174 | 357 |
 | Mercedes-Benz | 14 | 611 | 1065 |
 | Opel | 18 | 132 | 132 |
@@ -59,11 +59,27 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | A4 | 2012–2014 | A4 B8 8K2 · 2.0 TDI 177 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | A4 | 2012–2014 | A4 B8 Avant 8K5 · 1.8 TFSI 170 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | A4 | 2012–2014 | A4 B8 Avant 8K5 · 2.0 TDI 177 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| A5 | 2012 | A5 · 2012 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| A5 | 2014 | A5 · 2014 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| A5 | 2014 | A5 Cabriolet · 2014 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| A5 | 2016 | A5 · 2016 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen |
+| A5 | 2017 | A5 · 2017 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
 | A6 | 2014–2015 | A6 C7 4G2 · 2.0 TDI | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Kühlmittelstand prüfen · kalter Motor · Sicherungsbelegung nachschlagen |
 | A6 | 2014–2015 | A6 C7 4G2 · 3.0 TDI | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Kühlmittelstand prüfen · kalter Motor · Sicherungsbelegung nachschlagen |
+| A7 | 2010 | A7 Sportback · 2010 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen |
+| A7 | 2015 | A7 Sportback · 2015 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| A8 | 2013 | A8 · 2013 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| Q2 | 2016 | Q2 · 81A012720AB · 11/2016 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
 | Q3 | 2014 | Q3 · MMI 2014 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 | Q5 | 2018 | Q5 · MMI 2018 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 | Q7 | 2017 | Q7 · MMI 2017 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
+| TT | 2014 | TT Coupé · 2014 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| TT | 2016 | TT Roadster · 2016 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| TT | 2017 | TT Coupé · 2017 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| R8 | 2015 | R8 Coupé · 2015 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln |
+| RS 5 | 2014 | RS 5 · 2014 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| RS 6 | 2015 | RS 6 Avant · 2015 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
+| RS 7 | 2014 | RS 7 Sportback · 2014 · en-GB | Nächsten Wartungstermin ablesen · Frontwischerblätter wechseln · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -343,7 +359,7 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | --- | --- |
 | Alfa Romeo | Giulia, Giulietta, Stelvio |
 | Alpina | B3, B4, B5, B6, B7, B8, D3, D4, D5, XD3, XD4, XB7 |
-| Audi | A2, A5, A7, A8, Q2, Q4 e-tron, Q8, Q6 e-tron, Q8 e-tron, TT, R8, e-tron, e-tron GT, 80, 90, 100, 200, Cabriolet, Coupé, quattro, S3, S4, S5, S6, S7, S8, RS 3, RS 4, RS 5, RS 6, RS 7, RS Q3, RS Q8 |
+| Audi | A2, Q4 e-tron, Q8, Q6 e-tron, Q8 e-tron, e-tron, e-tron GT, 80, 90, 100, 200, Cabriolet, Coupé, quattro, S3, S4, S5, S6, S7, S8, RS 3, RS 4, RS Q3, RS Q8 |
 | BMW | 6er, 7er, 8er, i8, Z1, Z3, Z8, M3, M4, M5, M6, M8, R 1250 GS, S 1000 RR |
 | Citroën | C1, C3, C4, C5, Berlingo, Jumper |
 | Cupra | Born, Formentor, Leon |
