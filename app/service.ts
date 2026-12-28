@@ -1718,7 +1718,7 @@ const fortwoRanges: FortwoRange[] = [
 function fortwoProfiles(year: number) {
   return fortwoRanges
     .filter((r) => r.years[year])
-    .map(({ series, electric, years }) => {
+    .flatMap(({ series, electric, years }) => {
       const pages = years[year];
       const old = series === "451";
       const file = !electric
@@ -1736,90 +1736,103 @@ function fortwoProfiles(year: number) {
         ".pdf#page=" +
         i;
       const range = Object.keys(years).map(Number);
-      return {
-        yearlySources: true,
-        ...profile(
-          "Smart",
-          "fortwo",
-          Math.min(...range),
-          Math.max(...range),
-          series + " · Coupé · " + (electric ? "Elektro" : "Benzin") + " · US",
-          "",
-          (label) => {
-            const list: Guide[] = [];
-            if (pages.key)
+      // The 2016 US manual does not establish Cabrio coverage.
+      const bodies = year === 2016 ? ["Coupé"] : ["Coupé", "Cabrio"];
+      return bodies.map((body) => {
+        const market = body === "Cabrio" ? t.usFortwoCabrio : t.usFortwo;
+        return {
+          yearlySources: true,
+          ...profile(
+            "Smart",
+            "fortwo",
+            Math.min(...range),
+            Math.max(...range),
+            series +
+              " · " +
+              body +
+              " · " +
+              (electric ? "Elektro" : "Benzin") +
+              " · US",
+            "",
+            (label) => {
+              const list: Guide[] = [];
+              if (pages.key)
+                list.push(
+                  guide(
+                    label,
+                    page(pages.key),
+                    "key",
+                    t.remote,
+                    old ? t.ftCR2016 : t.ftCR2032,
+                    [
+                      market,
+                      t.child,
+                      old ? t.ftOpen : t.coinOpen,
+                      t.ftClean,
+                      old ? t.sameCell : t.up,
+                      old ? t.ftClose : t.snap,
+                      t.checkCell,
+                    ],
+                    "Elektrik",
+                  ),
+                );
+              if (pages.front)
+                list.push(
+                  guide(
+                    label,
+                    page(pages.front),
+                    "front",
+                    t.front,
+                    "Passende Frontwischer · dickes Handtuch",
+                    [
+                      market,
+                      t.offArm,
+                      t.hold,
+                      ...(old ? [t.ftSpring, t.ftTab] : [t.ftHook, t.ftFit]),
+                      t.auLower,
+                    ],
+                  ),
+                );
+              if (body === "Coupé")
+                list.push(
+                  guide(label, page(pages.rear), "rear", t.rear, t.rearTool, [
+                    market,
+                    t.lift,
+                    t.offArm,
+                    ...(old || electric
+                      ? [t.arm, t.ftBack]
+                      : [t.unclip, t.ftFit]),
+                    ...(old || !electric ? [t.ftAlign] : []),
+                    t.lower,
+                  ]),
+                );
               list.push(
                 guide(
                   label,
-                  page(pages.key),
-                  "key",
-                  t.remote,
-                  old ? t.ftCR2016 : t.ftCR2032,
-                  [
-                    t.usFortwo,
-                    t.child,
-                    old ? t.ftOpen : t.coinOpen,
-                    t.ftClean,
-                    old ? t.sameCell : t.up,
-                    old ? t.ftClose : t.snap,
-                    t.checkCell,
-                  ],
+                  page(pages.fuse),
+                  "fuse",
+                  t.map,
+                  t.book,
+                  [market, t.readOnly, t.ftChart, t.verify],
                   "Elektrik",
                 ),
               );
-            if (pages.front)
-              list.push(
-                guide(
-                  label,
-                  page(pages.front),
-                  "front",
-                  t.front,
-                  "Passende Frontwischer · dickes Handtuch",
-                  [
-                    t.usFortwo,
-                    t.offArm,
-                    t.hold,
-                    ...(old ? [t.ftSpring, t.ftTab] : [t.ftHook, t.ftFit]),
-                    t.auLower,
-                  ],
-                ),
-              );
-            list.push(
-              guide(label, page(pages.rear), "rear", t.rear, t.rearTool, [
-                t.usFortwo,
-                t.lift,
-                t.offArm,
-                ...(old || electric ? [t.arm, t.ftBack] : [t.unclip, t.ftFit]),
-                ...(old || !electric ? [t.ftAlign] : []),
-                t.lower,
-              ]),
-            );
-            list.push(
-              guide(
-                label,
-                page(pages.fuse),
-                "fuse",
-                t.map,
-                t.book,
-                [t.usFortwo, t.readOnly, t.ftChart, t.verify],
-                "Elektrik",
-              ),
-            );
-            if (pages.due)
-              list.push(
-                guide(label, page(pages.due), "due", t.due, t.display, [
-                  t.usFortwo,
-                  t.parked,
-                  t.ftDue,
-                  t.record,
-                ]),
-              );
-            return list;
-          },
-          electric ? "Elektro" : "Benzin",
-          "edition",
-        ),
-      };
+              if (pages.due)
+                list.push(
+                  guide(label, page(pages.due), "due", t.due, t.display, [
+                    market,
+                    t.parked,
+                    t.ftDue,
+                    t.record,
+                  ]),
+                );
+              return list;
+            },
+            electric ? "Elektro" : "Benzin",
+            "edition",
+          ),
+        };
+      });
     });
 }
 
@@ -1963,8 +1976,17 @@ export function profilesFor(v: Car) {
       return false;
     if (p.brand === "Smart" && p.model === "fortwo") {
       if (v.power && v.power !== p.fuel) return false;
+      const cabrio = p.label.includes("Cabrio");
       if (
-        /cabrio|roadster|forfour|diesel|cdi|hybrid|\beu\b|europe|germany|deutschland|\buk\b|\bx\d{3}\b|\b450\b/.test(
+        (!cabrio &&
+          /cabrio|convertible|soft[ -]?top|kabriolet|decapotabil|décapotable/.test(
+            motor,
+          )) ||
+        (cabrio && /coup[eé]|hard[ -]?top/.test(motor))
+      )
+        return false;
+      if (
+        /roadster|forfour|diesel|cdi|hybrid|\beu\b|europe|germany|deutschland|\buk\b|\bx\d{3}\b|\b450\b/.test(
           motor,
         )
       )
