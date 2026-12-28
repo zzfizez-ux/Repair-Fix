@@ -1,4 +1,4 @@
-import { mercedesCare, opelCare } from "./handbookCare";
+import { mercedesCare, opelBooks, opelCare } from "./handbookCare";
 import t from "./service.json";
 import type { Guide } from "./data";
 
@@ -1024,6 +1024,40 @@ function editionProfiles() {
     );
   const due = (v: string, url: string, ...path: string[]) =>
     guide(v, url, "due", t.due, t.display, [t.parked, ...path, t.record]);
+  for (const edition of opelBooks) {
+    const { model, year, label, book, remote, plan } = edition;
+    add("Opel", model, year, label, (v) => {
+      const list = opelCare(v, book, edition);
+      if (remote) {
+        const url = page(book, remote);
+        switch (model) {
+          case "Agila":
+            list.push(key(v, url, t.agTool, t.agOpen, t.sameCell, t.agClose));
+            break;
+          case "Ampera":
+            list.push(
+              key(v, url, "CR2032", t.avoidStatic, t.opFold, t.cell, t.snap),
+            );
+            break;
+          case "Crossland":
+            list.push(
+              key(v, url, t.crossTool, t.crossOpen, t.sameCell, t.snap),
+            );
+            break;
+          case "Grandland":
+            list.push(key(v, url, t.sameOnly, t.opBack, t.sameCell, t.snap));
+            break;
+          case "Movano":
+            list.push(
+              key(v, url, t.vivTool, t.vivOpen, t.sameCell, t.vivClose),
+            );
+            break;
+        }
+      }
+      if (plan) list.push(map(v, page(book, plan), t.opPair));
+      return list;
+    });
+  }
   const r = editionSources;
   for (const [model, series, year, url, keyPage, planPage, where] of [
     ["Insignia", "Insignia B", 2020, r.insignia, 24, 270, t.opPair],
@@ -1554,6 +1588,20 @@ export function profilesFor(v: Car) {
     )
       return false;
     if (p.scope === "edition") {
+      if (p.brand === "Opel" && opelBooks.some((e) => e.label === p.label)) {
+        if (
+          /\b(?:agila a|movano [ac]|frontera [ab]|grandland [ab]|crossland (?:a|b)|ampera[ -]?e)\b/.test(
+            motor,
+          )
+        )
+          return false;
+        if (
+          p.model !== "Frontera" &&
+          /\b(?:bev|electric|elektro|ev|hybrid|phev)\b/.test(motor) &&
+          !(p.model === "Ampera" && !/\b(?:bev|ev)\b/.test(motor))
+        )
+          return false;
+      }
       // No engine-specific work. Restrict explicit body codes and mismatched body styles.
       const bodies =
         motor.match(

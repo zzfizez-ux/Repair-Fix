@@ -113,20 +113,131 @@ const opel: Record<
   "Corsa E · 2017.5": [207, 140],
   "Corsa E · 2019": [167, 123],
 };
-export function opelCare(label: string, book: string) {
-  if (!opel[label]) return [];
-  const [dip, air, button] = opel[label];
+type OpelBook = {
+  model: string;
+  label: string;
+  year: number;
+  book: string;
+  air: number;
+  dip?: number;
+  remote?: number;
+  button?: number;
+  plan?: number;
+};
+export const opelBooks: OpelBook[] = [
+  {
+    model: "Agila",
+    label: "Agila B · 2011",
+    year: 2011,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Agila_B/2011_2016/2011/manual_user/Agila_7_de.pdf",
+    air: 83,
+    dip: 100,
+    remote: 19,
+  },
+  {
+    model: "Agila",
+    label: "Agila B · 2012.5",
+    year: 2012,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Agila_B/2011_2016/2012_5/manual_user/om_agila_kta-2668_6-de_eu_my13_ed0512_9_de_de_online%5Bagila%5D.pdf",
+    air: 83,
+    dip: 100,
+    remote: 21,
+  },
+  {
+    model: "Ampera",
+    label: "Ampera · 2012.5",
+    year: 2012,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Ampera/2012_2017/2012_5/manual_user/om_ampera_kta-2724_2-de_eu_my12_ed0212_12_de_de_online.pdf",
+    air: 108,
+    remote: 25,
+  },
+  {
+    model: "Ampera",
+    label: "Ampera · 2014",
+    year: 2014,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Ampera/2012_2017/2014/manual_user/om_ampera_kta-2724_4-de_eu_my14_ed1213_16_de_de_online%5BAmpera%5D.pdf",
+    air: 110,
+    remote: 26,
+  },
+  {
+    model: "Crossland",
+    label: "Crossland X · 2018.5",
+    year: 2018,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Crossland_X/2017_2022/2018_5/manual_user/ID-OCDAOLSE1801-de_7_online.pdf",
+    air: 137,
+    dip: 203,
+    remote: 24,
+    button: 207,
+  },
+  {
+    model: "Crossland",
+    label: "Crossland X · 2019.75",
+    year: 2019,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Crossland_X/2017_2022/2019_75/manual_user/ID-OCDAOLSE1905-de_11_online.pdf",
+    air: 126,
+    dip: 186,
+    remote: 24,
+    button: 191,
+  },
+  {
+    model: "Grandland",
+    label: "Grandland X · 2018.75",
+    year: 2018,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Grandland_X/2018_2023/2018_75/manual_user/ID-OGDAOLSE1804-de_10_online.pdf",
+    air: 141,
+    dip: 219,
+    remote: 26,
+    button: 224,
+    plan: 230,
+  },
+  {
+    model: "Movano",
+    label: "Movano B · 02/2017",
+    year: 2017,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Movano_B/2016_2021/2017_02/manual_user/ID-OMVBOLSE1702-de_22_online.pdf",
+    air: 137,
+    dip: 189,
+    remote: 24,
+    plan: 205,
+  },
+  {
+    model: "Movano",
+    label: "Movano B · 2020",
+    year: 2020,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Movano_B/2016_2021/2020/manual_user/ID-OMVBOLSE1907-de_30_online.pdf",
+    air: 240,
+    dip: 294,
+    remote: 24,
+    plan: 307,
+  },
+  {
+    model: "Frontera",
+    label: "Frontera C · 03/2025",
+    year: 2025,
+    book: "https://public-servicebox.opel.com/OVddb/OV/de_DE/Frontera/2024_2029/2025_03/manual_user/OFRONCO2503de-1_online.pdf",
+    air: 98,
+  },
+];
+export function opelCare(label: string, book: string, edition?: OpelBook) {
+  if (!edition && !opel[label]) return [];
+  const [dip, air, button] = edition
+    ? ([edition.dip, edition.air, edition.button] as const)
+    : opel[label];
   const add = attach(label, book);
-  const list = [
-    add("stick", dip, {
-      ...stick,
-      steps: [
-        label === "Vivaro B · 2019" ? t.warm10 : t.warm5,
-        ...stick.steps.slice(1),
-      ],
-    }),
-    add("inlet", air, inlet),
-  ];
+  const list: Guide[] = [];
+  if (dip)
+    list.push(
+      add("stick", dip, {
+        ...stick,
+        steps: [
+          label === "Vivaro B · 2019" || edition?.model === "Movano"
+            ? t.warm10
+            : t.warm5,
+          ...stick.steps.slice(1),
+        ],
+      }),
+    );
+  list.push(add("inlet", air, inlet));
   if (button) {
     const [title, remove, fit] = care.push.text;
     const [tools, compare, lift, lower] = care.wiperCommon.text;
@@ -135,7 +246,18 @@ export function opelCare(label: string, book: string) {
         title,
         tools,
         category: care.push.category,
-        steps: [compare, lift, remove, fit, lower],
+        steps: [
+          compare,
+          ...(edition &&
+          (edition.model === "Grandland" ||
+            edition.label === "Crossland X · 2019.75")
+            ? [t.verticalPark]
+            : []),
+          lift,
+          remove,
+          fit,
+          lower,
+        ],
       }),
     );
   }

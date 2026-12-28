@@ -373,12 +373,25 @@ assert.equal(
   undefined,
 );
 
+assert.match(
+  byJob("Opel", "Movano", "2017", "Movano B", "stick").steps[0],
+  /zehn Minuten/,
+);
+for (const year of ["2018", "2019"])
+  assert.equal(
+    byJob("Opel", "Crossland", year, "Crossland X", "front").steps.some((x) =>
+      x.includes("senkrecht"),
+    ),
+    year === "2019",
+  );
+assert.equal(byJob("Opel", "Frontera", "2025", "Electric", "stick"), undefined);
+assert.ok(byJob("Opel", "Frontera", "2025", "Electric", "inlet"));
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 8,
   BMW: 8,
   "Mercedes-Benz": 37,
-  Opel: 46,
+  Opel: 78,
   Volkswagen: 31,
 });
 for (const [brand, model, year, engine] of [
@@ -387,6 +400,12 @@ for (const [brand, model, year, engine] of [
   ["Volkswagen", "Caddy", "2018", "2.0 TDI Maxi"],
   ["Mercedes-Benz", "GLA", "2016", "H247"],
   ["Mercedes-Benz", "CLA", "2016", "Shooting Brake"],
+  ["Opel", "Ampera", "2014", "Ampera-e"],
+  ["Opel", "Agila", "2011", "Agila A"],
+  ["Opel", "Movano", "2020", "Movano C"],
+  ["Opel", "Movano", "2020", "Electric"],
+  ["Opel", "Frontera", "2025", "Frontera B"],
+  ["Opel", "Grandland", "2018", "Grandland B"],
   ["BMW", "X1", "2022", "F48"],
   ["Audi", "Q5", "2018", "8R"],
 ])
@@ -423,7 +442,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  145,
+  155,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

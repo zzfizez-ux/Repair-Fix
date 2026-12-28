@@ -243,5 +243,12 @@
   "warm10": "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte mindestens zehn Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.",
   "clipFront": "Frontwischer wechseln · zwei Halteclips",
   "clipOnly": "Nur für Variante 1 im Handbuch mit zwei gegenüberliegenden Clips. Bei Schiebeverschluss stoppen.",
-  "clipTest": "Prüfe beide Clips. Entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Teste mit beiden Armen unten auf nasser Scheibe."
+  "clipTest": "Prüfe beide Clips. Entferne das Tuch und senke den Arm langsam ab. Wiederhole den Wechsel auf der anderen Seite. Teste mit beiden Armen unten auf nasser Scheibe.",
+  "agTool": "CR1620 · passender Schraubendreher",
+  "agOpen": "Löse die Schraube der Schlüsselabdeckung. Nimm den Sender heraus und trenne seine Hälften vorsichtig mit dem Schraubendreher.",
+  "agClose": "Drücke die Senderhälften zusammen. Setze den Sender wieder ein und schraube die Abdeckung fest.",
+  "avoidStatic": "Berühre die Schaltung im Sender nicht. Statische Entladung kann sie beschädigen.",
+  "crossTool": "Typgleiche Knopfzelle · kleiner Schraubendreher",
+  "crossOpen": "Führe den kleinen Schraubendreher wie abgebildet zwischen Rückdeckel und Fernbedienung. Löse den Deckel und nimm ihn ab.",
+  "verticalPark": "Betätige den Wischerhebel innerhalb einer Minute nach Ausschalten der Zündung. Warte, bis die Wischer senkrecht stehen und sich nicht mehr bewegen."
 }

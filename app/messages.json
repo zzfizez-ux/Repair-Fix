@@ -5344,5 +5344,47 @@
     "Vérifie les deux clips. Retire la serviette et abaisse doucement le bras. Répète de l’autre côté. Teste sur le pare-brise mouillé, les deux bras baissés.",
     "Sprawdź oba zatrzaski. Usuń ręcznik i powoli opuść ramię. Powtórz po drugiej stronie. Sprawdź na mokrej szybie z oboma ramionami opuszczonymi.",
     "Verifică ambele cleme. Îndepărtează prosopul și coboară încet brațul. Repetă pe partea opusă. Testează pe parbrizul ud cu ambele brațe coborâte."
+  ],
+  "CR1620 · passender Schraubendreher": [
+    "CR1620 · suitable screwdriver",
+    "CR1620 · tournevis adapté",
+    "CR1620 · odpowiedni wkrętak",
+    "CR1620 · șurubelniță potrivită"
+  ],
+  "Löse die Schraube der Schlüsselabdeckung. Nimm den Sender heraus und trenne seine Hälften vorsichtig mit dem Schraubendreher.": [
+    "Undo the key cover screw. Remove the transmitter and gently pry its halves apart with the screwdriver.",
+    "Dévisse la vis du couvercle de la clé. Sors l’émetteur et sépare délicatement ses deux parties avec le tournevis.",
+    "Odkręć śrubę pokrywy kluczyka. Wyjmij nadajnik i ostrożnie rozdziel jego połówki wkrętakiem.",
+    "Desfă șurubul capacului cheii. Scoate emițătorul și separă cu grijă cele două jumătăți cu șurubelnița."
+  ],
+  "Drücke die Senderhälften zusammen. Setze den Sender wieder ein und schraube die Abdeckung fest.": [
+    "Press the transmitter halves together. Refit the transmitter and screw the cover back on.",
+    "Emboîte les deux parties de l’émetteur. Remets-le en place et revisse le couvercle.",
+    "Złącz połówki nadajnika. Włóż nadajnik i przykręć pokrywę.",
+    "Îmbină jumătățile emițătorului. Pune emițătorul la loc și fixează capacul cu șurubul."
+  ],
+  "Berühre die Schaltung im Sender nicht. Statische Entladung kann sie beschädigen.": [
+    "Keep your fingers off the transmitter circuit. Static discharge can damage it.",
+    "Ne touche pas le circuit de l’émetteur. Une décharge électrostatique peut l’endommager.",
+    "Nie dotykaj układu elektronicznego nadajnika. Wyładowanie elektrostatyczne może go uszkodzić.",
+    "Nu atinge circuitul emițătorului. O descărcare electrostatică îl poate deteriora."
+  ],
+  "Typgleiche Knopfzelle · kleiner Schraubendreher": [
+    "Matching coin cell · small screwdriver",
+    "Pile bouton de même type · petit tournevis",
+    "Bateria guzikowa tego samego typu · mały wkrętak",
+    "Baterie tip pastilă de același tip · șurubelniță mică"
+  ],
+  "Führe den kleinen Schraubendreher wie abgebildet zwischen Rückdeckel und Fernbedienung. Löse den Deckel und nimm ihn ab.": [
+    "Insert the small screwdriver between the back cover and remote as shown. Release and remove the cover.",
+    "Glisse le petit tournevis entre le couvercle arrière et la télécommande comme illustré. Déclipse et retire le couvercle.",
+    "Wsuń mały wkrętak między tylną pokrywę a pilot jak na rysunku. Zwolnij zatrzask i zdejmij pokrywę.",
+    "Introdu șurubelnița mică între capacul din spate și telecomandă ca în imagine. Desprinde și scoate capacul."
+  ],
+  "Betätige den Wischerhebel innerhalb einer Minute nach Ausschalten der Zündung. Warte, bis die Wischer senkrecht stehen und sich nicht mehr bewegen.": [
+    "Operate the wiper stalk within a minute of switching off the ignition. Wait until the blades stop in the vertical position.",
+    "Actionne le commodo dans la minute qui suit la coupure du contact. Attends que les essuie-glaces s’arrêtent à la verticale.",
+    "W ciągu minuty od wyłączenia zapłonu użyj dźwigni wycieraczek. Poczekaj, aż wycieraczki zatrzymają się w pionie.",
+    "Acționează maneta ștergătoarelor în decurs de un minut după oprirea contactului. Așteaptă până când ștergătoarele se opresc în poziție verticală."
   ]
 }
