@@ -90,6 +90,23 @@ const drawings: Record<string, React.ReactNode> = {
   ),
   "svc-cabin": filterElement,
   "svc-intake": filterElement,
+  "svc-round-key": (
+    <>
+      <ellipse cx="76" cy="75" rx="57" ry="43" />
+      <ellipse cx="76" cy="75" rx="38" ry="30" />
+      <path d="M56 77L91 61L95 69L60 85Z" />
+      <path
+        stroke={accent}
+        d="M41 32Q84 2 123 34M110 35L123 34L121 21M153 75H185M174 64L185 75L174 86"
+      />
+      <ellipse cx="245" cy="80" rx="42" ry="31" />
+      <ellipse cx="245" cy="52" rx="32" ry="22" stroke={accent} />
+      <path
+        stroke={accent}
+        d="M213 52V60A32 22 0 0 0 277 60V52M245 28V6M236 15L245 6L254 15"
+      />
+    </>
+  ),
   "svc-key": (
     <>
       <rect x="56" y="35" width="112" height="67" rx="21" />

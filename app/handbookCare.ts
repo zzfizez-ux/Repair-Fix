@@ -27,6 +27,11 @@ function attach(variant: string, url: string) {
   });
 }
 
+// German 202602U01 manuals. Both show a two-eyelet push fit on the driver mat.
+export function smartMat(label: string, book: string, page: number) {
+  return attach(label, book)("mat", page, mat);
+}
+
 // PDF page indices including covers. An empty field means that the procedure is not assigned.
 const mercedes: Record<
   string,

@@ -1,4 +1,4 @@
-import { mercedesCare, opelBooks, opelCare } from "./handbookCare";
+import { mercedesCare, smartMat, opelBooks, opelCare } from "./handbookCare";
 import t from "./service.json";
 import type { Guide } from "./data";
 
@@ -100,7 +100,84 @@ export function opelServices(
   ];
 }
 
-const smart = "https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=";
+// PDF indices including the cover. Match each body to its own handbook.
+const smartBooks = [
+  {
+    model: "#1",
+    file: "SMART_HX1_1_de",
+    front: 94,
+    back: 95,
+    mat: 83,
+    fuses: 254,
+    remote: null,
+  },
+  {
+    model: "#3",
+    file: "smartHC11_1_de",
+    front: 91,
+    back: 92,
+    mat: 81,
+    fuses: 250,
+    remote: 58,
+  },
+] as const;
+function smartProfile({
+  model,
+  file,
+  front,
+  back,
+  mat,
+  fuses,
+  remote,
+}: (typeof smartBooks)[number]) {
+  const book = "https://cdn.manual.smart.com/" + file + ".pdf";
+  const page = (n: number) => book + "#page=" + n;
+  return profile(
+    "Smart",
+    model,
+    2026,
+    2026,
+    model + " · 202602U01",
+    "",
+    (label) => {
+      const list = [
+        guide(
+          label,
+          page(front),
+          "front",
+          t.smartWiper,
+          "Passende Frontwischer · dickes Handtuch",
+          [t.smartOn, t.towel, t.smartClip, t.smartOff],
+        ),
+        rear(label, page(back), t.twin),
+        smartMat(label, book, mat),
+        guide(
+          label,
+          page(fuses),
+          "fuse",
+          t.map,
+          t.book,
+          [t.readOnly, t.smartBoxes, t.slot, t.verify],
+          "Elektrik",
+        ),
+      ];
+      // The #1 manual directs battery replacement to a service partner.
+      if (remote)
+        list.push(
+          guide(
+            label,
+            page(remote),
+            "round-key",
+            t.remote,
+            t.smartCellTool,
+            [t.child, t.smartOpen, t.sameCell, t.smartClose, t.checkCell],
+            "Elektrik",
+          ),
+        );
+      return list;
+    },
+  );
+}
 const pdf = (path: string) =>
   "https://club.autodoc.de/pdf-manuals/club/" + path + ".pdf#page=2";
 const golf = pdf(
@@ -1494,17 +1571,7 @@ const profiles = [
       ]),
     ],
   ),
-  profile("Smart", "#1", 2026, 2026, "#1 · 202602U01", "", (label) => [
-    guide(
-      label,
-      smart + 94,
-      "front",
-      t.smartWiper,
-      "Passende Frontwischer · dickes Handtuch",
-      [t.smartOn, t.towel, t.smartClip, t.smartOff],
-    ),
-    rear(label, smart + 95, t.twin),
-  ]),
+  ...smartBooks.map(smartProfile),
   ...additions,
   ...series(
     "Volkswagen",
@@ -1651,6 +1718,21 @@ export function profilesFor(v: Car) {
         if (!p.label.toLowerCase().startsWith(name + " " + expected + " "))
           return false;
       }
+    }
+    if (p.brand === "Smart") {
+      const identifiers = motor.match(/#\s*\d+|\b\d{6}u\d+\b/g) || [];
+      if (
+        identifiers.some(
+          (id) =>
+            !p.label.toLowerCase().split(" · ").includes(id.replace(/\s/g, "")),
+        )
+      )
+        return false;
+      if (
+        /\b(?:fortwo|forfour|roadster|phev|hy11)\b/.test(motor) ||
+        (p.model === "#3" ? /\bhx1\b/ : /\bhc11\b/).test(motor)
+      )
+        return false;
     }
     if (v.power && v.power !== p.fuel) return false;
     if (/cabrio|coupé|coupe|hybrid|g-tron|e-tron|tgi/.test(motor)) return false;

@@ -5386,5 +5386,29 @@
     "Actionne le commodo dans la minute qui suit la coupure du contact. Attends que les essuie-glaces s’arrêtent à la verticale.",
     "W ciągu minuty od wyłączenia zapłonu użyj dźwigni wycieraczek. Poczekaj, aż wycieraczki zatrzymają się w pionie.",
     "Acționează maneta ștergătoarelor în decurs de un minut după oprirea contactului. Așteaptă până când ștergătoarele se opresc în poziție verticală."
+  ],
+  "Suche im Plan nach EF für das vordere Fach oder CF für den Kasten unter der Mittelkonsole. Markt und Ausstattung können die Belegung ändern.": [
+    "Look for EF in the front compartment chart or CF in the chart for the box under the centre console. Assignments vary by market and equipment.",
+    "Cherche EF dans le tableau du compartiment avant ou CF dans celui du boîtier sous la console centrale. L’affectation varie selon le marché et l’équipement.",
+    "W tabeli szukaj EF dla przedniego schowka lub CF dla skrzynki pod konsolą środkową. Układ zależy od rynku i wyposażenia.",
+    "Caută EF în tabelul compartimentului din față sau CF în cel al cutiei de sub consola centrală. Alocarea depinde de piață și dotări."
+  ],
+  "3 V · CR2032 oder CR2032H wie im Original · passendes Werkzeug für die Nut": [
+    "3 V · CR2032 or CR2032H matching the original · tool that fits the slot",
+    "3 V · CR2032 ou CR2032H selon la pile d’origine · outil adapté à la fente",
+    "3 V · CR2032 lub CR2032H jak w oryginale · narzędzie pasujące do rowka",
+    "3 V · CR2032 sau CR2032H ca în original · unealtă potrivită pentru fantă"
+  ],
+  "Nur beim runden Funkschlüssel mit Drehdeckel. Drehe die untere Abdeckung in Pfeilrichtung ab. Drehe den inneren Deckel mit dem Werkzeug in der Nut zur offenen Markierung und hebe ihn ab.": [
+    "Only for the round remote with a twist cover. Turn the lower cover as shown and remove it. Fit the tool in the slot, turn the inner lid to the open mark and lift it off.",
+    "Uniquement pour la clé ronde à couvercle rotatif. Tourne le cache inférieur dans le sens de la flèche et retire-le. Place l’outil dans la fente, tourne le couvercle intérieur vers le repère ouvert et soulève-le.",
+    "Tylko do okrągłego pilota z obrotową pokrywą. Obróć dolną osłonę zgodnie ze strzałką i zdejmij ją. Włóż narzędzie w rowek, obróć wewnętrzną pokrywę do oznaczenia otwarcia i unieś ją.",
+    "Doar pentru cheia rotundă cu capac rotativ. Rotește capacul inferior în sensul săgeții și scoate-l. Pune unealta în fantă, rotește capacul interior până la marcajul de deschidere și ridică-l."
+  ],
+  "Setze den inneren Deckel auf und drehe ihn mit dem Werkzeug bis zur geschlossenen Markierung. Befestige die untere Abdeckung wieder.": [
+    "Refit the inner lid and turn it with the tool to the closed mark. Refit the lower cover.",
+    "Replace le couvercle intérieur et tourne-le avec l’outil jusqu’au repère fermé. Remonte le cache inférieur.",
+    "Załóż wewnętrzną pokrywę i obróć ją narzędziem do oznaczenia zamknięcia. Zamocuj dolną osłonę.",
+    "Pune capacul interior la loc și rotește-l cu unealta până la marcajul de închidere. Montează la loc capacul inferior."
   ]
 }

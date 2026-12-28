@@ -250,5 +250,9 @@
   "avoidStatic": "Berühre die Schaltung im Sender nicht. Statische Entladung kann sie beschädigen.",
   "crossTool": "Typgleiche Knopfzelle · kleiner Schraubendreher",
   "crossOpen": "Führe den kleinen Schraubendreher wie abgebildet zwischen Rückdeckel und Fernbedienung. Löse den Deckel und nimm ihn ab.",
-  "verticalPark": "Betätige den Wischerhebel innerhalb einer Minute nach Ausschalten der Zündung. Warte, bis die Wischer senkrecht stehen und sich nicht mehr bewegen."
+  "verticalPark": "Betätige den Wischerhebel innerhalb einer Minute nach Ausschalten der Zündung. Warte, bis die Wischer senkrecht stehen und sich nicht mehr bewegen.",
+  "smartBoxes": "Suche im Plan nach EF für das vordere Fach oder CF für den Kasten unter der Mittelkonsole. Markt und Ausstattung können die Belegung ändern.",
+  "smartCellTool": "3 V · CR2032 oder CR2032H wie im Original · passendes Werkzeug für die Nut",
+  "smartOpen": "Nur beim runden Funkschlüssel mit Drehdeckel. Drehe die untere Abdeckung in Pfeilrichtung ab. Drehe den inneren Deckel mit dem Werkzeug in der Nut zur offenen Markierung und hebe ihn ab.",
+  "smartClose": "Setze den inneren Deckel auf und drehe ihn mit dem Werkzeug bis zur geschlossenen Markierung. Befestige die untere Abdeckung wieder."
 }

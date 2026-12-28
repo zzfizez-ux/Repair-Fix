@@ -399,8 +399,9 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] forfour
 - [x] Roadster
 - [x] #1
-  - #1 · 202602U01 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=94) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=95)
+  - #1 · 202602U01 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=94) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=95) · [Fußmatte ausbauen und befestigen · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=83) · [Sicherungsbelegung nachschlagen · cdn.manual.smart.com](https://cdn.manual.smart.com/SMART_HX1_1_de.pdf#page=254)
 - [x] #3
+  - #3 · 202602U01 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=91) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=92) · [Fußmatte ausbauen und befestigen · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=81) · [Sicherungsbelegung nachschlagen · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=250) · [Schlüsselbatterie wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=58)
 - [x] #5
 
 ## Volkswagen · 38
