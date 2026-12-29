@@ -497,6 +497,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] #3
   - #3 · 202602U01 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=91) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=92) · [Fußmatte ausbauen und befestigen · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=81) · [Sicherungsbelegung nachschlagen · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=250) · [Schlüsselbatterie wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=58)
 - [x] #5
+  - #5 · HY11 · 202601 · QAPSSP5220676 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=109) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=110) · [Fußmatte ausbauen und befestigen · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=97) · [Sicherungsbelegung nachschlagen · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=294)
 
 ## Volkswagen · 38
 

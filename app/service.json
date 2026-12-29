@@ -309,5 +309,6 @@
   "ftRelease": "Setze das Werkzeug nur am markierten Ansatzpunkt im Handbuch an. Clipse die Leuchte vorsichtig aus und trenne die Steckverbindungen.",
   "ftSocket": "Wechsle die C5W mit sauberen Handschuhen. Schließe die Stecker an. Setze die Leuchte rechts an und drücke links sanft, bis sie hörbar einrastet.",
   "ftLens": "Führe das flache Werkzeug in die abgebildete Aussparung und nimm die Abdeckung ab. Ziehe die Lampe aus der Fassung. Setze mit sauberen Handschuhen eine W5W ein und bringe die Abdeckung wieder an.",
-  "ftTest": "Prüfe den festen Sitz und teste beide Kennzeichenleuchten."
+  "ftTest": "Prüfe den festen Sitz und teste beide Kennzeichenleuchten.",
+  "hyCheck": "Nur für den elektrischen Smart #5 HY11 mit deutschem Handbuch 202601 (QAPSSP5220676). Vergleiche die Kennung auf der letzten Seite und die Abbildungen mit deinem Fahrzeug. Bei Abweichungen stoppen."
 }

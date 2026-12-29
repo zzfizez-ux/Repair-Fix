@@ -123,6 +123,15 @@ const smartBooks = [
     fuses: 250,
     remote: 58,
   },
+  {
+    model: "#5",
+    file: "smart_HY11_1_de",
+    front: 109,
+    back: 110,
+    mat: 97,
+    fuses: 294,
+    remote: null,
+  },
 ] as const;
 function smartProfile({
   model,
@@ -140,7 +149,9 @@ function smartProfile({
     model,
     2026,
     2026,
-    model + " · 202602U01",
+    model === "#5"
+      ? "#5 · HY11 · 202601 · QAPSSP5220676"
+      : model + " · 202602U01",
     "",
     (label) => {
       const list = [
@@ -164,6 +175,8 @@ function smartProfile({
           "Elektrik",
         ),
       ];
+      if (model === "#5")
+        return list.map((g) => ({ ...g, steps: [t.hyCheck, ...g.steps] }));
       // The #1 manual directs battery replacement to a service partner.
       if (remote)
         list.push(
@@ -2208,7 +2221,8 @@ export function profilesFor(v: Car) {
       }
     }
     if (p.brand === "Smart") {
-      const identifiers = motor.match(/#\s*\d+|\b\d{6}u\d+\b/g) || [];
+      const identifiers =
+        motor.match(/#\s*\d+|\b\d{6}(?:u\d+)?\b|\bqapssp\d+\b/g) || [];
       if (
         identifiers.some(
           (id) =>
@@ -2217,8 +2231,12 @@ export function profilesFor(v: Car) {
       )
         return false;
       if (
-        /\b(?:fortwo|forfour|roadster|phev|hy11)\b/.test(motor) ||
-        (p.model === "#3" ? /\bhx1\b/ : /\bhc11\b/).test(motor)
+        /\b(?:fortwo|forfour|roadster|phev|reev|erev)\b/.test(motor) ||
+        (motor.match(/\b(?:hx|hc|hy)\d+\b/g) || []).some(
+          (code) =>
+            code !==
+            (p.model === "#5" ? "hy11" : p.model === "#3" ? "hc11" : "hx1"),
+        )
       )
         return false;
     }

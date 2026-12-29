@@ -2,9 +2,9 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **90 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **91 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1322 Zuordnungen** ergeben **2499 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1326 Zuordnungen** ergeben **2503 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -21,7 +21,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Mercedes-Benz | 14 | 611 | 1065 |
 | Opel | 18 | 132 | 132 |
 | Porsche | 1 | 1 | 2 |
-| Smart | 3 | 40 | 121 |
+| Smart | 4 | 44 | 125 |
 | Volkswagen | 15 | 187 | 492 |
 
 ## Gemeinsame Anleitungen
@@ -296,6 +296,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | fortwo | 2017–2018 | 453 · Coupé · Elektro · US | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Kennzeichenleuchte · Glühlampe wechseln |
 | #1 | 2026 | #1 · 202602U01 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen |
 | #3 | 2026 | #3 · 202602U01 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen · Schlüsselbatterie wechseln |
+| #5 | 2026 | #5 · HY11 · 202601 · QAPSSP5220676 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -386,7 +387,7 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | Renault | Clio, Mégane, Twingo, Zoe, Master, Trafic |
 | SEAT | Ibiza, Leon, Ateca |
 | Škoda | Fabia, Octavia, Superb, Enyaq |
-| Smart | forfour, Roadster, #5 |
+| Smart | forfour, Roadster |
 | Trabant | 500, 600, 601, 1.1 |
 | Wartburg | 311, 312, 353, 1.3 |
 | Triumph | Bonneville, Tiger |

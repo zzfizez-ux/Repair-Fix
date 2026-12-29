@@ -413,6 +413,39 @@ for (const [model, front, back, mat, fuse] of [
     model === "#3",
   );
 }
+const hy = {
+  brand: "Smart",
+  model: "#5",
+  year: "2026",
+  engine: "HY11",
+  power: "Elektro",
+};
+const [hyProfile] = profilesFor(hy);
+assert.equal(hyProfile.guides.length, 4);
+for (const [job, page] of Object.entries({
+  front: 109,
+  rear: 110,
+  mat: 97,
+  fuse: 294,
+})) {
+  const item = byJob("Smart", "#5", "2026", hyProfile.label, job);
+  assert.equal(
+    item.source,
+    "https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=" + page,
+  );
+  assert(item.steps[0].includes("QAPSSP5220676") && item.tools);
+}
+for (const mismatch of [
+  { power: "Hybrid" },
+  { year: "2025" },
+  { year: "2027" },
+  { model: "#1" },
+  { model: "#3" },
+  ...["HC11", "HX1", "#3", "PHEV", "202602U01", "202502", "QAPSSP5220675"].map(
+    (engine) => ({ engine }),
+  ),
+])
+  assert.equal(profilesFor({ ...hy, ...mismatch }).length, 0);
 assert.equal(brazil.length, 16);
 for (const p of brazil) {
   assert.equal(p.from, p.to);
@@ -656,7 +689,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  212,
+  213,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

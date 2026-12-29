@@ -27,7 +27,7 @@ function attach(variant: string, url: string) {
   });
 }
 
-// German 202602U01 manuals. Both show a two-eyelet push fit on the driver mat.
+// German 202602U01 and HY11 202601 manuals show a two-eyelet push fit on the driver mat.
 export function smartMat(label: string, book: string, page: number) {
   return attach(label, book)("mat", page, mat);
 }
