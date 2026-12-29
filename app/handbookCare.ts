@@ -276,6 +276,34 @@ const rearMounts: Record<string, [number, release?: string]> = {
   "Frontera C · 03/2025": [160],
   "KARL · 2019": [141, t.opWDown],
 };
+// Side repeaters on the wing only. Housing movement and socket rotation
+// are independent, even when the outside of the lamp looks the same.
+const sideMethods = {
+  slide: [t.opSideLeft, t.atSwap, t.opSideLeftIn],
+  reverse: [t.opSideLeft, t.opSideReverse, t.opSideLeftIn],
+  handed: [t.opSideZafira, t.atSwap, t.opSideZafiraIn],
+  forward: [t.opSideFront, t.atSwap, t.opSideFrontIn],
+  pry: [t.opSidePry, t.atSwap, t.opSideIn],
+  clips: [t.opSideClips, t.opSideSocket, t.opSideIn],
+  plug: [t.opSideVan, t.opSideQuarter, t.opSideVanIn],
+};
+const wingRepeaters: Record<string, [number, keyof typeof sideMethods]> = {
+  "Zafira Tourer C · 2014": [251, "handed"],
+  "ADAM · 2018.5": [190, "slide"],
+  "Grandland X · 2018.75": [229, "reverse"],
+  "Vivaro B · 2019": [190, "clips"],
+  "Movano B · 02/2017": [202, "plug"],
+  "Movano B · 2020": [304, "plug"],
+  "Antara · 2014.5": [177, "pry"],
+  "Cascada · 2017": [214, "slide"],
+  "Crossland X · 2018.5": [215, "slide"],
+  "KARL · 2019": [146, "forward"],
+  "Astra K · 2017.5": [264, "slide"],
+  "Astra K · 2018.5": [268, "slide"],
+  "Astra K · 2019": [267, "slide"],
+  "Corsa E · 2017.5": [219, "slide"],
+  "Corsa E · 2019": [179, "slide"],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -354,6 +382,23 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
         category: "Elektrik",
         tools,
         steps: [t.plateSafe, ...plateMethods[method], t.ftTest],
+      }),
+    );
+  }
+  const repeater = wingRepeaters[label];
+  if (repeater) {
+    const [page, method] = repeater;
+    list.push(
+      add("repeater", page, {
+        title: t.opSideTitle,
+        tools:
+          method === "pry"
+            ? t.atTools
+            : method === "clips"
+              ? t.opSideTool
+              : t.opLtTools,
+        category: "Elektrik",
+        steps: [t.opSideSafe, ...sideMethods[method], t.opSideCheck],
       }),
     );
   }

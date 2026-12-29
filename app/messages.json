@@ -6010,5 +6010,113 @@
     "Sur la Grand Sport, appuie sur le bouton et retire le balai. Sur les Sports Tourer et Country Tourer, déclipse le balai comme indiqué à la page suivante du manuel. En cas de doute sur la carrosserie ou la fixation, arrête-toi.",
     "W Grand Sport naciśnij przycisk i zdejmij pióro. W Sports Tourer i Country Tourer odepnij pióro zgodnie z ilustracją na następnej stronie instrukcji. Jeśli nie masz pewności co do nadwozia lub mocowania, przerwij pracę.",
     "La Grand Sport, apasă butonul și scoate lamela. La Sports Tourer și Country Tourer, eliberează lamela conform imaginii de pe pagina următoare din manual. Oprește-te dacă ai dubii privind caroseria sau prinderea."
+  ],
+  "Seitenblinker · Glühlampe wechseln": [
+    "Side repeater · replace the bulb",
+    "Répétiteur latéral · remplacer l’ampoule",
+    "Kierunkowskaz boczny · wymiana żarówki",
+    "Semnalizator lateral · schimbă becul"
+  ],
+  "Nur für den abgebildeten Seitenblinker am Kotflügel. Bei LED, Spiegelblinker, Sonderaufbau oder anderer Befestigung stoppen. Zündung und Licht ganz ausschalten. Autostopp reicht nicht. Leuchte abkühlen lassen.": [
+    "Only for the wing repeater shown. Stop for LEDs, mirror indicators, body conversions or different fittings. Switch off ignition and lights fully. AutoStop is not enough. Let the lamp cool.",
+    "Uniquement pour le répétiteur sur l’aile illustré. En cas de LED, de clignotant de rétroviseur, de carrosserie transformée ou de fixation différente, arrête-toi. Coupe le contact et les feux. L’arrêt automatique ne suffit pas. Laisse refroidir le feu.",
+    "Tylko do pokazanego kierunkowskazu na błotniku. Przy LED, kierunkowskazie w lusterku, specjalnej zabudowie lub innym mocowaniu przerwij pracę. Wyłącz zapłon i światła. Autostop nie wystarczy. Poczekaj, aż lampa ostygnie.",
+    "Doar pentru semnalizatorul ilustrat de pe aripă. Oprește-te la LED, semnalizator în oglindă, caroserie modificată sau altă prindere. Oprește complet contactul și luminile. Oprirea automată nu este suficientă. Lasă lampa să se răcească."
+  ],
+  "Prüfe den Sitz. Schalte die Zündung ein und teste den Blinker. Bei einer Störung vor der Fahrt die Werkstatt kontaktieren.": [
+    "Check the fit. Switch on the ignition and test the indicator. If it malfunctions, contact a workshop before driving.",
+    "Vérifie la fixation. Mets le contact et teste le clignotant. En cas de défaut, contacte un atelier avant de rouler.",
+    "Sprawdź mocowanie. Włącz zapłon i sprawdź kierunkowskaz. W razie usterki skontaktuj się z warsztatem przed jazdą.",
+    "Verifică fixarea. Pune contactul și testează semnalizatorul. În caz de defecțiune, contactează un atelier înainte de a pleca."
+  ],
+  "Schiebe das Gehäuse wie im Bild nach links und löse zuerst den rechten Rand. Nicht am Kabel ziehen.": [
+    "Slide the housing left as shown and release the right edge first. Do not pull on the wire.",
+    "Fais glisser le boîtier vers la gauche comme illustré et dégage le bord droit en premier. Ne tire pas sur le fil.",
+    "Przesuń obudowę w lewo jak na rysunku i wyjmij najpierw prawą krawędź. Nie ciągnij za przewód.",
+    "Glisează carcasa spre stânga ca în imagine și desprinde întâi marginea dreaptă. Nu trage de cablu."
+  ],
+  "Setze links an, schiebe das Gehäuse nach links und drücke die rechte Seite ein.": [
+    "Insert the left edge, slide the housing left and press the right edge into place.",
+    "Engage le bord gauche, fais glisser le boîtier vers la gauche et enfonce le bord droit.",
+    "Włóż lewą krawędź, przesuń obudowę w lewo i dociśnij prawą stronę.",
+    "Introdu marginea stângă, glisează carcasa spre stânga și apasă partea dreaptă în locaș."
+  ],
+  "Drehe die Fassung im Uhrzeigersinn heraus. Tausche die Lampe am Sockel gegen eine typgleiche. Setze die Fassung ein und verriegle sie gegen den Uhrzeigersinn.": [
+    "Turn the holder clockwise to remove it. Hold the bulb by its base and replace it with an identical one. Refit the holder and lock it anticlockwise.",
+    "Tourne la douille dans le sens horaire pour la sortir. Saisis l’ampoule par le culot et remplace-la par une identique. Remets la douille et verrouille-la dans le sens antihoraire.",
+    "Wykręć oprawkę zgodnie z ruchem wskazówek zegara. Trzymając żarówkę za trzonek, wymień ją na identyczną. Włóż oprawkę i zablokuj ją przeciwnie do ruchu wskazówek zegara.",
+    "Rotește soclul în sens orar pentru a-l scoate. Ține becul de bază și înlocuiește-l cu unul identic. Montează soclul și blochează-l în sens antiorar."
+  ],
+  "Schiebe die Leuchte zur Fahrzeugfront und löse das hintere Ende zuerst.": [
+    "Slide the lamp towards the front of the car and release the rear end first.",
+    "Pousse le feu vers l’avant du véhicule et dégage d’abord l’extrémité arrière.",
+    "Przesuń lampkę do przodu pojazdu i wyjmij najpierw tylny koniec.",
+    "Împinge lampa spre fața mașinii și scoate întâi capătul din spate."
+  ],
+  "Setze das vordere Ende ein, schiebe die Leuchte nach vorn und drücke das hintere Ende ein.": [
+    "Insert the front end, slide the lamp forwards and press in the rear end.",
+    "Engage l’avant du feu, pousse-le vers l’avant et enfonce l’arrière.",
+    "Włóż przedni koniec, przesuń lampkę do przodu i wciśnij tylny koniec.",
+    "Introdu capătul din față, împinge lampa înainte și apasă capătul din spate în locaș."
+  ],
+  "Links in Fahrtrichtung schiebst du die Leuchte nach vorn und löst zuerst das hintere Ende. Rechts schiebst du sie nach hinten und löst zuerst das vordere Ende.": [
+    "On the vehicle’s left, slide the lamp forwards and free the rear end first. On the right, slide it backwards and free the front end first.",
+    "Côté gauche du véhicule, pousse le feu vers l’avant et dégage l’arrière en premier. Côté droit, pousse-le vers l’arrière et dégage l’avant en premier.",
+    "Po lewej stronie pojazdu przesuń lampkę do przodu i wyjmij najpierw tylny koniec. Po prawej przesuń ją do tyłu i wyjmij najpierw przedni koniec.",
+    "Pe partea stângă a mașinii împinge lampa înainte și desprinde întâi capătul din spate. Pe dreapta împinge-o înapoi și desprinde întâi capătul din față."
+  ],
+  "Links zuerst vorn einsetzen, nach vorn schieben und hinten eindrücken. Rechts zuerst hinten einsetzen, nach hinten schieben und vorn eindrücken.": [
+    "On the left, insert the front end, slide forwards and press in the rear. On the right, insert the rear end, slide backwards and press in the front.",
+    "À gauche, engage l’avant, pousse vers l’avant et enfonce l’arrière. À droite, engage l’arrière, pousse vers l’arrière et enfonce l’avant.",
+    "Po lewej włóż przód, przesuń do przodu i dociśnij tył. Po prawej włóż tył, przesuń do tyłu i dociśnij przód.",
+    "În stânga introdu partea din față, împinge înainte și apasă spatele. În dreapta introdu spatele, împinge înapoi și apasă partea din față."
+  ],
+  "Hebe die Leuchte am abgebildeten Ansatz mit dem Schraubendreher vorsichtig aus dem Kotflügel.": [
+    "Carefully lever the lamp out of the wing with the screwdriver at the point shown.",
+    "Avec le tournevis, fais délicatement levier au point indiqué pour sortir le feu de l’aile.",
+    "Ostrożnie podważ lampkę wkrętakiem we wskazanym miejscu i wyjmij ją z błotnika.",
+    "Desprinde cu grijă lampa de pe aripă folosind șurubelnița în punctul indicat."
+  ],
+  "Drücke die Leuchte wieder in die Öffnung.": [
+    "Press the lamp back into the opening.",
+    "Enfonce le feu dans son logement.",
+    "Wciśnij lampkę z powrotem w otwór.",
+    "Apasă lampa înapoi în locaș."
+  ],
+  "Schiebe die Leuchte nach rechts und ziehe die linke Seite heraus. Trenne den Stecker.": [
+    "Slide the lamp right and pull out the left side. Disconnect the plug.",
+    "Pousse le feu vers la droite et sors le côté gauche. Débranche la fiche.",
+    "Przesuń lampkę w prawo i wysuń lewą stronę. Odłącz wtyczkę.",
+    "Glisează lampa spre dreapta și scoate partea stângă. Deconectează mufa."
+  ],
+  "Löse die Fassung mit einer Vierteldrehung. Bei Widerstand stoppen. Tausche die Glühlampe am Sockel und setze die Fassung wieder ein.": [
+    "Release the holder with a quarter turn. Stop if it resists. Hold the bulb by the base to replace it and refit the holder.",
+    "Libère la douille par un quart de tour. Arrête-toi en cas de résistance. Remplace l’ampoule en la tenant par le culot et remets la douille.",
+    "Zwolnij oprawkę ćwierćobrotem. Przy oporze przerwij pracę. Wymień żarówkę, trzymając ją za trzonek, i włóż oprawkę.",
+    "Desprinde soclul cu un sfert de tură. Oprește-te dacă opune rezistență. Schimbă becul ținându-l de bază și montează soclul."
+  ],
+  "Schließe den Stecker an. Setze die Leuchte ein und schiebe sie zum Verriegeln nach links.": [
+    "Reconnect the plug. Fit the lamp and slide it left to lock it.",
+    "Rebranche la fiche. Insère le feu et pousse-le vers la gauche pour le verrouiller.",
+    "Podłącz wtyczkę. Włóż lampkę i przesuń ją w lewo, aby ją zablokować.",
+    "Conectează mufa. Introdu lampa și gliseaz-o spre stânga pentru a o bloca."
+  ],
+  "Typgleiche Glühlampe · Clipwerkzeug · Handschuhe": [
+    "Matching bulb · clip tool · gloves",
+    "Ampoule identique · outil pour clips · gants",
+    "Taka sama żarówka · narzędzie do spinek · rękawiczki",
+    "Bec identic · unealtă pentru cleme · mănuși"
+  ],
+  "Drücke die Clips mit dem passenden Werkzeug ein. Nimm die Leuchte aus der Öffnung.": [
+    "Depress the clips with a suitable tool. Remove the lamp from the opening.",
+    "Enfonce les clips avec un outil adapté et sors le feu de son logement.",
+    "Wciśnij zaczepy odpowiednim narzędziem i wyjmij lampkę z otworu.",
+    "Apasă clemele cu unealta potrivită și scoate lampa din locaș."
+  ],
+  "Drehe die Fassung nach links heraus. Tausche die Lampe am Sockel und setze die Fassung wieder in die Leuchte ein.": [
+    "Turn the holder anticlockwise to remove it. Hold the bulb by its base to replace it and refit the holder in the lamp.",
+    "Tourne la douille vers la gauche pour la retirer. Remplace l’ampoule en la tenant par le culot et remets la douille dans le feu.",
+    "Wykręć oprawkę w lewo. Wymień żarówkę, trzymając ją za trzonek, i włóż oprawkę do lampki.",
+    "Rotește soclul spre stânga și scoate-l. Înlocuiește becul ținându-l de bază și montează soclul în lampă."
   ]
 }

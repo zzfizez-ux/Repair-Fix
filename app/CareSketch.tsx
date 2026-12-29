@@ -141,6 +141,36 @@ const drawings: Record<string, React.ReactNode> = {
       </g>
     </>
   ),
+  "svc-repeater": (
+    <>
+      {/* Front wing and enlarged lens. Release direction depends on the edition. */}
+      <path d="M12 108V71Q13 59 30 55L104 41L139 15H174M102 42H174M167 43L160 108H134M12 108H30M30 108a52 52 0 0 1 104 0" />
+      <circle cx="82" cy="106" r="22" />
+      <circle cx="82" cy="106" r="7" />
+      <path d="M14 68H39L27 80H13" />
+      <rect x="124" y="58" width="24" height="10" rx="5" stroke={accent} />
+      <path d="M148 63L195 43" stroke={accent} strokeDasharray="4 5" />
+      <circle cx="249" cy="68" r="56" opacity=".45" />
+      <rect
+        x="204"
+        y="52"
+        width="90"
+        height="32"
+        rx="14"
+        stroke={accent}
+        strokeWidth="4"
+      />
+      <path
+        d="M218 62V74M226 59V77M234 59V77M264 59V77M272 59V77M280 62V74"
+        opacity=".55"
+      />
+      <circle cx="249" cy="68" r="9" stroke={accent} />
+      <path
+        d="M249 30V42M222 35L229 44M276 35L269 44M249 94V106M222 101L229 92M276 101L269 92"
+        stroke={accent}
+      />
+    </>
+  ),
   "svc-lamp": (
     <>
       <rect x="81" y="76" width="158" height="42" rx="5" />

@@ -215,6 +215,7 @@ for (const brand of core) {
                   "svc-stick",
                   "svc-sensors",
                   "svc-inlet",
+                  ...(brand === "Opel" ? ["svc-repeater"] : []),
                   ...((brand === "Smart" && model === "fortwo") ||
                   (brand === "Opel" &&
                     [
@@ -358,7 +359,22 @@ for (const brand of core) {
         assert.equal(careFor({ ...car, model: "other" }, url, []).length, 7);
         assert.equal(careFor({ ...car, year: "2001" }, url, []).length, 7);
         const additions = careFor(car, url, []).filter((g) => g.variant);
-        assert.equal(new Set(additions.map((g) => g.id)).size, 9);
+        const repeaterPage = {
+          "Astra K · 2017.5": 264,
+          "Astra K · 2018.5": 268,
+          "Astra K · 2019": 267,
+          "Corsa E · 2017.5": 219,
+          "Corsa E · 2019": 179,
+        }[specific.variant];
+        const side = additions.find((g) => g.id === "svc-repeater");
+        assert.equal(
+          side?.source,
+          repeaterPage ? url + "#page=" + repeaterPage : undefined,
+        );
+        assert.equal(
+          new Set(additions.map((g) => g.id)).size,
+          repeaterPage ? 10 : 9,
+        );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
       }
@@ -445,6 +461,41 @@ for (const [model, year] of [
   ["Cascada", 2017],
 ])
   assert.equal(byJob("Opel", model, String(year), "", "rear"), undefined);
+for (const [model, year, page, word] of [
+  ["Zafira", 2014, 251, "Fahrtrichtung"],
+  ["Adam", 2018, 190, "nach links"],
+  ["Grandland", 2018, 229, "im Uhrzeigersinn heraus"],
+  ["Vivaro", 2019, 190, "Clips"],
+  ["Movano", 2017, 202, "Vierteldrehung"],
+  ["Movano", 2020, 304, "Vierteldrehung"],
+  ["Antara", 2014, 177, "Schraubendreher"],
+  ["Cascada", 2017, 214, "nach links"],
+  ["Crossland", 2018, 215, "nach links"],
+  ["Karl", 2019, 146, "Fahrzeugfront"],
+]) {
+  const side = byJob("Opel", model, String(year), "", "repeater");
+  assert(
+    side.source.endsWith("#page=" + page) &&
+      side.steps.join(" ").includes(word),
+    model,
+  );
+  assert(
+    side.steps[0].includes("Spiegelblinker") &&
+      side.steps.at(-1).includes("teste den Blinker"),
+  );
+  if (model === "Adam") assert(side.steps[2].includes("Fassung nach links"));
+  if (model === "Grandland")
+    assert(side.steps[2].includes("gegen den Uhrzeigersinn"));
+}
+for (const [model, year] of [
+  ["Mokka", 2016],
+  ["Meriva", 2011],
+  ["Insignia", 2020],
+  ["Combo", 2019],
+  ["Crossland", 2019],
+  ["Ampera", 2014],
+])
+  assert.equal(byJob("Opel", model, String(year), "", "repeater"), undefined);
 assert.match(
   byJob("Opel", "Vivaro", "2019", "", "stick").steps[0],
   /zehn Minuten/,
@@ -777,7 +828,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 120,
+  Opel: 130,
   Volkswagen: 95,
 });
 for (const [brand, model, year, engine] of [
