@@ -215,6 +215,9 @@ for (const brand of core) {
                   "svc-stick",
                   "svc-sensors",
                   "svc-inlet",
+                  ...(brand === "Smart" && model === "fortwo"
+                    ? ["svc-lamp"]
+                    : []),
                 ].includes(row.id),
               );
             if (
@@ -529,7 +532,20 @@ for (let year = 2009; year <= 2018; year++) {
   for (const p of profiles) {
     const body = p.label.split(" · ")[1];
     const cabrio = body === "Cabrio";
-    assert.equal(p.guides.length, cabrio ? 3 : 4);
+    assert.equal(p.guides.length, year === 2016 ? 4 : cabrio ? 4 : 5);
+    const lamp = p.guides.find((g) => g.id === "svc-lamp");
+    assert.equal(Boolean(lamp), year !== 2016);
+    if (lamp) {
+      const bulb = year < 2016 ? "C5W" : "W5W";
+      assert(
+        lamp.tools.includes(bulb) &&
+          lamp.steps.some((step) => step.includes(bulb)),
+      );
+      assert.equal(
+        lamp.steps.some((step) => step.includes("Verbrennungsgefahr")),
+        p.fuel === "Benzin",
+      );
+    }
     assert.equal(
       p.guides.some((g) => g.id === "svc-rear"),
       !cabrio,
@@ -576,7 +592,7 @@ assert.equal(
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 69,
-  Smart: 25,
+  Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 78,

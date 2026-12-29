@@ -5698,5 +5698,47 @@
     "Cabriolet américain uniquement. Vérifie le millésime, la motorisation et l’illustration par rapport au véhicule. Arrête-toi en cas de différence.",
     "Tylko kabriolet na rynek USA. Porównaj rok modelowy, napęd i ilustrację z pojazdem. W razie różnic przerwij pracę.",
     "Doar pentru cabriolet destinat pieței SUA. Compară anul de model, motorizarea și ilustrația cu mașina. Oprește-te dacă diferă."
+  ],
+  "C5W · flaches Hebelwerkzeug · saubere Handschuhe": [
+    "C5W · flat pry tool · clean gloves",
+    "C5W · levier plat · gants propres",
+    "C5W · płaskie narzędzie do podważania · czyste rękawiczki",
+    "C5W · unealtă plată de desprindere · mănuși curate"
+  ],
+  "W5W · flaches Hebelwerkzeug · saubere Handschuhe": [
+    "W5W · flat pry tool · clean gloves",
+    "W5W · levier plat · gants propres",
+    "W5W · płaskie narzędzie do podważania · czyste rękawiczki",
+    "W5W · unealtă plată de desprindere · mănuși curate"
+  ],
+  "Warte, bis der Motor abgekühlt ist. An den Lüftungsschlitzen der Heckschürze besteht Verbrennungsgefahr.": [
+    "Let the engine cool. The vents in the rear apron can cause burns.",
+    "Laisse refroidir le moteur. Les aérations du bouclier arrière peuvent provoquer des brûlures.",
+    "Poczekaj, aż silnik ostygnie. Przy otworach wentylacyjnych tylnego zderzaka grozi oparzenie.",
+    "Lasă motorul să se răcească. Grilele de ventilație din bara spate pot provoca arsuri."
+  ],
+  "Setze das Werkzeug nur am markierten Ansatzpunkt im Handbuch an. Clipse die Leuchte vorsichtig aus und trenne die Steckverbindungen.": [
+    "Apply the tool only at the point marked in the manual. Carefully unclip the lamp and unplug the connectors.",
+    "Place le levier uniquement au point indiqué dans le manuel. Déclipse doucement le feu et débranche les connecteurs.",
+    "Przyłóż narzędzie tylko w miejscu wskazanym w instrukcji. Ostrożnie wypnij lampkę i odłącz złącza.",
+    "Aplică unealta doar în punctul indicat în manual. Desprinde cu grijă lampa din cleme și deconectează mufele."
+  ],
+  "Wechsle die C5W mit sauberen Handschuhen. Schließe die Stecker an. Setze die Leuchte rechts an und drücke links sanft, bis sie hörbar einrastet.": [
+    "Use clean gloves to change the C5W. Reconnect the plugs. Fit the right side first and press gently on the left until you hear a click.",
+    "Avec des gants propres, remplace la C5W. Rebranche les connecteurs. Engage le feu à droite et appuie doucement à gauche jusqu’au clic.",
+    "W czystych rękawiczkach wymień C5W. Podłącz wtyczki. Osadź lampkę z prawej strony i lekko dociśnij z lewej, aż usłyszysz kliknięcie.",
+    "Cu mănuși curate, schimbă becul C5W. Reconectează mufele. Introdu lampa întâi în dreapta și apasă ușor în stânga până auzi un clic."
+  ],
+  "Führe das flache Werkzeug in die abgebildete Aussparung und nimm die Abdeckung ab. Ziehe die Lampe aus der Fassung. Setze mit sauberen Handschuhen eine W5W ein und bringe die Abdeckung wieder an.": [
+    "Insert the flat tool into the recess shown and remove the lens. Pull the bulb out of its holder. Fit a W5W with clean gloves and refit the lens.",
+    "Insère le levier plat dans l’encoche illustrée et retire le cache. Sors l’ampoule de la douille. Avec des gants propres, insère une W5W et remets le cache.",
+    "Wsuń płaskie narzędzie we wskazane wycięcie i zdejmij osłonę. Wyjmij żarówkę z oprawki. W czystych rękawiczkach włóż W5W i załóż osłonę.",
+    "Introdu unealta plată în crestătura indicată și scoate capacul. Scoate becul din soclu. Cu mănuși curate, introdu un W5W și montează capacul la loc."
+  ],
+  "Prüfe den festen Sitz und teste beide Kennzeichenleuchten.": [
+    "Check the fit and test both license plate lamps.",
+    "Vérifie la fixation et teste les deux feux de plaque.",
+    "Sprawdź mocowanie i działanie obu lampek tablicy rejestracyjnej.",
+    "Verifică fixarea și testează ambele lămpi ale numărului de înmatriculare."
   ]
 }

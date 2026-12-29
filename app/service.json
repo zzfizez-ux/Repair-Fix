@@ -302,5 +302,12 @@
   "ftChart": "Suche den Verbraucher in der Belegungstabelle. Notiere Platznummer und Stromstärke zusammen. Verlasse dich nicht allein auf die Farbe.",
   "ftCR2016": "CR2016 · Münze · fusselfreies Tuch",
   "ftCR2032": "CR2032 · Münze · fusselfreies Tuch",
-  "usFortwoCabrio": "Nur für das US-Cabrio. Vergleiche Modelljahr, Antrieb und Abbildung mit dem Fahrzeug. Bei Abweichungen stoppen."
+  "usFortwoCabrio": "Nur für das US-Cabrio. Vergleiche Modelljahr, Antrieb und Abbildung mit dem Fahrzeug. Bei Abweichungen stoppen.",
+  "ftC5W": "C5W · flaches Hebelwerkzeug · saubere Handschuhe",
+  "ftW5W": "W5W · flaches Hebelwerkzeug · saubere Handschuhe",
+  "ftHeat": "Warte, bis der Motor abgekühlt ist. An den Lüftungsschlitzen der Heckschürze besteht Verbrennungsgefahr.",
+  "ftRelease": "Setze das Werkzeug nur am markierten Ansatzpunkt im Handbuch an. Clipse die Leuchte vorsichtig aus und trenne die Steckverbindungen.",
+  "ftSocket": "Wechsle die C5W mit sauberen Handschuhen. Schließe die Stecker an. Setze die Leuchte rechts an und drücke links sanft, bis sie hörbar einrastet.",
+  "ftLens": "Führe das flache Werkzeug in die abgebildete Aussparung und nimm die Abdeckung ab. Ziehe die Lampe aus der Fassung. Setze mit sauberen Handschuhen eine W5W ein und bringe die Abdeckung wieder an.",
+  "ftTest": "Prüfe den festen Sitz und teste beide Kennzeichenleuchten."
 }
