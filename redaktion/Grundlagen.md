@@ -73,6 +73,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Opel Adam · ADAM | 1 | – | 1 | – | – | – |
 | Opel Mokka · Mokka A | 1 | – | 1 | – | – | – |
 | Opel Meriva · Meriva B | 1 | – | 1 | – | – | – |
+| Opel Vectra · Vectra C | 1 | – | 1 | – | – | – |
 | Opel Combo · Combo E | 1 | – | 1 | – | – | – |
 | Opel Grandland · Grandland X | 1 | – | 1 | – | – | – |
 | Opel Vivaro · Vivaro B | 1 | – | 1 | – | – | – |
@@ -83,7 +84,10 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Opel Cascada · Cascada | 1 | – | 1 | – | – | – |
 | Opel Crossland · Crossland X | 2 | – | – | – | – | – |
 | Opel Frontera · Frontera C | 1 | – | – | – | – | – |
+| Opel GT · GT Roadster | 1 | – | 1 | – | – | – |
 | Opel Karl · KARL | 1 | – | 1 | – | – | – |
+| Opel Signum · Signum | 1 | – | 1 | – | – | – |
+| Opel Tigra · Tigra TwinTop | 1 | – | 1 | – | – | – |
 | Porsche Cayenne · Cayenne 9PA | 1 | – | – | – | – | – |
 | Smart fortwo · 451 | 4 | – | 4 | – | 2 | – |
 | Smart fortwo · 453 | 3 | 3 | 3 | – | 2 | – |
@@ -107,7 +111,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Volkswagen Fox · Fox | 2 | – | 2 | – | – | – |
 | Volkswagen Jetta · Jetta | 4 | – | – | – | – | – |
 | Volkswagen Scirocco · Scirocco III 137 | 3 | – | – | – | – | – |
-| **Gesamt** | 204 | 142 | 141 | 87 | 56 | 17 |
+| **Gesamt** | 208 | 142 | 145 | 87 | 56 | 17 |
 
 ## Gemeinsam gepflegte Anleitungen
 
@@ -405,6 +409,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] Meriva
   - Meriva B · 2011.5 (2011) [Schlüsselbatterie wechseln · Klappschlüssel · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf#page=21) · [Sicherungsbelegung nachschlagen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf#page=170) · [Motorölstand am Messstab prüfen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf#page=156) · [Lufteinlass unter der Frontscheibe freihalten · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf#page=130) · [Frontwischer wechseln · Entriegelungstaste · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Meriva_B/2010_2015/2011_5/manual_user/Meriva_10_de.pdf#page=160)
 - [x] Vectra
+  - Vectra C · 2007 · AT (2007) [Schlüsselbatterie wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf#page=33) · [Sicherungsbelegung nachschlagen · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf#page=252) · [Kennzeichenleuchte · Glühlampe wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf#page=265)
 - [x] Combo
   - Combo E · 2019.75 (2019) [Schlüsselbatterie wechseln · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf#page=25) · [Sicherungsbelegung nachschlagen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf#page=243) · [Motorölstand am Messstab prüfen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf#page=228) · [Lufteinlass unter der Frontscheibe freihalten · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf#page=151)
 - [x] Grandland
@@ -432,6 +437,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] Frontera
   - Frontera C · 03/2025 (2025) [Lufteinlass unter der Frontscheibe freihalten · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Frontera/2024_2029/2025_03/manual_user/OFRONCO2503de-1_online.pdf#page=98)
 - [x] GT
+  - GT Roadster · MY 9.0 · KTA-2651/2-D (2009) [Schlüsselbatterie wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/gt/2008/manuals/gt-betriebsanleitung-my-9.pdf#page=21) · [Sicherungsbelegung nachschlagen · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/gt/2008/manuals/gt-betriebsanleitung-my-9.pdf#page=141) · [Kennzeichenleuchte · Glühlampe wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/gt/2008/manuals/gt-betriebsanleitung-my-9.pdf#page=148)
 - [x] Kadett
 - [x] Karl
   - KARL · 2019 (2019) [Schlüsselbatterie wechseln · Klappschlüssel · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=22) · [Sicherungsbelegung nachschlagen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=148) · [Motorölstand am Messstab prüfen · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=136) · [Lufteinlass unter der Frontscheibe freihalten · public-servicebox.opel.com](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=109)
@@ -439,7 +445,9 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] Omega
 - [x] Rekord
 - [x] Signum
+  - Signum · 2007 · AT (2007) [Schlüsselbatterie wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/signum/2007/manuals/signum-betriebsanleitung-2007.pdf#page=33) · [Sicherungsbelegung nachschlagen · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/signum/2007/manuals/signum-betriebsanleitung-2007.pdf#page=249) · [Kennzeichenleuchte · Glühlampe wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/signum/2007/manuals/signum-betriebsanleitung-2007.pdf#page=261)
 - [x] Tigra
+  - Tigra TwinTop · MY 9.0 · KTA-2616/6-D (2009) [Schlüsselbatterie wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf#page=25) · [Sicherungsbelegung nachschlagen · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf#page=142) · [Kennzeichenleuchte · Glühlampe wechseln · www.opel.at](https://www.opel.at/content/dam/opel/austria/service/manuals/tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf#page=150)
 
 ## Porsche · 13
 

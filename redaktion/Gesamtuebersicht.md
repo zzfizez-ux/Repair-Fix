@@ -2,9 +2,9 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **91 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **95 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1326 Zuordnungen** ergeben **2503 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1338 Zuordnungen** ergeben **2515 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -19,7 +19,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Audi | 16 | 177 | 330 |
 | BMW | 23 | 174 | 357 |
 | Mercedes-Benz | 14 | 611 | 1065 |
-| Opel | 18 | 132 | 132 |
+| Opel | 22 | 144 | 144 |
 | Porsche | 1 | 1 | 2 |
 | Smart | 4 | 44 | 125 |
 | Volkswagen | 15 | 187 | 492 |
@@ -257,6 +257,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Adam | 2018 | ADAM · 2018.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste |
 | Mokka | 2016 | Mokka A · 2016 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste |
 | Meriva | 2011 | Meriva B · 2011.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste |
+| Vectra | 2007 | Vectra C · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
 | Combo | 2019 | Combo E · 2019.75 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten |
 | Grandland | 2018 | Grandland X · 2018.75 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
 | Vivaro | 2019 | Vivaro B · 2019 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten |
@@ -271,7 +272,10 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Crossland | 2018 | Crossland X · 2018.5 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste · Schlüsselbatterie wechseln |
 | Crossland | 2019 | Crossland X · 2019.75 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischer wechseln · Entriegelungstaste · Schlüsselbatterie wechseln |
 | Frontera | 2025 | Frontera C · 03/2025 | Lufteinlass unter der Frontscheibe freihalten |
+| GT | 2009 | GT Roadster · MY 9.0 · KTA-2651/2-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
 | Karl | 2019 | KARL · 2019 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten |
+| Signum | 2007 | Signum · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
+| Tigra | 2009 | Tigra TwinTop · MY 9.0 · KTA-2616/6-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
@@ -381,7 +385,7 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | Mercedes-Benz | G-Klasse, V-Klasse, 190, CLK, SLK, EQA, EQB, EQC, EQS, EQE, EQV, EQT, AMG GT, CLE, CLC, GL, GLS, ML, R-Klasse, T-Klasse, X-Klasse, SLS, SLR, Sprinter, eSprinter, Vito, eVito, Viano, Citan, Vaneo, Marco Polo, Vario |
 | Maybach | 57, 62 |
 | MINI | Cooper, Countryman |
-| Opel | Vectra, Ascona, Calibra, GT, Kadett, Manta, Omega, Rekord, Signum, Tigra |
+| Opel | Ascona, Calibra, Kadett, Manta, Omega, Rekord |
 | Peugeot | 206, 207, 208, 308, 508, 2008, 3008, Boxer |
 | Porsche | 911, Boxster, Cayman, Panamera, Macan, Taycan, 718, 924, 928, 944, 968, 356 |
 | Renault | Clio, Mégane, Twingo, Zoe, Master, Trafic |

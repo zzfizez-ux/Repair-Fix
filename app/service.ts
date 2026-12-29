@@ -1081,6 +1081,53 @@ const editionSources = {
   sciroccoFront:
     "https://club.autodoc.de/pdf-manuals/club/vw/scirocco-iii-137-138/wiper-blades/pdf/DE-anleitung-vw-scirocco-iii-137-138-scheibenwischer-vorne-wechseln.pdf",
 };
+// PDF indices include covers. GT and Tigra are the MY 9.0 books issued in 2008.
+const opelAT = [
+  {
+    model: "GT",
+    year: 2009,
+    label: "GT Roadster · MY 9.0 · KTA-2651/2-D",
+    path: "gt/2008/manuals/gt-betriebsanleitung-my-9.pdf",
+    remote: 21,
+    plan: 141,
+    lamp: 148,
+    where: t.gtMap,
+    steps: [t.gtLamp, t.atSwap, t.atScrews, t.ftTest],
+  },
+  {
+    model: "Tigra",
+    year: 2009,
+    label: "Tigra TwinTop · MY 9.0 · KTA-2616/6-D",
+    path: "tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf",
+    remote: 25,
+    plan: 142,
+    lamp: 150,
+    where: t.tigraMap,
+    steps: [t.tigraLamp, t.atSwap, t.plateEnd],
+  },
+  {
+    model: "Signum",
+    year: 2007,
+    label: "Signum · 2007 · AT",
+    path: "signum/2007/manuals/signum-betriebsanleitung-2007.pdf",
+    remote: 33,
+    plan: 249,
+    lamp: 261,
+    where: t.opThree,
+    steps: [t.signumLamp, t.signumCell, t.atScrews, t.ftTest],
+  },
+  {
+    model: "Vectra",
+    year: 2007,
+    label: "Vectra C · 2007 · AT",
+    path: "vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf",
+    remote: 33,
+    plan: 252,
+    lamp: 265,
+    where: t.opThree,
+    steps: [t.vectraLamp, t.atSwap, t.atPlug, t.plateEnd],
+  },
+] as const;
 function editionProfiles() {
   const result: ReturnType<typeof profile>[] = [];
   const add = (
@@ -1163,6 +1210,33 @@ function editionProfiles() {
         );
       return list;
     });
+  }
+  for (const a of opelAT) {
+    const book =
+      "https://www.opel.at/content/dam/opel/austria/service/manuals/" + a.path;
+    add("Opel", a.model, a.year, a.label, (v) => [
+      a.model === "GT"
+        ? key(v, page(book, a.remote), t.gtTool, t.gtKey, t.up, t.atSync)
+        : key(
+            v,
+            page(book, a.remote),
+            "CR2032",
+            t.atFold,
+            t.opFold,
+            t.cell,
+            t.atSync,
+          ),
+      map(v, page(book, a.plan), a.where),
+      guide(
+        v,
+        page(book, a.lamp),
+        "lamp",
+        t.lamp,
+        t.atTools,
+        [t.plateSafe, ...a.steps],
+        "Elektrik",
+      ),
+    ]);
   }
   for (const edition of opelBooks) {
     const { model, year, label, book, remote, plan } = edition;
@@ -2076,6 +2150,48 @@ export function profilesFor(v: Car) {
           )
         )
           return false;
+      }
+      if (p.brand === "Opel" && opelAT.some((a) => a.label === p.label)) {
+        if (
+          (v.power && !["Benzin", "Diesel"].includes(v.power)) ||
+          /\b(?:electric|ev|bev|hybrid|phev|elektro|x\d{3}|vectra [ab]|tigra a|gt [ab])\b/.test(
+            motor,
+          )
+        )
+          return false;
+        if (
+          (motor.match(/\b(?:vectra|signum|gt|tigra)\b/g) || []).some(
+            (name) => name !== p.model.toLowerCase(),
+          )
+        )
+          return false;
+        if (
+          (motor.match(/\b(?:19|20)\d{2}\b/g) || []).some((y) => +y !== p.from)
+        )
+          return false;
+        if (
+          (motor.match(/\bkta-[\d/]+-d\b|\bmy\s*\d+(?:\.\d+)?/g) || []).some(
+            (code) => !p.label.toLowerCase().includes(code),
+          )
+        )
+          return false;
+        if (
+          p.model === "GT" &&
+          (v.power === "Diesel" ||
+            /diesel|cdti/.test(motor) ||
+            sizes.some((n) => n !== "2.0"))
+        )
+          return false;
+        if (/roadster/.test(motor) && p.model !== "GT") return false;
+        if (/twintop/.test(motor) && p.model !== "Tigra") return false;
+        if (
+          /caravan|kombi|estate|limousine/.test(motor) &&
+          p.model !== "Vectra"
+        )
+          return false;
+        if (/cabrio|coup[eé]/.test(motor) && !["GT", "Tigra"].includes(p.model))
+          return false;
+        return true;
       }
       if (p.brand === "Opel" && opelBooks.some((e) => e.label === p.label)) {
         if (

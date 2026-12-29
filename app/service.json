@@ -310,5 +310,20 @@
   "ftSocket": "Wechsle die C5W mit sauberen Handschuhen. Schließe die Stecker an. Setze die Leuchte rechts an und drücke links sanft, bis sie hörbar einrastet.",
   "ftLens": "Führe das flache Werkzeug in die abgebildete Aussparung und nimm die Abdeckung ab. Ziehe die Lampe aus der Fassung. Setze mit sauberen Handschuhen eine W5W ein und bringe die Abdeckung wieder an.",
   "ftTest": "Prüfe den festen Sitz und teste beide Kennzeichenleuchten.",
-  "hyCheck": "Nur für den elektrischen Smart #5 HY11 mit deutschem Handbuch 202601 (QAPSSP5220676). Vergleiche die Kennung auf der letzten Seite und die Abbildungen mit deinem Fahrzeug. Bei Abweichungen stoppen."
+  "hyCheck": "Nur für den elektrischen Smart #5 HY11 mit deutschem Handbuch 202601 (QAPSSP5220676). Vergleiche die Kennung auf der letzten Seite und die Abbildungen mit deinem Fahrzeug. Bei Abweichungen stoppen.",
+  "atFold": "Nur für den abgebildeten Klappschlüssel. Bei festem Bart oder anderem Gehäuse die Werkstatt fragen.",
+  "atSync": "Schließe das Gehäuse. Entriegle die Tür mit dem Schlüssel im Türschloss. Stecke den Schlüssel zum Synchronisieren ins Zündschloss.",
+  "gtKey": "Setze den Schraubendreher nur in der abgebildeten Kerbe an. Heble die Hälften vorsichtig auseinander. Entnimm die Zelle, ohne die Platine zu berühren.",
+  "gtTool": "CR2032 · passender Schraubendreher",
+  "atTools": "Typgleiche Glühlampe · passender Schraubendreher · saubere Handschuhe",
+  "atSwap": "Drehe die Fassung nach links und nimm sie heraus. Tausche die Glühlampe mit sauberen Handschuhen. Setze die Fassung ein und drehe sie nach rechts fest.",
+  "gtLamp": "Löse beide Schrauben an der Verkleidung. Drehe die Leuchte und ziehe sie nach vorn aus der Öffnung.",
+  "atScrews": "Setze die Leuchte in ihrer ursprünglichen Lage ein und befestige sie mit beiden Schrauben.",
+  "signumLamp": "Öffne die Heckklappe. Löse beide Schrauben unter dem Griff. Nimm den Einsatz heraus.",
+  "signumCell": "Drücke die Lampe leicht zur Federklemme und nimm sie heraus. Setze eine baugleiche Lampe ein, ohne das Glas zu berühren.",
+  "tigraLamp": "Setze den Schraubendreher rechts am Gehäuse senkrecht an. Drücke nach rechts, bis die Feder frei ist. Nimm das Gehäuse nach unten heraus.",
+  "vectraLamp": "Setze den Schraubendreher wie abgebildet senkrecht an. Drücke die Feder seitlich frei. Senke das Gehäuse ab, ohne am Kabel zu ziehen. Hebe die Lasche und löse den Stecker.",
+  "atPlug": "Stecke den Stecker wieder in die Fassung.",
+  "tigraMap": "Prüfe zuerst den Motorcode. Für Z 13 DT gilt die erste Tabelle im Handbuch, für die übrigen Motoren die zweite. Bei unbekanntem Code stoppen.",
+  "gtMap": "Vergleiche die Tabellen für den Beifahrerfußraum und den Motorraum."
 }

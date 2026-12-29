@@ -5746,5 +5746,95 @@
     "Uniquement pour la Smart #5 HY11 électrique avec le manuel allemand 202601 (QAPSSP5220676). Vérifie le code en dernière page et compare les illustrations à ton véhicule. Arrête-toi en cas de différence.",
     "Tylko do elektrycznego Smarta #5 HY11 z niemiecką instrukcją 202601 (QAPSSP5220676). Sprawdź kod na ostatniej stronie i porównaj ilustracje z pojazdem. W razie różnic przerwij pracę.",
     "Doar pentru Smart #5 HY11 electric cu manualul german 202601 (QAPSSP5220676). Verifică identificatorul de pe ultima pagină și compară imaginile cu mașina ta. Oprește-te dacă apar diferențe."
+  ],
+  "Nur für den abgebildeten Klappschlüssel. Bei festem Bart oder anderem Gehäuse die Werkstatt fragen.": [
+    "Only for the folding key shown. For a fixed blade or different housing, consult a workshop.",
+    "Uniquement pour la clé pliante illustrée. Si la lame est fixe ou le boîtier différent, consulte un atelier.",
+    "Tylko do pokazanego kluczyka składanego. Przy stałym grocie lub innej obudowie zapytaj w warsztacie.",
+    "Doar pentru cheia pliabilă ilustrată. Pentru o lamă fixă sau altă carcasă, consultă un atelier."
+  ],
+  "Schließe das Gehäuse. Entriegle die Tür mit dem Schlüssel im Türschloss. Stecke den Schlüssel zum Synchronisieren ins Zündschloss.": [
+    "Close the case. Unlock the door with the key in the door lock. Insert the key into the ignition lock to synchronise it.",
+    "Referme le boîtier. Déverrouille la porte avec la clé dans la serrure. Insère la clé dans le contact pour la synchroniser.",
+    "Zamknij obudowę. Otwórz zamek drzwi kluczykiem. Włóż kluczyk do stacyjki, aby go zsynchronizować.",
+    "Închide carcasa. Descuie portiera cu cheia în broască. Introdu cheia în contact pentru sincronizare."
+  ],
+  "Setze den Schraubendreher nur in der abgebildeten Kerbe an. Heble die Hälften vorsichtig auseinander. Entnimm die Zelle, ohne die Platine zu berühren.": [
+    "Use the screwdriver only in the notch shown. Gently pry the halves apart. Remove the cell without touching the circuit board.",
+    "Place le tournevis uniquement dans l’encoche illustrée. Sépare doucement les deux moitiés. Retire la pile sans toucher le circuit imprimé.",
+    "Włóż wkrętak tylko we wskazane wycięcie. Delikatnie rozdziel obie części. Wyjmij baterię, nie dotykając płytki.",
+    "Introdu șurubelnița doar în crestătura indicată. Separă ușor cele două jumătăți. Scoate bateria fără să atingi placa electronică."
+  ],
+  "CR2032 · passender Schraubendreher": [
+    "CR2032 · suitable screwdriver",
+    "CR2032 · tournevis adapté",
+    "CR2032 · odpowiedni wkrętak",
+    "CR2032 · șurubelniță potrivită"
+  ],
+  "Typgleiche Glühlampe · passender Schraubendreher · saubere Handschuhe": [
+    "Matching bulb · suitable screwdriver · clean gloves",
+    "Ampoule identique · tournevis adapté · gants propres",
+    "Taka sama żarówka · odpowiedni wkrętak · czyste rękawiczki",
+    "Bec identic · șurubelniță potrivită · mănuși curate"
+  ],
+  "Drehe die Fassung nach links und nimm sie heraus. Tausche die Glühlampe mit sauberen Handschuhen. Setze die Fassung ein und drehe sie nach rechts fest.": [
+    "Turn the holder anticlockwise and remove it. Change the bulb with clean gloves. Refit the holder and turn it clockwise to secure it.",
+    "Tourne la douille vers la gauche et retire-la. Remplace l’ampoule avec des gants propres. Remets la douille et tourne-la vers la droite pour la fixer.",
+    "Obróć oprawkę w lewo i wyjmij ją. W czystych rękawiczkach wymień żarówkę. Włóż oprawkę i obróć ją w prawo do zablokowania.",
+    "Rotește soclul spre stânga și scoate-l. Schimbă becul cu mănuși curate. Introdu soclul și rotește-l spre dreapta până se fixează."
+  ],
+  "Löse beide Schrauben an der Verkleidung. Drehe die Leuchte und ziehe sie nach vorn aus der Öffnung.": [
+    "Undo both screws on the trim. Rotate the lamp and pull it forwards out of the opening.",
+    "Retire les deux vis de la garniture. Fais pivoter le feu et tire-le vers l’avant hors de l’ouverture.",
+    "Odkręć obie śruby na osłonie. Obróć lampkę i wyciągnij ją do przodu z otworu.",
+    "Desfă ambele șuruburi din ornament. Rotește lampa și trage-o înainte din deschidere."
+  ],
+  "Setze die Leuchte in ihrer ursprünglichen Lage ein und befestige sie mit beiden Schrauben.": [
+    "Refit the lamp in its original position and secure it with both screws.",
+    "Replace le feu dans sa position initiale et fixe-le avec les deux vis.",
+    "Włóż lampkę w pierwotnym położeniu i zamocuj obiema śrubami.",
+    "Montează lampa în poziția inițială și fixeaz-o cu ambele șuruburi."
+  ],
+  "Öffne die Heckklappe. Löse beide Schrauben unter dem Griff. Nimm den Einsatz heraus.": [
+    "Open the tailgate. Undo both screws under the handle. Remove the lamp unit.",
+    "Ouvre le hayon. Retire les deux vis sous la poignée. Sors le bloc.",
+    "Otwórz klapę bagażnika. Odkręć obie śruby pod uchwytem. Wyjmij wkład.",
+    "Deschide hayonul. Desfă cele două șuruburi de sub mâner. Scoate ansamblul."
+  ],
+  "Drücke die Lampe leicht zur Federklemme und nimm sie heraus. Setze eine baugleiche Lampe ein, ohne das Glas zu berühren.": [
+    "Press the bulb gently towards the spring clip and remove it. Fit an identical bulb without touching the glass.",
+    "Pousse doucement l’ampoule vers la pince à ressort et retire-la. Insère une ampoule identique sans toucher le verre.",
+    "Lekko dociśnij żarówkę do sprężystego zacisku i wyjmij ją. Włóż identyczną żarówkę, nie dotykając szkła.",
+    "Apasă ușor becul spre clema elastică și scoate-l. Montează un bec identic fără să atingi sticla."
+  ],
+  "Setze den Schraubendreher rechts am Gehäuse senkrecht an. Drücke nach rechts, bis die Feder frei ist. Nimm das Gehäuse nach unten heraus.": [
+    "Insert the screwdriver vertically on the right of the housing. Push right to release the spring. Lower the housing.",
+    "Insère le tournevis verticalement à droite du boîtier. Pousse vers la droite pour libérer le ressort. Sors le boîtier par le bas.",
+    "Wsuń wkrętak pionowo po prawej stronie obudowy. Naciśnij w prawo, aby zwolnić sprężynę. Wyjmij obudowę w dół.",
+    "Introdu șurubelnița vertical în dreapta carcasei. Împinge spre dreapta pentru a elibera arcul. Scoate carcasa în jos."
+  ],
+  "Setze den Schraubendreher wie abgebildet senkrecht an. Drücke die Feder seitlich frei. Senke das Gehäuse ab, ohne am Kabel zu ziehen. Hebe die Lasche und löse den Stecker.": [
+    "Insert the screwdriver vertically as shown. Push sideways to release the spring. Lower the housing without pulling the wire. Lift the tab and unplug the connector.",
+    "Insère le tournevis verticalement comme illustré. Pousse sur le côté pour libérer le ressort. Descends le boîtier sans tirer sur le fil. Lève la languette et débranche la fiche.",
+    "Wsuń wkrętak pionowo jak na rysunku. Naciśnij w bok, aby zwolnić sprężynę. Opuść obudowę bez ciągnięcia za przewód. Unieś zaczep i odłącz wtyczkę.",
+    "Introdu șurubelnița vertical ca în imagine. Împinge lateral pentru a elibera arcul. Coboară carcasa fără să tragi de cablu. Ridică clema și scoate mufa."
+  ],
+  "Stecke den Stecker wieder in die Fassung.": [
+    "Reconnect the plug to the holder.",
+    "Rebranche la fiche sur la douille.",
+    "Podłącz wtyczkę do oprawki.",
+    "Conectează din nou mufa la soclu."
+  ],
+  "Prüfe zuerst den Motorcode. Für Z 13 DT gilt die erste Tabelle im Handbuch, für die übrigen Motoren die zweite. Bei unbekanntem Code stoppen.": [
+    "Check the engine code first. Use the first table for Z 13 DT and the second for other engines. Stop if the code is unknown.",
+    "Vérifie le code moteur. Utilise le premier tableau pour Z 13 DT et le second pour les autres moteurs. Arrête-toi si le code est inconnu.",
+    "Sprawdź kod silnika. Dla Z 13 DT użyj pierwszej tabeli, dla pozostałych silników drugiej. Jeśli nie znasz kodu, przerwij.",
+    "Verifică întâi codul motorului. Folosește primul tabel pentru Z 13 DT și al doilea pentru celelalte motoare. Oprește-te dacă nu cunoști codul."
+  ],
+  "Vergleiche die Tabellen für den Beifahrerfußraum und den Motorraum.": [
+    "Compare the tables for the passenger footwell and the engine compartment.",
+    "Compare les tableaux du plancher côté passager et du compartiment moteur.",
+    "Porównaj tabele dla przestrzeni na nogi pasażera i komory silnika.",
+    "Compară tabelele pentru zona picioarelor pasagerului și compartimentul motor."
   ]
 }

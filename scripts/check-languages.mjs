@@ -215,7 +215,9 @@ for (const brand of core) {
                   "svc-stick",
                   "svc-sensors",
                   "svc-inlet",
-                  ...(brand === "Smart" && model === "fortwo"
+                  ...((brand === "Smart" && model === "fortwo") ||
+                  (brand === "Opel" &&
+                    ["Vectra", "Signum", "GT", "Tigra"].includes(model))
                     ? ["svc-lamp"]
                     : []),
                 ].includes(row.id),
@@ -412,6 +414,31 @@ for (const [model, front, back, mat, fuse] of [
     Boolean(byJob("Smart", model, "2026", "", "round-key")),
     model === "#3",
   );
+}
+for (const [model, year, pages, invalid] of [
+  ["GT", "2009", [21, 141, 148], "2.0 CDTI"],
+  ["Tigra", "2009", [25, 142, 150], "Tigra A"],
+  ["Vectra", "2007", [33, 252, 265], "Vectra B"],
+  ["Signum", "2007", [33, 249, 261], "Vectra C"],
+]) {
+  const car = { brand: "Opel", model, year };
+  const [p] = profilesFor(car);
+  assert.deepEqual(
+    p.guides.map((g) => g.id),
+    ["svc-key", "svc-fuse", "svc-lamp"],
+  );
+  assert.deepEqual(
+    p.guides.map((g) => Number(g.source.split("#page=")[1])),
+    pages,
+  );
+  assert(p.guides.every((g) => g.source.startsWith("https://www.opel.at/")));
+  for (const mismatch of [
+    { engine: invalid },
+    { power: "Elektro" },
+    { engine: "MY 7.5" },
+    { year: String(+year + 1) },
+  ])
+    assert.equal(profilesFor({ ...car, ...mismatch }).length, 0);
 }
 const hy = {
   brand: "Smart",
@@ -628,7 +655,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 78,
+  Opel: 90,
   Volkswagen: 71,
 });
 for (const [brand, model, year, engine] of [
@@ -689,7 +716,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  213,
+  217,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);
