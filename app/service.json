@@ -372,5 +372,12 @@
   "opSideVanIn": "Schließe den Stecker an. Setze die Leuchte ein und schiebe sie zum Verriegeln nach links.",
   "opSideTool": "Typgleiche Glühlampe · Clipwerkzeug · Handschuhe",
   "opSideClips": "Drücke die Clips mit dem passenden Werkzeug ein. Nimm die Leuchte aus der Öffnung.",
-  "opSideSocket": "Drehe die Fassung nach links heraus. Tausche die Lampe am Sockel und setze die Fassung wieder in die Leuchte ein."
+  "opSideSocket": "Drehe die Fassung nach links heraus. Tausche die Lampe am Sockel und setze die Fassung wieder in die Leuchte ein.",
+  "brDipTools": "Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe",
+  "brWait": "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte einige Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.",
+  "brInsert": "Setze den Messstab bis zum Anschlag ein. Richte eine vorhandene Nut an der Führung aus. Ziehe ihn wieder heraus. Vergleiche die Ölspur mit der Abbildung im Handbuch, ggf. auf der Folgeseite. Passt die Skala nicht, brich ab.",
+  "brRange": "A = nicht nachfüllen. B = zulässiger Bereich. C = Nachfüllen erforderlich.",
+  "brHigh": "A = zu hoch. B = normal. C = zu niedrig.",
+  "brFour": "A = zu hoch. B = nicht nachfüllen. C = in Ordnung. D = zu niedrig.",
+  "brEnd": "Setze den Stab vollständig ein und verriegele die Haube. Bei unklarem, zu hohem oder zu niedrigem Stand vor der Fahrt fachlich klären lassen. Keine pauschale Menge nachfüllen."
 }

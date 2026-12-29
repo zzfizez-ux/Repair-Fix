@@ -1,6 +1,12 @@
 // VW Brasil model years, not registration years. Indices include the PDF cover.
 // Omitted jobs have no confirmed match for these controls or this market.
+export type OilReading = {
+  page: number;
+  scale: "noFill" | "high" | "four";
+  wait: "several" | "five";
+};
 type VWBook = {
+  oil?: OilReading;
   model: string;
   year: number;
   issue: string;
@@ -19,6 +25,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf",
+    oil: { page: 274, scale: "noFill", wait: "several" },
     key: 72,
     front: 249,
     rear: 249,
@@ -29,6 +36,7 @@ export const vwBrasil: VWBook[] = [
     year: 2021,
     issue: "21C.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf",
+    oil: { page: 210, scale: "noFill", wait: "several" },
     key: 68,
     front: 185,
     rear: 185,
@@ -39,6 +47,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20C.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf",
+    oil: { page: 199, scale: "noFill", wait: "several" },
     key: 67,
     front: 174,
     rear: 174,
@@ -49,6 +58,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.AMK.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/my26/Manual%20de%20instru%C3%A7%C3%B5es_Amarok_MY26_Brasil.pdf",
+    oil: { page: 210, scale: "high", wait: "five" },
     key: 66,
     front: 188,
   },
@@ -57,6 +67,7 @@ export const vwBrasil: VWBook[] = [
     year: 2025,
     issue: "06/2024",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/MY25/Manual_de_instrucoes_Amarok_MY25.pdf",
+    oil: { page: 205, scale: "high", wait: "five" },
     key: 66,
     front: 184,
   },
@@ -65,6 +76,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20B.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf",
+    oil: { page: 193, scale: "noFill", wait: "several" },
     key: 56,
     front: 164,
     plan: 177,
@@ -74,6 +86,7 @@ export const vwBrasil: VWBook[] = [
     year: 2018,
     issue: "181.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf",
+    oil: { page: 211, scale: "noFill", wait: "several" },
     key: 60,
     front: 181,
     plan: 194,
@@ -83,6 +96,7 @@ export const vwBrasil: VWBook[] = [
     year: 2021,
     issue: "21A.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_MY%202021_21A.5B1.BUP.66.pdf",
+    oil: { page: 179, scale: "noFill", wait: "several" },
     key: 61,
     front: 154,
     plan: 163,
@@ -92,6 +106,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20C.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_G12EVO_20C.5B1.BUP.66.pdf",
+    oil: { page: 181, scale: "noFill", wait: "several" },
     key: 61,
     front: 156,
     plan: 166,
@@ -101,6 +116,7 @@ export const vwBrasil: VWBook[] = [
     year: 2017,
     issue: "172.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/MY%202017_172.5B1.BUP.66.pdf",
+    oil: { page: 144, scale: "noFill", wait: "several" },
     key: 28,
     front: 160,
     plan: 214,
@@ -110,6 +126,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "GLI · 17A012766AM",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my24/Manual_de_instrucoes_Jetta_MY24.pdf",
+    oil: { page: 246, scale: "high", wait: "five" },
     key: 65,
   },
   {
@@ -117,6 +134,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "GLI · 17A012766AK",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my23/Manual_de_Instrucoeses_Jetta_MY_23.pdf",
+    oil: { page: 238, scale: "high", wait: "five" },
     key: 66,
     front: 217,
   },
@@ -125,6 +143,7 @@ export const vwBrasil: VWBook[] = [
     year: 2018,
     issue: "5C6012766AQ",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/Jetta%20MY%202018.pdf",
+    oil: { page: 257, scale: "four", wait: "several" },
     key: 66,
     front: 229,
   },
@@ -133,6 +152,7 @@ export const vwBrasil: VWBook[] = [
     year: 2017,
     issue: "5C6012766AN",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/my-2017_jetta_manual-de-instru--es.pdf",
+    oil: { page: 285, scale: "four", wait: "several" },
     key: 76,
     front: 325,
   },
@@ -141,6 +161,7 @@ export const vwBrasil: VWBook[] = [
     year: 2017,
     issue: "05/2016",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2017_cc_manual-de-instru--es-.pdf",
+    oil: { page: 301, scale: "noFill", wait: "several" },
     front: 273,
   },
   {
@@ -148,6 +169,7 @@ export const vwBrasil: VWBook[] = [
     year: 2016,
     issue: "161.5R1.PCC.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2016_161-5r1-pcc-66.pdf",
+    oil: { page: 306, scale: "noFill", wait: "several" },
     front: 348,
   },
   {
@@ -155,6 +177,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.TER.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf",
+    oil: { page: 196, scale: "noFill", wait: "several" },
     key: 64,
     front: 176,
     rear: 177,
@@ -165,6 +188,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "2GK012766AB",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf",
+    oil: { page: 239, scale: "high", wait: "five" },
     key: 56,
     rear: 218,
     plan: 223,
@@ -175,6 +199,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24C.5B1.NIV.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf",
+    oil: { page: 237, scale: "noFill", wait: "several" },
     key: 67,
     front: 215,
     rear: 216,
@@ -185,6 +210,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24B.5B1.VIR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf",
+    oil: { page: 239, scale: "noFill", wait: "several" },
     key: 69,
     front: 220,
     plan: 224,
@@ -194,6 +220,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.SAV.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf",
+    oil: { page: 233, scale: "noFill", wait: "several" },
     key: 55,
     front: 207,
     plan: 221,
@@ -205,6 +232,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.VOY.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf",
+    oil: { page: 217, scale: "noFill", wait: "several" },
     key: 57,
     front: 192,
     plan: 205,
@@ -216,6 +244,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.GOL.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf",
+    oil: { page: 215, scale: "noFill", wait: "several" },
     key: 57,
     front: 191,
     rear: 191,

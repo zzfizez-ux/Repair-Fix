@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1407 Zuordnungen** ergeben **2584 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1430 Zuordnungen** ergeben **2607 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -22,7 +22,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Opel | 22 | 189 | 189 |
 | Porsche | 1 | 1 | 2 |
 | Smart | 4 | 44 | 125 |
-| Volkswagen | 22 | 211 | 516 |
+| Volkswagen | 22 | 234 | 539 |
 
 ## Gemeinsame Anleitungen
 
@@ -320,14 +320,14 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Golf | 2014–2016 | Golf VII Variant BA5 · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Golf | 2014–2016 | Golf VII Variant BA5 · 2.0 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Golf | 2021–2023 | Golf VIII CD1 · 2.0 TDI | Motorluftfilter wechseln · TDI · Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen |
-| T-Cross | 2020 | T-Cross · Brasil · MY2020 · 20C.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| T-Cross | 2021 | T-Cross · Brasil · MY2021 · 21C.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| T-Cross | 2023 | T-Cross · Brasil · MY2023 · 23A.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| T-Cross | 2020 | T-Cross · Brasil · MY2020 · 20C.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| T-Cross | 2021 | T-Cross · Brasil · MY2021 · 21C.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| T-Cross | 2023 | T-Cross · Brasil · MY2023 · 23A.5B1.TCR.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
 | Sharan | 2012–2014 | Sharan II 7N1 · 1.4 TSI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
 | Sharan | 2012–2014 | Sharan II 7N1 · 2.0 TDI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
 | Sharan | 2012–2014 | Sharan II 7N1 · 2.0 TSI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
-| Amarok | 2025 | Amarok · Brasil · MY2025 · 06/2024 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service |
-| Amarok | 2026 | Amarok · Brasil · MY2026 · 26A.5B1.AMK.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service |
+| Amarok | 2025 | Amarok · Brasil · MY2025 · 06/2024 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
+| Amarok | 2026 | Amarok · Brasil · MY2026 · 26A.5B1.AMK.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
 | Polo | 2011–2013 | Polo V 6R1 · 1.2 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Polo | 2011–2013 | Polo V 6R1 · 1.2 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Polo | 2011–2013 | Polo V 6R1 · 1.4 MPI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
@@ -346,27 +346,27 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Touran | 2008–2009 | Touran I 1T2 · 2.0 TDI | Innenraumfilter wechseln |
 | Caddy | 2017–2019 | Caddy IV Cargo SAA · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Caddy | 2017–2019 | Caddy IV Cargo SAA · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
-| up! | 2017 | up! · Brasil · MY2017 · 172.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| up! | 2020 | up! · Brasil · MY2020 · 20C.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| up! | 2021 | up! · Brasil · MY2021 · 21A.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| CC | 2016 | CC · Brasil · MY2016 · 161.5R1.PCC.66 | Frontwischerblätter wechseln |
-| CC | 2017 | CC · Brasil · MY2017 · 05/2016 | Frontwischerblätter wechseln |
-| Fox | 2018 | Fox · Brasil · MY2018 · 181.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Fox | 2020 | Fox · Brasil · MY2020 · 20B.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Jetta | 2017 | Jetta · Brasil · MY2017 · 5C6012766AN | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service |
-| Jetta | 2018 | Jetta · Brasil · MY2018 · 5C6012766AQ | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service |
-| Jetta | 2023 | Jetta · Brasil · MY2023 · GLI · 17A012766AK | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service |
-| Jetta | 2024 | Jetta · Brasil · MY2024 · GLI · 17A012766AM | Klappschlüssel · Batteriewechsel beim VW-Service |
+| up! | 2017 | up! · Brasil · MY2017 · 172.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| up! | 2020 | up! · Brasil · MY2020 · 20C.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| up! | 2021 | up! · Brasil · MY2021 · 21A.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| CC | 2016 | CC · Brasil · MY2016 · 161.5R1.PCC.66 | Frontwischerblätter wechseln · Motorölstand am Messstab prüfen |
+| CC | 2017 | CC · Brasil · MY2017 · 05/2016 | Frontwischerblätter wechseln · Motorölstand am Messstab prüfen |
+| Fox | 2018 | Fox · Brasil · MY2018 · 181.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Fox | 2020 | Fox · Brasil · MY2020 · 20B.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Jetta | 2017 | Jetta · Brasil · MY2017 · 5C6012766AN | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
+| Jetta | 2018 | Jetta · Brasil · MY2018 · 5C6012766AQ | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
+| Jetta | 2023 | Jetta · Brasil · MY2023 · GLI · 17A012766AK | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
+| Jetta | 2024 | Jetta · Brasil · MY2024 · GLI · 17A012766AM | Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
 | Scirocco | 2011–2013 | Scirocco III 137 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
-| Gol | 2023 | Gol · Brasil · MY2023 · 23A.5B1.GOL.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Nivus | 2024 | Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Saveiro | 2023 | Saveiro · Brasil · MY2023 · 23A.5B1.SAV.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Taos | 2024 | Taos · Brasil · MY2024 · 2GK012766AB | Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Tera | 2026 | Tera · Brasil · MY2026 · 26A.5B1.TER.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Virtus | 2024 | Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
-| Voyage | 2023 | Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Gol | 2023 | Gol · Brasil · MY2023 · 23A.5B1.GOL.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Nivus | 2024 | Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Saveiro | 2023 | Saveiro · Brasil · MY2023 · 23A.5B1.SAV.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Taos | 2024 | Taos · Brasil · MY2024 · 2GK012766AB | Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Tera | 2026 | Tera · Brasil · MY2026 · 26A.5B1.TER.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Virtus | 2024 | Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Voyage | 2023 | Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 

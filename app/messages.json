@@ -6118,5 +6118,47 @@
     "Tourne la douille vers la gauche pour la retirer. Remplace l’ampoule en la tenant par le culot et remets la douille dans le feu.",
     "Wykręć oprawkę w lewo. Wymień żarówkę, trzymając ją za trzonek, i włóż oprawkę do lampki.",
     "Rotește soclul spre stânga și scoate-l. Înlocuiește becul ținându-l de bază și montează soclul în lampă."
+  ],
+  "Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe": [
+    "Engine oil dipstick · lint-free cloth · protective gloves",
+    "Jauge d’huile moteur · chiffon non pelucheux · gants de protection",
+    "Bagnet oleju silnikowego · niestrzępiąca się ściereczka · rękawice ochronne",
+    "Jojă de ulei de motor · lavetă fără scame · mănuși de protecție"
+  ],
+  "Nur bei passendem Motor mit Messstab. Stelle das betriebswarme Fahrzeug eben und sicher ab. Schalte Motor, Wischer und Zündung aus. Warte einige Minuten. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.": [
+    "Only for engines with the matching dipstick. Park securely on level ground with the engine at operating temperature. Turn off the engine, wipers and ignition. Wait a few minutes. If an oil pressure warning appears, keep the engine off and call for assistance.",
+    "Uniquement avec la jauge adaptée au moteur. À température de fonctionnement, gare le véhicule en sécurité à plat. Coupe le moteur, les essuie-glaces et le contact. Attends quelques minutes. En cas d’alerte de pression d’huile, laisse le moteur arrêté et appelle le dépannage.",
+    "Tylko do silników z odpowiednim bagnetem. Przy silniku rozgrzanym do temperatury roboczej zaparkuj bezpiecznie na równym podłożu. Wyłącz silnik, wycieraczki i zapłon. Odczekaj kilka minut. Przy ostrzeżeniu o ciśnieniu oleju nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Doar pentru motoare cu joja corespunzătoare. Cu motorul la temperatura de funcționare, parchează în siguranță pe teren drept. Oprește motorul, ștergătoarele și contactul. Așteaptă câteva minute. La o avertizare de presiune a uleiului, lasă motorul oprit și cheamă asistența rutieră."
+  ],
+  "Setze den Messstab bis zum Anschlag ein. Richte eine vorhandene Nut an der Führung aus. Ziehe ihn wieder heraus. Vergleiche die Ölspur mit der Abbildung im Handbuch, ggf. auf der Folgeseite. Passt die Skala nicht, brich ab.": [
+    "Insert the dipstick fully, aligning any groove with the guide. Pull it out again. Compare the oil trace with the manual diagram, which may be on the next page. Stop if the scale differs.",
+    "Enfonce la jauge à fond en alignant la rainure éventuelle sur le guide. Ressors-la. Compare la trace d’huile au schéma du manuel, parfois sur la page suivante. Arrête si la graduation diffère.",
+    "Wsuń bagnet do oporu, dopasowując rowek do prowadnicy, jeśli występuje. Wyciągnij go ponownie. Porównaj ślad oleju z rysunkiem w instrukcji, czasem na następnej stronie. Przerwij, jeśli skala jest inna.",
+    "Introdu joja până la capăt, aliniind canelura cu ghidajul dacă există. Scoate-o din nou. Compară urma de ulei cu desenul din manual, uneori pe pagina următoare. Oprește-te dacă diferă scala."
+  ],
+  "A = nicht nachfüllen. B = zulässiger Bereich. C = Nachfüllen erforderlich.": [
+    "A = do not top up. B = acceptable range. C = top-up required.",
+    "A = ne rien ajouter. B = plage admise. C = appoint nécessaire.",
+    "A = nie dolewaj. B = dopuszczalny zakres. C = konieczne uzupełnienie.",
+    "A = nu completa. B = interval admis. C = completare necesară."
+  ],
+  "A = zu hoch. B = normal. C = zu niedrig.": [
+    "A = too high. B = normal. C = too low.",
+    "A = trop haut. B = normal. C = trop bas.",
+    "A = za wysoki. B = prawidłowy. C = za niski.",
+    "A = prea ridicat. B = normal. C = prea scăzut."
+  ],
+  "A = zu hoch. B = nicht nachfüllen. C = in Ordnung. D = zu niedrig.": [
+    "A = too high. B = do not top up. C = OK. D = too low.",
+    "A = trop haut. B = ne rien ajouter. C = correct. D = trop bas.",
+    "A = za wysoki. B = nie dolewaj. C = prawidłowy. D = za niski.",
+    "A = prea ridicat. B = nu completa. C = în regulă. D = prea scăzut."
+  ],
+  "Setze den Stab vollständig ein und verriegele die Haube. Bei unklarem, zu hohem oder zu niedrigem Stand vor der Fahrt fachlich klären lassen. Keine pauschale Menge nachfüllen.": [
+    "Fully reinsert the dipstick and latch the bonnet. If the reading is unclear, too high or too low, have it checked by a professional before driving. Never add a guessed amount.",
+    "Remets la jauge à fond et verrouille le capot. Si le niveau est incertain, trop haut ou trop bas, fais-le contrôler par un professionnel avant de rouler. N’ajoute rien au hasard.",
+    "Wsuń bagnet do końca i zatrzaśnij maskę. Przy niejasnym, za wysokim lub za niskim poziomie zleć kontrolę specjaliście przed jazdą. Nie dolewaj oleju na oko.",
+    "Reintrodu joja complet și închide bine capota. Dacă nivelul este neclar, prea ridicat sau prea scăzut, cere verificarea de către un specialist înainte de a conduce. Nu adăuga ulei la întâmplare."
   ]
 }

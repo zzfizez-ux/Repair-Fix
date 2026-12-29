@@ -1,7 +1,13 @@
 import { audiEditions } from "./audiEditions";
 import { bmwEditions } from "./bmwEditions";
 import { vwBrasil } from "./vwBrasil";
-import { mercedesCare, smartMat, opelBooks, opelCare } from "./handbookCare";
+import {
+  brazilOil,
+  mercedesCare,
+  smartMat,
+  opelBooks,
+  opelCare,
+} from "./handbookCare";
 import t from "./service.json";
 import type { Guide } from "./data";
 
@@ -1283,6 +1289,7 @@ function editionProfiles() {
     plan,
     aero,
     tiltRear,
+    oil,
     backCover,
   } of vwBrasil) {
     add(
@@ -1335,6 +1342,7 @@ function editionProfiles() {
             ),
           );
         if (plan) list.push(map(v, page(book, plan), t.brPanel));
+        if (oil) list.push(brazilOil(v, book, oil));
         return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
       },
     );

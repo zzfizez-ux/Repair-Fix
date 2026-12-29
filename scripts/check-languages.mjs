@@ -213,6 +213,7 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
+                  ...(brand === "Volkswagen" ? ["svc-vw-dip"] : []),
                   "svc-sensors",
                   "svc-inlet",
                   ...(brand === "Opel" ? ["svc-repeater"] : []),
@@ -617,13 +618,13 @@ for (const mismatch of [
 assert.equal(brazil.length, 23);
 assert.equal(byJob("Volkswagen", "Taos", "2024", "", "front"), undefined);
 for (const [model, year, issue, pages] of [
-  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203]],
-  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205]],
-  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221]],
-  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224]],
-  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222]],
-  ["Taos", "2024", "2GK012766AB", [218, 56, 223]],
-  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183]],
+  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215]],
+  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217]],
+  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233]],
+  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239]],
+  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237]],
+  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239]],
+  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196]],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
   assert.deepEqual(
@@ -637,6 +638,20 @@ for (const [model, year, issue, pages] of [
   );
 }
 for (const p of brazil) {
+  const dip = p.guides.find((g) => g.id === "svc-vw-dip");
+  const five =
+    ["Amarok", "Taos"].includes(p.model) ||
+    (p.model === "Jetta" && p.from >= 2023);
+  assert.match(
+    dip.steps[1],
+    five ? /mindestens fünf Minuten/ : /einige Minuten/,
+  );
+  assert.equal(
+    dip.steps[5].includes("D ="),
+    p.model === "Jetta" && p.from <= 2018,
+  );
+  assert.equal(dip.steps[5].includes("B = normal"), five);
+  assert.match(dip.steps[1], /passendem Motor mit Messstab/);
   assert.equal(p.from, p.to);
   assert(
     p.guides.every(
@@ -829,7 +844,7 @@ assert.deepEqual(expansion, {
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 130,
-  Volkswagen: 95,
+  Volkswagen: 118,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

@@ -1,3 +1,4 @@
+import type { OilReading } from "./vwBrasil";
 import templates from "./example.json";
 import care from "./care.json";
 import t from "./service.json";
@@ -24,6 +25,22 @@ function attach(variant: string, url: string) {
     variant,
     source: url + "#page=" + page,
     id: "svc-" + id,
+  });
+}
+
+export function brazilOil(label: string, book: string, oil: OilReading) {
+  const ranges = { four: t.brFour, high: t.brHigh, noFill: t.brRange };
+  return attach(label, book)("vw-dip", oil.page, {
+    ...stick,
+    tools: t.brDipTools,
+    steps: [
+      oil.wait === "five" ? t.warm5 : t.brWait,
+      stick.steps[1],
+      stick.steps[2],
+      t.brInsert,
+      ranges[oil.scale],
+      t.brEnd,
+    ],
   });
 }
 
