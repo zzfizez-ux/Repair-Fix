@@ -34,8 +34,8 @@ const filterElement = (
     />
   </>
 );
-const drawings: Record<string, React.ReactNode> = {
-  "svc-vw-level": (
+function levelSketch(scale: "line" | "mini" | "range") {
+  return (
     <>
       <path d="M22 68Q60 30 98 68Q60 106 22 68Z" />
       <circle cx="60" cy="68" r="13" />
@@ -48,11 +48,21 @@ const drawings: Record<string, React.ReactNode> = {
         fillOpacity=".15"
         stroke="none"
       />
-      <path d="M172 34H216M172 102H216" strokeWidth="5" />
+      {scale !== "line" && <path d="M172 34H216" strokeWidth="5" />}
+      <path
+        d={scale === "mini" ? "M172 80H216" : "M172 102H216"}
+        strokeWidth="5"
+      />
       <path d="M157 68H281" stroke={accent} strokeWidth="5" />
-      <path d="M240 34H252V102H240" stroke={accent} />
+      {scale === "range" && <path d="M240 34H252V102H240" stroke={accent} />}
     </>
-  ),
+  );
+}
+const drawings: Record<string, React.ReactNode> = {
+  "svc-vw-level": levelSketch("range"),
+  "svc-op-range": levelSketch("range"),
+  "svc-op-line": levelSketch("line"),
+  "svc-op-mini": levelSketch("mini"),
   "svc-vw-dip": (
     <>
       <g transform="rotate(-12 160 68)">

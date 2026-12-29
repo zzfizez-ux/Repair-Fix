@@ -218,7 +218,14 @@ for (const brand of core) {
                     : []),
                   "svc-sensors",
                   "svc-inlet",
-                  ...(brand === "Opel" ? ["svc-repeater"] : []),
+                  ...(brand === "Opel"
+                    ? [
+                        "svc-repeater",
+                        "svc-op-range",
+                        "svc-op-line",
+                        "svc-op-mini",
+                      ]
+                    : []),
                   ...((brand === "Volkswagen" &&
                     [
                       "up!",
@@ -389,7 +396,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 10 : 9,
+          repeaterPage ? 11 : 10,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -398,6 +405,25 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+const opLevels = allCare.filter((g) => /^svc-op-(line|range|mini)$/.test(g.id));
+assert.equal(new Set(opLevels.map((g) => g.variant)).size, 23);
+for (const g of opLevels) {
+  assert.match(g.steps[3], /Deckel bleibt zu/);
+  assert.match(g.steps[5], /nicht starten/);
+  assert.match(g.tools, /Taschenlampe/);
+  assert.doesNotMatch(g.variant, /Ampera|Frontera/);
+  const [id, rule] = /^(Vivaro|Movano)/.test(g.variant)
+    ? ["mini", /knapp über MINI/]
+    : g.variant.startsWith("Agila")
+      ? ["range", /LOW und FULL/]
+      : g.variant.startsWith("Antara")
+        ? ["range", /MIN und MAX/]
+        : /^(Combo|Grandland|Crossland)/.test(g.variant)
+          ? ["range", /über MIN /]
+          : ["line", /über der .*Fülllinie/];
+  assert.equal(g.id, "svc-op-" + id);
+  assert.match(g.steps[4], rule);
+}
 const byJob = (brand, model, year, engine, id) =>
   profilesFor({ brand, model, year, engine })
     .flatMap((p) => p.guides)
@@ -932,7 +958,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 130,
+  Opel: 147,
   Volkswagen: 155,
 });
 for (const [brand, model, year, engine] of [

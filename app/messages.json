@@ -6304,5 +6304,41 @@
     "Range le matériel et verrouille le capot. Si le niveau est illisible, fais-le contrôler avant de rouler.",
     "Zabierz narzędzia i zatrzaśnij maskę. Jeśli nie widać poziomu płynu, zleć kontrolę przed jazdą.",
     "Strânge uneltele și închide bine capota. Dacă nu poți vedea nivelul, cere verificarea lui înainte de a conduce."
+  ],
+  "Gleiche Motor und Behälter mit dem Handbuch ab. Die Lage kann je nach Motor abweichen. Leuchte von der Seite auf den Behälter und lies den Pegel auf Augenhöhe ab. Der Deckel bleibt zu.": [
+    "Match the engine and tank to the manual. The location may vary by engine. Shine a torch on the side of the tank and read the level at eye height. Keep the cap closed.",
+    "Vérifie le moteur et le vase dans le manuel. Son emplacement peut varier selon le moteur. Éclaire le vase de côté et lis le niveau à hauteur des yeux. Laisse le bouchon fermé.",
+    "Porównaj silnik i zbiornik z instrukcją. Położenie zależy od silnika. Oświetl zbiornik z boku i odczytaj poziom na wysokości oczu. Nie odkręcaj korka.",
+    "Verifică motorul și vasul în manual. Poziția poate varia în funcție de motor. Luminează vasul din lateral și citește nivelul la înălțimea ochilor. Lasă capacul închis."
+  ],
+  "Bei kaltem Motor muss der Pegel über der im Handbuch gezeigten Fülllinie liegen.": [
+    "With the engine cold, the level must be above the fill line shown in the manual.",
+    "À froid, le niveau doit être au-dessus du trait de remplissage indiqué dans le manuel.",
+    "Przy zimnym silniku poziom musi być powyżej linii napełnienia pokazanej w instrukcji.",
+    "Cu motorul rece, nivelul trebuie să fie deasupra liniei de umplere din manual."
+  ],
+  "Bei kaltem Motor soll der Pegel über MIN liegen. Beachte auch die obere Grenze am Behälter.": [
+    "With the engine cold, the level should be above MIN. Observe the upper limit on the tank too.",
+    "À froid, le niveau doit être au-dessus de MIN. Respecte aussi la limite supérieure du vase.",
+    "Przy zimnym silniku poziom powinien być powyżej MIN. Zwróć też uwagę na górny limit na zbiorniku.",
+    "Cu motorul rece, nivelul trebuie să fie peste MIN. Respectă și limita superioară de pe vas."
+  ],
+  "Bei kaltem Motor soll der Pegel knapp über MINI liegen. MAXI ist kein Zielwert.": [
+    "With the engine cold, the level should be just above MINI. MAXI is not the target.",
+    "À froid, le niveau doit être juste au-dessus de MINI. Ne vise pas MAXI.",
+    "Przy zimnym silniku poziom powinien być tuż powyżej MINI. MAXI nie jest poziomem docelowym.",
+    "Cu motorul rece, nivelul trebuie să fie puțin peste MINI. MAXI nu este nivelul țintă."
+  ],
+  "Bei kaltem Motor muss der Pegel zwischen MIN und MAX liegen.": [
+    "With the engine cold, the level must be between MIN and MAX.",
+    "À froid, le niveau doit être entre MIN et MAX.",
+    "Przy zimnym silniku poziom musi być między MIN a MAX.",
+    "Cu motorul rece, nivelul trebuie să fie între MIN și MAX."
+  ],
+  "Bei kaltem Motor soll der Pegel zwischen LOW und FULL liegen.": [
+    "With the engine cold, the level should be between LOW and FULL.",
+    "À froid, le niveau doit être entre LOW et FULL.",
+    "Przy zimnym silniku poziom powinien być między LOW a FULL.",
+    "Cu motorul rece, nivelul trebuie să fie între LOW și FULL."
   ]
 }

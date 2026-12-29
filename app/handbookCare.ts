@@ -321,6 +321,42 @@ const wingRepeaters: Record<string, [number, keyof typeof sideMethods]> = {
   "Corsa E · 2017.5": [219, "slide"],
   "Corsa E · 2019": [179, "slide"],
 };
+// Only the cold, closed-cap reading. Keep the handbook's exact scale.
+const opelScales = {
+  line: ["op-line", t.opLine],
+  min: ["op-range", t.opMin],
+  mini: ["op-mini", t.opMini],
+  range: ["op-range", t.opRange],
+  lowFull: ["op-range", t.opLowFull],
+} as const;
+const opelLevels: Record<
+  string,
+  [page: number, scale: keyof typeof opelScales]
+> = {
+  "Insignia B · 2020": [255, "line"],
+  "Zafira Tourer C · 2014": [240, "line"],
+  "ADAM · 2018.5": [178, "line"],
+  "Mokka A · 2016": [178, "line"],
+  "Meriva B · 2011.5": [158, "line"],
+  "Combo E · 2019.75": [230, "min"],
+  "Grandland X · 2018.75": [221, "min"],
+  "Vivaro B · 2019": [181, "mini"],
+  "Movano B · 02/2017": [190, "mini"],
+  "Movano B · 2020": [295, "mini"],
+  "Antara · 2014.5": [166, "range"],
+  "Agila B · 2011": [102, "lowFull"],
+  "Agila B · 2012.5": [102, "lowFull"],
+  "Cascada · 2017": [204, "line"],
+  "Crossland X · 2018.5": [204, "min"],
+  "Crossland X · 2019.75": [187, "min"],
+  "KARL · 2019": [138, "line"],
+  "Astra K · 2017.5": [250, "line"],
+  "Astra K · 2018.5": [255, "line"],
+  "Astra K · 2019": [254, "line"],
+  "Astra K · 2019.5": [248, "line"],
+  "Corsa E · 2017.5": [208, "line"],
+  "Corsa E · 2019": [169, "line"],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -416,6 +452,27 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
               : t.opLtTools,
         category: "Elektrik",
         steps: [t.opSideSafe, ...sideMethods[method], t.opSideCheck],
+      }),
+    );
+  }
+  const level = opelLevels[label];
+  if (level) {
+    const [page, scale] = level;
+    const [id, reading] = opelScales[scale];
+    list.push(
+      add(id, page, {
+        title: t.coolant,
+        category: "Kühlung",
+        tools: t.safetyTools,
+        steps: [
+          t.brTank,
+          t.cold,
+          t.brScale,
+          t.opLook,
+          reading,
+          t.loss,
+          t.brLevelEnd,
+        ],
       }),
     );
   }

@@ -403,5 +403,11 @@
   "brSnapIn": "Richte die Leuchte wie vor dem Ausbau aus und drücke sie vorsichtig in die Öffnung, bis sie hörbar einrastet.",
   "brTank": "Nur Sichtprüfung am Kühlmittelbehälter des Verbrennungsmotors. Bei Dampf oder Flüssigkeitsaustritt die Haube geschlossen lassen und Pannenhilfe rufen.",
   "brScale": "Trage Schutzbrille und Handschuhe. Maßgeblich ist das Bild im verlinkten Handbuch. Bei mehreren Behältern oder unklaren Markierungen abbrechen.",
-  "brLevelEnd": "Räume die Hilfsmittel weg und verriegele die Haube. Ist der Pegel nicht erkennbar, lass ihn vor der Fahrt prüfen."
+  "brLevelEnd": "Räume die Hilfsmittel weg und verriegele die Haube. Ist der Pegel nicht erkennbar, lass ihn vor der Fahrt prüfen.",
+  "opLook": "Gleiche Motor und Behälter mit dem Handbuch ab. Die Lage kann je nach Motor abweichen. Leuchte von der Seite auf den Behälter und lies den Pegel auf Augenhöhe ab. Der Deckel bleibt zu.",
+  "opLine": "Bei kaltem Motor muss der Pegel über der im Handbuch gezeigten Fülllinie liegen.",
+  "opMin": "Bei kaltem Motor soll der Pegel über MIN liegen. Beachte auch die obere Grenze am Behälter.",
+  "opMini": "Bei kaltem Motor soll der Pegel knapp über MINI liegen. MAXI ist kein Zielwert.",
+  "opRange": "Bei kaltem Motor muss der Pegel zwischen MIN und MAX liegen.",
+  "opLowFull": "Bei kaltem Motor soll der Pegel zwischen LOW und FULL liegen."
 }
