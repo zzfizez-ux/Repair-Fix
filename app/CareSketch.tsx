@@ -35,6 +35,24 @@ const filterElement = (
   </>
 );
 const drawings: Record<string, React.ReactNode> = {
+  "svc-vw-level": (
+    <>
+      <path d="M22 68Q60 30 98 68Q60 106 22 68Z" />
+      <circle cx="60" cy="68" r="13" />
+      <circle cx="60" cy="68" r="5" fill="currentColor" />
+      <path d="M104 68H151" strokeDasharray="4 7" opacity=".65" />
+      <path d="M156 16V120M282 16V120" opacity=".6" />
+      <path
+        d="M157 68H281V120H157Z"
+        fill={accent}
+        fillOpacity=".15"
+        stroke="none"
+      />
+      <path d="M172 34H216M172 102H216" strokeWidth="5" />
+      <path d="M157 68H281" stroke={accent} strokeWidth="5" />
+      <path d="M240 34H252V102H240" stroke={accent} />
+    </>
+  ),
   "svc-vw-dip": (
     <>
       <g transform="rotate(-12 160 68)">

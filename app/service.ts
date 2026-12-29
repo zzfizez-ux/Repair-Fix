@@ -1291,6 +1291,7 @@ function editionProfiles() {
     tiltRear,
     oil,
     plate,
+    coolant,
     backCover,
   } of vwBrasil) {
     add(
@@ -1388,6 +1389,18 @@ function editionProfiles() {
             ),
           );
         }
+        if (coolant)
+          list.push(
+            guide(
+              v,
+              page(book, coolant),
+              "vw-level",
+              t.coolant,
+              t.safetyTools,
+              [t.brTank, t.cold, t.brScale, t.external, t.loss, t.brLevelEnd],
+              "Kühlung",
+            ),
+          );
         return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
       },
     );

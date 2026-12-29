@@ -213,7 +213,9 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
-                  ...(brand === "Volkswagen" ? ["svc-vw-dip"] : []),
+                  ...(brand === "Volkswagen"
+                    ? ["svc-vw-dip", "svc-vw-level"]
+                    : []),
                   "svc-sensors",
                   "svc-inlet",
                   ...(brand === "Opel" ? ["svc-repeater"] : []),
@@ -631,13 +633,13 @@ for (const mismatch of [
 assert.equal(brazil.length, 23);
 assert.equal(byJob("Volkswagen", "Taos", "2024", "", "front"), undefined);
 for (const [model, year, issue, pages] of [
-  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200]],
-  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203]],
-  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218]],
-  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239, 222]],
-  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237, 220]],
-  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239]],
-  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196, 179]],
+  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200, 219]],
+  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203, 221]],
+  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218, 237]],
+  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239, 222, 243]],
+  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237, 220, 241]],
+  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243]],
+  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196, 179, 200]],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
   assert.deepEqual(
@@ -710,7 +712,22 @@ for (const p of brazil) {
       );
     }
   }
+  const levels = p.guides.filter((g) => g.id === "svc-vw-level");
+  assert.equal(levels.length, 1);
+  const [level] = levels;
+  assert.match(level.steps[1], /Sichtprüfung/);
+  assert.match(level.steps[2], /Umgebungstemperatur/);
+  assert.match(level.steps[4], /Deckel bleibt zu/);
+  assert.match(level.steps[5], /nicht starten/);
+  assert.match(level.tools, /Taschenlampe/);
+  assert(
+    !level.steps.some((step) =>
+      /Deckel abnehmen|nachfüllen|aufschrauben/.test(step),
+    ),
+  );
   const dip = p.guides.find((g) => g.id === "svc-vw-dip");
+  assert.equal(level.source.split("#")[0], dip.source.split("#")[0]);
+  assert.notEqual(level.source, dip.source);
   const five =
     ["Amarok", "Taos"].includes(p.model) ||
     (p.model === "Jetta" && p.from >= 2023);
@@ -916,7 +933,7 @@ assert.deepEqual(expansion, {
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 130,
-  Volkswagen: 132,
+  Volkswagen: 155,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

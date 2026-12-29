@@ -6286,5 +6286,23 @@
     "Oriente le feu comme avant la dépose et enfonce-le doucement dans l’ouverture jusqu’au déclic.",
     "Ustaw lampkę jak przed demontażem i delikatnie wciśnij w otwór do kliknięcia.",
     "Orientează lampa ca înainte de demontare și apas-o ușor în deschidere până auzi un clic."
+  ],
+  "Nur Sichtprüfung am Kühlmittelbehälter des Verbrennungsmotors. Bei Dampf oder Flüssigkeitsaustritt die Haube geschlossen lassen und Pannenhilfe rufen.": [
+    "Visual check of the combustion engine coolant tank only. If steam or fluid escapes, leave the bonnet closed and call roadside assistance.",
+    "Contrôle visuel du vase de refroidissement du moteur thermique uniquement. En cas de vapeur ou de fuite, laisse le capot fermé et appelle le dépannage.",
+    "Tylko kontrola wzrokowa zbiornika płynu chłodzącego silnika spalinowego. Jeśli wydobywa się para lub wycieka płyn, nie otwieraj maski i wezwij pomoc drogową.",
+    "Doar verificarea vizuală a vasului de expansiune al motorului termic. Dacă ies aburi sau se scurge lichid, lasă capota închisă și cheamă asistența rutieră."
+  ],
+  "Trage Schutzbrille und Handschuhe. Maßgeblich ist das Bild im verlinkten Handbuch. Bei mehreren Behältern oder unklaren Markierungen abbrechen.": [
+    "Wear safety glasses and gloves. Use the picture in the linked manual as your reference. Stop if there are multiple tanks or the markings are unclear.",
+    "Porte des lunettes de protection et des gants. Utilise le schéma du manuel en lien comme référence. Arrête si tu vois plusieurs vases d’expansion ou si les repères sont ambigus.",
+    "Załóż okulary ochronne i rękawice. Kieruj się rysunkiem w podlinkowanej instrukcji. Przerwij, jeśli jest kilka zbiorników wyrównawczych lub oznaczenia są niejasne.",
+    "Poartă ochelari de protecție și mănuși. Folosește desenul din manualul indicat ca referință. Oprește-te dacă sunt mai multe vase de expansiune sau marcajele sunt neclare."
+  ],
+  "Räume die Hilfsmittel weg und verriegele die Haube. Ist der Pegel nicht erkennbar, lass ihn vor der Fahrt prüfen.": [
+    "Remove the tools and latch the bonnet. If you cannot see the level, have it checked before driving.",
+    "Range le matériel et verrouille le capot. Si le niveau est illisible, fais-le contrôler avant de rouler.",
+    "Zabierz narzędzia i zatrzaśnij maskę. Jeśli nie widać poziomu płynu, zleć kontrolę przed jazdą.",
+    "Strânge uneltele și închide bine capota. Dacă nu poți vedea nivelul, cere verificarea lui înainte de a conduce."
   ]
 }

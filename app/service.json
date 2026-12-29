@@ -400,5 +400,8 @@
   "brPushBack": "Setze die Fassung wieder ein und drücke sie entgegen Pfeil A bis zum Anschlag. Prüfe, ob sie fest sitzt.",
   "brHarness": "Drücke die Steckerverriegelung in Pfeilrichtung und ziehe den Kabelstecker ab. Ziehe erst jetzt die Glühlampe heraus und stecke eine typgleiche ein.",
   "brPlugIn": "Drücke den Kabelstecker wieder auf, bis er hörbar einrastet. Prüfe den festen Sitz.",
-  "brSnapIn": "Richte die Leuchte wie vor dem Ausbau aus und drücke sie vorsichtig in die Öffnung, bis sie hörbar einrastet."
+  "brSnapIn": "Richte die Leuchte wie vor dem Ausbau aus und drücke sie vorsichtig in die Öffnung, bis sie hörbar einrastet.",
+  "brTank": "Nur Sichtprüfung am Kühlmittelbehälter des Verbrennungsmotors. Bei Dampf oder Flüssigkeitsaustritt die Haube geschlossen lassen und Pannenhilfe rufen.",
+  "brScale": "Trage Schutzbrille und Handschuhe. Maßgeblich ist das Bild im verlinkten Handbuch. Bei mehreren Behältern oder unklaren Markierungen abbrechen.",
+  "brLevelEnd": "Räume die Hilfsmittel weg und verriegele die Haube. Ist der Pegel nicht erkennbar, lass ihn vor der Fahrt prüfen."
 }
