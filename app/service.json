@@ -325,5 +325,8 @@
   "vectraLamp": "Setze den Schraubendreher wie abgebildet senkrecht an. Drücke die Feder seitlich frei. Senke das Gehäuse ab, ohne am Kabel zu ziehen. Hebe die Lasche und löse den Stecker.",
   "atPlug": "Stecke den Stecker wieder in die Fassung.",
   "tigraMap": "Prüfe zuerst den Motorcode. Für Z 13 DT gilt die erste Tabelle im Handbuch, für die übrigen Motoren die zweite. Bei unbekanntem Code stoppen.",
-  "gtMap": "Vergleiche die Tabellen für den Beifahrerfußraum und den Motorraum."
+  "gtMap": "Vergleiche die Tabellen für den Beifahrerfußraum und den Motorraum.",
+  "brAero": "Nur für die abgebildeten Aerowischer mit Entriegelungstaste. Bei einem Haken oder einer anderen Aufnahme stoppen.",
+  "brTilt": "Halte die Entriegelung gedrückt. Neige das Blatt zum Arm (A) und ziehe es gleichzeitig in Pfeilrichtung (B) ab. Halte das passende neue Blatt ebenso geneigt und schiebe es entgegen Pfeil B ein, bis es einrastet.",
+  "brBack": "Klappe den Schlüsselbart aus. Nimm den rückseitigen Deckel in Pfeilrichtung ab (1). Entnimm die Zelle wie in Bild 2 gezeigt."
 }

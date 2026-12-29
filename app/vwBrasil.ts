@@ -9,6 +9,9 @@ type VWBook = {
   front?: number;
   rear?: number;
   plan?: number;
+  aero?: boolean;
+  tiltRear?: boolean;
+  backCover?: boolean;
 };
 export const vwBrasil: VWBook[] = [
   {
@@ -146,5 +149,78 @@ export const vwBrasil: VWBook[] = [
     issue: "161.5R1.PCC.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2016_161-5r1-pcc-66.pdf",
     front: 348,
+  },
+  {
+    model: "Tera",
+    year: 2026,
+    issue: "26A.5B1.TER.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf",
+    key: 64,
+    front: 176,
+    rear: 177,
+    plan: 183,
+  },
+  {
+    model: "Taos",
+    year: 2024,
+    issue: "2GK012766AB",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf",
+    key: 56,
+    rear: 218,
+    plan: 223,
+    tiltRear: true,
+  },
+  {
+    model: "Nivus",
+    year: 2024,
+    issue: "24C.5B1.NIV.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf",
+    key: 67,
+    front: 215,
+    rear: 216,
+    plan: 222,
+  },
+  {
+    model: "Virtus",
+    year: 2024,
+    issue: "24B.5B1.VIR.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf",
+    key: 69,
+    front: 220,
+    plan: 224,
+  },
+  {
+    model: "Saveiro",
+    year: 2023,
+    issue: "23A.5B1.SAV.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf",
+    key: 55,
+    front: 207,
+    plan: 221,
+    aero: true,
+    backCover: true,
+  },
+  {
+    model: "Voyage",
+    year: 2023,
+    issue: "23A.5B1.VOY.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf",
+    key: 57,
+    front: 192,
+    plan: 205,
+    aero: true,
+    backCover: true,
+  },
+  {
+    model: "Gol",
+    year: 2023,
+    issue: "23A.5B1.GOL.66",
+    book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf",
+    key: 57,
+    front: 191,
+    rear: 191,
+    plan: 203,
+    aero: true,
+    backCover: true,
   },
 ];

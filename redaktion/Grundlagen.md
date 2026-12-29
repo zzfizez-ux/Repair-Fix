@@ -111,7 +111,14 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Volkswagen Fox · Fox | 2 | – | 2 | – | – | – |
 | Volkswagen Jetta · Jetta | 4 | – | – | – | – | – |
 | Volkswagen Scirocco · Scirocco III 137 | 3 | – | – | – | – | – |
-| **Gesamt** | 208 | 142 | 145 | 87 | 56 | 17 |
+| Volkswagen Gol · Gol | 1 | – | 1 | – | 1 | – |
+| Volkswagen Nivus · Nivus | 1 | – | 1 | – | 1 | – |
+| Volkswagen Saveiro · Saveiro | 1 | – | 1 | – | – | – |
+| Volkswagen Taos · Taos | 1 | – | 1 | – | 1 | – |
+| Volkswagen Tera · Tera | 1 | – | 1 | – | 1 | – |
+| Volkswagen Virtus · Virtus | 1 | – | 1 | – | – | – |
+| Volkswagen Voyage · Voyage | 1 | – | 1 | – | – | – |
+| **Gesamt** | 215 | 142 | 152 | 87 | 60 | 17 |
 
 ## Gemeinsam gepflegte Anleitungen
 
@@ -507,7 +514,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] #5
   - #5 · HY11 · 202601 · QAPSSP5220676 (2026) [Frontwischer wechseln · Servicestellung · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=109) · [Heckwischerblatt wechseln · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=110) · [Fußmatte ausbauen und befestigen · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=97) · [Sicherungsbelegung nachschlagen · cdn.manual.smart.com](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=294)
 
-## Volkswagen · 38
+## Volkswagen · 45
 
 [Herstellerportal](https://www.volkswagen.de/de/besitzer-und-service/ueber-ihr-auto/digitale-betriebsanleitung.html)
 
@@ -601,6 +608,20 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 - [x] Taigo
 - [x] Tayron
 - [x] Vento
+- [x] Gol
+  - Gol · Brasil · MY2023 · 23A.5B1.GOL.66 (2023) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf#page=191) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf#page=191) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf#page=57) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf#page=203)
+- [x] Nivus
+  - Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 (2024) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf#page=215) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf#page=216) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf#page=67) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf#page=222)
+- [x] Saveiro
+  - Saveiro · Brasil · MY2023 · 23A.5B1.SAV.66 (2023) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf#page=207) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf#page=55) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf#page=221)
+- [x] Taos
+  - Taos · Brasil · MY2024 · 2GK012766AB (2024) [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf#page=218) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf#page=56) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf#page=223)
+- [x] Tera
+  - Tera · Brasil · MY2026 · 26A.5B1.TER.66 (2026) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf#page=176) · [Heckwischerblatt wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf#page=177) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf#page=64) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf#page=183)
+- [x] Virtus
+  - Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 (2024) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf#page=220) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf#page=69) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf#page=224)
+- [x] Voyage
+  - Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 (2023) [Frontwischerblätter wechseln · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf#page=192) · [Klappschlüssel · Batteriewechsel beim VW-Service · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf#page=57) · [Sicherungsbelegung nachschlagen · www.vw.com.br](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf#page=205)
 
 ## Alpina · 12
 

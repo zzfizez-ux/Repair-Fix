@@ -29,7 +29,7 @@ export const vehicles: Record<string, string> = {
   Triumph: "Bonneville|Tiger",
   Vespa: "GTS|Primavera",
   Volkswagen:
-    "Golf|T-Roc|T-Cross|Arteon|Sharan|Multivan|Amarok|Polo|Passat|Tiguan|Touareg|Touran|Caddy|Transporter|Crafter|ID.3|ID.4|ID.5|ID.7|ID. Buzz|up!|Arteon Shooting Brake|Beetle|Bora|California|CC|Corrado|Eos|Fox|Jetta|Käfer|Lupo|New Beetle|Phaeton|Scirocco|Taigo|Tayron|Vento",
+    "Golf|T-Roc|T-Cross|Arteon|Sharan|Multivan|Amarok|Polo|Passat|Tiguan|Touareg|Touran|Caddy|Transporter|Crafter|ID.3|ID.4|ID.5|ID.7|ID. Buzz|up!|Arteon Shooting Brake|Beetle|Bora|California|CC|Corrado|Eos|Fox|Jetta|Käfer|Lupo|New Beetle|Phaeton|Scirocco|Taigo|Tayron|Vento|Gol|Nivus|Saveiro|Taos|Tera|Virtus|Voyage",
   Volvo: "V40|V60|V70|XC40|XC60|XC90",
 };
 export const langs = ["DE", "EN", "FR", "PL", "RO"];

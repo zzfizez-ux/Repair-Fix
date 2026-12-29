@@ -1281,6 +1281,9 @@ function editionProfiles() {
     front,
     rear: back,
     plan,
+    aero,
+    tiltRear,
+    backCover,
   } of vwBrasil) {
     add(
       "Volkswagen",
@@ -1297,15 +1300,18 @@ function editionProfiles() {
               "front",
               t.front,
               "Passende Frontwischer · dickes Handtuch",
-              [t.position, t.hold, t.brBlade, t.finishArm],
+              aero
+                ? [t.brAero, t.offArm, t.hold, t.brBlade, t.auLower]
+                : [t.position, t.hold, t.brBlade, t.finishArm],
             ),
           );
         if (back)
           list.push(
             guide(v, page(book, back), "rear", t.rear, t.rearTool, [
+              ...(aero ? [t.brAero] : []),
               t.lift,
               t.arm,
-              t.brBlade,
+              tiltRear ? t.brTilt : t.brBlade,
               t.lower,
             ]),
           );
@@ -1317,7 +1323,14 @@ function editionProfiles() {
               "key",
               t.brWorkshop,
               t.brTool,
-              [t.brTech, t.child, t.brCover, t.sameCell, t.snap, t.checkCell],
+              [
+                t.brTech,
+                t.child,
+                backCover ? t.brBack : t.brCover,
+                t.sameCell,
+                t.snap,
+                t.checkCell,
+              ],
               "Elektrik",
             ),
           );
@@ -2119,6 +2132,20 @@ export function profilesFor(v: Car) {
     }
     if (p.scope === "edition") {
       if (p.brand === "Volkswagen" && p.label.includes(" · Brasil · ")) {
+        const names =
+          motor.match(
+            /\b(?:gol|golf|voyage|saveiro|taos|tera|nivus|virtus|taigo|jetta|amarok|fox|t-cross|polo|tiguan)\b/g,
+          ) || [];
+        if (
+          names.some((n) => n !== p.model.toLowerCase()) ||
+          /\b(?:last edition|gts|crossgol)\b/.test(motor)
+        )
+          return false;
+        if (
+          (motor.match(/\b20\d{2}\b/g) || []).some((y) => Number(y) !== p.from)
+        )
+          return false;
+
         if (
           /\b(?:eu|europa|europe|european|de|deutschland|germany|uk|usa|mexico|canada|argentina|hybrid|electric|elektro|ev|e-up|variant|sportwagen|crossfox|spacefox)\b/.test(
             motor,

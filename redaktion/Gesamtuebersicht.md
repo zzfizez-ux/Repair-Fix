@@ -2,9 +2,9 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 299 Modellnamen** stehen zur Auswahl. Für **95 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1338 Zuordnungen** ergeben **2515 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1362 Zuordnungen** ergeben **2539 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -22,7 +22,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Opel | 22 | 144 | 144 |
 | Porsche | 1 | 1 | 2 |
 | Smart | 4 | 44 | 125 |
-| Volkswagen | 15 | 187 | 492 |
+| Volkswagen | 22 | 211 | 516 |
 
 ## Gemeinsame Anleitungen
 
@@ -360,6 +360,13 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Scirocco | 2011–2013 | Scirocco III 137 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
+| Gol | 2023 | Gol · Brasil · MY2023 · 23A.5B1.GOL.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Nivus | 2024 | Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Saveiro | 2023 | Saveiro · Brasil · MY2023 · 23A.5B1.SAV.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Taos | 2024 | Taos · Brasil · MY2024 · 2GK012766AB | Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Tera | 2026 | Tera · Brasil · MY2026 · 26A.5B1.TER.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Virtus | 2024 | Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
+| Voyage | 2023 | Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 

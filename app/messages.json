@@ -5836,5 +5836,23 @@
     "Compare les tableaux du plancher côté passager et du compartiment moteur.",
     "Porównaj tabele dla przestrzeni na nogi pasażera i komory silnika.",
     "Compară tabelele pentru zona picioarelor pasagerului și compartimentul motor."
+  ],
+  "Nur für die abgebildeten Aerowischer mit Entriegelungstaste. Bei einem Haken oder einer anderen Aufnahme stoppen.": [
+    "Only for the illustrated Aero blades with a release button. Stop if there is a hook or a different fitting.",
+    "Uniquement pour les balais Aero illustrés avec bouton de déverrouillage. En cas de crochet ou de fixation différente, arrête-toi.",
+    "Tylko do pokazanych piór Aero z przyciskiem zwalniającym. Przy haczyku lub innym mocowaniu przerwij pracę.",
+    "Doar pentru lamelele Aero ilustrate cu buton de eliberare. Oprește-te dacă vezi un cârlig sau alt sistem de prindere."
+  ],
+  "Halte die Entriegelung gedrückt. Neige das Blatt zum Arm (A) und ziehe es gleichzeitig in Pfeilrichtung (B) ab. Halte das passende neue Blatt ebenso geneigt und schiebe es entgegen Pfeil B ein, bis es einrastet.": [
+    "Hold the release button. Tilt the blade towards the arm (A) while pulling it off in the direction of arrow B. Keep the matching new blade at the same angle and slide it against arrow B until it clicks.",
+    "Maintiens le bouton enfoncé. Incline le balai vers le bras (A) tout en le retirant dans le sens de la flèche B. Garde le balai neuf compatible au même angle et fais-le glisser en sens inverse de B jusqu’au clic.",
+    "Przytrzymaj przycisk zwalniający. Pochyl pióro w stronę ramienia (A) i jednocześnie wysuń je zgodnie ze strzałką B. Trzymaj pasujące nowe pióro pod tym samym kątem i wsuń je przeciwnie do strzałki B, aż się zatrzaśnie.",
+    "Ține apăsat butonul de eliberare. Înclină lamela spre braț (A) și trage-o simultan în direcția săgeții B. Ține lamela nouă compatibilă la același unghi și gliseaz-o în sens opus săgeții B până se fixează."
+  ],
+  "Klappe den Schlüsselbart aus. Nimm den rückseitigen Deckel in Pfeilrichtung ab (1). Entnimm die Zelle wie in Bild 2 gezeigt.": [
+    "Unfold the key blade. Remove the back cover in the direction of the arrow (1). Remove the cell as shown in image 2.",
+    "Déplie la lame de la clé. Retire le cache arrière dans le sens de la flèche (1). Retire la pile comme sur l’image 2.",
+    "Rozłóż grot kluczyka. Zdejmij tylną pokrywę zgodnie ze strzałką (1). Wyjmij baterię jak na ilustracji 2.",
+    "Deschide lama cheii. Scoate capacul din spate în direcția săgeții (1). Scoate bateria ca în imaginea 2."
   ]
 }
