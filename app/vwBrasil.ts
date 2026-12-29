@@ -7,11 +7,13 @@ export type OilReading = {
 };
 type VWBook = {
   oil?: OilReading;
-  plate?: {
-    page: number;
-    release: "left" | "right" | "arrow";
-    first: "left" | "right";
-  };
+  plate?: { page: number } & (
+    | {
+        release: "left" | "right" | "arrow";
+        first: "left" | "right";
+      }
+    | { release: "screws" | "notch" | "twist" | "plug" }
+  );
   model: string;
   year: number;
   issue: string;
@@ -63,6 +65,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.AMK.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/my26/Manual%20de%20instru%C3%A7%C3%B5es_Amarok_MY26_Brasil.pdf",
+    plate: { page: 191, release: "notch" },
     oil: { page: 210, scale: "high", wait: "five" },
     key: 66,
     front: 188,
@@ -72,6 +75,7 @@ export const vwBrasil: VWBook[] = [
     year: 2025,
     issue: "06/2024",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/MY25/Manual_de_instrucoes_Amarok_MY25.pdf",
+    plate: { page: 187, release: "notch" },
     oil: { page: 205, scale: "high", wait: "five" },
     key: 66,
     front: 184,
@@ -179,6 +183,7 @@ export const vwBrasil: VWBook[] = [
     year: 2016,
     issue: "161.5R1.PCC.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-cc/my-2016_161-5r1-pcc-66.pdf",
+    plate: { page: 418, release: "screws" },
     oil: { page: 306, scale: "noFill", wait: "several" },
     front: 348,
   },
@@ -187,6 +192,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.TER.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf",
+    plate: { page: 179, release: "plug" },
     oil: { page: 196, scale: "noFill", wait: "several" },
     key: 64,
     front: 176,
@@ -209,6 +215,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24C.5B1.NIV.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf",
+    plate: { page: 220, release: "twist" },
     oil: { page: 237, scale: "noFill", wait: "several" },
     key: 67,
     front: 215,
@@ -220,6 +227,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24B.5B1.VIR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf",
+    plate: { page: 222, release: "twist" },
     oil: { page: 239, scale: "noFill", wait: "several" },
     key: 69,
     front: 220,

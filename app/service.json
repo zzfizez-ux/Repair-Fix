@@ -390,5 +390,15 @@
   "brRightFirst": "Setze das Gehäuse zuerst rechts ein. Drücke es dann links hörbar ein.",
   "brGlass": "Trage saubere Handschuhe. Berühre das Lampenglas nicht mit bloßen Fingern. Ziehe nie am Kabel.",
   "brSpringL": "Die Feder muss links sitzen.",
-  "brSpringR": "Die Feder muss rechts sitzen."
+  "brSpringR": "Die Feder muss rechts sitzen.",
+  "brSecure": "Parke abseits des Verkehrs auf festem, ebenem Boden. Ziehe die Feststellbremse an und sichere das Fahrzeug nach Handbuch gegen Wegrollen. Bei abweichender Bauform oder Unsicherheit die Werkstatt übernehmen lassen.",
+  "brUnscrew": "Löse die beiden Schrauben der Kennzeichenleuchte mit dem passenden Bordschraubendreher. Ziehe das Gehäuse ein Stück heraus.",
+  "brNotch": "Setze den Schlitzschraubendreher in die Kerbe unter der Ladeklappe. Drücke in Pfeilrichtung und ziehe die Leuchte ein Stück heraus. Schütze den Lack.",
+  "brDisconnect": "Entriegle den Stecker und ziehe ihn an seinem Gehäuse ab. Drehe den Lampenträger wie im Bild in Pfeilrichtung und nimm ihn mit der Lampe heraus.",
+  "brReconnect": "Tausche die Lampe gegen eine typgleiche. Setze den Träger ein und verriegele ihn entgegen der Pfeilrichtung bis zum Anschlag. Stecke den Stecker wieder fest auf.",
+  "brTab": "Drücke die im Handbuch markierte Rastnase mit einem Schlitzschraubendreher in Pfeilrichtung. Nimm das Gehäuse vorsichtig heraus, ohne den Lack zu beschädigen.",
+  "brPushBack": "Setze die Fassung wieder ein und drücke sie entgegen Pfeil A bis zum Anschlag. Prüfe, ob sie fest sitzt.",
+  "brHarness": "Drücke die Steckerverriegelung in Pfeilrichtung und ziehe den Kabelstecker ab. Ziehe erst jetzt die Glühlampe heraus und stecke eine typgleiche ein.",
+  "brPlugIn": "Drücke den Kabelstecker wieder auf, bis er hörbar einrastet. Prüfe den festen Sitz.",
+  "brSnapIn": "Richte die Leuchte wie vor dem Ausbau aus und drücke sie vorsichtig in die Öffnung, bis sie hörbar einrastet."
 }

@@ -1345,28 +1345,43 @@ function editionProfiles() {
         if (plan) list.push(map(v, page(book, plan), t.brPanel));
         if (oil) list.push(brazilOil(v, book, oil));
         if (plate) {
-          const removal =
-            plate.release === "arrow"
-              ? [t.brArrow, t.brReverse]
-              : [
-                  plate.release === "left" ? t.brPressLeft : t.brPressRight,
-                  t.lampSwap,
-                  t.brLock,
-                  plate.first === "left" ? t.brSpringR : t.brSpringL,
-                ];
+          const methods = {
+            screws: [t.brUnscrew, t.brDisconnect, t.brReconnect, t.atScrews],
+            notch: [t.brNotch, t.brDisconnect, t.brReconnect, t.brSnapIn],
+            twist: [t.brTab, t.lampSwap, t.brPushBack, t.brSnapIn],
+            plug: [t.brTab, t.brHarness, t.brPlugIn, t.brSnapIn],
+          };
+          const work =
+            "first" in plate
+              ? [
+                  ...(plate.release === "arrow"
+                    ? [t.brArrow, t.brReverse]
+                    : [
+                        plate.release === "left"
+                          ? t.brPressLeft
+                          : t.brPressRight,
+                        t.lampSwap,
+                        t.brLock,
+                        plate.first === "left" ? t.brSpringR : t.brSpringL,
+                      ]),
+                  plate.first === "left" ? t.brLeftFirst : t.brRightFirst,
+                ]
+              : methods[plate.release];
           list.push(
             guide(
               v,
               page(book, plate.page),
               "lamp",
               t.lamp,
-              t.lampTool,
+              plate.release === "screws" ? t.atTools : t.lampTool,
               [
-                t.brPark,
+                plate.release === "notch" ||
+                (plate.release === "twist" && model === "Virtus")
+                  ? t.brSecure
+                  : t.brPark,
                 t.plateSafe,
                 t.brGlass,
-                ...removal,
-                plate.first === "left" ? t.brLeftFirst : t.brRightFirst,
+                ...work,
                 t.ftTest,
               ],
               "Elektrik",

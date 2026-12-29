@@ -218,9 +218,18 @@ for (const brand of core) {
                   "svc-inlet",
                   ...(brand === "Opel" ? ["svc-repeater"] : []),
                   ...((brand === "Volkswagen" &&
-                    ["up!", "Fox", "Gol", "Voyage", "Saveiro"].includes(
-                      model,
-                    )) ||
+                    [
+                      "up!",
+                      "Fox",
+                      "Gol",
+                      "Voyage",
+                      "Saveiro",
+                      "CC",
+                      "Amarok",
+                      "Virtus",
+                      "Nivus",
+                      "Tera",
+                    ].includes(model)) ||
                   (brand === "Smart" && model === "fortwo") ||
                   (brand === "Opel" &&
                     [
@@ -625,10 +634,10 @@ for (const [model, year, issue, pages] of [
   ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200]],
   ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203]],
   ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218]],
-  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239]],
-  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237]],
+  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239, 222]],
+  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237, 220]],
   ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239]],
-  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196]],
+  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196, 179]],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
   assert.deepEqual(
@@ -650,6 +659,12 @@ const vwPlates = new Map([
   ["Gol 2023", 200],
   ["Saveiro 2023", 218],
   ["Voyage 2023", 203],
+  ["Amarok 2025", 187],
+  ["Amarok 2026", 191],
+  ["CC 2016", 418],
+  ["Nivus 2024", 220],
+  ["Virtus 2024", 222],
+  ["Tera 2026", 179],
 ]);
 for (const p of brazil) {
   const lamps = p.guides.filter((g) => g.id === "svc-lamp");
@@ -659,22 +674,41 @@ for (const p of brazil) {
     const [lamp] = lamps;
     assert(lamp.source.endsWith("#page=" + target));
     assert.match(lamp.steps[2], /LED/);
-    const spring = lamp.steps.find((s) => s.includes("Feder"));
-    if (["Saveiro", "Voyage"].includes(p.model))
-      assert.equal(spring, undefined);
-    else assert.match(spring, p.model === "Fox" ? /links/ : /rechts/);
-    assert.match(
-      lamp.steps[4],
-      ["Saveiro", "Voyage"].includes(p.model)
-        ? /Pfeilrichtung/
-        : p.model === "Fox"
-          ? /rechts/
-          : /links/,
-    );
-    assert.match(
-      lamp.steps.at(-2),
-      ["Saveiro", "Fox"].includes(p.model) ? /zuerst rechts/ : /zuerst links/,
-    );
+    if (p.model === "CC" || p.model === "Amarok") {
+      assert.match(lamp.steps[4], p.model === "CC" ? /Schrauben/ : /Kerbe/);
+      assert.match(lamp.steps[5], /Entriegle den Stecker/);
+      assert.match(
+        lamp.steps.at(-2),
+        p.model === "CC" ? /beiden Schrauben/ : /einrastet/,
+      );
+    } else if (["Nivus", "Virtus", "Tera"].includes(p.model)) {
+      assert.match(lamp.steps[4], /Rastnase/);
+      assert.match(
+        lamp.steps[5],
+        p.model === "Tera" ? /Steckerverriegelung/ : /nach links/,
+      );
+      assert.match(
+        lamp.steps[6],
+        p.model === "Tera" ? /Kabelstecker/ : /Pfeil A/,
+      );
+    } else {
+      const spring = lamp.steps.find((s) => s.includes("Feder"));
+      if (["Saveiro", "Voyage"].includes(p.model))
+        assert.equal(spring, undefined);
+      else assert.match(spring, p.model === "Fox" ? /links/ : /rechts/);
+      assert.match(
+        lamp.steps[4],
+        ["Saveiro", "Voyage"].includes(p.model)
+          ? /Pfeilrichtung/
+          : p.model === "Fox"
+            ? /rechts/
+            : /links/,
+      );
+      assert.match(
+        lamp.steps.at(-2),
+        ["Saveiro", "Fox"].includes(p.model) ? /zuerst rechts/ : /zuerst links/,
+      );
+    }
   }
   const dip = p.guides.find((g) => g.id === "svc-vw-dip");
   const five =
@@ -882,7 +916,7 @@ assert.deepEqual(expansion, {
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 130,
-  Volkswagen: 126,
+  Volkswagen: 132,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

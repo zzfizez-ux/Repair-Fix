@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1438 Zuordnungen** ergeben **2615 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1444 Zuordnungen** ergeben **2621 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -22,7 +22,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Opel | 22 | 189 | 189 |
 | Porsche | 1 | 1 | 2 |
 | Smart | 4 | 44 | 125 |
-| Volkswagen | 22 | 242 | 547 |
+| Volkswagen | 22 | 248 | 553 |
 
 ## Gemeinsame Anleitungen
 
@@ -326,8 +326,8 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Sharan | 2012–2014 | Sharan II 7N1 · 1.4 TSI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
 | Sharan | 2012–2014 | Sharan II 7N1 · 2.0 TDI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
 | Sharan | 2012–2014 | Sharan II 7N1 · 2.0 TSI | Innenraumfilter wechseln · Motorluftfilter wechseln · Heckwischerblatt wechseln |
-| Amarok | 2025 | Amarok · Brasil · MY2025 · 06/2024 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
-| Amarok | 2026 | Amarok · Brasil · MY2026 · 26A.5B1.AMK.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen |
+| Amarok | 2025 | Amarok · Brasil · MY2025 · 06/2024 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
+| Amarok | 2026 | Amarok · Brasil · MY2026 · 26A.5B1.AMK.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | Polo | 2011–2013 | Polo V 6R1 · 1.2 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Polo | 2011–2013 | Polo V 6R1 · 1.2 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Polo | 2011–2013 | Polo V 6R1 · 1.4 MPI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
@@ -349,7 +349,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | up! | 2017 | up! · Brasil · MY2017 · 172.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | up! | 2020 | up! · Brasil · MY2020 · 20C.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | up! | 2021 | up! · Brasil · MY2021 · 21A.5B1.BUP.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
-| CC | 2016 | CC · Brasil · MY2016 · 161.5R1.PCC.66 | Frontwischerblätter wechseln · Motorölstand am Messstab prüfen |
+| CC | 2016 | CC · Brasil · MY2016 · 161.5R1.PCC.66 | Frontwischerblätter wechseln · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | CC | 2017 | CC · Brasil · MY2017 · 05/2016 | Frontwischerblätter wechseln · Motorölstand am Messstab prüfen |
 | Fox | 2018 | Fox · Brasil · MY2018 · 181.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | Fox | 2020 | Fox · Brasil · MY2020 · 20B.5B1.FOX.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
@@ -361,11 +361,11 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Scirocco | 2011–2013 | Scirocco III 137 · 2.0 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Gol | 2023 | Gol · Brasil · MY2023 · 23A.5B1.GOL.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
-| Nivus | 2024 | Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Nivus | 2024 | Nivus · Brasil · MY2024 · 24C.5B1.NIV.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | Saveiro | 2023 | Saveiro · Brasil · MY2023 · 23A.5B1.SAV.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | Taos | 2024 | Taos · Brasil · MY2024 · 2GK012766AB | Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
-| Tera | 2026 | Tera · Brasil · MY2026 · 26A.5B1.TER.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
-| Virtus | 2024 | Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen |
+| Tera | 2026 | Tera · Brasil · MY2026 · 26A.5B1.TER.66 | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
+| Virtus | 2024 | Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 | Voyage | 2023 | Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 | Frontwischerblätter wechseln · Klappschlüssel · Batteriewechsel beim VW-Service · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Kennzeichenleuchte · Glühlampe wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
