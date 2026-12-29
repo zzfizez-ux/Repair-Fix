@@ -217,7 +217,11 @@ for (const brand of core) {
                   "svc-sensors",
                   "svc-inlet",
                   ...(brand === "Opel" ? ["svc-repeater"] : []),
-                  ...((brand === "Smart" && model === "fortwo") ||
+                  ...((brand === "Volkswagen" &&
+                    ["up!", "Fox", "Gol", "Voyage", "Saveiro"].includes(
+                      model,
+                    )) ||
+                  (brand === "Smart" && model === "fortwo") ||
                   (brand === "Opel" &&
                     [
                       "Vectra",
@@ -618,9 +622,9 @@ for (const mismatch of [
 assert.equal(brazil.length, 23);
 assert.equal(byJob("Volkswagen", "Taos", "2024", "", "front"), undefined);
 for (const [model, year, issue, pages] of [
-  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215]],
-  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217]],
-  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233]],
+  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200]],
+  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203]],
+  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218]],
   ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239]],
   ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237]],
   ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239]],
@@ -637,7 +641,41 @@ for (const [model, year, issue, pages] of [
     ),
   );
 }
+const vwPlates = new Map([
+  ["up! 2017", 224],
+  ["up! 2020", 163],
+  ["up! 2021", 160],
+  ["Fox 2018", 191],
+  ["Fox 2020", 174],
+  ["Gol 2023", 200],
+  ["Saveiro 2023", 218],
+  ["Voyage 2023", 203],
+]);
 for (const p of brazil) {
+  const lamps = p.guides.filter((g) => g.id === "svc-lamp");
+  const target = vwPlates.get(p.model + " " + p.from);
+  assert.equal(lamps.length, target ? 1 : 0);
+  if (target) {
+    const [lamp] = lamps;
+    assert(lamp.source.endsWith("#page=" + target));
+    assert.match(lamp.steps[2], /LED/);
+    const spring = lamp.steps.find((s) => s.includes("Feder"));
+    if (["Saveiro", "Voyage"].includes(p.model))
+      assert.equal(spring, undefined);
+    else assert.match(spring, p.model === "Fox" ? /links/ : /rechts/);
+    assert.match(
+      lamp.steps[4],
+      ["Saveiro", "Voyage"].includes(p.model)
+        ? /Pfeilrichtung/
+        : p.model === "Fox"
+          ? /rechts/
+          : /links/,
+    );
+    assert.match(
+      lamp.steps.at(-2),
+      ["Saveiro", "Fox"].includes(p.model) ? /zuerst rechts/ : /zuerst links/,
+    );
+  }
   const dip = p.guides.find((g) => g.id === "svc-vw-dip");
   const five =
     ["Amarok", "Taos"].includes(p.model) ||
@@ -844,7 +882,7 @@ assert.deepEqual(expansion, {
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 130,
-  Volkswagen: 118,
+  Volkswagen: 126,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

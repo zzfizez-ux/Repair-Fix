@@ -6160,5 +6160,71 @@
     "Remets la jauge à fond et verrouille le capot. Si le niveau est incertain, trop haut ou trop bas, fais-le contrôler par un professionnel avant de rouler. N’ajoute rien au hasard.",
     "Wsuń bagnet do końca i zatrzaśnij maskę. Przy niejasnym, za wysokim lub za niskim poziomie zleć kontrolę specjaliście przed jazdą. Nie dolewaj oleju na oko.",
     "Reintrodu joja complet și închide bine capota. Dacă nivelul este neclar, prea ridicat sau prea scăzut, cere verificarea de către un specialist înainte de a conduce. Nu adăuga ulei la întâmplare."
+  ],
+  "Arbeite die Checkliste zum Lampenwechsel im Handbuch für dein Getriebe ab. Abseits des Verkehrs eben und fest parken, Feststellbremse anziehen, Blinker auf neutral. Bei defekter Sicherung hier stoppen.": [
+    "Follow the bulb replacement checklist for your transmission in the manual. Park on firm, level ground away from traffic, apply the parking brake and centre the indicator stalk. Stop if the fuse has blown.",
+    "Suis la liste de contrôle du manuel pour le changement d’ampoule selon ta boîte de vitesses. Gare-toi hors circulation sur sol plat et stable, serre le frein de stationnement et remets le clignotant au neutre. Arrête si le fusible est grillé.",
+    "Wykonaj czynności z listy kontrolnej wymiany żarówki w instrukcji dla swojej skrzyni biegów. Zaparkuj poza ruchem na równym, twardym podłożu, zaciągnij hamulec postojowy i wyłącz kierunkowskaz. Przerwij, jeśli bezpiecznik jest przepalony.",
+    "Urmează lista de verificare din manual pentru înlocuirea becului, în funcție de cutia de viteze. Parchează în afara traficului pe teren drept și ferm, aplică frâna de parcare și oprește semnalizarea. Dacă siguranța este arsă, oprește-te."
+  ],
+  "Drücke mit dem Schlitzschraubendreher links an der im Bild markierten Stelle. Nimm die Leuchte vorsichtig am Gehäuse aus dem Stoßfänger. Schütze den Lack.": [
+    "Press on the left at the point shown with a flat screwdriver. Gently lift the light out of the bumper by its housing. Protect the paint.",
+    "Avec un tournevis plat, appuie à gauche au point indiqué. Sors délicatement le feu du pare-chocs par son boîtier. Protège la peinture.",
+    "Wciśnij płaskim wkrętakiem wskazane miejsce po lewej. Ostrożnie wyjmij lampkę ze zderzaka, trzymając za obudowę. Chroń lakier.",
+    "Apasă cu șurubelnița plată în punctul indicat din stânga. Scoate ușor lampa din bara de protecție ținând de carcasă. Protejează vopseaua."
+  ],
+  "Drücke mit dem Schlitzschraubendreher rechts an der im Bild markierten Stelle. Ziehe das Gehäuse vorsichtig etwas aus dem Stoßfänger. Schütze den Lack.": [
+    "Press on the right at the point shown with a flat screwdriver. Gently pull the housing partway out of the bumper. Protect the paint.",
+    "Avec un tournevis plat, appuie à droite au point indiqué. Dégage légèrement le boîtier du pare-chocs avec précaution. Protège la peinture.",
+    "Wciśnij płaskim wkrętakiem wskazane miejsce po prawej. Ostrożnie wysuń nieco obudowę ze zderzaka. Chroń lakier.",
+    "Apasă cu șurubelnița plată în punctul indicat din dreapta. Trage ușor carcasa puțin afară din bara de protecție. Protejează vopseaua."
+  ],
+  "Drücke die Rastnase mit dem Schlitzschraubendreher wie abgebildet. Nimm das Gehäuse lackschonend heraus. Drehe die Fassung in Pfeilrichtung aus dem Gehäuse.": [
+    "Press the tab with a flat screwdriver as shown. Remove the housing without scratching the paint. Twist the bulb holder out in the direction of the arrow.",
+    "Appuie sur la languette avec un tournevis plat comme illustré. Sors le boîtier sans rayer la peinture. Tourne la douille dans le sens de la flèche pour la sortir.",
+    "Naciśnij zaczep płaskim wkrętakiem jak na rysunku. Wyjmij obudowę, nie rysując lakieru. Obróć oprawkę zgodnie ze strzałką i wyjmij ją.",
+    "Apasă clema cu o șurubelniță plată ca în imagine. Scoate carcasa fără a zgâria vopseaua. Rotește soclul în sensul săgeții și scoate-l."
+  ],
+  "Ziehe die Glühlampe ab und stecke eine typgleiche ein. Setze die Fassung ein, drehe sie entgegen der Pfeilrichtung fest und prüfe den Sitz.": [
+    "Pull the bulb out and insert an identical one. Refit the holder, twist it in the opposite direction to the arrow and check it is secure.",
+    "Retire l’ampoule en tirant et insère une ampoule identique. Remets la douille, tourne-la en sens inverse de la flèche et vérifie sa fixation.",
+    "Wyciągnij żarówkę i włóż identyczną. Włóż oprawkę, obróć przeciwnie do strzałki i sprawdź mocowanie.",
+    "Trage becul afară și introdu unul identic. Pune soclul la loc, rotește în sens opus săgeții și verifică fixarea."
+  ],
+  "Setze die Fassung ein, drehe sie im Uhrzeigersinn bis zum Anschlag und prüfe den Sitz.": [
+    "Refit the holder, turn clockwise to the stop and check it is secure.",
+    "Remets la douille, tourne dans le sens horaire jusqu’en butée et vérifie la fixation.",
+    "Włóż oprawkę, obróć zgodnie z ruchem wskazówek zegara do oporu i sprawdź mocowanie.",
+    "Pune soclul la loc, rotește în sens orar până la opritor și verifică fixarea."
+  ],
+  "Setze das Gehäuse zuerst links ein. Drücke es dann rechts hörbar ein.": [
+    "Fit the left side of the housing first. Press the right side in until it clicks.",
+    "Insère d’abord le côté gauche du boîtier. Appuie à droite jusqu’au déclic.",
+    "Najpierw włóż lewą stronę obudowy. Dociśnij prawą do kliknięcia.",
+    "Introdu întâi partea stângă a carcasei. Apasă în dreapta până auzi clicul."
+  ],
+  "Setze das Gehäuse zuerst rechts ein. Drücke es dann links hörbar ein.": [
+    "Fit the right side of the housing first. Press the left side in until it clicks.",
+    "Insère d’abord le côté droit du boîtier. Appuie à gauche jusqu’au déclic.",
+    "Najpierw włóż prawą stronę obudowy. Dociśnij lewą do kliknięcia.",
+    "Introdu întâi partea dreaptă a carcasei. Apasă în stânga până auzi clicul."
+  ],
+  "Trage saubere Handschuhe. Berühre das Lampenglas nicht mit bloßen Fingern. Ziehe nie am Kabel.": [
+    "Wear clean gloves. Never touch the glass with bare fingers or pull on the wire.",
+    "Porte des gants propres. Ne touche pas le verre à mains nues et ne tire pas sur le fil.",
+    "Załóż czyste rękawice. Nie dotykaj szkła gołymi palcami ani nie ciągnij za przewód.",
+    "Poartă mănuși curate. Nu atinge sticla cu degetele goale și nu trage de cablu."
+  ],
+  "Die Feder muss links sitzen.": [
+    "The spring must be on the left.",
+    "Le ressort doit être à gauche.",
+    "Sprężyna musi być po lewej.",
+    "Arcul trebuie să fie în stânga."
+  ],
+  "Die Feder muss rechts sitzen.": [
+    "The spring must be on the right.",
+    "Le ressort doit être à droite.",
+    "Sprężyna musi być po prawej.",
+    "Arcul trebuie să fie în dreapta."
   ]
 }

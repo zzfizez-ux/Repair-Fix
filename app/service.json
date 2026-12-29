@@ -379,5 +379,16 @@
   "brRange": "A = nicht nachfüllen. B = zulässiger Bereich. C = Nachfüllen erforderlich.",
   "brHigh": "A = zu hoch. B = normal. C = zu niedrig.",
   "brFour": "A = zu hoch. B = nicht nachfüllen. C = in Ordnung. D = zu niedrig.",
-  "brEnd": "Setze den Stab vollständig ein und verriegele die Haube. Bei unklarem, zu hohem oder zu niedrigem Stand vor der Fahrt fachlich klären lassen. Keine pauschale Menge nachfüllen."
+  "brEnd": "Setze den Stab vollständig ein und verriegele die Haube. Bei unklarem, zu hohem oder zu niedrigem Stand vor der Fahrt fachlich klären lassen. Keine pauschale Menge nachfüllen.",
+  "brPark": "Arbeite die Checkliste zum Lampenwechsel im Handbuch für dein Getriebe ab. Abseits des Verkehrs eben und fest parken, Feststellbremse anziehen, Blinker auf neutral. Bei defekter Sicherung hier stoppen.",
+  "brPressLeft": "Drücke mit dem Schlitzschraubendreher links an der im Bild markierten Stelle. Nimm die Leuchte vorsichtig am Gehäuse aus dem Stoßfänger. Schütze den Lack.",
+  "brPressRight": "Drücke mit dem Schlitzschraubendreher rechts an der im Bild markierten Stelle. Ziehe das Gehäuse vorsichtig etwas aus dem Stoßfänger. Schütze den Lack.",
+  "brArrow": "Drücke die Rastnase mit dem Schlitzschraubendreher wie abgebildet. Nimm das Gehäuse lackschonend heraus. Drehe die Fassung in Pfeilrichtung aus dem Gehäuse.",
+  "brReverse": "Ziehe die Glühlampe ab und stecke eine typgleiche ein. Setze die Fassung ein, drehe sie entgegen der Pfeilrichtung fest und prüfe den Sitz.",
+  "brLock": "Setze die Fassung ein, drehe sie im Uhrzeigersinn bis zum Anschlag und prüfe den Sitz.",
+  "brLeftFirst": "Setze das Gehäuse zuerst links ein. Drücke es dann rechts hörbar ein.",
+  "brRightFirst": "Setze das Gehäuse zuerst rechts ein. Drücke es dann links hörbar ein.",
+  "brGlass": "Trage saubere Handschuhe. Berühre das Lampenglas nicht mit bloßen Fingern. Ziehe nie am Kabel.",
+  "brSpringL": "Die Feder muss links sitzen.",
+  "brSpringR": "Die Feder muss rechts sitzen."
 }

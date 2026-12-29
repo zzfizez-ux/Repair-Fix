@@ -7,6 +7,11 @@ export type OilReading = {
 };
 type VWBook = {
   oil?: OilReading;
+  plate?: {
+    page: number;
+    release: "left" | "right" | "arrow";
+    first: "left" | "right";
+  };
   model: string;
   year: number;
   issue: string;
@@ -76,6 +81,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20B.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf",
+    plate: { page: 174, release: "right", first: "right" },
     oil: { page: 193, scale: "noFill", wait: "several" },
     key: 56,
     front: 164,
@@ -86,6 +92,7 @@ export const vwBrasil: VWBook[] = [
     year: 2018,
     issue: "181.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf",
+    plate: { page: 191, release: "right", first: "right" },
     oil: { page: 211, scale: "noFill", wait: "several" },
     key: 60,
     front: 181,
@@ -96,6 +103,7 @@ export const vwBrasil: VWBook[] = [
     year: 2021,
     issue: "21A.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_MY%202021_21A.5B1.BUP.66.pdf",
+    plate: { page: 160, release: "left", first: "left" },
     oil: { page: 179, scale: "noFill", wait: "several" },
     key: 61,
     front: 154,
@@ -106,6 +114,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20C.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/up!_G12EVO_20C.5B1.BUP.66.pdf",
+    plate: { page: 163, release: "left", first: "left" },
     oil: { page: 181, scale: "noFill", wait: "several" },
     key: 61,
     front: 156,
@@ -116,6 +125,7 @@ export const vwBrasil: VWBook[] = [
     year: 2017,
     issue: "172.5B1.BUP.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-up/MY%202017_172.5B1.BUP.66.pdf",
+    plate: { page: 224, release: "left", first: "left" },
     oil: { page: 144, scale: "noFill", wait: "several" },
     key: 28,
     front: 160,
@@ -220,6 +230,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.SAV.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-saveiro/23A.5B1.SAV_66_Manual%20de%20instru%C3%A7%C3%B5es_Saveiro.pdf",
+    plate: { page: 218, release: "arrow", first: "right" },
     oil: { page: 233, scale: "noFill", wait: "several" },
     key: 55,
     front: 207,
@@ -232,6 +243,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.VOY.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf",
+    plate: { page: 203, release: "arrow", first: "left" },
     oil: { page: 217, scale: "noFill", wait: "several" },
     key: 57,
     front: 192,
@@ -244,6 +256,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.GOL.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-gol/23A.5B1.GOL_66_Manual%20de%20Instru%C3%A7%C3%B5es_Gol.pdf",
+    plate: { page: 200, release: "left", first: "left" },
     oil: { page: 215, scale: "noFill", wait: "several" },
     key: 57,
     front: 191,

@@ -1290,6 +1290,7 @@ function editionProfiles() {
     aero,
     tiltRear,
     oil,
+    plate,
     backCover,
   } of vwBrasil) {
     add(
@@ -1343,6 +1344,35 @@ function editionProfiles() {
           );
         if (plan) list.push(map(v, page(book, plan), t.brPanel));
         if (oil) list.push(brazilOil(v, book, oil));
+        if (plate) {
+          const removal =
+            plate.release === "arrow"
+              ? [t.brArrow, t.brReverse]
+              : [
+                  plate.release === "left" ? t.brPressLeft : t.brPressRight,
+                  t.lampSwap,
+                  t.brLock,
+                  plate.first === "left" ? t.brSpringR : t.brSpringL,
+                ];
+          list.push(
+            guide(
+              v,
+              page(book, plate.page),
+              "lamp",
+              t.lamp,
+              t.lampTool,
+              [
+                t.brPark,
+                t.plateSafe,
+                t.brGlass,
+                ...removal,
+                plate.first === "left" ? t.brLeftFirst : t.brRightFirst,
+                t.ftTest,
+              ],
+              "Elektrik",
+            ),
+          );
+        }
         return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
       },
     );
