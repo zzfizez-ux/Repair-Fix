@@ -101,7 +101,7 @@ const opel: Record<
   string,
   [dipstick: number, inlet: number, buttonWiper?: number]
 > = {
-  "Insignia B · 2020": [253, 162, 259],
+  "Insignia B · 2020": [253, 162],
   "Zafira Tourer C · 2014": [238, 166, 243],
   "Mokka A · 2016": [176, 129, 181],
   "Meriva B · 2011.5": [156, 130, 160],
@@ -248,6 +248,34 @@ const opelPlates: Record<string, [number, keyof typeof plateMethods]> = {
   "Frontera C · 03/2025": [161, "cover"],
   "KARL · 2019": [147, "two"],
 };
+// The front and rear mounts can differ even on the same car.
+// These pages include the PDF cover. Some procedures continue on the next page.
+const frontMounts: Record<
+  string,
+  { page: number; release?: string; park?: string; straight?: boolean }
+> = {
+  "Insignia B · 2020": { page: 259, release: t.opWLift },
+  "Combo E · 2019.75": { page: 234, park: t.verticalPark, straight: true },
+  "Vivaro B · 2019": { page: 186, park: t.opWPark },
+  "Movano B · 02/2017": { page: 196, release: t.opWTowards },
+  "Movano B · 2020": { page: 299, release: t.opWTowards },
+  "Antara · 2014.5": { page: 172, release: t.opWPress },
+  "Frontera C · 03/2025": { page: 159, park: t.verticalPark, straight: true },
+  "KARL · 2019": { page: 141, release: t.opWLever },
+};
+const rearMounts: Record<string, [number, release?: string]> = {
+  "Insignia B · 2020": [259, t.opWBody],
+  "Zafira Tourer C · 2014": [244],
+  "ADAM · 2018.5": [181],
+  "Meriva B · 2011.5": [160],
+  "Combo E · 2019.75": [234],
+  "Grandland X · 2018.75": [224],
+  "Vivaro B · 2019": [187, t.opWRearVan],
+  "Crossland X · 2018.5": [208],
+  "Crossland X · 2019.75": [191],
+  "Frontera C · 03/2025": [160],
+  "KARL · 2019": [141, t.opWDown],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -268,25 +296,45 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
       }),
     );
   list.push(add("inlet", air, inlet));
-  if (button) {
-    const [title, remove, fit] = care.push.text;
+  const front = frontMounts[label];
+  const frontPage = front?.page ?? button;
+  const [title, remove, fit] = care.push.text;
+  if (frontPage) {
     const [tools, compare, lift, lower] = care.wiperCommon.text;
+    const park =
+      front?.park ??
+      (edition?.model === "Grandland" || label === "Crossland X · 2019.75"
+        ? t.verticalPark
+        : undefined);
     list.push(
-      add("front", button, {
-        title,
+      add("front", frontPage, {
+        title: front?.release ? t.front : title,
         tools,
         category: care.push.category,
         steps: [
           compare,
-          ...(edition &&
-          (edition.model === "Grandland" ||
-            edition.label === "Crossland X · 2019.75")
-            ? [t.verticalPark]
-            : []),
-          lift,
-          remove,
-          fit,
+          ...(park ? [park] : []),
+          front ? t.hold : lift,
+          front?.release ?? remove,
+          front?.straight ? t.opWFit : fit,
           lower,
+        ],
+      }),
+    );
+  }
+  const rear = rearMounts[label];
+  if (rear) {
+    const [page, release] = rear;
+    list.push(
+      add("rear", page, {
+        title: t.rear,
+        tools: t.rearTool,
+        category: care.push.category,
+        steps: [
+          t.lift,
+          ...(release ? [t.arm, release] : [t.unclip]),
+          release === t.opWRearVan ? t.opWFit : fit,
+          t.lower,
         ],
       }),
     );

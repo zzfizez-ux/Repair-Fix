@@ -5956,5 +5956,59 @@
     "Branche la nouvelle douille avec son ampoule. Enfonce la douille dans le boîtier et referme le cache.",
     "Podłącz nową oprawkę z żarówką. Wciśnij oprawkę w obudowę i zamknij osłonę.",
     "Conectează soclul nou împreună cu becul. Apasă soclul în carcasă și închide capacul."
+  ],
+  "Hebe den Halteclip an und nimm das gelöste Blatt ab. Bei einer anderen Aufnahme stoppen.": [
+    "Lift the retaining clip and remove the released blade. Stop if the fitting differs.",
+    "Soulève le clip de retenue et retire le balai libéré. Arrête-toi si la fixation diffère.",
+    "Unieś zaczep i zdejmij zwolnione pióro. Jeśli mocowanie jest inne, przerwij pracę.",
+    "Ridică clema de fixare și scoate lamela eliberată. Oprește-te dacă prinderea diferă."
+  ],
+  "Drücke den Halteclip und ziehe das Blatt ab.": [
+    "Press the retaining clip and pull off the blade.",
+    "Appuie sur le clip de retenue et retire le balai.",
+    "Naciśnij zaczep i zsuń pióro.",
+    "Apasă clema de fixare și scoate lamela."
+  ],
+  "Drücke die Halteklammer zum Wischerarm und hänge das Blatt aus.": [
+    "Press the clip towards the wiper arm and unhook the blade.",
+    "Pousse le clip vers le bras et décroche le balai.",
+    "Dociśnij zaczep w stronę ramienia wycieraczki i odepnij pióro.",
+    "Apasă clema spre brațul ștergătorului și desprinde lamela."
+  ],
+  "Drücke den Entriegelungshebel und nimm das Blatt ab.": [
+    "Press the release lever and remove the blade.",
+    "Appuie sur le levier de déverrouillage et retire le balai.",
+    "Naciśnij dźwignię zwalniającą i zdejmij pióro.",
+    "Apasă maneta de eliberare și scoate lamela."
+  ],
+  "Setze das passende neue Blatt am Arm an. Drücke es bis zum Einrasten ein und prüfe den Halt.": [
+    "Position the matching new blade on the arm. Press it into place until it clicks and check that it is secure.",
+    "Pose le balai neuf compatible sur le bras. Appuie jusqu’au clic et vérifie la fixation.",
+    "Przyłóż pasujące nowe pióro do ramienia. Dociśnij do zatrzaśnięcia i sprawdź mocowanie.",
+    "Așază lamela nouă compatibilă pe braț. Apasă până se fixează și verifică prinderea."
+  ],
+  "Falls eine Wartungsposition vorhanden ist, schalte bei aufliegenden Wischern die Zündung ein und bewege den Hebel ganz nach unten. Warte, bis die Arme mit Abstand zur Haube stehen. Schalte die Zündung wieder aus. Bei zu wenig Platz stoppen.": [
+    "If equipped with a service position, leave the blades on the glass, switch on the ignition and move the stalk fully down. Wait until the arms stop clear of the bonnet. Switch off the ignition. Stop if clearance is insufficient.",
+    "Si une position de maintenance existe, laisse les balais sur le pare-brise, mets le contact et abaisse le commodo à fond. Attends que les bras s’arrêtent à distance du capot. Coupe le contact. Arrête-toi si la place manque.",
+    "Jeśli jest pozycja serwisowa, pozostaw pióra na szybie, włącz zapłon i przesuń dźwignię do końca w dół. Poczekaj, aż ramiona zatrzymają się z dala od maski. Wyłącz zapłon. Przerwij, jeśli brakuje miejsca.",
+    "Dacă există poziție de service, lasă lamelele pe parbriz, pune contactul și coboară maneta până la capăt. Așteaptă ca brațele să se oprească la distanță de capotă. Oprește contactul. Dacă spațiul este insuficient, oprește-te."
+  ],
+  "Drücke die Halterungen zusammen und hebe das Blatt zum Abnehmen an.": [
+    "Squeeze the retainers together and lift the blade off.",
+    "Pince les attaches et soulève le balai pour le retirer.",
+    "Ściśnij uchwyty i unieś pióro, aby je zdjąć.",
+    "Strânge clemele și ridică lamela pentru a o scoate."
+  ],
+  "Halte das Blatt leicht schräg zum Arm und drücke es nach unten, bis es sich löst.": [
+    "Hold the blade at a slight angle to the arm and press it down until it releases.",
+    "Incline légèrement le balai par rapport au bras et pousse-le vers le bas pour le libérer.",
+    "Ustaw pióro pod niewielkim kątem do ramienia i naciśnij w dół, aż się wypnie.",
+    "Înclină ușor lamela față de braț și apasă în jos până se desprinde."
+  ],
+  "Beim Grand Sport drückst du die Taste und nimmst das Blatt ab. Beim Sports Tourer und Country Tourer löst du das Blatt wie auf der nächsten Handbuchseite gezeigt. Bei unklarer Karosserie oder Aufnahme stoppen.": [
+    "On the Grand Sport, press the button and remove the blade. On the Sports Tourer and Country Tourer, release the blade as shown on the next manual page. Stop if unsure of the body style or fitting.",
+    "Sur la Grand Sport, appuie sur le bouton et retire le balai. Sur les Sports Tourer et Country Tourer, déclipse le balai comme indiqué à la page suivante du manuel. En cas de doute sur la carrosserie ou la fixation, arrête-toi.",
+    "W Grand Sport naciśnij przycisk i zdejmij pióro. W Sports Tourer i Country Tourer odepnij pióro zgodnie z ilustracją na następnej stronie instrukcji. Jeśli nie masz pewności co do nadwozia lub mocowania, przerwij pracę.",
+    "La Grand Sport, apasă butonul și scoate lamela. La Sports Tourer și Country Tourer, eliberează lamela conform imaginii de pe pagina următoare din manual. Oprește-te dacă ai dubii privind caroseria sau prinderea."
   ]
 }

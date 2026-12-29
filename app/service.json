@@ -345,5 +345,14 @@
   "opLtUnit": "Kennzeichenleuchte · Fassung mit Lampe wechseln",
   "opLtUnitTool": "Passende Fassung mit Lampe · Schraubendreher · Handschuhe",
   "opLtUnplug": "Senke die Fassung ab, ohne am Kabel zu ziehen. Löse die Rastnase und trenne die Fassung vom Stecker.",
-  "opLtConnect": "Schließe die neue Fassung samt Lampe an den Stecker an. Drücke die Fassung ins Gehäuse und schließe die Abdeckung."
+  "opLtConnect": "Schließe die neue Fassung samt Lampe an den Stecker an. Drücke die Fassung ins Gehäuse und schließe die Abdeckung.",
+  "opWLift": "Hebe den Halteclip an und nimm das gelöste Blatt ab. Bei einer anderen Aufnahme stoppen.",
+  "opWPress": "Drücke den Halteclip und ziehe das Blatt ab.",
+  "opWTowards": "Drücke die Halteklammer zum Wischerarm und hänge das Blatt aus.",
+  "opWLever": "Drücke den Entriegelungshebel und nimm das Blatt ab.",
+  "opWFit": "Setze das passende neue Blatt am Arm an. Drücke es bis zum Einrasten ein und prüfe den Halt.",
+  "opWPark": "Falls eine Wartungsposition vorhanden ist, schalte bei aufliegenden Wischern die Zündung ein und bewege den Hebel ganz nach unten. Warte, bis die Arme mit Abstand zur Haube stehen. Schalte die Zündung wieder aus. Bei zu wenig Platz stoppen.",
+  "opWRearVan": "Drücke die Halterungen zusammen und hebe das Blatt zum Abnehmen an.",
+  "opWDown": "Halte das Blatt leicht schräg zum Arm und drücke es nach unten, bis es sich löst.",
+  "opWBody": "Beim Grand Sport drückst du die Taste und nimmst das Blatt ab. Beim Sports Tourer und Country Tourer löst du das Blatt wie auf der nächsten Handbuchseite gezeigt. Bei unklarer Karosserie oder Aufnahme stoppen."
 }

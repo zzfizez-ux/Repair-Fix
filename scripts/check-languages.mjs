@@ -403,6 +403,48 @@ for (const [model, year] of [
   ["Crossland", 2019],
 ])
   assert.equal(byJob("Opel", model, String(year), "", "lamp"), undefined);
+for (const [model, year, front, rear, word] of [
+  ["Insignia", 2020, 259, 259, "Halteclip an"],
+  ["Zafira", 2014, 243, 244, "Taste"],
+  ["Adam", 2018, 181, 181, "Taste"],
+  ["Meriva", 2011, 160, 160, "Taste"],
+  ["Combo", 2019, 234, 234, "senkrecht"],
+  ["Grandland", 2018, 224, 224, "senkrecht"],
+  ["Vivaro", 2019, 186, 187, "Wartungsposition"],
+  ["Crossland", 2018, 207, 208, "Taste"],
+  ["Crossland", 2019, 191, 191, "senkrecht"],
+  ["Frontera", 2025, 159, 160, "senkrecht"],
+  ["Karl", 2019, 141, 141, "Entriegelungshebel"],
+  ["Movano", 2017, 196, null, "zum Wischerarm"],
+  ["Movano", 2020, 299, null, "zum Wischerarm"],
+  ["Antara", 2014, 172, null, "Halteclip"],
+]) {
+  const get = (id) => byJob("Opel", model, String(year), "", id);
+  const f = get("front"),
+    r = get("rear");
+  assert(
+    f.source.endsWith("#page=" + front) && f.steps.join(" ").includes(word),
+    model,
+  );
+  if (model === "Insignia") {
+    assert(!f.title.includes("Taste") && !f.steps.join(" ").includes("Taste"));
+    assert(r.steps.join(" ").includes("Country Tourer"));
+  }
+  if (rear)
+    assert(
+      r.source.endsWith("#page=" + rear) &&
+        r.steps.join(" ").includes("nasser Scheibe"),
+      model,
+    );
+  else assert.equal(r, undefined);
+}
+for (const [model, year] of [
+  ["Mokka", 2016],
+  ["Agila", 2011],
+  ["Agila", 2012],
+  ["Cascada", 2017],
+])
+  assert.equal(byJob("Opel", model, String(year), "", "rear"), undefined);
 assert.match(
   byJob("Opel", "Vivaro", "2019", "", "stick").steps[0],
   /zehn Minuten/,
@@ -735,7 +777,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 102,
+  Opel: 120,
   Volkswagen: 95,
 });
 for (const [brand, model, year, engine] of [
