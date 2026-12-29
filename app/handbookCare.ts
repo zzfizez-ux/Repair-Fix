@@ -223,6 +223,31 @@ export const opelBooks: OpelBook[] = [
     air: 98,
   },
 ];
+// PDF indices include the cover. Match the exact edition before sharing a mounting method.
+const plateMethods = {
+  cover: [t.opLtCover, t.opLtStraight, t.opLtRefit],
+  springCover: [t.opLtSpring, t.opLtStraight, t.opLtRefit],
+  bumper: [t.lampOut, t.lampSwap, t.lampIn],
+  holder: [t.opLtTwist, t.opLtStraight, t.opLtReturn],
+  assembly: [t.opLtSpring, t.opLtUnplug, t.opLtConnect],
+  two: [t.opLtTwo, t.atSwap, t.atScrews],
+  four: [t.opLtFour, t.atSwap, t.opLtCloseFour],
+  clip: [t.opLtRight, t.opLtClip, t.opLtLeft],
+};
+const opelPlates: Record<string, [number, keyof typeof plateMethods]> = {
+  "Zafira Tourer C · 2014": [252, "springCover"],
+  "ADAM · 2018.5": [190, "bumper"],
+  "Meriva B · 2011.5": [169, "assembly"],
+  "Combo E · 2019.75": [242, "cover"],
+  "Ampera · 2012.5": [154, "clip"],
+  "Ampera · 2014": [170, "clip"],
+  "Antara · 2014.5": [177, "four"],
+  "Agila B · 2011": [106, "holder"],
+  "Agila B · 2012.5": [107, "holder"],
+  "Cascada · 2017": [214, "bumper"],
+  "Frontera C · 03/2025": [161, "cover"],
+  "KARL · 2019": [147, "two"],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -263,6 +288,24 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
           fit,
           lower,
         ],
+      }),
+    );
+  }
+  const plate = opelPlates[label];
+  if (plate) {
+    const [page, method] = plate;
+    const tools =
+      method === "assembly"
+        ? t.opLtUnitTool
+        : method === "holder" || method === "clip"
+          ? t.opLtTools
+          : t.atTools;
+    list.push(
+      add("lamp", page, {
+        title: method === "assembly" ? t.opLtUnit : t.lamp,
+        category: "Elektrik",
+        tools,
+        steps: [t.plateSafe, ...plateMethods[method], t.ftTest],
       }),
     );
   }

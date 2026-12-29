@@ -328,5 +328,22 @@
   "gtMap": "Vergleiche die Tabellen für den Beifahrerfußraum und den Motorraum.",
   "brAero": "Nur für die abgebildeten Aerowischer mit Entriegelungstaste. Bei einem Haken oder einer anderen Aufnahme stoppen.",
   "brTilt": "Halte die Entriegelung gedrückt. Neige das Blatt zum Arm (A) und ziehe es gleichzeitig in Pfeilrichtung (B) ab. Halte das passende neue Blatt ebenso geneigt und schiebe es entgegen Pfeil B ein, bis es einrastet.",
-  "brBack": "Klappe den Schlüsselbart aus. Nimm den rückseitigen Deckel in Pfeilrichtung ab (1). Entnimm die Zelle wie in Bild 2 gezeigt."
+  "brBack": "Klappe den Schlüsselbart aus. Nimm den rückseitigen Deckel in Pfeilrichtung ab (1). Entnimm die Zelle wie in Bild 2 gezeigt.",
+  "opLtTools": "Typgleiche Glühlampe · saubere Handschuhe",
+  "opLtCover": "Setze den Schraubendreher in die Aussparung und nimm die Abdeckung vorsichtig ab.",
+  "opLtSpring": "Drücke die Feder mit dem Schraubendreher durch die Aussparung zur Seite. Nimm die Abdeckung ab.",
+  "opLtStraight": "Ziehe die Glühlampe gerade aus der Fassung. Drücke die passende neue Lampe mit sauberen Handschuhen hinein.",
+  "opLtRefit": "Setze die Abdeckung wieder ein und drücke sie fest.",
+  "opLtTwist": "Drehe den Lampenträger wie abgebildet und ziehe ihn vom Fahrzeug weg.",
+  "opLtReturn": "Setze den Lampenträger in seiner ursprünglichen Lage wieder ein.",
+  "opLtTwo": "Entferne beide Schrauben und senke das Gehäuse ab. Ziehe dabei nie am Kabel.",
+  "opLtFour": "Löse die vier markierten Schrauben. Nimm die Leuchtenabdeckungen ab.",
+  "opLtCloseFour": "Prüfe den Halt der Fassung. Befestige die Abdeckungen wieder mit allen vier Schrauben.",
+  "opLtRight": "Drücke die Federklemme rechts an der Leuchte nach links. Ziehe die Leuchte nach unten und drehe die Fassung nach links heraus.",
+  "opLtClip": "Ziehe vorsichtig an der Klammer, während du die Glühlampe gerade herausziehst. Drücke die neue Lampe gerade hinein.",
+  "opLtLeft": "Verriegle die Fassung durch Drehen nach rechts. Setze zuerst die linke Seite der Leuchte ein und drücke dann die Seite mit der Federklemme an.",
+  "opLtUnit": "Kennzeichenleuchte · Fassung mit Lampe wechseln",
+  "opLtUnitTool": "Passende Fassung mit Lampe · Schraubendreher · Handschuhe",
+  "opLtUnplug": "Senke die Fassung ab, ohne am Kabel zu ziehen. Löse die Rastnase und trenne die Fassung vom Stecker.",
+  "opLtConnect": "Schließe die neue Fassung samt Lampe an den Stecker an. Drücke die Fassung ins Gehäuse und schließe die Abdeckung."
 }

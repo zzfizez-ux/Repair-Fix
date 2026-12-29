@@ -1,9 +1,9 @@
-const key = "repair-fix-pages-4c96217b8f65";
+const key = "repair-fix-pages-c8787c48f66b";
 const base = self.registration.scope;
 const assets = [
   "./",
-  "./pages.js?v=4c96217b8f65",
-  "./pages.css?v=4c96217b8f65",
+  "./pages.js?v=c8787c48f66b",
+  "./pages.css?v=c8787c48f66b",
   "./public/car.svg",
   "./public/parts.svg",
   "./public/fz2-2026.json",

@@ -217,7 +217,22 @@ for (const brand of core) {
                   "svc-inlet",
                   ...((brand === "Smart" && model === "fortwo") ||
                   (brand === "Opel" &&
-                    ["Vectra", "Signum", "GT", "Tigra"].includes(model))
+                    [
+                      "Vectra",
+                      "Signum",
+                      "GT",
+                      "Tigra",
+                      "Adam",
+                      "Agila",
+                      "Antara",
+                      "Ampera",
+                      "Cascada",
+                      "Combo",
+                      "Frontera",
+                      "Karl",
+                      "Meriva",
+                      "Zafira",
+                    ].includes(model))
                     ? ["svc-lamp"]
                     : []),
                 ].includes(row.id),
@@ -355,6 +370,39 @@ const byJob = (brand, model, year, engine, id) =>
   profilesFor({ brand, model, year, engine })
     .flatMap((p) => p.guides)
     .find((g) => g.id === "svc-" + id);
+for (const [model, year, page, detail] of [
+  ["Zafira", 2014, 252, "Feder"],
+  ["Adam", 2018, 190, "Stoßfänger"],
+  ["Meriva", 2011, 169, "neue Fassung"],
+  ["Combo", 2019, 242, "Aussparung"],
+  ["Ampera", 2012, 154, "linke Seite"],
+  ["Ampera", 2014, 170, "linke Seite"],
+  ["Antara", 2014, 177, "vier Schrauben"],
+  ["Agila", 2011, 106, "Lampenträger"],
+  ["Agila", 2012, 107, "Lampenträger"],
+  ["Cascada", 2017, 214, "Stoßfänger"],
+  ["Frontera", 2025, 161, "Aussparung"],
+  ["Karl", 2019, 147, "beide Schrauben"],
+]) {
+  const lamp = byJob("Opel", model, String(year), "", "lamp");
+  assert(lamp.source.endsWith("#page=" + page), model);
+  assert(
+    lamp.steps[0].includes("LED") && lamp.steps.join(" ").includes(detail),
+    model,
+  );
+  assert.equal(
+    lamp.tools.includes("Schraubendreher"),
+    !["Ampera", "Agila"].includes(model),
+  );
+  assert.equal(lamp.title.includes("Fassung"), model === "Meriva");
+}
+for (const [model, year] of [
+  ["Insignia", 2020],
+  ["Grandland", 2018],
+  ["Crossland", 2018],
+  ["Crossland", 2019],
+])
+  assert.equal(byJob("Opel", model, String(year), "", "lamp"), undefined);
 assert.match(
   byJob("Opel", "Vivaro", "2019", "", "stick").steps[0],
   /zehn Minuten/,
@@ -687,7 +735,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 90,
+  Opel: 102,
   Volkswagen: 95,
 });
 for (const [brand, model, year, engine] of [
