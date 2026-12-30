@@ -487,5 +487,19 @@
   "ftWashTab": "Bei unklarer Zuordnung stoppen. Hebe den Deckel des Waschbehälters an der Lasche an. Halte Abstand zu Lüfter, Wischerantrieb und Hochvoltteilen.",
   "ftWashFill": "Fülle die Mischung langsam nach, ohne etwas zu verschütten. Drücke den Deckel wieder fest auf.",
   "ftWashSpout": "Falls vorhanden, ziehe den Füllstutzen bis zum Anschlag heraus. Fülle die Mischung ohne Verschütten nach. Schiebe den Stutzen wieder ganz hinein. Drücke den Deckel auf, bis er einrastet.",
-  "ftWashClose": "Montiere und verriegele die Serviceklappe nach Handbuch. Prüfe vor der Fahrt, dass sie fest sitzt. Bei loser Klappe nicht fahren."
+  "ftWashClose": "Montiere und verriegele die Serviceklappe nach Handbuch. Prüfe vor der Fahrt, dass sie fest sitzt. Bei loser Klappe nicht fahren.",
+  "opWindow": "Elektrische Fensterheber neu anlernen",
+  "opWindowTools": "Fensterheberschalter an der Tür · kein Werkzeug",
+  "opWindowScope": "Nur wenn die Fensterautomatik nach einem Stromausfall ausfällt und die Scheibe frei läuft. Prüfe Ausstattung und Schalter am Handbuchbild. Klemme die Batterie dafür nicht ab.",
+  "opWindowSafe": "Parke sicher. Halte Kinder fern und alle Fensteröffnungen frei. Beobachte die Scheibe ständig. Verlass dich nicht auf den Einklemmschutz. Bei Widerstand sofort loslassen und abbrechen.",
+  "opWindowStart": "Schließe alle Türen und schalte dann die Zündung ein.",
+  "opWindowAmp": "Schließe alle Türen bei eingeschalteter Zündung.",
+  "opWindowUp": "Ziehe den Schalter, bis die Scheibe ganz geschlossen ist. Halte ihn danach noch 2 Sekunden gezogen.",
+  "opWindowDown": "Drücke den Schalter, bis die Scheibe ganz offen ist. Halte ihn danach noch 2 Sekunden gedrückt.",
+  "opWindowFive": "Ziehe den Schalter bis zum vollständigen Schließen der Scheibe und halte ihn danach noch 5 Sekunden gezogen.",
+  "opWindowOne": "Drücke den Schalter bis zum vollständigen Öffnen der Scheibe und halte ihn danach noch 1 Sekunde gedrückt.",
+  "opWindowRoof": "Das Verdeck muss vollständig geschlossen sein. Beginne mit den hinteren Fenstern und bediene jedes Fenster einzeln.",
+  "opWindowNotch": "Ziehe den Schalter bis zur zweiten Rastung. Sobald die Scheibe anfängt zu schließen, halte ihn noch 4 Sekunden gezogen.",
+  "opWindowAuto": "Drücke den Schalter bis zur zweiten Rastung, bis die Scheibe beginnt, sich automatisch zu öffnen.",
+  "opWindowEnd": "Wiederhole die Schalterfolge für jedes weitere Fenster mit Automatik. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber in der Werkstatt prüfen."
 }

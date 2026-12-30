@@ -6808,5 +6808,89 @@
     "Remontez et verrouillez le panneau selon le manuel. Vérifiez sa fixation avant de partir. Ne roulez pas si le panneau est mal fixé.",
     "Zamontuj i zablokuj pokrywę zgodnie z instrukcją. Sprawdź mocowanie przed jazdą. Nie jedź z luźną pokrywą.",
     "Montează și blochează capacul de service conform manualului. Verifică fixarea înainte de plecare. Nu conduce dacă este slăbit."
+  ],
+  "Elektrische Fensterheber neu anlernen": [
+    "Relearn the power window positions",
+    "Réinitialiser les lève-vitres électriques",
+    "Ponowne programowanie szyb elektrycznych",
+    "Reinițializarea geamurilor electrice"
+  ],
+  "Fensterheberschalter an der Tür · kein Werkzeug": [
+    "Door window switch · no tools",
+    "Commande de vitre sur la porte · aucun outil",
+    "Przełącznik szyby na drzwiach · bez narzędzi",
+    "Comutatorul geamului de pe ușă · fără unelte"
+  ],
+  "Nur wenn die Fensterautomatik nach einem Stromausfall ausfällt und die Scheibe frei läuft. Prüfe Ausstattung und Schalter am Handbuchbild. Klemme die Batterie dafür nicht ab.": [
+    "Use only if one-touch operation fails after power loss and the glass moves freely. Match the equipment and switch to the manual illustration. Do not disconnect the battery for this.",
+    "Uniquement si le mode automatique ne fonctionne plus après une coupure de courant et que la vitre coulisse librement. Comparez l’équipement et la commande à l’illustration du manuel. Ne débranchez pas la batterie.",
+    "Tylko gdy po utracie zasilania nie działa tryb automatyczny, a szyba przesuwa się swobodnie. Porównaj wyposażenie i przełącznik z rysunkiem w instrukcji. Nie odłączaj w tym celu akumulatora.",
+    "Doar dacă funcția automată nu mai merge după întreruperea alimentării, iar geamul se mișcă liber. Compară echiparea și comutatorul cu imaginea din manual. Nu deconecta bateria pentru această operație."
+  ],
+  "Parke sicher. Halte Kinder fern und alle Fensteröffnungen frei. Beobachte die Scheibe ständig. Verlass dich nicht auf den Einklemmschutz. Bei Widerstand sofort loslassen und abbrechen.": [
+    "Park safely. Keep children away and all window openings clear. Watch the glass throughout. Do not rely on pinch protection. If you feel resistance, release the switch immediately and stop.",
+    "Stationnez en sécurité. Éloignez les enfants et dégagez toutes les ouvertures. Surveillez la vitre en permanence. Ne comptez pas sur l’antipincement. En cas de résistance, relâchez immédiatement la commande et arrêtez.",
+    "Zaparkuj bezpiecznie. Trzymaj dzieci z dala od szyb i usuń przeszkody z otworów okiennych. Stale obserwuj szybę. Nie polegaj na ochronie przed przycięciem. W razie oporu natychmiast puść przełącznik i przerwij pracę.",
+    "Parchează în siguranță. Ține copiii la distanță și lasă libere toate deschiderile geamurilor. Urmărește permanent geamul. Nu te baza pe protecția la prindere. La orice rezistență eliberează imediat comutatorul și oprește procedura."
+  ],
+  "Schließe alle Türen und schalte dann die Zündung ein.": [
+    "Close all doors, then switch on the ignition.",
+    "Fermez toutes les portes, puis mettez le contact.",
+    "Zamknij wszystkie drzwi, a następnie włącz zapłon.",
+    "Închide toate ușile, apoi pune contactul."
+  ],
+  "Schließe alle Türen bei eingeschalteter Zündung.": [
+    "Close all doors with the ignition on.",
+    "Fermez toutes les portes avec le contact mis.",
+    "Przy włączonym zapłonie zamknij wszystkie drzwi.",
+    "Închide toate ușile cu contactul pus."
+  ],
+  "Ziehe den Schalter, bis die Scheibe ganz geschlossen ist. Halte ihn danach noch 2 Sekunden gezogen.": [
+    "Pull the switch until the window is fully closed. Keep pulling for another 2 seconds.",
+    "Tirez la commande jusqu’à la fermeture complète de la vitre. Maintenez-la tirée encore 2 secondes.",
+    "Pociągnij przełącznik do całkowitego zamknięcia szyby. Przytrzymaj go jeszcze przez 2 sekundy.",
+    "Trage comutatorul până când geamul se închide complet. Menține-l tras încă 2 secunde."
+  ],
+  "Drücke den Schalter, bis die Scheibe ganz offen ist. Halte ihn danach noch 2 Sekunden gedrückt.": [
+    "Press the switch until the window is fully open. Keep it pressed for another 2 seconds.",
+    "Appuyez sur la commande jusqu’à l’ouverture complète de la vitre. Maintenez-la enfoncée encore 2 secondes.",
+    "Naciśnij przełącznik do całkowitego otwarcia szyby. Przytrzymaj go jeszcze przez 2 sekundy.",
+    "Apasă comutatorul până când geamul se deschide complet. Menține-l apăsat încă 2 secunde."
+  ],
+  "Ziehe den Schalter bis zum vollständigen Schließen der Scheibe und halte ihn danach noch 5 Sekunden gezogen.": [
+    "Pull the switch until the window closes fully, then keep pulling for another 5 seconds.",
+    "Tirez la commande jusqu’à la fermeture complète de la vitre, puis maintenez-la tirée encore 5 secondes.",
+    "Pociągnij przełącznik do całkowitego zamknięcia szyby i przytrzymaj go jeszcze przez 5 sekund.",
+    "Trage comutatorul până la închiderea completă a geamului și menține-l tras încă 5 secunde."
+  ],
+  "Drücke den Schalter bis zum vollständigen Öffnen der Scheibe und halte ihn danach noch 1 Sekunde gedrückt.": [
+    "Press the switch until the window opens fully, then keep it pressed for 1 more second.",
+    "Appuyez sur la commande jusqu’à l’ouverture complète de la vitre, puis maintenez-la enfoncée encore 1 seconde.",
+    "Naciśnij przełącznik do całkowitego otwarcia szyby i przytrzymaj go jeszcze przez 1 sekundę.",
+    "Apasă comutatorul până la deschiderea completă a geamului și menține-l apăsat încă 1 secundă."
+  ],
+  "Das Verdeck muss vollständig geschlossen sein. Beginne mit den hinteren Fenstern und bediene jedes Fenster einzeln.": [
+    "The soft top must be fully closed. Start with the rear windows and operate one window at a time.",
+    "La capote doit être entièrement fermée. Commencez par les vitres arrière et actionnez une seule vitre à la fois.",
+    "Dach musi być całkowicie zamknięty. Zacznij od tylnych szyb i obsługuj każdą szybę osobno.",
+    "Plafonul decapotabil trebuie să fie complet închis. Începe cu geamurile din spate și acționează fiecare geam separat."
+  ],
+  "Ziehe den Schalter bis zur zweiten Rastung. Sobald die Scheibe anfängt zu schließen, halte ihn noch 4 Sekunden gezogen.": [
+    "Pull the switch to the second detent. As soon as the window starts closing, keep pulling for another 4 seconds.",
+    "Tirez la commande jusqu’au deuxième cran. Dès que la vitre commence à se fermer, maintenez la commande tirée encore 4 secondes.",
+    "Pociągnij przełącznik do drugiego położenia. Gdy szyba zacznie się zamykać, przytrzymaj go jeszcze przez 4 sekundy.",
+    "Trage comutatorul până la a doua treaptă. Din momentul în care geamul începe să se închidă, menține comutatorul tras încă 4 secunde."
+  ],
+  "Drücke den Schalter bis zur zweiten Rastung, bis die Scheibe beginnt, sich automatisch zu öffnen.": [
+    "Press the switch to the second detent until the window starts opening automatically.",
+    "Appuyez sur la commande jusqu’au deuxième cran et attendez que la vitre commence à s’ouvrir automatiquement.",
+    "Naciśnij przełącznik do drugiego położenia, aż szyba zacznie się automatycznie otwierać.",
+    "Apasă comutatorul până la a doua treaptă, până când geamul începe să se deschidă automat."
+  ],
+  "Wiederhole die Schalterfolge für jedes weitere Fenster mit Automatik. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber in der Werkstatt prüfen.": [
+    "Repeat the switch sequence for each remaining one-touch window. Then turn off the ignition. If the fault persists, have a workshop check the window mechanism.",
+    "Répétez la séquence pour chaque autre vitre à commande automatique. Coupez ensuite le contact. Si le défaut persiste, faites contrôler le lève-vitre en atelier.",
+    "Powtórz sekwencję dla każdej pozostałej szyby z trybem automatycznym. Następnie wyłącz zapłon. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu w warsztacie.",
+    "Repetă secvența pentru fiecare dintre celelalte geamuri cu funcție automată. Apoi ia contactul. Dacă problema persistă, cere verificarea mecanismului la un service."
   ]
 }

@@ -498,6 +498,40 @@ const washerPages: Record<string, [page: number, warning?: string]> = {
   "Zafira Tourer C · 2014": [240],
 };
 
+// Only normal relearning after power loss. Never override pinch protection.
+const windowSteps = {
+  close: [t.opWindowStart, t.opWindowUp],
+  both: [t.opWindowStart, t.opWindowUp, t.opWindowDown],
+  ampera: [t.opWindowAmp, t.opWindowUp],
+  corsa: [t.opWindowStart, t.opWindowFive, t.opWindowOne],
+  cascada: [t.opWindowRoof, t.opWindowStart, t.opWindowNotch, t.opWindowAuto],
+};
+const windowPages: Record<
+  string,
+  [page: number, method: keyof typeof windowSteps]
+> = {
+  "ADAM · 2018.5": [33, "close"],
+  "Ampera · 2012.5": [36, "ampera"],
+  "Ampera · 2014": [39, "ampera"],
+  "Astra K · 2017.5": [47, "both"],
+  "Astra K · 2018.5": [46, "both"],
+  "Astra K · 2019": [46, "both"],
+  "Astra K · 2019.5": [46, "both"],
+  "Cascada · 2017": [37, "cascada"],
+  "Combo E · 2019.75": [46, "both"],
+  "Corsa E · 2017.5": [34, "corsa"],
+  "Corsa E · 2019": [32, "corsa"],
+  "Crossland X · 2018.5": [40, "both"],
+  "Crossland X · 2019.75": [41, "both"],
+  "Frontera C · 03/2025": [18, "both"],
+  "Grandland X · 2018.75": [45, "both"],
+  "Insignia B · 2020": [47, "both"],
+  "KARL · 2019": [32, "close"],
+  "Meriva B · 2011.5": [32, "close"],
+  "Mokka A · 2016": [34, "close"],
+  "Zafira Tourer C · 2014": [36, "close"],
+};
+
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -631,6 +665,23 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
         category: "Elektrik",
         tools: t.opRoomTools,
         steps: [t.ftRoomSafe, t.opRoomMatch, ...work, t.ftRoomTest],
+      }),
+    );
+  }
+  const windowJob = windowPages[label];
+  if (windowJob) {
+    const [page, method] = windowJob;
+    list.push(
+      add("op-window", page, {
+        title: t.opWindow,
+        category: "Elektrik",
+        tools: t.opWindowTools,
+        steps: [
+          t.opWindowScope,
+          t.opWindowSafe,
+          ...windowSteps[method],
+          t.opWindowEnd,
+        ],
       }),
     );
   }

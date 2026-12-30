@@ -237,6 +237,7 @@ for (const brand of core) {
                         "svc-op-line",
                         "svc-op-mini",
                         "svc-op-wash",
+                        "svc-op-window",
                         "svc-oil",
                       ]
                     : []),
@@ -410,7 +411,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 12 : 11,
+          repeaterPage ? 13 : 12,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -458,6 +459,31 @@ for (const g of lights) {
       g.variant.startsWith("Agila"),
     );
   }
+}
+const windowGuides = allCare.filter((g) => g.id === "svc-op-window");
+assert.equal(windowGuides.length, 20);
+assert.equal(new Set(windowGuides.map((g) => g.variant)).size, 20);
+for (const g of windowGuides) {
+  const text = g.steps.join(" ");
+  assert.match(text, /Einklemmschutz/);
+  assert.match(g.tools, /kein Werkzeug/);
+  const times = [...text.matchAll(/(\d+) Sekunde/g)].map((m) => Number(m[1]));
+  assert.deepEqual(
+    times,
+    g.variant.startsWith("Corsa")
+      ? [5, 1]
+      : g.variant.startsWith("Cascada")
+        ? [4]
+        : /^(Astra|Combo|Crossland|Frontera|Grandland|Insignia)/.test(g.variant)
+          ? [2, 2]
+          : [2],
+  );
+  assert.equal(text.includes("Verdeck"), g.variant.startsWith("Cascada"));
+  assert.equal(
+    text.includes("bei eingeschalteter Zündung"),
+    g.variant.startsWith("Ampera"),
+  );
+  assert.doesNotMatch(g.variant, /Antara|Agila|Movano|Vivaro/);
 }
 const washerGuides = allCare.filter((g) => g.id === "svc-op-wash");
 assert.equal(washerGuides.length, 26);
@@ -1112,7 +1138,7 @@ assert.deepEqual(expansion, {
   Smart: 47,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 202,
+  Opel: 216,
   Volkswagen: 178,
 });
 for (const [brand, model, year, engine] of [
