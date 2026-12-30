@@ -6412,5 +6412,95 @@
     "Si rien ne s’affiche, consulte le plan d’entretien. L’absence de message ne garantit pas que la révision peut attendre.",
     "Jeśli nie ma wskazania, sprawdź harmonogram obsługi. Brak komunikatu nie oznacza, że przegląd może poczekać.",
     "Dacă nu apare o valoare, verifică planul de întreținere. Lipsa mesajului nu înseamnă că revizia mai poate aștepta."
+  ],
+  "Innenleuchte · Glühlampe wechseln": [
+    "Interior light · replace bulb",
+    "Plafonnier · remplacer l’ampoule",
+    "Lampka sufitowa · wymiana żarówki",
+    "Plafonieră · înlocuirea becului"
+  ],
+  "12 V / 10 W · flaches Hebelwerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch": [
+    "12 V / 10 W · flat trim tool · safety glasses · gloves · lint-free cloth",
+    "12 V / 10 W · levier plat · lunettes de protection · gants · chiffon non pelucheux",
+    "12 V / 10 W · płaski podważak · okulary ochronne · rękawice · niestrzępiąca się ściereczka",
+    "12 V / 10 W · levier plat · ochelari de protecție · mănuși · lavetă fără scame"
+  ],
+  "WY5W · geeignetes Lösewerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch": [
+    "WY5W · suitable removal tool · safety glasses · gloves · lint-free cloth",
+    "WY5W · outil de dépose adapté · lunettes de protection · gants · chiffon non pelucheux",
+    "WY5W · odpowiedni przyrząd do demontażu · okulary ochronne · rękawice · niestrzępiąca się ściereczka",
+    "WY5W · unealtă de demontare adecvată · ochelari de protecție · mănuși · lavetă fără scame"
+  ],
+  "Parke sicher. Schalte Antrieb, Zündung und Innenlicht samt Türautomatik aus. Lass die Leuchte abkühlen. Bei LED oder anderer Bauform stoppen.": [
+    "Park securely. Switch off the drive system, ignition and interior light, including automatic door activation. Let the light cool. Stop for LEDs or a different design.",
+    "Gare-toi en sécurité. Coupe la propulsion, le contact et le plafonnier, y compris l’allumage automatique à l’ouverture des portes. Laisse refroidir. Arrête en cas de LED ou de montage différent.",
+    "Zaparkuj bezpiecznie. Wyłącz napęd, zapłon i oświetlenie wnętrza wraz z automatycznym włączaniem po otwarciu drzwi. Poczekaj na ostygnięcie lampki. Przerwij przy LED lub innej konstrukcji.",
+    "Parchează în siguranță. Oprește propulsia, contactul și plafoniera, inclusiv aprinderea automată la deschiderea ușilor. Lasă lampa să se răcească. Oprește-te la LED sau alt tip de montaj."
+  ],
+  "Trage Schutzbrille und Handschuhe. Fasse die Lampe mit einem sauberen, trockenen, fusselfreien Tuch an. Ziehe nie am Kabel.": [
+    "Wear safety glasses and gloves. Handle the bulb with a clean, dry, lint-free cloth. Never pull on the wire.",
+    "Porte des lunettes de protection et des gants. Manipule l’ampoule avec un chiffon propre, sec et non pelucheux. Ne tire pas sur le fil.",
+    "Załóż okulary ochronne i rękawice. Chwytaj żarówkę przez czystą, suchą, niestrzępiącą się ściereczkę. Nie ciągnij za przewód.",
+    "Poartă ochelari de protecție și mănuși. Manipulează becul cu o lavetă curată, uscată, fără scame. Nu trage de cablu."
+  ],
+  "Hebe die Streuscheibe von der Beifahrerseite mit dem flachen Werkzeug vorsichtig ab. Trenne den Stecker an der Innenleuchte.": [
+    "Gently pry the lens off from the passenger side with the flat tool. Unplug the connector at the interior light.",
+    "Avec le levier plat, dégage doucement le diffuseur côté passager. Débranche la fiche du plafonnier.",
+    "Ostrożnie podważ klosz płaskim narzędziem od strony pasażera. Odłącz wtyczkę lampki.",
+    "Desprinde ușor dispersorul dinspre pasager cu unealta plată. Deconectează mufa plafonierei."
+  ],
+  "Nimm die Lampe aus der Halterung und setze eine baugleiche mit 12 V / 10 W ein. Schließe den Stecker an. Setze die Streuscheibe links an und drücke rechts sanft bis zum hörbaren Einrasten.": [
+    "Remove the bulb from its holder and fit an identical 12 V / 10 W bulb. Reconnect the plug. Fit the left side of the lens first and gently press the right side until it clicks.",
+    "Retire l’ampoule du support et pose une ampoule identique de 12 V / 10 W. Rebranche la fiche. Engage le diffuseur à gauche et appuie doucement à droite jusqu’au déclic.",
+    "Wyjmij żarówkę z uchwytu i włóż identyczną 12 V / 10 W. Podłącz wtyczkę. Włóż klosz najpierw z lewej i delikatnie dociśnij z prawej do kliknięcia.",
+    "Scoate becul din suport și montează unul identic de 12 V / 10 W. Reconectează mufa. Introdu dispersorul în stânga și apasă ușor în dreapta până auzi un clic."
+  ],
+  "Löse die Streuscheibe der Innenleuchte vorsichtig mit dem flachen Werkzeug an der abgebildeten Stelle. Nimm die Lampe aus der Fassung.": [
+    "Gently release the interior light lens with the flat tool at the point shown. Remove the bulb from its holder.",
+    "Dégage doucement le diffuseur du plafonnier avec le levier plat au point indiqué. Retire l’ampoule du support.",
+    "Ostrożnie podważ klosz lampki płaskim narzędziem we wskazanym miejscu. Wyjmij żarówkę z oprawki.",
+    "Desprinde ușor dispersorul plafonierei cu unealta plată în punctul indicat. Scoate becul din soclu."
+  ],
+  "Setze mit sauberen Handschuhen eine baugleiche W5W ein. Berühre das Glas nicht mit bloßen Fingern. Bringe die Streuscheibe wieder an.": [
+    "With clean gloves, fit an identical W5W bulb. Keep bare fingers off the glass. Refit the lens.",
+    "Avec des gants propres, pose une ampoule W5W identique. Ne touche pas le verre à mains nues. Remonte le diffuseur.",
+    "W czystych rękawicach włóż identyczną żarówkę W5W. Nie dotykaj szkła gołymi palcami. Załóż klosz.",
+    "Cu mănuși curate, montează un bec W5W identic. Nu atinge sticla cu mâna goală. Montează dispersorul la loc."
+  ],
+  "Prüfe den festen Sitz und teste das Innenlicht. Bleibt es dunkel, lass die Leuchte prüfen.": [
+    "Check the fit and test the interior light. If it stays dark, have it inspected.",
+    "Vérifie la fixation et teste le plafonnier. S’il reste éteint, fais-le contrôler.",
+    "Sprawdź mocowanie i działanie lampki. Jeśli nie świeci, zleć jej sprawdzenie.",
+    "Verifică fixarea și testează plafoniera. Dacă nu se aprinde, cere verificarea ei."
+  ],
+  "Parke sicher. Schalte die Wischer aus und ziehe den Schlüssel in Stellung 0 ab. Öffne und sichere die vordere Serviceklappe nach dem Abschnitt „Service flap“. Halte Abstand zum Wischerantrieb.": [
+    "Park securely. Turn off the wipers and remove the key in position 0. Open and secure the front service flap as described under “Service flap”. Stay clear of the wiper mechanism.",
+    "Gare-toi en sécurité. Coupe les essuie-glaces et retire la clé en position 0. Ouvre et sécurise la trappe avant selon la rubrique « Service flap ». Reste à distance du mécanisme des essuie-glaces.",
+    "Zaparkuj bezpiecznie. Wyłącz wycieraczki i wyjmij kluczyk w pozycji 0. Otwórz i zabezpiecz przednią pokrywę serwisową zgodnie z rozdziałem „Service flap”. Trzymaj się z dala od napędu wycieraczek.",
+    "Parchează în siguranță. Oprește ștergătoarele și scoate cheia în poziția 0. Deschide și fixează capacul frontal conform secțiunii „Service flap”. Stai departe de mecanismul ștergătoarelor."
+  ],
+  "Öffne die Tür auf der betroffenen Seite. Drücke die Rastnase wie im Bild in Pfeilrichtung, bis das Blinkergehäuse ausrastet.": [
+    "Open the door on the affected side. Press the tab in the direction of the arrow shown until the indicator housing releases.",
+    "Ouvre la porte du côté concerné. Pousse la languette dans le sens de la flèche jusqu’à libérer le boîtier du clignotant.",
+    "Otwórz drzwi po odpowiedniej stronie. Naciśnij zaczep zgodnie ze strzałką na rysunku, aż obudowa kierunkowskazu się zwolni.",
+    "Deschide ușa de pe partea respectivă. Apasă clema în sensul săgeții din imagine până se eliberează carcasa semnalizatorului."
+  ],
+  "Nimm die Hände aus dem Türspalt und schließe die Tür.": [
+    "Keep your hands clear of the door gap and close the door.",
+    "Écarte les mains de l’encadrement et ferme la porte.",
+    "Odsuń dłonie od szczeliny i zamknij drzwi.",
+    "Retrage mâinile din spațiul ușii și închide ușa."
+  ],
+  "Löse das Gehäuse mit geeignetem Werkzeug vom Kotflügel. Drehe die Fassung gegen den Uhrzeigersinn heraus. Ziehe die Lampe ab und stecke eine WY5W ein.": [
+    "Release the housing from the wing with a suitable tool. Turn the holder anticlockwise and remove it. Pull out the bulb and fit a WY5W.",
+    "Dégage le boîtier de l’aile avec un outil adapté. Tourne la douille dans le sens antihoraire et retire-la. Tire sur l’ampoule et insère une WY5W.",
+    "Odpowiednim narzędziem wyjmij obudowę z błotnika. Obróć oprawkę w lewo i wyjmij ją. Wyciągnij żarówkę i włóż WY5W.",
+    "Desprinde carcasa de pe aripă cu o unealtă adecvată. Rotește soclul în sens antiorar și scoate-l. Trage becul afară și introdu un WY5W."
+  ],
+  "Setze die Fassung ein und drehe sie im Uhrzeigersinn fest. Drücke das Gehäuse sanft in den Kotflügel, bis es hörbar einrastet. Montiere und verriegele die Serviceklappe nach Handbuch.": [
+    "Refit the holder and turn clockwise to secure it. Gently press the housing into the wing until it clicks. Refit and lock the service flap as described in the manual.",
+    "Remets la douille et tourne dans le sens horaire pour la fixer. Appuie doucement sur le boîtier dans l’aile jusqu’au déclic. Remonte et verrouille la trappe selon le manuel.",
+    "Włóż oprawkę i obróć w prawo do zablokowania. Delikatnie wciśnij obudowę w błotnik do kliknięcia. Zamontuj i zablokuj pokrywę serwisową zgodnie z instrukcją.",
+    "Introdu soclul și rotește în sens orar pentru fixare. Apasă ușor carcasa în aripă până auzi un clic. Montează și blochează capacul frontal conform manualului."
   ]
 }

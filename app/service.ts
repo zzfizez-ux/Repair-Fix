@@ -1831,8 +1831,10 @@ const handbookEngines = [
 ];
 
 // PDF indices include covers. A change of edition changes the citation, not
-// the number of assignments. Only US coupés with these fittings are covered.
+// the number of assignments. Only the listed US body styles and fittings are covered.
 type FortwoBook = {
+  room: number;
+  repeater?: number;
   lamp?: number;
   key?: number;
   front?: number;
@@ -1850,35 +1852,115 @@ const fortwoRanges: FortwoRange[] = [
     series: "451",
     electric: false,
     years: {
-      2009: { lamp: 175, key: 169, front: 177, rear: 178, fuse: 198 },
-      2010: { lamp: 171, key: 165, front: 173, rear: 174, fuse: 194 },
-      2011: { lamp: 187, key: 181, front: 189, rear: 190, fuse: 209 },
-      2012: { lamp: 185, key: 179, front: 187, rear: 188, fuse: 210 },
-      2013: { lamp: 185, key: 179, front: 187, rear: 188, fuse: 210 },
-      2014: { lamp: 185, key: 179, front: 187, rear: 188, fuse: 209 },
-      2015: { lamp: 185, key: 179, front: 187, rear: 188, fuse: 209 },
+      2009: {
+        room: 176,
+        repeater: 174,
+        lamp: 175,
+        key: 169,
+        front: 177,
+        rear: 178,
+        fuse: 198,
+      },
+      2010: {
+        room: 172,
+        repeater: 170,
+        lamp: 171,
+        key: 165,
+        front: 173,
+        rear: 174,
+        fuse: 194,
+      },
+      2011: {
+        room: 188,
+        repeater: 186,
+        lamp: 187,
+        key: 181,
+        front: 189,
+        rear: 190,
+        fuse: 209,
+      },
+      2012: {
+        room: 186,
+        repeater: 184,
+        lamp: 185,
+        key: 179,
+        front: 187,
+        rear: 188,
+        fuse: 210,
+      },
+      2013: {
+        room: 186,
+        repeater: 184,
+        lamp: 185,
+        key: 179,
+        front: 187,
+        rear: 188,
+        fuse: 210,
+      },
+      2014: {
+        room: 186,
+        repeater: 184,
+        lamp: 185,
+        key: 179,
+        front: 187,
+        rear: 188,
+        fuse: 209,
+      },
+      2015: {
+        room: 186,
+        repeater: 184,
+        lamp: 185,
+        key: 179,
+        front: 187,
+        rear: 188,
+        fuse: 209,
+      },
     },
   },
   {
     series: "451",
     electric: true,
     years: {
-      2013: { lamp: 179, key: 173, front: 181, rear: 182, fuse: 203 },
-      2014: { lamp: 186, key: 180, front: 188, rear: 189, fuse: 210 },
-      2015: { lamp: 186, key: 180, front: 188, rear: 189, fuse: 210 },
+      2013: {
+        room: 180,
+        repeater: 178,
+        lamp: 179,
+        key: 173,
+        front: 181,
+        rear: 182,
+        fuse: 203,
+      },
+      2014: {
+        room: 187,
+        repeater: 185,
+        lamp: 186,
+        key: 180,
+        front: 188,
+        rear: 189,
+        fuse: 210,
+      },
+      2015: {
+        room: 187,
+        repeater: 185,
+        lamp: 186,
+        key: 180,
+        front: 188,
+        rear: 189,
+        fuse: 210,
+      },
     },
   },
   {
     series: "453",
     electric: false,
-    years: { 2016: { key: 54, rear: 78, fuse: 177, due: 156 } },
+    years: { 2016: { room: 76, key: 54, rear: 78, fuse: 177, due: 156 } },
   },
   {
     series: "453",
     electric: true,
     years: {
-      2017: { lamp: 164, front: 150, rear: 150, fuse: 190, due: 88 },
-      2018: { lamp: 175, front: 160, rear: 160, fuse: 202, due: 97 },
+      2017: { room: 164, lamp: 164, front: 150, rear: 150, fuse: 190, due: 88 },
+      2018: { room: 175, lamp: 175, front: 160, rear: 160, fuse: 202, due: 97 },
     },
   },
 ];
@@ -2007,6 +2089,46 @@ function fortwoProfiles(year: number) {
                       ...(!electric ? [t.ftHeat] : []),
                       ...(old ? [t.ftRelease, t.ftSocket] : [t.ftLens]),
                       t.ftTest,
+                    ],
+                    "Elektrik",
+                  ),
+                );
+              list.push(
+                guide(
+                  label,
+                  page(pages.room),
+                  old ? "ft-room451" : "ft-room453",
+                  t.ftRoom,
+                  old ? t.ftRoomTools : t.ftW5W,
+                  [
+                    market,
+                    t.ftRoomSafe,
+                    ...(old
+                      ? [t.ftProtect, t.ftRoom451, t.ftRoomClip]
+                      : [t.ftRoom453, t.ftRoomW5]),
+                    t.ftRoomTest,
+                  ],
+                  "Elektrik",
+                ),
+              );
+              if (pages.repeater)
+                list.push(
+                  guide(
+                    label,
+                    page(pages.repeater),
+                    "ft-side",
+                    t.opSideTitle,
+                    t.ftSideTools,
+                    [
+                      market,
+                      t.opSideSafe,
+                      t.ftProtect,
+                      t.ftFlap,
+                      t.ftDoorTab,
+                      ...(year >= 2011 ? [t.ftDoorClose] : []),
+                      t.ftSideSwap,
+                      t.ftSideFit,
+                      t.opSideCheck,
                     ],
                     "Elektrik",
                   ),

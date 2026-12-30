@@ -421,5 +421,20 @@
   "opLeftCheck": "Drücke bei eingeschalteter Zündung kurz die linke Taste unter dem Fahrerinfodisplay. Nicht gedrückt halten.",
   "opDueRead": "Die Anzeige erscheint nur kurz. Achte auf Restzeit oder Reststrecke. Bei überfälligem Service kann die Strecke seit Fälligkeit angezeigt werden.",
   "opAutoDue": "Achte beim Einschalten sofort auf das Fahrerinfodisplay. Je nach Ausstattung erscheint kurz die Reststrecke bis zur Inspektion. Keine Taste gedrückt halten.",
-  "opDueMissing": "Bleibt die Angabe aus, prüfe den Wartungsplan. Auch ohne Meldung kann eine Wartung fällig sein."
+  "opDueMissing": "Bleibt die Angabe aus, prüfe den Wartungsplan. Auch ohne Meldung kann eine Wartung fällig sein.",
+  "ftRoom": "Innenleuchte · Glühlampe wechseln",
+  "ftRoomTools": "12 V / 10 W · flaches Hebelwerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch",
+  "ftSideTools": "WY5W · geeignetes Lösewerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch",
+  "ftRoomSafe": "Parke sicher. Schalte Antrieb, Zündung und Innenlicht samt Türautomatik aus. Lass die Leuchte abkühlen. Bei LED oder anderer Bauform stoppen.",
+  "ftProtect": "Trage Schutzbrille und Handschuhe. Fasse die Lampe mit einem sauberen, trockenen, fusselfreien Tuch an. Ziehe nie am Kabel.",
+  "ftRoom451": "Hebe die Streuscheibe von der Beifahrerseite mit dem flachen Werkzeug vorsichtig ab. Trenne den Stecker an der Innenleuchte.",
+  "ftRoomClip": "Nimm die Lampe aus der Halterung und setze eine baugleiche mit 12 V / 10 W ein. Schließe den Stecker an. Setze die Streuscheibe links an und drücke rechts sanft bis zum hörbaren Einrasten.",
+  "ftRoom453": "Löse die Streuscheibe der Innenleuchte vorsichtig mit dem flachen Werkzeug an der abgebildeten Stelle. Nimm die Lampe aus der Fassung.",
+  "ftRoomW5": "Setze mit sauberen Handschuhen eine baugleiche W5W ein. Berühre das Glas nicht mit bloßen Fingern. Bringe die Streuscheibe wieder an.",
+  "ftRoomTest": "Prüfe den festen Sitz und teste das Innenlicht. Bleibt es dunkel, lass die Leuchte prüfen.",
+  "ftFlap": "Parke sicher. Schalte die Wischer aus und ziehe den Schlüssel in Stellung 0 ab. Öffne und sichere die vordere Serviceklappe nach dem Abschnitt „Service flap“. Halte Abstand zum Wischerantrieb.",
+  "ftDoorTab": "Öffne die Tür auf der betroffenen Seite. Drücke die Rastnase wie im Bild in Pfeilrichtung, bis das Blinkergehäuse ausrastet.",
+  "ftDoorClose": "Nimm die Hände aus dem Türspalt und schließe die Tür.",
+  "ftSideSwap": "Löse das Gehäuse mit geeignetem Werkzeug vom Kotflügel. Drehe die Fassung gegen den Uhrzeigersinn heraus. Ziehe die Lampe ab und stecke eine WY5W ein.",
+  "ftSideFit": "Setze die Fassung ein und drehe sie im Uhrzeigersinn fest. Drücke das Gehäuse sanft in den Kotflügel, bis es hörbar einrastet. Montiere und verriegele die Serviceklappe nach Handbuch."
 }

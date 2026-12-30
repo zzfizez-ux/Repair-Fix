@@ -216,6 +216,9 @@ for (const brand of core) {
                   ...(brand === "Volkswagen"
                     ? ["svc-vw-dip", "svc-vw-level"]
                     : []),
+                  ...(brand === "Smart" && model === "fortwo"
+                    ? ["svc-ft-room451", "svc-ft-room453", "svc-ft-side"]
+                    : []),
                   "svc-sensors",
                   "svc-inlet",
                   ...(brand === "Opel"
@@ -927,7 +930,49 @@ for (let year = 2009; year <= 2018; year++) {
   for (const p of profiles) {
     const body = p.label.split(" · ")[1];
     const cabrio = body === "Cabrio";
-    assert.equal(p.guides.length, year === 2016 ? 4 : cabrio ? 4 : 5);
+    assert.equal(
+      p.guides.length,
+      (year === 2016 ? 4 : cabrio ? 4 : 5) + (year <= 2015 ? 2 : 1),
+    );
+    const room = p.guides.find(
+      (g) => g.id === (year <= 2015 ? "svc-ft-room451" : "svc-ft-room453"),
+    );
+    const side = p.guides.find((g) => g.id === "svc-ft-side");
+    const [roomPage, sidePage] =
+      p.fuel === "Elektro"
+        ? {
+            2013: [180, 178],
+            2014: [187, 185],
+            2015: [187, 185],
+            2017: [164],
+            2018: [175],
+          }[year]
+        : {
+            2009: [176, 174],
+            2010: [172, 170],
+            2011: [188, 186],
+            2012: [186, 184],
+            2013: [186, 184],
+            2014: [186, 184],
+            2015: [186, 184],
+            2016: [76],
+          }[year];
+    assert(room.source.endsWith("#page=" + roomPage));
+    assert.match(room.tools, year <= 2015 ? /12 V \/ 10 W/ : /W5W/);
+    assert.equal(
+      room.steps.some((s) => s.includes("Beifahrerseite")),
+      year <= 2015,
+    );
+    assert.equal(Boolean(side), year <= 2015);
+    if (side) {
+      assert(side.source.endsWith("#page=" + sidePage));
+      assert.match(side.tools, /WY5W/);
+      assert.equal(
+        side.steps.some((s) => s.includes("schließe die Tür")),
+        year >= 2011,
+      );
+      assert.match(side.steps.at(-2), /verriegele die Serviceklappe/);
+    }
     const lamp = p.guides.find((g) => g.id === "svc-lamp");
     assert.equal(Boolean(lamp), year !== 2016);
     if (lamp) {
@@ -987,7 +1032,7 @@ assert.equal(
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 69,
-  Smart: 31,
+  Smart: 42,
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 163,

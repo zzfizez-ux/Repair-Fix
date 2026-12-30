@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1506 Zuordnungen** ergeben **2683 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1517 Zuordnungen** ergeben **2728 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -21,7 +21,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Mercedes-Benz | 14 | 611 | 1065 |
 | Opel | 22 | 228 | 228 |
 | Porsche | 1 | 1 | 2 |
-| Smart | 4 | 44 | 125 |
+| Smart | 4 | 55 | 170 |
 | Volkswagen | 22 | 271 | 576 |
 
 ## Gemeinsame Anleitungen
@@ -291,13 +291,13 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
-| fortwo | 2009–2015 | 451 · Cabrio · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
-| fortwo | 2009–2015 | 451 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
-| fortwo | 2013–2015 | 451 · Cabrio · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
-| fortwo | 2013–2015 | 451 · Coupé · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln |
-| fortwo | 2016 | 453 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen |
-| fortwo | 2017–2018 | 453 · Cabrio · Elektro · US | Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Kennzeichenleuchte · Glühlampe wechseln |
-| fortwo | 2017–2018 | 453 · Coupé · Elektro · US | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Kennzeichenleuchte · Glühlampe wechseln |
+| fortwo | 2009–2015 | 451 · Cabrio · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln |
+| fortwo | 2009–2015 | 451 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln |
+| fortwo | 2013–2015 | 451 · Cabrio · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln |
+| fortwo | 2013–2015 | 451 · Coupé · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln |
+| fortwo | 2016 | 453 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Innenleuchte · Glühlampe wechseln |
+| fortwo | 2017–2018 | 453 · Cabrio · Elektro · US | Frontwischerblätter wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln |
+| fortwo | 2017–2018 | 453 · Coupé · Elektro · US | Frontwischerblätter wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln |
 | #1 | 2026 | #1 · 202602U01 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen |
 | #3 | 2026 | #3 · 202602U01 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen · Schlüsselbatterie wechseln |
 | #5 | 2026 | #5 · HY11 · 202601 · QAPSSP5220676 | Frontwischer wechseln · Servicestellung · Heckwischerblatt wechseln · Fußmatte ausbauen und befestigen · Sicherungsbelegung nachschlagen |

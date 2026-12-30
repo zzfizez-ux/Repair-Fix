@@ -186,6 +186,41 @@ const drawings: Record<string, React.ReactNode> = {
       </g>
     </>
   ),
+  "svc-ft-room451": (
+    <>
+      <ellipse cx="145" cy="68" rx="92" ry="51" />
+      <ellipse cx="145" cy="68" rx="80" ry="39" opacity=".5" />
+      <rect x="177" y="49" width="21" height="38" rx="5" />
+      <path d="M92 49Q77 68 92 87H153V49Z" strokeDasharray="4 5" />
+      <path
+        d="M285 68H230M247 55L230 68L247 81"
+        stroke={accent}
+        strokeWidth="5"
+      />
+    </>
+  ),
+  "svc-ft-room453": (
+    <>
+      <rect x="57" y="30" width="206" height="76" rx="36" />
+      <rect x="72" y="44" width="176" height="48" rx="23" stroke={accent} />
+      <path
+        d="M110 46V90M210 46V90M130 57H190M130 68H190M130 79H190"
+        opacity=".6"
+      />
+    </>
+  ),
+  "svc-ft-side": (
+    <>
+      <path d="M35 108V62Q40 41 110 38L144 12H171L160 111H142M35 108H50M50 108a45 45 0 0 1 90 0M182 16L172 111H280L286 37L198 29Z" />
+      <circle cx="95" cy="107" r="20" />
+      <ellipse cx="139" cy="53" rx="15" ry="8" stroke={accent} />
+      <path
+        d="M187 36L172 24M187 36L170 46M187 36L221 60"
+        stroke={accent}
+        strokeWidth="4"
+      />
+    </>
+  ),
   "svc-repeater": (
     <>
       {/* Front wing and enlarged lens. Release direction depends on the edition. */}
