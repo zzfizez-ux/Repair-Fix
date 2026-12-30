@@ -100,6 +100,7 @@ const windowSwitch = (
 const drawings: Record<string, React.ReactNode> = {
   "svc-op-window": windowSwitch,
   "svc-vw-window": windowSwitch,
+  "svc-au-window": windowSwitch,
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
   "svc-ft-wash": (

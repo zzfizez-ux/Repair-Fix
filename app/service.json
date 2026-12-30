@@ -508,5 +508,10 @@
   "brWinOne": "Ziehe den Schalter nach oben und halte ihn mindestens 1 Sekunde gezogen.",
   "brWinTwo": "Ziehe den Schalter des betroffenen Fensters nach oben und halte ihn länger als 2 Sekunden gezogen.",
   "brWinAgain": "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn gezogen. Für diesen zweiten Zug nennt VW keine genaue Dauer.",
-  "brWinEnd": "Wiederhole den Ablauf nur an weiteren betroffenen Fenstern. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber prüfen."
+  "brWinEnd": "Wiederhole den Ablauf nur an weiteren betroffenen Fenstern. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber prüfen.",
+  "auWinPower": "Nur für Fenster mit Öffnungs- und Schließautomatik nach einer Batterietrennung. Klemme die Batterie dafür nicht ab. Die Scheibe muss sich mit dem Schalter frei bewegen lassen.",
+  "auWinFault": "Nur wenn die Öffnungs- und Schließautomatik ausgefallen ist, die Scheibe aber über den Türschalter frei läuft. Prüfe Modelljahr und Ausstattung anhand des Bordbuchs.",
+  "auWinClose": "Ziehe den Schalter des betroffenen Fensters nach oben. Halte ihn gezogen, bis die Scheibe vollständig geschlossen ist.",
+  "auWinAgain": "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn diesmal mindestens 1 Sekunde gezogen.",
+  "auWinCheck": "Prüfe die Automatik bei freier Fensteröffnung. Bleibt die Störung bestehen, lass den Fensterheber in einer Werkstatt prüfen."
 }

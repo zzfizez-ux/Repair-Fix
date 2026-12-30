@@ -6934,5 +6934,35 @@
     "Répétez uniquement pour les autres vitres concernées. Coupez ensuite le contact. Si le défaut persiste, faites contrôler le lève-vitre.",
     "Powtórz tylko dla pozostałych szyb z tą usterką. Następnie wyłącz zapłon. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu szyby.",
     "Repetă doar pentru celelalte geamuri afectate. Apoi ia contactul. Dacă problema persistă, cere verificarea mecanismului geamului."
+  ],
+  "Nur für Fenster mit Öffnungs- und Schließautomatik nach einer Batterietrennung. Klemme die Batterie dafür nicht ab. Die Scheibe muss sich mit dem Schalter frei bewegen lassen.": [
+    "For one-touch windows after the battery has been disconnected. Do not disconnect the battery for this procedure. The window must move freely with the switch.",
+    "Pour les vitres à ouverture et fermeture automatiques après une déconnexion de la batterie. Ne débranchez pas la batterie pour cette opération. La vitre doit coulisser librement avec la commande.",
+    "Dotyczy szyb z automatycznym otwieraniem i zamykaniem po odłączeniu akumulatora. Nie odłączaj go w tym celu. Szyba musi poruszać się swobodnie przy użyciu przełącznika.",
+    "Pentru geamurile cu deschidere și închidere automată după deconectarea bateriei. Nu deconecta bateria pentru această operație. Geamul trebuie să se miște liber la acționarea comutatorului."
+  ],
+  "Nur wenn die Öffnungs- und Schließautomatik ausgefallen ist, die Scheibe aber über den Türschalter frei läuft. Prüfe Modelljahr und Ausstattung anhand des Bordbuchs.": [
+    "Use only if one-touch opening and closing have stopped working but the window moves freely with the door switch. Check the model year and equipment in the handbook.",
+    "Uniquement si le mode automatique ne fonctionne plus mais que la vitre coulisse librement avec la commande de porte. Vérifiez le millésime et l’équipement dans le manuel.",
+    "Tylko gdy automatyczne otwieranie i zamykanie nie działa, ale szyba porusza się swobodnie przy użyciu przełącznika w drzwiach. Sprawdź rok modelowy i wyposażenie w instrukcji.",
+    "Doar dacă deschiderea și închiderea automată nu mai funcționează, dar geamul se mișcă liber cu ajutorul comutatorului de pe ușă. Verifică anul de model și echiparea în manual."
+  ],
+  "Ziehe den Schalter des betroffenen Fensters nach oben. Halte ihn gezogen, bis die Scheibe vollständig geschlossen ist.": [
+    "Pull up the switch for the affected window. Keep it raised until the glass is completely closed.",
+    "Tirez la commande de la vitre concernée vers le haut et maintenez-la jusqu’à la fermeture complète.",
+    "Pociągnij przełącznik danej szyby w górę i przytrzymaj, aż szyba całkowicie się zamknie.",
+    "Trage în sus comutatorul geamului afectat și menține-l tras până la închiderea completă."
+  ],
+  "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn diesmal mindestens 1 Sekunde gezogen.": [
+    "Release the switch. Pull it up again, this time holding it for at least 1 second.",
+    "Relâchez la commande. Tirez-la de nouveau vers le haut et maintenez-la cette fois au moins 1 seconde.",
+    "Puść przełącznik. Ponownie pociągnij go w górę, tym razem przez co najmniej 1 sekundę.",
+    "Eliberează comutatorul. Trage-l din nou în sus și menține-l tras de această dată cel puțin 1 secundă."
+  ],
+  "Prüfe die Automatik bei freier Fensteröffnung. Bleibt die Störung bestehen, lass den Fensterheber in einer Werkstatt prüfen.": [
+    "With the opening clear, check the one-touch function. If the fault persists, have a workshop inspect the window mechanism.",
+    "Vérifiez le mode automatique en gardant l’ouverture dégagée. Si le défaut persiste, faites contrôler le lève-vitre en atelier.",
+    "Upewnij się, że nic nie blokuje okna, i sprawdź tryb automatyczny. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu w warsztacie.",
+    "Asigură-te că deschiderea geamului este liberă și verifică funcția automată. Dacă problema persistă, cere verificarea mecanismului la un service."
   ]
 }

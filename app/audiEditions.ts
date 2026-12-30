@@ -4,6 +4,7 @@ type AudiEdition = {
   year: number;
   label: string;
   due: string;
+  windowReset: { source: string; trigger: "battery" | "fault" };
   menu: "audio" | "qMenu";
   front: string;
   pos: "audioArm" | "auMenu" | "auTap" | "auHold";
@@ -22,6 +23,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2012,
     label: "A5 · 2012 · en-GB",
     due: "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00069.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00092.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00117.htm",
@@ -36,6 +42,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2014,
     label: "A5 · 2014 · en-GB",
     due: "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00468.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00170.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00202.htm",
@@ -50,6 +61,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2014,
     label: "A5 Cabriolet · 2014 · en-GB",
     due: "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00147.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00167.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00210.htm",
@@ -64,6 +80,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2016,
     label: "A5 · 2016 · en-GB",
     due: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00809.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00109.htm",
+      trigger: "fault",
+    },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00151.htm",
     pos: "auMenu",
@@ -75,6 +96,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2017,
     label: "A5 · 2017 · en-GB",
     due: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00750.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00104.htm",
+      trigger: "fault",
+    },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00146.htm",
     pos: "auMenu",
@@ -88,6 +114,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2010,
     label: "A7 Sportback · 2010 · en-GB",
     due: "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00054.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00078.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00101.htm",
@@ -100,6 +131,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2015,
     label: "A7 Sportback · 2015 · en-GB",
     due: "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00484.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00169.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00196.htm",
@@ -114,6 +150,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2013,
     label: "A8 · 2013 · en-GB",
     due: "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00137.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00166.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00194.htm",
@@ -128,6 +169,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2015,
     label: "R8 Coupé · 2015 · en-GB",
     due: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00460.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00075.htm",
+      trigger: "battery",
+    },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00098.htm",
     pos: "auTap",
@@ -140,6 +186,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2014,
     label: "RS 5 · 2014 · en-GB",
     due: "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00416.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00164.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00193.htm",
@@ -154,6 +205,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2015,
     label: "RS 6 Avant · 2015 · en-GB",
     due: "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00479.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00174.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00202.htm",
@@ -168,6 +224,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2014,
     label: "RS 7 Sportback · 2014 · en-GB",
     due: "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00456.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00170.htm",
+      trigger: "battery",
+    },
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00197.htm",
@@ -182,6 +243,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2014,
     label: "TT Coupé · 2014 · en-GB",
     due: "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00538.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00081.htm",
+      trigger: "battery",
+    },
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00104.htm",
@@ -197,6 +263,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2017,
     label: "TT Coupé · 2017 · en-GB",
     due: "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00551.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00087.htm",
+      trigger: "fault",
+    },
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00110.htm",
@@ -212,6 +283,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2016,
     label: "TT Roadster · 2016 · en-GB",
     due: "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00546.htm",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00085.htm",
+      trigger: "fault",
+    },
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00121.htm",
@@ -227,6 +303,11 @@ export const audiEditions: AudiEdition[] = [
     year: 2016,
     label: "Q2 · 81A012720AB · 11/2016 · en-GB",
     due: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=308",
+    windowReset: {
+      source:
+        "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=49",
+      trigger: "fault",
+    },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58",
     pos: "auHold",

@@ -1214,6 +1214,23 @@ function editionProfiles() {
             "Elektrik",
           ),
         );
+      list.push(
+        guide(
+          v,
+          a.windowReset.source,
+          "au-window",
+          t.opWindow,
+          t.opWindowTools,
+          [
+            a.windowReset.trigger === "battery" ? t.auWinPower : t.auWinFault,
+            t.opWindowSafe,
+            t.auWinClose,
+            t.auWinAgain,
+            t.auWinCheck,
+          ],
+          "Elektrik",
+        ),
+      );
       return list;
     });
   }

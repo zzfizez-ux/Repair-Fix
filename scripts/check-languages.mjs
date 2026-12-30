@@ -213,6 +213,7 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
+                  ...(brand === "Audi" ? ["svc-au-window"] : []),
                   ...(brand === "Volkswagen"
                     ? [
                         "svc-vw-dip",
@@ -1004,7 +1005,25 @@ const audiRows = allCare.filter(
   (g) =>
     g.variant?.endsWith(" · en-GB") && g.source.includes("manualesaudi.com/"),
 );
-assert.equal(audiRows.length, 61);
+assert.equal(audiRows.length, 77);
+const audiWindows = audiRows.filter((g) => g.id === "svc-au-window");
+assert.equal(audiWindows.length, 16);
+assert.equal(new Set(audiWindows.map((g) => g.source)).size, 16);
+for (const g of audiWindows) {
+  const due = audiRows.find(
+    (x) => x.variant === g.variant && x.id === "svc-due",
+  );
+  assert.equal(
+    new URL(g.source).pathname.split("/").slice(0, -1).join("/"),
+    new URL(due.source).pathname.split("/").slice(0, -1).join("/"),
+  );
+  const failure =
+    /^(A5 · 201[67]|TT Coupé · 2017|TT Roadster · 2016|Q2 ·)/.test(g.variant);
+  assert.equal(g.steps[0].includes("Batterietrennung"), !failure);
+  assert.match(g.steps[1], /Einklemmschutz/);
+  assert.match(g.steps[3], /mindestens 1 Sekunde/);
+  if (g.variant.startsWith("Q2")) assert(g.source.endsWith("#page=49"));
+}
 assert.equal(new Set(audiRows.map((g) => g.variant)).size, 16);
 assert(
   audiRows.every((g) =>
@@ -1174,7 +1193,7 @@ assert.equal(
 );
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
-  Audi: 69,
+  Audi: 85,
   Smart: 47,
   BMW: 63,
   "Mercedes-Benz": 37,
