@@ -224,6 +224,7 @@ for (const brand of core) {
                         "svc-op-range",
                         "svc-op-line",
                         "svc-op-mini",
+                        "svc-oil",
                       ]
                     : []),
                   ...((brand === "Volkswagen" &&
@@ -428,6 +429,37 @@ const byJob = (brand, model, year, engine, id) =>
   profilesFor({ brand, model, year, engine })
     .flatMap((p) => p.guides)
     .find((g) => g.id === "svc-" + id);
+for (const [model, year, job, page, control] of [
+  ["Insignia", 2020, "oil", 112, "Lenkrad"],
+  ["Zafira", 2014, "oil", 112, "Uplevel"],
+  ["Adam", 2018, "oil", 89, "SET/CLR"],
+  ["Mokka", 2016, "oil", 84, "Uplevel"],
+  ["Meriva", 2011, "oil", 90, "Uplevel"],
+  ["Combo", 2019, "due", 106, "CHECK"],
+  ["Grandland", 2018, "due", 98, "CHECK"],
+  ["Crossland", 2018, "due", 94, "Schraubenschlüssel"],
+  ["Crossland", 2019, "due", 84, "linke Taste"],
+  ["Vivaro", 2019, "due", 98, "Reststrecke"],
+  ["Movano", 2017, "due", 96, "Reststrecke"],
+  ["Movano", 2020, "due", 100, "Reststrecke"],
+  ["Ampera", 2012, "oil", 78, "SELECT"],
+  ["Ampera", 2014, "oil", 87, "SELECT"],
+  ["Cascada", 2017, "oil", 92, "SET/CLR"],
+  ["Karl", 2019, "oil", 69, "SET/CLR"],
+]) {
+  const item = byJob("Opel", model, String(year), "", job);
+  assert(item.source.endsWith("#page=" + page), model);
+  assert(item.steps.join(" ").includes(control), model);
+  assert.match(item.steps.at(-1), /Nichts zurücksetzen/);
+  assert.equal(
+    byJob("Opel", model, String(year), "", job === "due" ? "oil" : "due"),
+    undefined,
+  );
+}
+assert.match(
+  byJob("Opel", "Movano", "2020", "", "due").steps[1],
+  /Keine Taste gedrückt halten/,
+);
 for (const [model, year, page, detail] of [
   ["Zafira", 2014, 252, "Feder"],
   ["Adam", 2018, 190, "Stoßfänger"],
@@ -958,7 +990,7 @@ assert.deepEqual(expansion, {
   Smart: 31,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 147,
+  Opel: 163,
   Volkswagen: 155,
 });
 for (const [brand, model, year, engine] of [

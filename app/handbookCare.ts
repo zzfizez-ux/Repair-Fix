@@ -357,6 +357,58 @@ const opelLevels: Record<
   "Corsa E · 2017.5": [208, "line"],
   "Corsa E · 2019": [169, "line"],
 };
+// Read-only service displays. A remaining oil life percentage is not a service distance.
+const oilDisplay = (steps: string[], tools = t.display) => ({
+  id: "oil",
+  title: t.oil,
+  tools,
+  steps,
+});
+const serviceDisplay = (button: string) => ({
+  id: "due",
+  title: t.due,
+  tools: t.display,
+  steps: [t.parked, button, t.opDueRead, t.record],
+});
+const opelDisplays = {
+  upper: oilDisplay(
+    [t.opUpper, t.menu, t.opNoReset, t.info, t.percent],
+    t.lever,
+  ),
+  lever: oilDisplay([t.menu, t.opNoReset, t.info, t.percent], t.lever),
+  wheel: oilDisplay([t.parked, t.opWheelOil, t.opOilRead]),
+  select: oilDisplay([t.opDIC, t.opSelectOil, t.opOilRead]),
+  check: serviceDisplay(t.opCheck),
+  spanner: serviceDisplay(t.opSpanner),
+  left: serviceDisplay(t.opLeftCheck),
+  auto: {
+    id: "due",
+    title: t.due,
+    tools: t.display,
+    steps: [t.parked, t.opAutoDue, t.opDueMissing, t.record],
+  },
+};
+const opelReadouts: Record<
+  string,
+  [page: number, method: keyof typeof opelDisplays]
+> = {
+  "Insignia B · 2020": [112, "wheel"],
+  "Zafira Tourer C · 2014": [112, "upper"],
+  "ADAM · 2018.5": [89, "lever"],
+  "Mokka A · 2016": [84, "upper"],
+  "Meriva B · 2011.5": [90, "upper"],
+  "Combo E · 2019.75": [106, "check"],
+  "Grandland X · 2018.75": [98, "check"],
+  "Vivaro B · 2019": [98, "auto"],
+  "Movano B · 02/2017": [96, "auto"],
+  "Movano B · 2020": [100, "auto"],
+  "Ampera · 2012.5": [78, "select"],
+  "Ampera · 2014": [87, "select"],
+  "Cascada · 2017": [92, "lever"],
+  "Crossland X · 2018.5": [94, "spanner"],
+  "Crossland X · 2019.75": [84, "left"],
+  "KARL · 2019": [69, "lever"],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -475,6 +527,12 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
         ],
       }),
     );
+  }
+  const readout = opelReadouts[label];
+  if (readout) {
+    const [page, method] = readout;
+    const { id, ...content } = opelDisplays[method];
+    list.push(add(id, page, { ...content, category: "Wartung" }));
   }
   return list;
 }

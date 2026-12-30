@@ -409,5 +409,17 @@
   "opMin": "Bei kaltem Motor soll der Pegel über MIN liegen. Beachte auch die obere Grenze am Behälter.",
   "opMini": "Bei kaltem Motor soll der Pegel knapp über MINI liegen. MAXI ist kein Zielwert.",
   "opRange": "Bei kaltem Motor muss der Pegel zwischen MIN und MAX liegen.",
-  "opLowFull": "Bei kaltem Motor soll der Pegel zwischen LOW und FULL liegen."
+  "opLowFull": "Bei kaltem Motor soll der Pegel zwischen LOW und FULL liegen.",
+  "opNoReset": "Nur bei passender Anzeige und passendem Hebel. Drücke nicht auf SET/CLR, auch wenn ein Reset angeboten wird.",
+  "opUpper": "Nur für das Uplevel-Display mit Fahrzeug-Informationsmenü. Die Leuchte allein zeigt keinen Prozentwert.",
+  "opWheelOil": "Nur bei den abgebildeten Lenkradtasten. Wähle mit dem Pfeil nach links die Infoansicht mit dem i- oder Autosymbol. Blättere mit dem Pfeil nach unten zur Ölrestlebensdauer.",
+  "opDIC": "Parke sicher. Beginne im Hauptmenü des eingeschalteten Fahrerinfodisplays (DIC). Nur bei vorhandenem SELECT-Drehknopf fortfahren.",
+  "opSelectOil": "Drehe SELECT, bis die Ölrestlebensdauer markiert ist. Drücke kurz auf die Mitte von SELECT, um die Seite zu öffnen.",
+  "opOilRead": "Notiere den Prozentwert für die restliche Nutzungsdauer des Öls. Er sagt nichts über den Ölstand aus. Nichts zurücksetzen. Schalte das Fahrzeug aus.",
+  "opCheck": "Drücke bei bereits eingeschalteter Zündung kurz CHECK. Halte die Taste beim Einschalten der Zündung nicht gedrückt.",
+  "opSpanner": "Drücke bei eingeschalteter Zündung kurz die Taste mit dem Schraubenschlüssel oder CHECK, je nach Ausstattung. Nicht gedrückt halten.",
+  "opLeftCheck": "Drücke bei eingeschalteter Zündung kurz die linke Taste unter dem Fahrerinfodisplay. Nicht gedrückt halten.",
+  "opDueRead": "Die Anzeige erscheint nur kurz. Achte auf Restzeit oder Reststrecke. Bei überfälligem Service kann die Strecke seit Fälligkeit angezeigt werden.",
+  "opAutoDue": "Achte beim Einschalten sofort auf das Fahrerinfodisplay. Je nach Ausstattung erscheint kurz die Reststrecke bis zur Inspektion. Keine Taste gedrückt halten.",
+  "opDueMissing": "Bleibt die Angabe aus, prüfe den Wartungsplan. Auch ohne Meldung kann eine Wartung fällig sein."
 }

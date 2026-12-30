@@ -6340,5 +6340,77 @@
     "À froid, le niveau doit être entre LOW et FULL.",
     "Przy zimnym silniku poziom powinien być między LOW a FULL.",
     "Cu motorul rece, nivelul trebuie să fie între LOW și FULL."
+  ],
+  "Nur bei passender Anzeige und passendem Hebel. Drücke nicht auf SET/CLR, auch wenn ein Reset angeboten wird.": [
+    "Only proceed if the display and stalk match. Do not press SET/CLR even if a reset is offered.",
+    "Vérifie que l’écran et le commodo correspondent. N’appuie pas sur SET/CLR, même si une remise à zéro est proposée.",
+    "Sprawdź zgodność wyświetlacza i dźwigni. Nie naciskaj SET/CLR, nawet jeśli pojawi się opcja resetowania.",
+    "Continuă doar dacă afișajul și maneta corespund. Nu apăsa SET/CLR chiar dacă apare opțiunea de resetare."
+  ],
+  "Nur für das Uplevel-Display mit Fahrzeug-Informationsmenü. Die Leuchte allein zeigt keinen Prozentwert.": [
+    "Only for the Uplevel display with the vehicle information menu. The light alone does not show a percentage.",
+    "Uniquement pour l’écran Uplevel avec menu d’informations du véhicule. Le voyant seul ne donne pas de pourcentage.",
+    "Tylko dla wyświetlacza Uplevel z menu informacji o pojeździe. Sama kontrolka nie podaje wartości procentowej.",
+    "Doar pentru afișajul Uplevel cu meniul de informații al vehiculului. Martorul singur nu indică un procent."
+  ],
+  "Nur bei den abgebildeten Lenkradtasten. Wähle mit dem Pfeil nach links die Infoansicht mit dem i- oder Autosymbol. Blättere mit dem Pfeil nach unten zur Ölrestlebensdauer.": [
+    "Only with the steering wheel buttons shown. Use the left arrow to select Info, the i or the car symbol. Scroll down to remaining oil life with the down arrow.",
+    "Uniquement avec les commandes au volant illustrées. Sélectionne Info, le i ou le symbole de voiture avec la flèche gauche. Descends avec la flèche bas jusqu’à la durée de vie restante de l’huile.",
+    "Tylko z pokazanymi przyciskami na kierownicy. Strzałką w lewo wybierz Info, symbol i lub samochodu. Strzałką w dół przejdź do pozostałej trwałości oleju.",
+    "Doar cu butoanele de pe volan din imagine. Cu săgeata spre stânga selectează Info, simbolul i sau mașina. Cu săgeata în jos caută durata de viață rămasă a uleiului."
+  ],
+  "Parke sicher. Beginne im Hauptmenü des eingeschalteten Fahrerinfodisplays (DIC). Nur bei vorhandenem SELECT-Drehknopf fortfahren.": [
+    "Park securely. Start in the main menu of the active Driver Information Centre (DIC). Continue only if there is a SELECT knob.",
+    "Gare-toi en sécurité. Pars du menu principal du centre d’informations du conducteur (DIC) allumé. Continue uniquement avec la molette SELECT.",
+    "Zaparkuj bezpiecznie. Zacznij w menu głównym włączonego wyświetlacza kierowcy (DIC). Kontynuuj tylko z pokrętłem SELECT.",
+    "Parchează în siguranță. Pornește din meniul principal al afișajului activ pentru șofer (DIC). Continuă doar dacă există butonul rotativ SELECT."
+  ],
+  "Drehe SELECT, bis die Ölrestlebensdauer markiert ist. Drücke kurz auf die Mitte von SELECT, um die Seite zu öffnen.": [
+    "Turn SELECT to highlight remaining oil life. Briefly press the centre of SELECT to open the page.",
+    "Tourne SELECT pour mettre en surbrillance la durée de vie restante de l’huile. Appuie brièvement au centre de SELECT pour ouvrir la page.",
+    "Obróć SELECT, aby zaznaczyć pozostałą trwałość oleju. Naciśnij krótko środek SELECT, aby otworzyć stronę.",
+    "Rotește SELECT pentru a evidenția durata de viață rămasă a uleiului. Apasă scurt în centrul butonului SELECT pentru a deschide pagina."
+  ],
+  "Notiere den Prozentwert für die restliche Nutzungsdauer des Öls. Er sagt nichts über den Ölstand aus. Nichts zurücksetzen. Schalte das Fahrzeug aus.": [
+    "Record the remaining oil life percentage. It does not measure the oil level. Do not reset anything. Switch off the vehicle.",
+    "Note le pourcentage de durée de vie restante de l’huile. Il ne mesure pas le niveau d’huile. Ne réinitialise rien. Coupe le contact.",
+    "Zapisz procent pozostałej trwałości oleju. Nie określa on poziomu oleju. Niczego nie resetuj. Wyłącz pojazd.",
+    "Notează procentul de viață rămasă a uleiului. Acesta nu indică nivelul uleiului. Nu reseta nimic. Oprește vehiculul."
+  ],
+  "Drücke bei bereits eingeschalteter Zündung kurz CHECK. Halte die Taste beim Einschalten der Zündung nicht gedrückt.": [
+    "With the ignition already on, briefly press CHECK. Never hold the button while switching on the ignition.",
+    "Une fois le contact mis, appuie brièvement sur CHECK. Ne maintiens pas le bouton en mettant le contact.",
+    "Przy już włączonym zapłonie naciśnij krótko CHECK. Nie trzymaj przycisku podczas włączania zapłonu.",
+    "Cu contactul deja pus, apasă scurt CHECK. Nu ține butonul apăsat când pui contactul."
+  ],
+  "Drücke bei eingeschalteter Zündung kurz die Taste mit dem Schraubenschlüssel oder CHECK, je nach Ausstattung. Nicht gedrückt halten.": [
+    "With the ignition on, briefly press the spanner button or CHECK, depending on equipment. Do not hold it down.",
+    "Contact mis, appuie brièvement sur la touche avec la clé plate ou sur CHECK selon l’équipement. Ne la maintiens pas enfoncée.",
+    "Przy włączonym zapłonie krótko naciśnij przycisk z kluczem płaskim lub CHECK, zależnie od wyposażenia. Nie przytrzymuj go.",
+    "Cu contactul pus, apasă scurt butonul cu simbolul cheii fixe sau CHECK, după echipare. Nu îl ține apăsat."
+  ],
+  "Drücke bei eingeschalteter Zündung kurz die linke Taste unter dem Fahrerinfodisplay. Nicht gedrückt halten.": [
+    "With the ignition on, briefly press the left button below the driver display. Do not hold it down.",
+    "Contact mis, appuie brièvement sur le bouton de gauche sous l’écran conducteur. Ne le maintiens pas enfoncé.",
+    "Przy włączonym zapłonie krótko naciśnij lewy przycisk pod wyświetlaczem kierowcy. Nie przytrzymuj go.",
+    "Cu contactul pus, apasă scurt butonul din stânga de sub afișajul șoferului. Nu îl ține apăsat."
+  ],
+  "Die Anzeige erscheint nur kurz. Achte auf Restzeit oder Reststrecke. Bei überfälligem Service kann die Strecke seit Fälligkeit angezeigt werden.": [
+    "The message is brief. Look for time or distance remaining. If service is overdue, the distance shown may be the distance since it was due.",
+    "L’affichage est bref. Repère le délai ou le kilométrage restant. Si la révision est en retard, la distance peut indiquer les kilomètres parcourus depuis l’échéance.",
+    "Komunikat pojawia się na krótko. Odczytaj pozostały czas lub dystans. Po terminie może być pokazana odległość przejechana od terminu przeglądu.",
+    "Mesajul apare scurt. Verifică timpul sau distanța rămasă. Dacă revizia este depășită, se pot afișa kilometrii parcurși de la scadență."
+  ],
+  "Achte beim Einschalten sofort auf das Fahrerinfodisplay. Je nach Ausstattung erscheint kurz die Reststrecke bis zur Inspektion. Keine Taste gedrückt halten.": [
+    "Watch the driver display as soon as the ignition comes on. Depending on equipment, the distance to the next service may appear briefly. Do not hold any button.",
+    "Regarde l’écran conducteur dès la mise du contact. Selon l’équipement, la distance avant la révision peut apparaître brièvement. Ne maintiens aucun bouton enfoncé.",
+    "Obserwuj wyświetlacz kierowcy od chwili włączenia zapłonu. Zależnie od wyposażenia na krótko może pojawić się dystans do przeglądu. Nie przytrzymuj żadnego przycisku.",
+    "Urmărește afișajul imediat ce pui contactul. În funcție de echipare, distanța până la revizie poate apărea pentru scurt timp. Nu ține apăsat niciun buton."
+  ],
+  "Bleibt die Angabe aus, prüfe den Wartungsplan. Auch ohne Meldung kann eine Wartung fällig sein.": [
+    "If no value appears, check the maintenance schedule. A blank display does not mean service is still some way off.",
+    "Si rien ne s’affiche, consulte le plan d’entretien. L’absence de message ne garantit pas que la révision peut attendre.",
+    "Jeśli nie ma wskazania, sprawdź harmonogram obsługi. Brak komunikatu nie oznacza, że przegląd może poczekać.",
+    "Dacă nu apare o valoare, verifică planul de întreținere. Lipsa mesajului nu înseamnă că revizia mai poate aștepta."
   ]
 }
