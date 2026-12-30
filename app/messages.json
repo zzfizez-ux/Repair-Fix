@@ -7090,5 +7090,71 @@
     "Ne rincez pas le caisson et n’utilisez pas de nettoyeur haute pression. En cas d’eau stagnante ou de saletés sous la grille, faites contrôler et nettoyer la zone en atelier.",
     "Nie płucz podszybia ani nie używaj myjki ciśnieniowej. Jeśli widać stojącą wodę lub brud pod osłoną, zleć kontrolę i czyszczenie w warsztacie.",
     "Nu spăla zona cu jet de apă și nu folosi un aparat de înaltă presiune. Dacă observi apă acumulată sau murdărie sub grilă, cere verificarea și curățarea la un service."
+  ],
+  "Leitungswasser · Scheibenwaschkonzentrat · bei Bedarf passender Frostschutz für die Waschanlage · Handschuhe · Schutzbrille": [
+    "Tap water · screenwash concentrate · compatible screenwash antifreeze if needed · gloves · safety glasses",
+    "Eau du robinet · concentré de lave-glace · antigel pour lave-glace compatible si nécessaire · gants · lunettes de protection",
+    "Woda z kranu · koncentrat płynu do spryskiwaczy · w razie potrzeby odpowiedni dodatek do spryskiwaczy chroniący przed zamarzaniem · rękawice · okulary ochronne",
+    "Apă de la robinet · concentrat pentru parbriz · la nevoie aditiv compatibil contra înghețului pentru spălător · mănuși · ochelari de protecție"
+  ],
+  "Vergleiche Baureihe, Modelljahr und Handbuchausgabe. Parke sicher, schalte Antrieb, Zündung und Wischer aus. Lass den Vorderwagen abkühlen. Halte Abstand zu Lüfter und Hochvoltteilen.": [
+    "Check the series, model year and handbook edition. Park safely and switch off the drive system, ignition and wipers. Let the front compartment cool. Keep clear of the fan and high-voltage parts.",
+    "Vérifiez la série, le millésime et l’édition du manuel. Stationnez en sécurité et coupez la propulsion, le contact et les essuie-glaces. Laissez refroidir le compartiment avant. Restez à distance du ventilateur et des éléments haute tension.",
+    "Sprawdź serię, rok modelowy i wydanie instrukcji. Zaparkuj bezpiecznie, wyłącz napęd, zapłon i wycieraczki. Poczekaj, aż przedni przedział ostygnie. Trzymaj się z dala od wentylatora i elementów wysokiego napięcia.",
+    "Verifică seria, anul de model și ediția manualului. Parchează în siguranță, oprește propulsia, contactul și ștergătoarele. Lasă compartimentul din față să se răcească. Stai departe de ventilator și de piesele de înaltă tensiune."
+  ],
+  "Frostschutz kann entzündlich und gesundheitsschädlich sein. Halte Kinder und Zündquellen fern. Beachte das Etikett, trage Handschuhe und Schutzbrille. Bewahre die Produkte in der Originalverpackung auf.": [
+    "Antifreeze may be flammable and harmful. Keep children and ignition sources away. Follow the label and wear gloves and safety glasses. Store products in their original containers.",
+    "L’antigel peut être inflammable et nocif. Éloignez les enfants et les sources d’inflammation. Suivez l’étiquette et portez des gants et des lunettes de protection. Conservez les produits dans leur emballage d’origine.",
+    "Środek przeciw zamarzaniu może być łatwopalny i szkodliwy. Trzymaj dzieci i źródła zapłonu z dala. Przestrzegaj etykiety, używaj rękawic i okularów ochronnych. Przechowuj produkty w oryginalnych opakowaniach.",
+    "Aditivul contra înghețului poate fi inflamabil și nociv. Ține copiii și sursele de aprindere la distanță. Respectă eticheta și poartă mănuși și ochelari de protecție. Păstrează produsele în ambalajele originale."
+  ],
+  "Verwende Leitungswasser und Scheibenwaschkonzentrat nach Etikett, bei Bedarf mit passendem Frostschutz. Keine Silikonzusätze. Mische keine unterschiedlichen Konzentrate oder Frostschutzmittel. Ist die Restfüllung unbekannt, frage zuerst die Werkstatt.": [
+    "Use tap water and screenwash concentrate as labelled, with compatible frost protection if needed. Avoid silicone additives. Do not mix different concentrates or antifreezes. If the remaining fluid is unknown, ask a workshop first.",
+    "Utilisez de l’eau du robinet et du concentré selon l’étiquette, avec un antigel adapté si nécessaire. Évitez les additifs siliconés. Ne mélangez pas différents concentrés ou antigels. Si le liquide restant est inconnu, consultez d’abord un atelier.",
+    "Użyj wody z kranu i koncentratu zgodnie z etykietą, w razie potrzeby z ochroną przed zamarzaniem. Bez dodatków silikonowych. Nie mieszaj różnych koncentratów ani środków przeciw zamarzaniu. Gdy nie znasz składu pozostałego płynu, zapytaj warsztat.",
+    "Folosește apă de la robinet și concentrat conform etichetei, cu protecție la îngheț dacă este necesar. Evită aditivii cu silicon. Nu amesteca diverse concentrate sau produse contra înghețului. Dacă nu știi ce lichid a rămas, întreabă mai întâi la service."
+  ],
+  "BMW empfiehlt mindestens 1 Liter im Behälter. Berücksichtige die vorhandene Restmenge.": [
+    "BMW recommends at least 1 litre in the reservoir. Account for the fluid already inside.",
+    "BMW recommande au moins 1 litre dans le réservoir. Tenez compte du liquide restant.",
+    "BMW zaleca co najmniej 1 litr w zbiorniku. Uwzględnij ilość pozostałego płynu.",
+    "BMW recomandă minimum 1 litru în rezervor. Ține cont de lichidul rămas."
+  ],
+  "BMW empfiehlt mindestens 2 Liter im Behälter. Berücksichtige die vorhandene Restmenge.": [
+    "BMW recommends at least 2 litres in the reservoir. Account for the fluid already inside.",
+    "BMW recommande au moins 2 litres dans le réservoir. Tenez compte du liquide restant.",
+    "BMW zaleca co najmniej 2 litry w zbiorniku. Uwzględnij ilość pozostałego płynu.",
+    "BMW recomandă minimum 2 litri în rezervor. Ține cont de lichidul rămas."
+  ],
+  "Öffne und sichere die Frontklappe nach Bordbuch. Die Wischer müssen auf der Scheibe liegen. Vergleiche den Einfüllstutzen der Scheibenwaschanlage mit der Abbildung. Öffne bei Unsicherheit keinen Deckel.": [
+    "Open and secure the bonnet as shown in the handbook. Keep the wipers resting on the glass. Match the washer filler to the illustration. If unsure, do not open any cap.",
+    "Ouvrez et bloquez le capot selon le manuel. Les essuie-glaces doivent reposer sur le pare-brise. Comparez l’orifice du lave-glace à l’illustration. En cas de doute, n’ouvrez aucun bouchon.",
+    "Otwórz i zabezpiecz maskę zgodnie z instrukcją. Wycieraczki muszą spoczywać na szybie. Porównaj wlew spryskiwaczy z rysunkiem. W razie wątpliwości nie otwieraj żadnego korka.",
+    "Deschide și asigură capota conform manualului. Ștergătoarele trebuie să stea pe parbriz. Compară gura de umplere a spălătorului cu imaginea. Dacă ai dubii, nu deschide niciun capac."
+  ],
+  "Lass die Frontklappe geschlossen. Entriegele das Fahrzeug und drücke auf das vordere BMW-Emblem. Der Deckel des Waschbehälters öffnet sich. Bei Widerstand stoppen.": [
+    "Leave the bonnet closed. Unlock the vehicle and press the front BMW emblem to open the washer filler lid. Stop if it resists.",
+    "Laissez le capot fermé. Déverrouillez le véhicule et appuyez sur l’emblème BMW avant pour ouvrir le couvercle du lave-glace. Arrêtez en cas de résistance.",
+    "Pozostaw maskę zamkniętą. Odrygluj samochód i naciśnij przedni emblemat BMW, aby otworzyć pokrywę wlewu spryskiwaczy. W razie oporu przerwij pracę.",
+    "Lasă capota închisă. Deblochează vehiculul și apasă emblema BMW din față pentru a deschide capacul spălătorului. Oprește-te dacă opune rezistență."
+  ],
+  "Ziehe den Einfüllstutzen mit geschlossenem Deckel heraus. Öffne erst dann den Deckel. Fülle vorsichtig nach, schließe ihn vollständig und drücke den Stutzen wieder nach unten.": [
+    "Pull out the filler neck with the cap closed. Only then open the cap. Top up carefully, close the cap fully and push the neck back down.",
+    "Tirez le goulot avec le bouchon fermé. Ouvrez ensuite le bouchon. Faites l’appoint avec précaution, refermez complètement le bouchon et repoussez le goulot vers le bas.",
+    "Wysuń wlew z zamkniętym korkiem. Dopiero wtedy otwórz korek. Ostrożnie uzupełnij płyn, dokładnie zamknij korek i wciśnij wlew z powrotem.",
+    "Trage gâtul de umplere cu capacul închis. Abia apoi deschide capacul. Completează cu grijă, închide complet capacul și împinge gâtul înapoi în jos."
+  ],
+  "Schließe die Frontklappe nach Bordbuch. Prüfe vor der Fahrt, ob sie sicher verriegelt ist.": [
+    "Close the bonnet as instructed in the handbook. Check that it is securely latched before driving.",
+    "Refermez le capot selon le manuel. Vérifiez son verrouillage avant de rouler.",
+    "Zamknij maskę zgodnie z instrukcją. Przed jazdą sprawdź, czy jest prawidłowo zablokowana.",
+    "Închide capota conform manualului. Înainte de plecare verifică dacă este bine blocată."
+  ],
+  "Öffne den Deckel, falls er noch geschlossen ist. Fülle die Mischung vorsichtig nach, ohne etwas zu verschütten. Schließe den Deckel vollständig.": [
+    "Open the lid if still closed. Pour the mixture in carefully without spilling it. Close the lid fully.",
+    "Ouvrez le couvercle s’il est encore fermé. Versez le mélange avec précaution, sans en renverser. Refermez complètement le couvercle.",
+    "Otwórz pokrywę, jeśli jest jeszcze zamknięta. Ostrożnie dolej mieszankę, nie rozlewając jej. Dokładnie zamknij pokrywę.",
+    "Deschide capacul dacă este încă închis. Toarnă amestecul cu grijă, fără să verși pe lângă rezervor. Închide complet capacul."
   ]
 }

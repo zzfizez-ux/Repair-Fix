@@ -213,6 +213,7 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
+                  ...(brand === "BMW" ? ["svc-bm-wash"] : []),
                   ...(brand === "Audi" ? ["svc-au-window"] : []),
                   ...(brand === "Volkswagen"
                     ? [
@@ -1042,7 +1043,24 @@ const bmwPages = allCare.filter(
     g.source.includes("kfz-handbuch.de/bmw/") &&
     / · (?:[24]er|i[3457]|i?X[2467M]?|iX[13]|Z4|M2) · /.test(g.variant || ""),
 );
-assert.equal(bmwPages.length, 55);
+assert.equal(bmwPages.length, 72);
+const bmwWash = bmwPages.filter((g) => g.id === "svc-bm-wash");
+assert.equal(bmwWash.length, 17);
+assert.equal(new Set(bmwWash.map((g) => g.variant.split(" · ")[1])).size, 17);
+for (const g of bmwWash) {
+  const model = g.variant.split(" · ")[1];
+  const two = ["i5", "i7", "iX", "iX1", "iX2", "X2", "XM", "M2"].includes(
+    model,
+  );
+  assert.match(g.steps[3], two ? /2 Liter/ : /1 Liter/);
+  const steps = g.steps.join(" ");
+  assert.equal(steps.includes("BMW-Emblem"), model === "iX");
+  assert.equal(
+    steps.includes("Öffne und sichere die Frontklappe"),
+    model !== "iX",
+  );
+  assert.equal(steps.includes("mit geschlossenem Deckel"), model === "i7");
+}
 for (const g of bmwPages) assert.match(g.source, /\?p=\d+$/);
 const audiRows = allCare.filter(
   (g) =>
@@ -1238,7 +1256,7 @@ assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 85,
   Smart: 47,
-  BMW: 63,
+  BMW: 80,
   "Mercedes-Benz": 37,
   Opel: 230,
   Volkswagen: 221,

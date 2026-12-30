@@ -117,6 +117,7 @@ const drawings: Record<string, React.ReactNode> = {
   ),
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
+  "svc-bm-wash": washerSymbol,
   "svc-ft-wash": (
     <>
       <g transform="translate(-19 2) scale(.96)">{washerSymbol}</g>

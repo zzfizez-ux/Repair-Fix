@@ -534,5 +534,16 @@
   "brCowlSafe": "Parke sicher. Schalte Wischer, Regensensor und Zündung aus. Warte, bis die Wischer stillstehen und der Motorraum abgekühlt ist.",
   "brCowlFind": "Suche die Abdeckung am unteren Rand der Frontscheibe bei den Wischern. Arbeite nur an frei zugänglichen Flächen. Hebe die Abdeckung nicht an.",
   "brCowlRemove": "Nimm lose Blätter und andere lose Rückstände von Hand ab. Trockenes Laub kannst du auch absaugen. Drücke nichts in die Öffnungen.",
-  "brCowlStop": "Spüle den Wasserkasten nicht aus und verwende keinen Hochdruckreiniger. Bei stehendem Wasser oder Schmutz unter der Abdeckung lass den Bereich in einer Werkstatt prüfen und reinigen."
+  "brCowlStop": "Spüle den Wasserkasten nicht aus und verwende keinen Hochdruckreiniger. Bei stehendem Wasser oder Schmutz unter der Abdeckung lass den Bereich in einer Werkstatt prüfen und reinigen.",
+  "bmWashTools": "Leitungswasser · Scheibenwaschkonzentrat · bei Bedarf passender Frostschutz für die Waschanlage · Handschuhe · Schutzbrille",
+  "bmWashSafe": "Vergleiche Baureihe, Modelljahr und Handbuchausgabe. Parke sicher, schalte Antrieb, Zündung und Wischer aus. Lass den Vorderwagen abkühlen. Halte Abstand zu Lüfter und Hochvoltteilen.",
+  "bmWashProtect": "Frostschutz kann entzündlich und gesundheitsschädlich sein. Halte Kinder und Zündquellen fern. Beachte das Etikett, trage Handschuhe und Schutzbrille. Bewahre die Produkte in der Originalverpackung auf.",
+  "bmWashMix": "Verwende Leitungswasser und Scheibenwaschkonzentrat nach Etikett, bei Bedarf mit passendem Frostschutz. Keine Silikonzusätze. Mische keine unterschiedlichen Konzentrate oder Frostschutzmittel. Ist die Restfüllung unbekannt, frage zuerst die Werkstatt.",
+  "bmWashOne": "BMW empfiehlt mindestens 1 Liter im Behälter. Berücksichtige die vorhandene Restmenge.",
+  "bmWashTwo": "BMW empfiehlt mindestens 2 Liter im Behälter. Berücksichtige die vorhandene Restmenge.",
+  "bmWashHood": "Öffne und sichere die Frontklappe nach Bordbuch. Die Wischer müssen auf der Scheibe liegen. Vergleiche den Einfüllstutzen der Scheibenwaschanlage mit der Abbildung. Öffne bei Unsicherheit keinen Deckel.",
+  "bmWashBadge": "Lass die Frontklappe geschlossen. Entriegele das Fahrzeug und drücke auf das vordere BMW-Emblem. Der Deckel des Waschbehälters öffnet sich. Bei Widerstand stoppen.",
+  "bmWashNeck": "Ziehe den Einfüllstutzen mit geschlossenem Deckel heraus. Öffne erst dann den Deckel. Fülle vorsichtig nach, schließe ihn vollständig und drücke den Stutzen wieder nach unten.",
+  "bmWashEnd": "Schließe die Frontklappe nach Bordbuch. Prüfe vor der Fahrt, ob sie sicher verriegelt ist.",
+  "bmWashPour": "Öffne den Deckel, falls er noch geschlossen ist. Fülle die Mischung vorsichtig nach, ohne etwas zu verschütten. Schließe den Deckel vollständig."
 }

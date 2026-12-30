@@ -1639,6 +1639,24 @@ function editionProfiles() {
             t.lower,
           ]),
         );
+      if (entry.washer) {
+        const { page, minimum, access } = entry.washer;
+        list.push(
+          guide(v, source(page), "bm-wash", t.opWash, t.bmWashTools, [
+            t.bmWashSafe,
+            t.bmWashProtect,
+            t.bmWashMix,
+            minimum === 1 ? t.bmWashOne : t.bmWashTwo,
+            ...(access === "badge"
+              ? [t.bmWashBadge, t.bmWashPour]
+              : [
+                  t.bmWashHood,
+                  access === "neck" ? t.bmWashNeck : t.bmWashPour,
+                  t.bmWashEnd,
+                ]),
+          ]),
+        );
+      }
       return list;
     });
   }

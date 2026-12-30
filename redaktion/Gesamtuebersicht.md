@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1689 Zuordnungen** ergeben **2916 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1706 Zuordnungen** ergeben **2933 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -17,7 +17,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Marke | Modelle mit Einträgen | Zuordnungen | Einzelne Jahreszeilen |
 | --- | ---: | ---: | ---: |
 | Audi | 16 | 193 | 346 |
-| BMW | 23 | 174 | 357 |
+| BMW | 23 | 191 | 374 |
 | Mercedes-Benz | 14 | 611 | 1065 |
 | Opel | 22 | 313 | 313 |
 | Porsche | 1 | 1 | 2 |
@@ -91,7 +91,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | 1er | 2008–2010 | E87 · 120d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
 | 1er | 2008–2010 | E87 · 120i 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
 | 1er | 2022 | F40 · 02/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
-| 2er | 2024 | F44 · 2er · 06/2024 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
+| 2er | 2024 | F44 · 2er · 06/2024 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | 3er | 2005–2006 | E90 · 320d 2.0 120 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2005–2006 | E90 · 320i 2.0 110 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2005–2006 | E90 · 325i 2.5 160 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
@@ -103,30 +103,30 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | 3er | 2013–2015 | F30 · 318d 2.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2013–2015 | F30 · 320d 2.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2013–2015 | F30 · 320i 2.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
-| 4er | 2020 | G22 · 4er · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
+| 4er | 2020 | G22 · 4er · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | 5er | 2004 | E60 · 530d 3.0 218 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2004 | E60 · 530i 3.0 231 PS | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2006–2009 | E60 · 530d 3.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2014–2016 | F10 · 520d 2.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | 5er | 2014–2016 | F10 · 530d 3.0 | Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
 | X1 | 2022 | U11 · 06/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
-| X2 | 2024 | U10 · X2 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
+| X2 | 2024 | U10 · X2 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | X3 | 2016 | F25 LCI · 06/2016 | Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen |
-| X4 | 2021 | G02 · X4 · 06/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
+| X4 | 2021 | G02 · X4 · 06/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | X5 | 2021 | G05 · 06/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
-| X6 | 2019 | G06 · X6 · 06/2019 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| X7 | 2019 | G07 · X7 · 02/2019 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln |
-| i3 | 2018 | I01 · i3 · 02/2018 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| i4 | 2021 | G26 · i4 · 10/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| i5 | 2023 | G60 · i5 · 06/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| i7 | 2023 | G70 · i7 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| iX1 | 2022 | U11 · iX1 · 10/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln |
-| iX2 | 2024 | U10 · iX2 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| iX3 | 2021 | G08 · iX3 · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln |
-| iX | 2022 | I20 · iX · 02/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Heckwischerblatt wechseln |
-| Z4 | 2020 | G29 · Z4 · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| M2 | 2023 | G87 · M2 · 10/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln |
-| XM | 2023 | G09 · XM · 02/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln |
+| X6 | 2019 | G06 · X6 · 06/2019 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| X7 | 2019 | G07 · X7 · 02/2019 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| i3 | 2018 | I01 · i3 · 02/2018 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| i4 | 2021 | G26 · i4 · 10/2021 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| i5 | 2023 | G60 · i5 · 06/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| i7 | 2023 | G70 · i7 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| iX1 | 2022 | U11 · iX1 · 10/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| iX2 | 2024 | U10 · iX2 · 10/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| iX3 | 2021 | G08 · iX3 · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| iX | 2022 | I20 · iX · 02/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Heckwischerblatt wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| Z4 | 2020 | G29 · Z4 · 06/2020 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| M2 | 2023 | G87 · M2 · 10/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| XM | 2023 | G09 · XM · 02/2023 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Scheibenwaschflüssigkeit nachfüllen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 
