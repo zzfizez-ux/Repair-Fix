@@ -513,5 +513,20 @@
   "auWinFault": "Nur wenn die Öffnungs- und Schließautomatik ausgefallen ist, die Scheibe aber über den Türschalter frei läuft. Prüfe Modelljahr und Ausstattung anhand des Bordbuchs.",
   "auWinClose": "Ziehe den Schalter des betroffenen Fensters nach oben. Halte ihn gezogen, bis die Scheibe vollständig geschlossen ist.",
   "auWinAgain": "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn diesmal mindestens 1 Sekunde gezogen.",
-  "auWinCheck": "Prüfe die Automatik bei freier Fensteröffnung. Bleibt die Störung bestehen, lass den Fensterheber in einer Werkstatt prüfen."
+  "auWinCheck": "Prüfe die Automatik bei freier Fensteröffnung. Bleibt die Störung bestehen, lass den Fensterheber in einer Werkstatt prüfen.",
+  "opCamera": "Rückfahrkamera reinigen",
+  "opCamTools": "Klares Wasser · sauberes, weiches Tuch",
+  "opCamSafe": "Nur für die werkseitige Rückfahrkamera. Parke sicher, sichere das Fahrzeug gegen Wegrollen und schalte Antrieb und Zündung aus. Prüfe Karosserie und Kameraposition im Handbuch. Bei Abweichungen stoppen.",
+  "opCamAstra": "Beim fünftürigen Schrägheck sitzt die Kamera zwischen den Kennzeichenleuchten. Beim Sports Tourer findest du sie unter der Zierleiste der Heckklappe.",
+  "opCamPlate": "Suche die Linse zwischen den beiden Leuchten des hinteren Kennzeichens.",
+  "opCamHandle": "Suche die Linse im Griff der Heckklappe.",
+  "opCamAbove": "Suche die Linse über dem hinteren Kennzeichen.",
+  "opCamCombo": "Prüfe die Heckausführung. Die Kamera sitzt über dem Kennzeichen an der Heckklappe oder linken Hecktür, bei manchen Versionen oben an der linken Hecktür.",
+  "opCamHigh": "Suche die Kamera über den Hecktüren oder der Heckklappe.",
+  "opCamVan": "Prüfe die übliche Position unter der Kennzeichenverkleidung am Heck. Reinige nur die dort eindeutig erkennbare Rückfahrkamera.",
+  "opCamReach": "Arbeite nur, wenn du die Linse vom Boden aus sicher erreichst. Steige nicht auf den Stoßfänger.",
+  "opCamWash": "Spüle losen Schmutz mit klarem Wasser ab. Verwende weder Dampf noch Hochdruck. Kratze Eis nicht von der Linse.",
+  "opCamWipe": "Wische die Linse vorsichtig mit dem weichen Tuch ab. Entferne keine Abdeckung und verstelle die Kamera nicht.",
+  "opCamCheck": "Bleibt das Bild gestört, lass die Kamera prüfen. Kontrolliere vor dem Rückwärtsfahren die Umgebung selbst. Die Kamera erfasst nur einen Teil davon.",
+  "opCamHatch": "Suche die Rückfahrkamera in der Heckklappe. Bei Rundumsicht liegt die hintere Linse zwischen den Kennzeichenleuchten."
 }

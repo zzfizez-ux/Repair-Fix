@@ -6964,5 +6964,95 @@
     "Vérifiez le mode automatique en gardant l’ouverture dégagée. Si le défaut persiste, faites contrôler le lève-vitre en atelier.",
     "Upewnij się, że nic nie blokuje okna, i sprawdź tryb automatyczny. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu w warsztacie.",
     "Asigură-te că deschiderea geamului este liberă și verifică funcția automată. Dacă problema persistă, cere verificarea mecanismului la un service."
+  ],
+  "Rückfahrkamera reinigen": [
+    "Clean the reversing camera",
+    "Nettoyer la caméra de recul",
+    "Czyszczenie kamery cofania",
+    "Curățarea camerei pentru mers înapoi"
+  ],
+  "Klares Wasser · sauberes, weiches Tuch": [
+    "Clean water · clean, soft cloth",
+    "Eau claire · chiffon doux et propre",
+    "Czysta woda · czysta, miękka ściereczka",
+    "Apă curată · lavetă moale și curată"
+  ],
+  "Nur für die werkseitige Rückfahrkamera. Parke sicher, sichere das Fahrzeug gegen Wegrollen und schalte Antrieb und Zündung aus. Prüfe Karosserie und Kameraposition im Handbuch. Bei Abweichungen stoppen.": [
+    "Only for the factory reversing camera. Park safely, secure the vehicle against rolling and switch off the drive system and ignition. Check the body style and camera location in the handbook. Stop if they differ.",
+    "Uniquement pour la caméra de recul d’origine. Stationnez en sécurité, immobilisez le véhicule et coupez la propulsion et le contact. Vérifiez la carrosserie et la position de la caméra dans le manuel. Arrêtez en cas de différence.",
+    "Tylko do fabrycznej kamery cofania. Zaparkuj bezpiecznie, zabezpiecz pojazd przed stoczeniem i wyłącz napęd oraz zapłon. Sprawdź w instrukcji nadwozie i położenie kamery. W razie różnic przerwij pracę.",
+    "Doar pentru camera de marșarier din fabrică. Parchează în siguranță, asigură vehiculul împotriva deplasării și oprește propulsia și contactul. Verifică în manual caroseria și poziția camerei. Oprește-te dacă diferă."
+  ],
+  "Beim fünftürigen Schrägheck sitzt die Kamera zwischen den Kennzeichenleuchten. Beim Sports Tourer findest du sie unter der Zierleiste der Heckklappe.": [
+    "On the five-door hatchback look between the number plate lights. On the Sports Tourer look under the tailgate trim strip.",
+    "Sur la berline cinq portes, cherchez entre les feux de plaque. Sur le Sports Tourer, regardez sous la baguette du hayon.",
+    "W pięciodrzwiowym hatchbacku szukaj między lampkami tablicy rejestracyjnej. W Sports Tourer sprawdź pod listwą tylnej klapy.",
+    "La versiunea hatchback cu cinci uși caută între lămpile plăcuței de înmatriculare. La Sports Tourer caută sub ornamentul hayonului."
+  ],
+  "Suche die Linse zwischen den beiden Leuchten des hinteren Kennzeichens.": [
+    "Find the lens between the two rear number plate lights.",
+    "Repérez l’objectif entre les deux feux de plaque arrière.",
+    "Znajdź obiektyw między lampkami tylnej tablicy rejestracyjnej.",
+    "Caută obiectivul între lămpile plăcuței de înmatriculare din spate."
+  ],
+  "Suche die Linse im Griff der Heckklappe.": [
+    "Look for the lens in the tailgate handle.",
+    "Cherchez l’objectif dans la poignée du hayon.",
+    "Znajdź obiektyw w uchwycie tylnej klapy.",
+    "Caută obiectivul în mânerul hayonului."
+  ],
+  "Suche die Linse über dem hinteren Kennzeichen.": [
+    "Look for the lens above the rear number plate.",
+    "Cherchez l’objectif au-dessus de la plaque arrière.",
+    "Poszukaj obiektywu nad tylną tablicą rejestracyjną.",
+    "Caută obiectivul deasupra plăcuței de înmatriculare din spate."
+  ],
+  "Prüfe die Heckausführung. Die Kamera sitzt über dem Kennzeichen an der Heckklappe oder linken Hecktür, bei manchen Versionen oben an der linken Hecktür.": [
+    "Check the rear body style. The camera sits above the number plate on the tailgate or left rear door. Some versions have it at the top of the left rear door.",
+    "Vérifiez la configuration arrière. La caméra se trouve au-dessus de la plaque sur le hayon ou la porte arrière gauche. Sur certaines versions, elle se trouve en haut de la porte arrière gauche.",
+    "Sprawdź wersję nadwozia. Kamera jest nad tablicą na klapie lub lewych tylnych drzwiach. W niektórych wersjach jest u góry lewych tylnych drzwi.",
+    "Verifică configurația din spate. Camera este deasupra plăcuței pe hayon sau pe ușa stângă din spate. La unele versiuni este în partea de sus a ușii stângi din spate."
+  ],
+  "Suche die Kamera über den Hecktüren oder der Heckklappe.": [
+    "Look for the camera above the rear doors or tailgate.",
+    "Cherchez la caméra au-dessus des portes arrière ou du hayon.",
+    "Szukaj kamery nad tylnymi drzwiami lub klapą.",
+    "Caută camera deasupra ușilor din spate sau a hayonului."
+  ],
+  "Prüfe die übliche Position unter der Kennzeichenverkleidung am Heck. Reinige nur die dort eindeutig erkennbare Rückfahrkamera.": [
+    "Check the usual position under the rear number plate trim. Only clean the reversing camera if clearly identified there.",
+    "Vérifiez l’emplacement habituel sous la garniture de plaque arrière. Ne nettoyez que la caméra de recul clairement identifiée à cet endroit.",
+    "Sprawdź typowe miejsce pod osłoną tylnej tablicy rejestracyjnej. Czyść tylko wyraźnie rozpoznaną tam kamerę cofania.",
+    "Verifică locul obișnuit sub ornamentul plăcuței din spate. Curăță doar camera de marșarier identificată clar acolo."
+  ],
+  "Arbeite nur, wenn du die Linse vom Boden aus sicher erreichst. Steige nicht auf den Stoßfänger.": [
+    "Proceed only if you can safely reach the lens from the ground. Do not stand on the bumper.",
+    "Continuez uniquement si l’objectif est accessible en sécurité depuis le sol. Ne montez pas sur le pare-chocs.",
+    "Kontynuuj tylko wtedy, gdy bezpiecznie sięgasz do obiektywu z ziemi. Nie stawaj na zderzaku.",
+    "Continuă doar dacă ajungi în siguranță la obiectiv de la sol. Nu te urca pe bara de protecție."
+  ],
+  "Spüle losen Schmutz mit klarem Wasser ab. Verwende weder Dampf noch Hochdruck. Kratze Eis nicht von der Linse.": [
+    "Rinse loose dirt off with clean water. Do not use steam or high pressure. Never scrape ice off the lens.",
+    "Rincez les saletés à l’eau claire. N’utilisez ni vapeur ni haute pression. Ne grattez pas le givre sur l’objectif.",
+    "Spłucz luźne zabrudzenia czystą wodą. Nie używaj pary ani wysokiego ciśnienia. Nie zeskrobuj lodu z obiektywu.",
+    "Clătește murdăria cu apă curată. Nu folosi abur sau presiune ridicată. Nu răzui gheața de pe obiectiv."
+  ],
+  "Wische die Linse vorsichtig mit dem weichen Tuch ab. Entferne keine Abdeckung und verstelle die Kamera nicht.": [
+    "Gently wipe the lens with the soft cloth. Leave covers in place and do not adjust the camera.",
+    "Essuyez délicatement l’objectif avec le chiffon doux. Ne retirez aucun cache et ne modifiez pas l’orientation de la caméra.",
+    "Delikatnie wytrzyj obiektyw miękką ściereczką. Nie zdejmuj osłon ani nie zmieniaj ustawienia kamery.",
+    "Șterge ușor obiectivul cu laveta moale. Nu scoate capacele și nu modifica poziția camerei."
+  ],
+  "Bleibt das Bild gestört, lass die Kamera prüfen. Kontrolliere vor dem Rückwärtsfahren die Umgebung selbst. Die Kamera erfasst nur einen Teil davon.": [
+    "If the image remains unclear, have the camera checked. Look around the vehicle yourself before reversing. The camera shows only part of the surroundings.",
+    "Si l’image reste perturbée, faites vérifier la caméra. Regardez autour du véhicule avant de reculer. La caméra ne montre qu’une partie des alentours.",
+    "Jeśli obraz nadal jest zakłócony, zleć sprawdzenie kamery. Przed cofaniem samodzielnie sprawdź otoczenie. Kamera pokazuje tylko jego część.",
+    "Dacă imaginea rămâne neclară, cere verificarea camerei. Verifică împrejurimile înainte de a da înapoi. Camera arată doar o parte din ele."
+  ],
+  "Suche die Rückfahrkamera in der Heckklappe. Bei Rundumsicht liegt die hintere Linse zwischen den Kennzeichenleuchten.": [
+    "Find the reversing camera in the tailgate. With surround view the rear lens is between the number plate lights.",
+    "Cherchez la caméra de recul dans le hayon. Avec la vision panoramique, l’objectif arrière est entre les feux de plaque.",
+    "Znajdź kamerę cofania w tylnej klapie. W wersji z widokiem panoramicznym tylny obiektyw jest między lampkami tablicy.",
+    "Caută camera de marșarier în hayon. La sistemul panoramic obiectivul din spate este între lămpile plăcuței."
   ]
 }

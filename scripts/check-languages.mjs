@@ -243,6 +243,7 @@ for (const brand of core) {
                         "svc-op-line",
                         "svc-op-mini",
                         "svc-op-wash",
+                        "svc-op-camera",
                         "svc-op-window",
                         "svc-oil",
                       ]
@@ -417,7 +418,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 13 : 12,
+          repeaterPage ? 14 : 13,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -490,6 +491,22 @@ for (const g of windowGuides) {
     g.variant.startsWith("Ampera"),
   );
   assert.doesNotMatch(g.variant, /Antara|Agila|Movano|Vivaro/);
+}
+const rearCameras = allCare.filter((g) => g.id === "svc-op-camera");
+assert.equal(rearCameras.length, 20);
+assert.equal(new Set(rearCameras.map((g) => g.variant)).size, 20);
+for (const camera of rearCameras) {
+  assert.match(camera.tools, /Wasser.*Tuch/);
+  assert.match(camera.steps.at(-3), /weder Dampf noch Hochdruck/);
+  assert.equal(
+    camera.steps[1].includes("Sports Tourer"),
+    camera.variant.startsWith("Astra K"),
+  );
+  assert.equal(
+    camera.steps.length === 6,
+    /^(Combo|Movano|Vivaro)/.test(camera.variant),
+  );
+  assert.doesNotMatch(camera.variant, /Agila|Antara|Meriva|ADAM|KARL/);
 }
 const washerGuides = allCare.filter((g) => g.id === "svc-op-wash");
 assert.equal(washerGuides.length, 26);
@@ -1197,7 +1214,7 @@ assert.deepEqual(expansion, {
   Smart: 47,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 216,
+  Opel: 230,
   Volkswagen: 198,
 });
 for (const [brand, model, year, engine] of [

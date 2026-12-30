@@ -532,6 +532,33 @@ const windowPages: Record<
   "Zafira Tourer C · 2014": [36, "close"],
 };
 
+// Rear lens only. Cite the cleaning instructions, with the position from the same edition.
+const rearCameras: Record<
+  string,
+  [page: number, position: string, checkReach?: boolean]
+> = {
+  "Ampera · 2012.5": [132, t.opCamAbove],
+  "Ampera · 2014": [138, t.opCamAbove],
+  "Astra K · 2017.5": [228, t.opCamAstra],
+  "Astra K · 2018.5": [231, t.opCamAstra],
+  "Astra K · 2019": [230, t.opCamAstra],
+  "Astra K · 2019.5": [225, t.opCamAstra],
+  "Cascada · 2017": [185, t.opCamPlate],
+  "Combo E · 2019.75": [212, t.opCamCombo, true],
+  "Corsa E · 2017.5": [185, t.opCamPlate],
+  "Corsa E · 2019": [153, t.opCamPlate],
+  "Crossland X · 2018.5": [187, t.opCamAbove],
+  "Crossland X · 2019.75": [170, t.opCamPlate],
+  "Frontera C · 03/2025": [143, t.opCamPlate],
+  "Grandland X · 2018.75": [203, t.opCamHatch],
+  "Insignia B · 2020": [232, t.opCamPlate],
+  "Mokka A · 2016": [157, t.opCamHandle],
+  "Movano B · 02/2017": [177, t.opCamVan, true],
+  "Movano B · 2020": [281, t.opCamVan, true],
+  "Vivaro B · 2019": [171, t.opCamHigh, true],
+  "Zafira Tourer C · 2014": [217, t.opCamHandle],
+};
+
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -681,6 +708,25 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
           t.opWindowSafe,
           ...windowSteps[method],
           t.opWindowEnd,
+        ],
+      }),
+    );
+  }
+  const camera = rearCameras[label];
+  if (camera) {
+    const [page, position, checkReach] = camera;
+    list.push(
+      add("op-camera", page, {
+        title: t.opCamera,
+        category: "Pflege",
+        tools: t.opCamTools,
+        steps: [
+          t.opCamSafe,
+          position,
+          ...(checkReach ? [t.opCamReach] : []),
+          t.opCamWash,
+          t.opCamWipe,
+          t.opCamCheck,
         ],
       }),
     );
