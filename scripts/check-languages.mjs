@@ -214,7 +214,7 @@ for (const brand of core) {
                   "svc-mat",
                   "svc-stick",
                   ...(brand === "Volkswagen"
-                    ? ["svc-vw-dip", "svc-vw-level"]
+                    ? ["svc-vw-dip", "svc-vw-level", "svc-vw-wash"]
                     : []),
                   ...(brand === "Smart" && model === "fortwo"
                     ? ["svc-ft-room451", "svc-ft-room453", "svc-ft-side"]
@@ -737,13 +737,13 @@ for (const mismatch of [
 assert.equal(brazil.length, 23);
 assert.equal(byJob("Volkswagen", "Taos", "2024", "", "front"), undefined);
 for (const [model, year, issue, pages] of [
-  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200, 219]],
-  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203, 221]],
-  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218, 237]],
-  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239, 222, 243]],
-  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237, 220, 241]],
-  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243]],
-  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196, 179, 200]],
+  ["Gol", "2023", "23A.5B1.GOL.66", [191, 191, 57, 203, 215, 200, 219, 214]],
+  ["Voyage", "2023", "23A.5B1.VOY.66", [192, 57, 205, 217, 203, 221, 216]],
+  ["Saveiro", "2023", "23A.5B1.SAV.66", [207, 55, 221, 233, 218, 237, 232]],
+  ["Virtus", "2024", "24B.5B1.VIR.66", [220, 69, 224, 239, 222, 243, 237]],
+  ["Nivus", "2024", "24C.5B1.NIV.66", [215, 216, 67, 222, 237, 220, 241, 235]],
+  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243, 236]],
+  ["Tera", "2026", "26A.5B1.TER.66", [176, 177, 64, 183, 196, 179, 200, 194]],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
   assert.deepEqual(
@@ -816,6 +816,19 @@ for (const p of brazil) {
       );
     }
   }
+  const wash = p.guides.filter((g) => g.id === "svc-vw-wash");
+  assert.equal(wash.length, 1);
+  const text = wash[0].steps.join(" ");
+  assert.match(text, /brasilianische Ausführung/);
+  assert.match(text, /Motorkühlmittel/);
+  assert.equal(
+    text.includes("destilliertes"),
+    ["Amarok", "CC", "Jetta", "Taos"].includes(p.model),
+  );
+  const alcohol =
+    p.model === "Taos" || (p.model === "Jetta" && p.from === 2024);
+  assert.equal(text.includes("Alkoholbasis"), alcohol);
+  assert.equal(wash[0].tools.includes("Alkoholbasis"), alcohol);
   const levels = p.guides.filter((g) => g.id === "svc-vw-level");
   assert.equal(levels.length, 1);
   const [level] = levels;
@@ -1079,7 +1092,7 @@ assert.deepEqual(expansion, {
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 202,
-  Volkswagen: 155,
+  Volkswagen: 178,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

@@ -6718,5 +6718,35 @@
     "Ouvrez uniquement le réservoir de lave-glace. Versez lentement sans déborder. Refermez bien le bouchon et le capot. En cas de fuite, arrêtez et faites contrôler le circuit.",
     "Otwórz tylko zbiornik spryskiwaczy. Dolewaj powoli, nie rozlewając płynu. Zamknij korek i maskę. Jeśli płyn wycieka, przerwij dolewanie i zleć kontrolę układu.",
     "Deschide doar rezervorul spălătorului. Completează încet fără să verși. Închide bine capacul și capota. Dacă apar scurgeri, oprește umplerea și cere verificarea instalației."
+  ],
+  "Prüfe den Füllstand. Fülle nur bei Bedarf nach. Mische keine verschiedenen Reiniger. Sie können die Düsen verstopfen. Bei unbekannter Restflüssigkeit zuerst den VW-Service fragen.": [
+    "Check the level and top up only if needed. Do not mix different cleaners as they can clog the jets. If the remaining fluid is unknown, ask VW service first.",
+    "Vérifiez le niveau et complétez uniquement si nécessaire. Ne mélangez pas différents nettoyants, car ils peuvent obstruer les buses. Si le liquide restant est inconnu, consultez d’abord un atelier VW.",
+    "Sprawdź poziom i uzupełnij płyn tylko w razie potrzeby. Nie mieszaj różnych środków, bo mogą zatkać dysze. Jeśli nie znasz składu pozostałego płynu, najpierw zapytaj serwis VW.",
+    "Verifică nivelul și completează doar dacă este nevoie. Nu amesteca produse diferite, deoarece pot înfunda duzele. Dacă nu știi ce lichid a rămas, întreabă mai întâi la un service VW."
+  ],
+  "Lass das Sieb beim Befüllen im Einfüllstutzen. Fehlt es oder ist es beschädigt, lass es zuerst ersetzen. Verwende sauberes Wasser, kein destilliertes Wasser.": [
+    "Keep the strainer in the filler neck when topping up. If missing or damaged, have it replaced first. Use clean water, not distilled water.",
+    "Laissez le tamis dans le goulot pendant le remplissage. S’il manque ou est endommagé, faites-le remplacer au préalable. Utilisez de l’eau propre, jamais d’eau distillée.",
+    "Podczas napełniania pozostaw sitko we wlewie. Jeśli go brakuje lub jest uszkodzone, najpierw zleć montaż nowego. Użyj czystej wody. Nie stosuj wody destylowanej.",
+    "Lasă sita în gura de umplere când completezi. Dacă lipsește sau este deteriorată, cere mai întâi montarea unei site noi. Folosește apă curată. Nu folosi apă distilată."
+  ],
+  "Verwende einen von Volkswagen empfohlenen Scheibenreiniger. Nutze bei Kälte nur passenden Frostschutz für die Scheibenwaschanlage. Falsche Zusätze können die Sicht durch einen Schmierfilm beeinträchtigen.": [
+    "Use screenwash recommended by Volkswagen. In cold weather use only frost protection suitable for windscreen washers. Incorrect additives can leave a film that impairs visibility.",
+    "Utilisez un lave-glace recommandé par Volkswagen. Par temps froid, utilisez uniquement un antigel adapté au lave-glace. Un additif inadapté peut laisser un film qui gêne la visibilité.",
+    "Użyj płynu do spryskiwaczy zalecanego przez Volkswagena. W zimne dni stosuj wyłącznie dodatek przeciw zamarzaniu do spryskiwaczy. Niewłaściwe dodatki mogą zostawić osad ograniczający widoczność.",
+    "Folosește un lichid de parbriz recomandat de Volkswagen. La frig folosește doar aditiv pentru protecție la îngheț destinat spălătorului de parbriz. Aditivii nepotriviți pot lăsa o peliculă care reduce vizibilitatea."
+  ],
+  "Diese Ausgabe verlangt einen geeigneten Scheibenreiniger auf Alkoholbasis.": [
+    "This edition specifies a suitable alcohol-based screenwash.",
+    "Cette édition exige un lave-glace adapté à base d’alcool.",
+    "To wydanie instrukcji wymaga odpowiedniego płynu do spryskiwaczy na bazie alkoholu.",
+    "Această ediție cere un lichid de parbriz adecvat pe bază de alcool."
+  ],
+  "Scheibenwaschkonzentrat auf Alkoholbasis · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille": [
+    "Alcohol-based screenwash concentrate · clean water · measuring jug · protective gloves · safety glasses",
+    "Lave-glace concentré à base d’alcool · eau propre · verre doseur · gants et lunettes de protection",
+    "Koncentrat płynu do spryskiwaczy na bazie alkoholu · czysta woda · miarka · rękawice i okulary ochronne",
+    "Concentrat de spălare parbriz pe bază de alcool · apă curată · vas gradat · mănuși și ochelari de protecție"
   ]
 }

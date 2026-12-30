@@ -1292,6 +1292,7 @@ function editionProfiles() {
     oil,
     plate,
     coolant,
+    washer,
     backCover,
   } of vwBrasil) {
     add(
@@ -1401,6 +1402,28 @@ function editionProfiles() {
               "Kühlung",
             ),
           );
+        if (washer) {
+          const alcohol = washer.method === "screenAlcohol";
+          list.push(
+            guide(
+              v,
+              page(book, washer.page),
+              "vw-wash",
+              t.opWash,
+              alcohol ? t.brWashTools : t.opWashTools,
+              [
+                t.opWashPark,
+                t.opWashFind,
+                t.brWashCheck,
+                ...(washer.method === "standard" ? [] : [t.brWashScreen]),
+                t.brWashProduct,
+                ...(alcohol ? [t.brWashBase] : []),
+                t.opWashMix,
+                t.opWashFill,
+              ],
+            ),
+          );
+        }
         return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
       },
     );

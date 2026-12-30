@@ -72,24 +72,22 @@ const lampAt = (x: number, y: number) => (
     <path d="M-12 13l-6 7M0 14v10M12 13l6 7" />
   </g>
 );
-const drawings: Record<string, React.ReactNode> = {
-  "svc-op-wash": (
-    <>
-      <circle cx="160" cy="68" r="60" opacity=".45" />
+const washerSymbol = (
+  <>
+    <circle cx="160" cy="68" r="60" opacity=".45" />
+    <path d="M143 9V5H177V9M102 57H96V79H102M218 57H224V79H218" opacity=".45" />
+    <g stroke={accent}>
+      <path d="M116 66Q160 46 204 66L193 98Q160 85 127 98Z" />
       <path
-        d="M143 9V5H177V9M102 57H96V79H102M218 57H224V79H218"
-        opacity=".45"
+        strokeDasharray="4 6"
+        d="M160 89Q146 25 123 46M160 89Q174 25 197 46M160 89V22"
       />
-      <g stroke={accent}>
-        <path d="M116 66Q160 46 204 66L193 98Q160 85 127 98Z" />
-        <path
-          strokeDasharray="4 6"
-          d="M160 89Q146 25 123 46M160 89Q174 25 197 46M160 89V22"
-        />
-      </g>
-    </>
-  ),
-
+    </g>
+  </>
+);
+const drawings: Record<string, React.ReactNode> = {
+  "svc-op-wash": washerSymbol,
+  "svc-vw-wash": washerSymbol,
   "svc-op-room": (
     <>
       <path d="M49 105L66 34Q70 19 90 19H230Q250 19 254 34L271 105M75 110V98Q75 86 88 86H121Q134 86 134 98V110M186 110V98Q186 86 199 86H232Q245 86 245 98V110" />

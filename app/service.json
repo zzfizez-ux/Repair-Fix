@@ -472,5 +472,10 @@
   "opWashIso": "Wähle ein Mittel ohne Isopropanol. Es kann die Außenleuchten beschädigen.",
   "opWashCold": "Fülle bei Kälte nur bis zu ¾ des Behälters. Bei Frost nicht auf die Scheibe sprühen. Eis kann die Sicht behindern.",
   "opWashExtreme": "Bei extremer Kälte den Behälter nur zu ¾ füllen, damit Platz zum Ausdehnen bleibt.",
-  "opWashFill": "Öffne nur den Waschbehälter. Fülle langsam nach, ohne zu verschütten. Schließe Deckel und Haube sicher. Bei einer Undichtigkeit nicht weiter nachfüllen und die Anlage prüfen lassen."
+  "opWashFill": "Öffne nur den Waschbehälter. Fülle langsam nach, ohne zu verschütten. Schließe Deckel und Haube sicher. Bei einer Undichtigkeit nicht weiter nachfüllen und die Anlage prüfen lassen.",
+  "brWashCheck": "Prüfe den Füllstand. Fülle nur bei Bedarf nach. Mische keine verschiedenen Reiniger. Sie können die Düsen verstopfen. Bei unbekannter Restflüssigkeit zuerst den VW-Service fragen.",
+  "brWashScreen": "Lass das Sieb beim Befüllen im Einfüllstutzen. Fehlt es oder ist es beschädigt, lass es zuerst ersetzen. Verwende sauberes Wasser, kein destilliertes Wasser.",
+  "brWashProduct": "Verwende einen von Volkswagen empfohlenen Scheibenreiniger. Nutze bei Kälte nur passenden Frostschutz für die Scheibenwaschanlage. Falsche Zusätze können die Sicht durch einen Schmierfilm beeinträchtigen.",
+  "brWashBase": "Diese Ausgabe verlangt einen geeigneten Scheibenreiniger auf Alkoholbasis.",
+  "brWashTools": "Scheibenwaschkonzentrat auf Alkoholbasis · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille"
 }
