@@ -477,5 +477,15 @@
   "brWashScreen": "Lass das Sieb beim Befüllen im Einfüllstutzen. Fehlt es oder ist es beschädigt, lass es zuerst ersetzen. Verwende sauberes Wasser, kein destilliertes Wasser.",
   "brWashProduct": "Verwende einen von Volkswagen empfohlenen Scheibenreiniger. Nutze bei Kälte nur passenden Frostschutz für die Scheibenwaschanlage. Falsche Zusätze können die Sicht durch einen Schmierfilm beeinträchtigen.",
   "brWashBase": "Diese Ausgabe verlangt einen geeigneten Scheibenreiniger auf Alkoholbasis.",
-  "brWashTools": "Scheibenwaschkonzentrat auf Alkoholbasis · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille"
+  "brWashTools": "Scheibenwaschkonzentrat auf Alkoholbasis · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille",
+  "ftWashTools": "Passendes Sommer- oder Winterkonzentrat · Wasser · sauberer Mischbehälter · Handschuhe · Schutzbrille",
+  "ftWashSafe": "Parke sicher. Schalte Wischer, Antrieb und Zündung aus. Lass den Vorderwagen abkühlen. Konzentrat ist leicht entzündlich. Nicht rauchen, offene Flammen fernhalten. Trage Handschuhe und Schutzbrille.",
+  "ftWashMix": "Mische das Scheibenwaschkonzentrat vorab im Behälter mit Wasser. Beachte für die erwartete Temperatur das Etikett und die Mischtabelle im Handbuch. Bei möglichem Frost nur Winterkonzentrat verwenden.",
+  "ftWash451": "Nimm die Serviceklappe nach „Service flap“ ab und hänge sie vorne ein. Vergleiche den Waschbehälter auf der Fahrerseite mit der Abbildung. Smart empfiehlt mindestens 1 Liter im Behälter. Prüfe vor dem Nachfüllen, wie viel noch drin ist.",
+  "ftWash453": "Verwende kein destilliertes oder deionisiertes Wasser. Es kann den Füllstandsensor beschädigen. Mische verschiedene Reiniger nur bei der Kombination MB SummerFit und MB WinterFit.",
+  "ftWashRatio": "Mische vorab im Behälter. Über dem Gefrierpunkt gilt für MB SummerFit 1 Teil auf 100 Teile Wasser. Bei Frostgefahr MB WinterFit nach Etikett dosieren. Öffne die Serviceklappe nach „Service cover“ und vergleiche den Waschbehälter mit der Abbildung.",
+  "ftWashTab": "Bei unklarer Zuordnung stoppen. Hebe den Deckel des Waschbehälters an der Lasche an. Halte Abstand zu Lüfter, Wischerantrieb und Hochvoltteilen.",
+  "ftWashFill": "Fülle die Mischung langsam nach, ohne etwas zu verschütten. Drücke den Deckel wieder fest auf.",
+  "ftWashSpout": "Falls vorhanden, ziehe den Füllstutzen bis zum Anschlag heraus. Fülle die Mischung ohne Verschütten nach. Schiebe den Stutzen wieder ganz hinein. Drücke den Deckel auf, bis er einrastet.",
+  "ftWashClose": "Montiere und verriegele die Serviceklappe nach Handbuch. Prüfe vor der Fahrt, dass sie fest sitzt. Bei loser Klappe nicht fahren."
 }

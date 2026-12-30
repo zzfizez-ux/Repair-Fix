@@ -1856,6 +1856,7 @@ const handbookEngines = [
 // PDF indices include covers. A change of edition changes the citation, not
 // the number of assignments. Only the listed US body styles and fittings are covered.
 type FortwoBook = {
+  washer?: number;
   room: number;
   repeater?: number;
   lamp?: number;
@@ -1876,6 +1877,7 @@ const fortwoRanges: FortwoRange[] = [
     electric: false,
     years: {
       2009: {
+        washer: 118,
         room: 176,
         repeater: 174,
         lamp: 175,
@@ -1885,6 +1887,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 198,
       },
       2010: {
+        washer: 114,
         room: 172,
         repeater: 170,
         lamp: 171,
@@ -1894,6 +1897,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 194,
       },
       2011: {
+        washer: 126,
         room: 188,
         repeater: 186,
         lamp: 187,
@@ -1903,6 +1907,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2012: {
+        washer: 124,
         room: 186,
         repeater: 184,
         lamp: 185,
@@ -1912,6 +1917,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2013: {
+        washer: 125,
         room: 186,
         repeater: 184,
         lamp: 185,
@@ -1921,6 +1927,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2014: {
+        washer: 125,
         room: 186,
         repeater: 184,
         lamp: 185,
@@ -1930,6 +1937,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2015: {
+        washer: 125,
         room: 186,
         repeater: 184,
         lamp: 185,
@@ -1945,6 +1953,7 @@ const fortwoRanges: FortwoRange[] = [
     electric: true,
     years: {
       2013: {
+        washer: 122,
         room: 180,
         repeater: 178,
         lamp: 179,
@@ -1954,6 +1963,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 203,
       },
       2014: {
+        washer: 128,
         room: 187,
         repeater: 185,
         lamp: 186,
@@ -1963,6 +1973,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2015: {
+        washer: 128,
         room: 187,
         repeater: 185,
         lamp: 186,
@@ -1976,7 +1987,9 @@ const fortwoRanges: FortwoRange[] = [
   {
     series: "453",
     electric: false,
-    years: { 2016: { room: 76, key: 54, rear: 78, fuse: 177, due: 156 } },
+    years: {
+      2016: { washer: 155, room: 76, key: 54, rear: 78, fuse: 177, due: 156 },
+    },
   },
   {
     series: "453",
@@ -2154,6 +2167,27 @@ function fortwoProfiles(year: number) {
                       t.opSideCheck,
                     ],
                     "Elektrik",
+                  ),
+                );
+              // The later US electric manuals describe conflicting cap actions.
+              if (pages.washer)
+                list.push(
+                  guide(
+                    label,
+                    page(pages.washer),
+                    "ft-wash",
+                    t.opWash,
+                    t.ftWashTools,
+                    [
+                      market,
+                      t.ftWashSafe,
+                      ...(old
+                        ? [t.ftWashMix, t.ftWash451]
+                        : [t.ftWash453, t.ftWashRatio]),
+                      t.ftWashTab,
+                      old ? t.ftWashFill : t.ftWashSpout,
+                      t.ftWashClose,
+                    ],
                   ),
                 );
               return list;

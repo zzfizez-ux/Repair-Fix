@@ -217,7 +217,12 @@ for (const brand of core) {
                     ? ["svc-vw-dip", "svc-vw-level", "svc-vw-wash"]
                     : []),
                   ...(brand === "Smart" && model === "fortwo"
-                    ? ["svc-ft-room451", "svc-ft-room453", "svc-ft-side"]
+                    ? [
+                        "svc-ft-room451",
+                        "svc-ft-room453",
+                        "svc-ft-side",
+                        "svc-ft-wash",
+                      ]
                     : []),
                   "svc-sensors",
                   "svc-inlet",
@@ -988,11 +993,27 @@ for (let year = 2009; year <= 2018; year++) {
     const cabrio = body === "Cabrio";
     assert.equal(
       p.guides.length,
-      (year === 2016 ? 4 : cabrio ? 4 : 5) + (year <= 2015 ? 2 : 1),
+      (year === 2016 ? 4 : cabrio ? 4 : 5) +
+        (year <= 2015 ? 2 : 1) +
+        Number(year <= 2016),
     );
     const room = p.guides.find(
       (g) => g.id === (year <= 2015 ? "svc-ft-room451" : "svc-ft-room453"),
     );
+    const wash = p.guides.find((g) => g.id === "svc-ft-wash");
+    const washPage =
+      p.fuel === "Elektro"
+        ? { 2013: 122, 2014: 128, 2015: 128 }[year]
+        : [118, 114, 126, 124, 125, 125, 125, 155][year - 2009];
+    assert.equal(Boolean(wash), Boolean(washPage));
+    if (wash) {
+      assert(wash.source.endsWith("#page=" + washPage));
+      assert.match(wash.steps[1], /entzündlich/);
+      assert.match(wash.tools, /Mischbehälter/);
+      assert.equal(wash.steps.join(" ").includes("SummerFit"), year === 2016);
+      assert.equal(wash.steps.join(" ").includes("Fahrerseite"), year <= 2015);
+      assert.match(wash.steps.at(-1), /nicht fahren/);
+    }
     const side = p.guides.find((g) => g.id === "svc-ft-side");
     const [roomPage, sidePage] =
       p.fuel === "Elektro"
@@ -1088,7 +1109,7 @@ assert.equal(
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 69,
-  Smart: 42,
+  Smart: 47,
   BMW: 63,
   "Mercedes-Benz": 37,
   Opel: 202,

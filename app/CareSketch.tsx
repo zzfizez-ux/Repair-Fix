@@ -88,6 +88,13 @@ const washerSymbol = (
 const drawings: Record<string, React.ReactNode> = {
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
+  "svc-ft-wash": (
+    <>
+      <g transform="translate(-19 2) scale(.96)">{washerSymbol}</g>
+      <path d="M197 62H235V74H197" />
+      <path stroke={accent} d="M221 53V17M210 28L221 17L232 28" />
+    </>
+  ),
   "svc-op-room": (
     <>
       <path d="M49 105L66 34Q70 19 90 19H230Q250 19 254 34L271 105M75 110V98Q75 86 88 86H121Q134 86 134 98V110M186 110V98Q186 86 199 86H232Q245 86 245 98V110" />

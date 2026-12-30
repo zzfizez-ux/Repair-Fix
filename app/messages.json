@@ -6748,5 +6748,65 @@
     "Lave-glace concentré à base d’alcool · eau propre · verre doseur · gants et lunettes de protection",
     "Koncentrat płynu do spryskiwaczy na bazie alkoholu · czysta woda · miarka · rękawice i okulary ochronne",
     "Concentrat de spălare parbriz pe bază de alcool · apă curată · vas gradat · mănuși și ochelari de protecție"
+  ],
+  "Passendes Sommer- oder Winterkonzentrat · Wasser · sauberer Mischbehälter · Handschuhe · Schutzbrille": [
+    "Suitable summer or winter screenwash concentrate · water · clean mixing container · gloves · safety glasses",
+    "Concentré de lave-glace été ou hiver adapté · eau · récipient propre · gants · lunettes de protection",
+    "Odpowiedni letni lub zimowy koncentrat do spryskiwaczy · woda · czyste naczynie do mieszania · rękawice · okulary ochronne",
+    "Concentrat de parbriz adecvat de vară sau iarnă · apă · recipient curat pentru amestec · mănuși · ochelari de protecție"
+  ],
+  "Parke sicher. Schalte Wischer, Antrieb und Zündung aus. Lass den Vorderwagen abkühlen. Konzentrat ist leicht entzündlich. Nicht rauchen, offene Flammen fernhalten. Trage Handschuhe und Schutzbrille.": [
+    "Park safely. Turn off the wipers, drive system and ignition. Let the front compartment cool. Concentrate is highly flammable. Do not smoke or use open flames. Wear gloves and safety glasses.",
+    "Stationnez en sécurité. Coupez les essuie-glaces, la propulsion et le contact. Laissez refroidir le compartiment avant. Le concentré est très inflammable. Évitez flammes et cigarettes. Portez des gants et des lunettes de protection.",
+    "Zaparkuj bezpiecznie. Wyłącz wycieraczki, napęd i zapłon. Poczekaj, aż przedni przedział ostygnie. Koncentrat jest łatwopalny. Nie pal i unikaj otwartego ognia. Załóż rękawice i okulary ochronne.",
+    "Parchează în siguranță. Oprește ștergătoarele, propulsia și contactul. Lasă compartimentul din față să se răcească. Concentratul este foarte inflamabil. Nu fuma și evită flăcările deschise. Poartă mănuși și ochelari de protecție."
+  ],
+  "Mische das Scheibenwaschkonzentrat vorab im Behälter mit Wasser. Beachte für die erwartete Temperatur das Etikett und die Mischtabelle im Handbuch. Bei möglichem Frost nur Winterkonzentrat verwenden.": [
+    "Premix screenwash concentrate with water in the container. Follow the label and the manual’s mixing table for the expected temperature. Use winter concentrate whenever frost is possible.",
+    "Préparez le mélange de concentré et d’eau dans le récipient. Suivez l’étiquette et le tableau du manuel pour la température prévue. En cas de risque de gel, utilisez uniquement du concentré hiver.",
+    "Wymieszaj wcześniej koncentrat z wodą w naczyniu. Dobierz proporcje do prognozowanej temperatury według etykiety i tabeli w instrukcji. Jeśli grozi mróz, użyj wyłącznie koncentratu zimowego.",
+    "Amestecă în prealabil concentratul cu apă în recipient. Respectă eticheta și tabelul din manual pentru temperatura estimată. Dacă există risc de îngheț, folosește doar concentrat de iarnă."
+  ],
+  "Nimm die Serviceklappe nach „Service flap“ ab und hänge sie vorne ein. Vergleiche den Waschbehälter auf der Fahrerseite mit der Abbildung. Smart empfiehlt mindestens 1 Liter im Behälter. Prüfe vor dem Nachfüllen, wie viel noch drin ist.": [
+    "Remove the service flap as shown under “Service flap” and hang it on the front. Match the driver’s side washer reservoir to the illustration. Smart recommends at least 1 litre in the tank. Check how much is left before topping up.",
+    "Retirez le panneau selon « Service flap » et accrochez-le à l’avant. Comparez le réservoir de lave-glace côté conducteur à l’image. Smart recommande au moins 1 litre dans le réservoir. Vérifiez le niveau restant avant de compléter.",
+    "Zdejmij pokrywę serwisową zgodnie z opisem „Service flap” i zawieś ją z przodu. Porównaj zbiornik spryskiwaczy po stronie kierowcy z rysunkiem. Smart zaleca co najmniej 1 litr w zbiorniku. Przed dolaniem sprawdź poziom.",
+    "Scoate capacul de service conform secțiunii „Service flap” și agață-l în față. Compară rezervorul de pe partea șoferului cu imaginea. Smart recomandă minimum 1 litru în rezervor. Verifică nivelul înainte de completare."
+  ],
+  "Verwende kein destilliertes oder deionisiertes Wasser. Es kann den Füllstandsensor beschädigen. Mische verschiedene Reiniger nur bei der Kombination MB SummerFit und MB WinterFit.": [
+    "Do not use distilled or deionised water as it can damage the level sensor. The only two cleaners you may combine are MB SummerFit and MB WinterFit.",
+    "Évitez l’eau distillée ou déminéralisée qui risque d’endommager le capteur de niveau. Seuls MB SummerFit et MB WinterFit peuvent être mélangés entre eux.",
+    "Nie używaj wody destylowanej ani dejonizowanej, bo może uszkodzić czujnik poziomu. Jedyna dozwolona kombinacja różnych płynów to MB SummerFit i MB WinterFit.",
+    "Nu folosi apă distilată sau deionizată deoarece poate deteriora senzorul de nivel. Singura combinație permisă de produse diferite este MB SummerFit cu MB WinterFit."
+  ],
+  "Mische vorab im Behälter. Über dem Gefrierpunkt gilt für MB SummerFit 1 Teil auf 100 Teile Wasser. Bei Frostgefahr MB WinterFit nach Etikett dosieren. Öffne die Serviceklappe nach „Service cover“ und vergleiche den Waschbehälter mit der Abbildung.": [
+    "Premix in the container. Above freezing use 1 part MB SummerFit to 100 parts water. If frost is possible, follow the MB WinterFit label. Open the service cover as described under “Service cover” and match the washer reservoir to the picture.",
+    "Préparez le mélange dans le récipient. Au-dessus de zéro, utilisez 1 volume de MB SummerFit pour 100 volumes d’eau. Si le gel menace, dosez MB WinterFit selon l’étiquette. Ouvrez le panneau selon « Service cover » et comparez le réservoir de lave-glace à l’image.",
+    "Przygotuj mieszankę w naczyniu. Powyżej zera użyj 1 części MB SummerFit na 100 części wody. Przy ryzyku mrozu dozuj MB WinterFit według etykiety. Otwórz pokrywę według „Service cover” i porównaj zbiornik spryskiwaczy z rysunkiem.",
+    "Pregătește amestecul în recipient. Peste zero grade folosește 1 parte MB SummerFit la 100 de părți apă. Dacă există risc de îngheț, dozează MB WinterFit conform etichetei. Deschide capacul conform „Service cover” și compară rezervorul spălătorului cu imaginea."
+  ],
+  "Bei unklarer Zuordnung stoppen. Hebe den Deckel des Waschbehälters an der Lasche an. Halte Abstand zu Lüfter, Wischerantrieb und Hochvoltteilen.": [
+    "Stop if unsure which reservoir it is. Lift the washer reservoir cap by its tab. Keep clear of the fan, wiper mechanism and high-voltage parts.",
+    "En cas de doute sur le réservoir, arrêtez. Soulevez le bouchon du lave-glace par la languette. Restez à distance du ventilateur, du mécanisme des essuie-glaces et des éléments haute tension.",
+    "W razie wątpliwości przerwij pracę. Unieś korek zbiornika spryskiwaczy za języczek. Nie zbliżaj się do wentylatora, mechanizmu wycieraczek ani elementów wysokiego napięcia.",
+    "Oprește-te dacă nu ești sigur de rezervor. Ridică dopul rezervorului spălătorului trăgând de limbă. Păstrează distanța față de ventilator, mecanismul ștergătoarelor și piesele de înaltă tensiune."
+  ],
+  "Fülle die Mischung langsam nach, ohne etwas zu verschütten. Drücke den Deckel wieder fest auf.": [
+    "Top up slowly with the mixture without spilling. Press the cap firmly back on.",
+    "Versez lentement le mélange sans déborder. Remettez le bouchon en appuyant fermement.",
+    "Powoli dolej mieszankę bez rozlewania. Mocno dociśnij korek.",
+    "Completează încet cu amestecul fără să verși. Apasă ferm dopul la loc."
+  ],
+  "Falls vorhanden, ziehe den Füllstutzen bis zum Anschlag heraus. Fülle die Mischung ohne Verschütten nach. Schiebe den Stutzen wieder ganz hinein. Drücke den Deckel auf, bis er einrastet.": [
+    "If fitted, pull up the extension spout until it stops. Add the mixture without spilling. Push the spout fully back in. Press the cap down until it clicks into place.",
+    "Si le goulot est extensible, tirez-le jusqu’en butée. Versez le mélange sans déborder. Rentrez complètement le goulot. Appuyez sur le bouchon pour l’enclencher.",
+    "Jeśli jest wysuwany wlew, wyciągnij go do oporu. Dolej mieszankę bez rozlewania. Wsuń wlew do końca. Dociśnij korek, aż się zatrzaśnie.",
+    "Dacă există un gât de umplere extensibil, ridică-l până la opritor. Toarnă amestecul fără să verși. Împinge gâtul complet înapoi. Apasă dopul până se fixează."
+  ],
+  "Montiere und verriegele die Serviceklappe nach Handbuch. Prüfe vor der Fahrt, dass sie fest sitzt. Bei loser Klappe nicht fahren.": [
+    "Refit and lock the service cover as shown in the manual. Check that it is secure before driving. Do not drive with a loose cover.",
+    "Remontez et verrouillez le panneau selon le manuel. Vérifiez sa fixation avant de partir. Ne roulez pas si le panneau est mal fixé.",
+    "Zamontuj i zablokuj pokrywę zgodnie z instrukcją. Sprawdź mocowanie przed jazdą. Nie jedź z luźną pokrywą.",
+    "Montează și blochează capacul de service conform manualului. Verifică fixarea înainte de plecare. Nu conduce dacă este slăbit."
   ]
 }
