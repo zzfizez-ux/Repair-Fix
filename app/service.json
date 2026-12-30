@@ -501,5 +501,12 @@
   "opWindowRoof": "Das Verdeck muss vollständig geschlossen sein. Beginne mit den hinteren Fenstern und bediene jedes Fenster einzeln.",
   "opWindowNotch": "Ziehe den Schalter bis zur zweiten Rastung. Sobald die Scheibe anfängt zu schließen, halte ihn noch 4 Sekunden gezogen.",
   "opWindowAuto": "Drücke den Schalter bis zur zweiten Rastung, bis die Scheibe beginnt, sich automatisch zu öffnen.",
-  "opWindowEnd": "Wiederhole die Schalterfolge für jedes weitere Fenster mit Automatik. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber in der Werkstatt prüfen."
+  "opWindowEnd": "Wiederhole die Schalterfolge für jedes weitere Fenster mit Automatik. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber in der Werkstatt prüfen.",
+  "brWinStart": "Schalte die Zündung ein. Schließe alle Fenster und alle Türen vollständig.",
+  "brWinClosed": "Schließe alle Fenster vollständig. Verwende den Schalter an der Tür für das betroffene Fenster.",
+  "brWinSeveral": "Ziehe den Schalter des betroffenen Fensters nach oben und halte ihn einige Sekunden gezogen.",
+  "brWinOne": "Ziehe den Schalter nach oben und halte ihn mindestens 1 Sekunde gezogen.",
+  "brWinTwo": "Ziehe den Schalter des betroffenen Fensters nach oben und halte ihn länger als 2 Sekunden gezogen.",
+  "brWinAgain": "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn gezogen. Für diesen zweiten Zug nennt VW keine genaue Dauer.",
+  "brWinEnd": "Wiederhole den Ablauf nur an weiteren betroffenen Fenstern. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber prüfen."
 }

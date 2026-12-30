@@ -6892,5 +6892,47 @@
     "Répétez la séquence pour chaque autre vitre à commande automatique. Coupez ensuite le contact. Si le défaut persiste, faites contrôler le lève-vitre en atelier.",
     "Powtórz sekwencję dla każdej pozostałej szyby z trybem automatycznym. Następnie wyłącz zapłon. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu w warsztacie.",
     "Repetă secvența pentru fiecare dintre celelalte geamuri cu funcție automată. Apoi ia contactul. Dacă problema persistă, cere verificarea mecanismului la un service."
+  ],
+  "Schalte die Zündung ein. Schließe alle Fenster und alle Türen vollständig.": [
+    "Switch on the ignition. Fully close all windows and doors.",
+    "Mettez le contact. Fermez complètement toutes les vitres et toutes les portes.",
+    "Włącz zapłon. Zamknij całkowicie wszystkie szyby i drzwi.",
+    "Pune contactul. Închide complet toate geamurile și ușile."
+  ],
+  "Schließe alle Fenster vollständig. Verwende den Schalter an der Tür für das betroffene Fenster.": [
+    "Close all windows fully. Use the door switch for the affected window.",
+    "Fermez complètement toutes les vitres. Utilisez la commande de porte correspondant à la vitre concernée.",
+    "Zamknij całkowicie wszystkie szyby. Użyj przełącznika na drzwiach odpowiadającego danej szybie.",
+    "Închide complet toate geamurile. Folosește comutatorul de pe ușă pentru geamul afectat."
+  ],
+  "Ziehe den Schalter des betroffenen Fensters nach oben und halte ihn einige Sekunden gezogen.": [
+    "Pull up the switch for the affected window and hold it for a few seconds.",
+    "Tirez la commande de la vitre concernée vers le haut et maintenez-la quelques secondes.",
+    "Pociągnij przełącznik danej szyby w górę i przytrzymaj przez kilka sekund.",
+    "Trage în sus comutatorul geamului afectat și menține-l tras câteva secunde."
+  ],
+  "Ziehe den Schalter nach oben und halte ihn mindestens 1 Sekunde gezogen.": [
+    "Pull up the switch and hold it for at least 1 second.",
+    "Tirez la commande vers le haut et maintenez-la au moins 1 seconde.",
+    "Pociągnij przełącznik w górę i przytrzymaj przez co najmniej 1 sekundę.",
+    "Trage comutatorul în sus și menține-l tras cel puțin 1 secundă."
+  ],
+  "Ziehe den Schalter des betroffenen Fensters nach oben und halte ihn länger als 2 Sekunden gezogen.": [
+    "Pull up the switch for the affected window and hold it for more than 2 seconds.",
+    "Tirez la commande de la vitre concernée vers le haut et maintenez-la plus de 2 secondes.",
+    "Pociągnij przełącznik danej szyby w górę i przytrzymaj przez ponad 2 sekundy.",
+    "Trage în sus comutatorul geamului afectat și menține-l tras mai mult de 2 secunde."
+  ],
+  "Lass den Schalter los. Ziehe ihn erneut nach oben und halte ihn gezogen. Für diesen zweiten Zug nennt VW keine genaue Dauer.": [
+    "Release the switch. Pull it up again and hold it. VW gives no exact duration for this second pull.",
+    "Relâchez la commande. Tirez-la de nouveau vers le haut et maintenez-la. VW ne précise pas la durée de ce second maintien.",
+    "Puść przełącznik. Ponownie pociągnij go w górę i przytrzymaj. VW nie podaje dokładnego czasu drugiego przytrzymania.",
+    "Eliberează comutatorul. Trage-l din nou în sus și menține-l tras. VW nu precizează durata exactă pentru a doua acționare."
+  ],
+  "Wiederhole den Ablauf nur an weiteren betroffenen Fenstern. Schalte danach die Zündung aus. Bleibt die Störung bestehen, lass den Fensterheber prüfen.": [
+    "Repeat only for other affected windows. Then switch off the ignition. If the fault persists, have the window mechanism checked.",
+    "Répétez uniquement pour les autres vitres concernées. Coupez ensuite le contact. Si le défaut persiste, faites contrôler le lève-vitre.",
+    "Powtórz tylko dla pozostałych szyb z tą usterką. Następnie wyłącz zapłon. Jeśli problem nie ustąpi, zleć sprawdzenie mechanizmu szyby.",
+    "Repetă doar pentru celelalte geamuri afectate. Apoi ia contactul. Dacă problema persistă, cere verificarea mecanismului geamului."
   ]
 }

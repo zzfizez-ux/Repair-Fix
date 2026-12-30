@@ -1293,6 +1293,7 @@ function editionProfiles() {
     plate,
     coolant,
     washer,
+    windowReset,
     backCover,
   } of vwBrasil) {
     add(
@@ -1421,6 +1422,32 @@ function editionProfiles() {
                 t.opWashMix,
                 t.opWashFill,
               ],
+            ),
+          );
+        }
+        if (windowReset) {
+          const { hold, page: windowPage } = windowReset;
+          const firstPull = {
+            atLeastOne: t.brWinOne,
+            overTwo: t.brWinTwo,
+            several: t.brWinSeveral,
+          };
+          list.push(
+            guide(
+              v,
+              page(book, windowPage),
+              "vw-window",
+              t.opWindow,
+              t.opWindowTools,
+              [
+                t.opWindowScope,
+                t.opWindowSafe,
+                hold === "atLeastOne" ? t.brWinClosed : t.brWinStart,
+                firstPull[hold],
+                t.brWinAgain,
+                t.brWinEnd,
+              ],
+              "Elektrik",
             ),
           );
         }

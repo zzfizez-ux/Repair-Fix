@@ -85,19 +85,21 @@ const washerSymbol = (
     </g>
   </>
 );
+const windowSwitch = (
+  <>
+    <path d="M56 110V70L104 24Q109 19 119 19H203V110ZM56 70H203M166 85H187" />
+    <path d="M75 61L101 36H192V61Z" fill="currentColor" opacity=".14" />
+    <g stroke={accent}>
+      <path d="M135 60V31M126 40L135 31L144 40M75 61H192" />
+    </g>
+    <rect x="224" y="30" width="46" height="74" rx="9" />
+    <path d="M231 80V43H263V80L258 91H236ZM231 80H263" />
+    <path stroke={accent} d="M238 63L243 54H256V63Z" />
+  </>
+);
 const drawings: Record<string, React.ReactNode> = {
-  "svc-op-window": (
-    <>
-      <path d="M56 110V70L104 24Q109 19 119 19H203V110ZM56 70H203M166 85H187" />
-      <path d="M75 61L101 36H192V61Z" fill="currentColor" opacity=".14" />
-      <g stroke={accent}>
-        <path d="M135 60V31M126 40L135 31L144 40M75 61H192" />
-      </g>
-      <rect x="224" y="30" width="46" height="74" rx="9" />
-      <path d="M231 80V43H263V80L258 91H236ZM231 80H263" />
-      <path stroke={accent} d="M238 63L243 54H256V63Z" />
-    </>
-  ),
+  "svc-op-window": windowSwitch,
+  "svc-vw-window": windowSwitch,
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
   "svc-ft-wash": (
