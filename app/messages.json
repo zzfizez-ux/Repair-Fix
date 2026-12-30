@@ -6502,5 +6502,161 @@
     "Remets la douille et tourne dans le sens horaire pour la fixer. Appuie doucement sur le boîtier dans l’aile jusqu’au déclic. Remonte et verrouille la trappe selon le manuel.",
     "Włóż oprawkę i obróć w prawo do zablokowania. Delikatnie wciśnij obudowę w błotnik do kliknięcia. Zamontuj i zablokuj pokrywę serwisową zgodnie z instrukcją.",
     "Introdu soclul și rotește în sens orar pentru fixare. Apasă ușor carcasa în aripă până auzi un clic. Montează și blochează capacul frontal conform manualului."
+  ],
+  "Innenleuchte vorn · Glühlampe wechseln": [
+    "Front interior light · replace bulb",
+    "Plafonnier avant · remplacer l’ampoule",
+    "Przednia lampka sufitowa · wymiana żarówki",
+    "Plafonieră față · înlocuirea becului"
+  ],
+  "Leselicht vorn oder hinten · Glühlampe wechseln": [
+    "Front or rear reading light · replace bulb",
+    "Liseuse avant ou arrière · remplacer l’ampoule",
+    "Przednia lub tylna lampka do czytania · wymiana żarówki",
+    "Lampă de citit față sau spate · înlocuirea becului"
+  ],
+  "Laderaumleuchte · Glühlampe wechseln": [
+    "Cargo light · replace bulb",
+    "Éclairage du coffre · remplacer l’ampoule",
+    "Lampka przestrzeni ładunkowej · wymiana żarówki",
+    "Lampa compartimentului de marfă · înlocuirea becului"
+  ],
+  "Leuchte in der Vordertürverkleidung · Glühlampe wechseln": [
+    "Front door trim light · replace bulb",
+    "Éclairage de garniture de porte avant · remplacer l’ampoule",
+    "Lampka w tapicerce przednich drzwi · wymiana żarówki",
+    "Lampă în capitonajul ușii din față · înlocuirea becului"
+  ],
+  "Handschuhfachleuchte · Glühlampe wechseln": [
+    "Glovebox light · replace bulb",
+    "Éclairage de boîte à gants · remplacer l’ampoule",
+    "Lampka schowka · wymiana żarówki",
+    "Lampă torpedou · înlocuirea becului"
+  ],
+  "Typgleiche Glühlampe · Schlitzschraubendreher · weiches Tuch · saubere Handschuhe": [
+    "Matching bulb · flat screwdriver · soft cloth · clean gloves",
+    "Ampoule identique · tournevis plat · chiffon doux · gants propres",
+    "Taka sama żarówka · płaski wkrętak · miękka szmatka · czyste rękawiczki",
+    "Bec identic · șurubelniță plată · lavetă moale · mănuși curate"
+  ],
+  "Vergleiche die Leuchte mit dem Handbuchbild. Schütze die Kante mit dem Tuch. Bei Abweichungen oder Widerstand zur Werkstatt.": [
+    "Compare the lamp with the manual illustration. Protect the edge with the cloth. If it differs or resists, consult a workshop.",
+    "Comparez le feu au dessin du manuel. Protégez le bord avec le chiffon. En cas de différence ou de résistance, consultez un atelier.",
+    "Porównaj lampkę z rysunkiem w instrukcji. Osłoń krawędź szmatką. W razie różnic lub oporu udaj się do warsztatu.",
+    "Compară lampa cu desenul din manual. Protejează marginea cu laveta. Dacă diferă sau opune rezistență, mergi la service."
+  ],
+  "Nimm die Glühlampe heraus. Setze mit Handschuhen eine mit gleichem Sockel, gleicher Spannung und Leistung ein.": [
+    "Remove the bulb. Wearing gloves, fit one with the same base, voltage and wattage.",
+    "Retirez l’ampoule. Avec des gants, montez une ampoule de même culot, tension et puissance.",
+    "Wyjmij żarówkę. W rękawiczkach załóż nową o takim samym trzonku, napięciu i mocy.",
+    "Scoate becul. Cu mănuși, montează unul cu același soclu, aceeași tensiune și putere."
+  ],
+  "Löse die Leuchte vorsichtig mit dem Schlitzschraubendreher.": [
+    "Gently release the lamp with the flat screwdriver.",
+    "Déclipsez délicatement la lampe avec le tournevis plat.",
+    "Delikatnie podważ lampkę płaskim wkrętakiem.",
+    "Desprinde ușor lampa cu șurubelnița plată."
+  ],
+  "Setze die Leuchteneinheit wieder ein.": [
+    "Refit the lamp assembly.",
+    "Remontez le bloc d’éclairage.",
+    "Zamontuj ponownie zespół lampki.",
+    "Montează la loc ansamblul lămpii."
+  ],
+  "Setze den Schlitzschraubendreher gegenüber dem Lichtschalter an und heble die Leuchte vorsichtig heraus.": [
+    "Gently pry the lamp out with the flat screwdriver on the side opposite the light switch.",
+    "Faites levier avec le tournevis plat du côté opposé à l’interrupteur pour dégager la lampe.",
+    "Podważ delikatnie lampkę płaskim wkrętakiem po stronie przeciwnej do włącznika.",
+    "Desprinde ușor lampa cu șurubelnița plată pe partea opusă întrerupătorului."
+  ],
+  "Drücke die Glühlampe vor der Entnahme leicht zur federnden Klemme.": [
+    "Before removal, press the bulb gently towards the spring clip.",
+    "Avant le retrait, poussez légèrement l’ampoule vers la pince à ressort.",
+    "Przed wyjęciem lekko dociśnij żarówkę w stronę sprężystego zacisku.",
+    "Înainte de extragere, împinge ușor becul spre clema elastică."
+  ],
+  "Umwickle den Schraubendreher mit dem Tuch und heble die Streuscheibe aus dem Dachhimmel. Ziehe die Lampe gerade heraus.": [
+    "Wrap the screwdriver in the cloth and pry the lens out of the headlining. Pull the bulb straight out.",
+    "Enveloppez le tournevis dans le chiffon et dégagez le diffuseur du pavillon. Tirez l’ampoule tout droit.",
+    "Owiń wkrętak szmatką i podważ klosz w podsufitce. Wyciągnij żarówkę prosto.",
+    "Învelește șurubelnița în lavetă și desprinde dispersorul din plafon. Trage becul drept."
+  ],
+  "Setze mit Handschuhen eine baugleiche Lampe ein. Prüfe den Halt zwischen den Kontaktfedern und drücke die Streuscheibe zurück in den Dachhimmel.": [
+    "Fit an identical bulb with gloves. Check that the contact springs hold it and press the lens back into the headlining.",
+    "Avec des gants, posez une ampoule identique. Vérifiez le maintien par les ressorts de contact et repoussez le diffuseur dans le pavillon.",
+    "W rękawiczkach włóż identyczną żarówkę. Sprawdź, czy sprężyny stykowe ją trzymają, i wciśnij klosz w podsufitkę.",
+    "Cu mănuși, montează un bec identic. Verifică fixarea între arcurile de contact și apasă dispersorul la loc în plafon."
+  ],
+  "Heble die Streuscheibe mit dem Schraubendreher aus der Dachkonsole.": [
+    "Pry the lens from the overhead console with the screwdriver.",
+    "Dégagez le diffuseur de la console de pavillon avec le tournevis.",
+    "Podważ wkrętakiem klosz w konsoli sufitowej.",
+    "Desprinde dispersorul din consola plafonului cu șurubelnița."
+  ],
+  "Löse die Streuscheibe mit dem Schraubendreher vom Gehäuse.": [
+    "Release the lens from the housing with the screwdriver.",
+    "Détachez le diffuseur du boîtier avec le tournevis.",
+    "Odczep klosz od obudowy wkrętakiem.",
+    "Desprinde dispersorul de carcasă cu șurubelnița."
+  ],
+  "Bringe die Streuscheibe wieder an.": [
+    "Refit the lens.",
+    "Remontez le diffuseur.",
+    "Załóż klosz z powrotem.",
+    "Montează dispersorul la loc."
+  ],
+  "Nur Innenleuchten vorn oder hinten. Separate Rücksitzleuchten gehören in die Werkstatt. Löse die Streuscheibeneinheit mit dem Schlitzschraubendreher aus Clips und Führung.": [
+    "Front or rear cabin lights only. Leave separate rear seat lights to a workshop. Use the flat screwdriver to free the lens assembly from the clips and locator.",
+    "Plafonniers avant ou arrière uniquement. Confiez les lampes des sièges arrière à un atelier. Libérez le bloc diffuseur des clips et du guide avec le tournevis plat.",
+    "Tylko przednia lub tylna lampka sufitowa. Oddzielne lampki tylnych siedzeń zostaw warsztatowi. Płaskim wkrętakiem zwolnij zespół klosza z zaczepów i prowadnicy.",
+    "Doar plafonierele din față sau spate. Lasă lămpile separate ale banchetei în seama service-ului. Desprinde ansamblul dispersorului din cleme și ghidaj cu șurubelnița plată."
+  ],
+  "Löse die Streuscheibeneinheit mit dem Schlitzschraubendreher.": [
+    "Release the lens assembly with the flat screwdriver.",
+    "Libérez le bloc diffuseur avec le tournevis plat.",
+    "Zwolnij zespół klosza płaskim wkrętakiem.",
+    "Desprinde ansamblul dispersorului cu șurubelnița plată."
+  ],
+  "Setze die Streuscheibeneinheit wieder ein.": [
+    "Refit the lens assembly.",
+    "Remontez le bloc diffuseur.",
+    "Zamontuj ponownie zespół klosza.",
+    "Montează la loc ansamblul dispersorului."
+  ],
+  "Löse die Streuscheibeneinheit mit dem Schlitzschraubendreher aus den Clips. Nimm den hinteren Deckel ab.": [
+    "Unclip the lens assembly with the flat screwdriver. Remove the rear cover.",
+    "Déclipsez le bloc diffuseur avec le tournevis plat. Retirez le couvercle arrière.",
+    "Płaskim wkrętakiem zwolnij zespół klosza z zaczepów. Zdejmij tylną pokrywę.",
+    "Desprinde ansamblul dispersorului din cleme cu șurubelnița plată. Scoate capacul din spate."
+  ],
+  "Montiere zuerst den hinteren Deckel, dann die Leuchteneinheit.": [
+    "Refit the rear cover first, then the lamp assembly.",
+    "Remontez le couvercle arrière puis le bloc d’éclairage.",
+    "Załóż tylną pokrywę, następnie zespół lampki.",
+    "Montează întâi capacul din spate, apoi ansamblul lămpii."
+  ],
+  "Ziehe den Stecker am Gehäuse ab, ohne an den Kabeln zu ziehen. Nimm die Abdeckung ab.": [
+    "Unplug the connector by its body without pulling the wires. Remove the cover.",
+    "Débranchez la fiche par son corps sans tirer sur les fils. Retirez le cache.",
+    "Wyjmij wtyczkę, trzymając za obudowę, bez ciągnięcia za przewody. Zdejmij osłonę.",
+    "Deconectează mufa ținând de corpul ei, fără să tragi de fire. Scoate capacul."
+  ],
+  "Setze die Abdeckung auf und schließe den Stecker wieder an.": [
+    "Refit the cover and reconnect the plug.",
+    "Remettez le cache et rebranchez la fiche.",
+    "Załóż osłonę i podłącz wtyczkę.",
+    "Pune capacul la loc și reconectează mufa."
+  ],
+  "Drehe die Fassung gegen den Uhrzeigersinn, bis sie sich löst.": [
+    "Turn the bulb holder anticlockwise until it releases.",
+    "Tournez la douille dans le sens inverse des aiguilles d’une montre pour la libérer.",
+    "Obróć oprawkę w lewo, aż się zwolni.",
+    "Rotește dulia în sens invers acelor de ceasornic până se eliberează."
+  ],
+  "Befestige die Fassung wieder und setze die Leuchte in die Türverkleidung ein.": [
+    "Secure the holder again and refit the lamp in the door trim.",
+    "Fixez la douille et remontez la lampe dans la garniture de porte.",
+    "Zamocuj oprawkę i włóż lampkę w tapicerkę drzwi.",
+    "Fixează dulia și montează lampa în capitonajul ușii."
   ]
 }

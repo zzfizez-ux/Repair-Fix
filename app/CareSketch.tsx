@@ -58,7 +58,48 @@ function levelSketch(scale: "line" | "mini" | "range") {
     </>
   );
 }
+const lampAt = (x: number, y: number) => (
+  <g transform={`translate(${x} ${y})`} stroke={accent}>
+    <rect
+      x="-15"
+      y="-6"
+      width="30"
+      height="12"
+      rx="4"
+      fill={accent}
+      fillOpacity=".25"
+    />
+    <path d="M-12 13l-6 7M0 14v10M12 13l6 7" />
+  </g>
+);
 const drawings: Record<string, React.ReactNode> = {
+  "svc-op-room": (
+    <>
+      <path d="M49 105L66 34Q70 19 90 19H230Q250 19 254 34L271 105M75 110V98Q75 86 88 86H121Q134 86 134 98V110M186 110V98Q186 86 199 86H232Q245 86 245 98V110" />
+      <rect x="88" y="58" width="33" height="24" rx="7" />
+      <rect x="199" y="58" width="33" height="24" rx="7" />
+      {lampAt(160, 34)}
+    </>
+  ),
+  "svc-op-boot": (
+    <>
+      <path d="M63 112V74L83 31Q87 21 102 21H218Q233 21 237 31L257 74V112ZM109 51H211L221 72V99H99V72ZM138 98V77H182V98M152 77V71H168V77" />
+      {lampAt(160, 35)}
+    </>
+  ),
+  "svc-op-door": (
+    <>
+      <path d="M69 111V60L119 21H244V111ZM69 60H244M205 72H226M94 91H172" />
+      {lampAt(213, 95)}
+    </>
+  ),
+  "svc-op-glove": (
+    <>
+      <path d="M51 34Q94 15 252 25L263 52H51ZM78 53L96 110H224L242 53M95 108L77 88H243L224 108M147 98H173M188 36H231" />
+      {lampAt(160, 61)}
+    </>
+  ),
+
   "svc-vw-level": levelSketch("range"),
   "svc-op-range": levelSketch("range"),
   "svc-op-line": levelSketch("line"),

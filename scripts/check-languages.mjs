@@ -224,6 +224,10 @@ for (const brand of core) {
                   ...(brand === "Opel"
                     ? [
                         "svc-repeater",
+                        "svc-op-room",
+                        "svc-op-boot",
+                        "svc-op-door",
+                        "svc-op-glove",
                         "svc-op-range",
                         "svc-op-line",
                         "svc-op-mini",
@@ -427,6 +431,27 @@ for (const g of opLevels) {
           : ["line", /über der .*Fülllinie/];
   assert.equal(g.id, "svc-op-" + id);
   assert.match(g.steps[4], rule);
+}
+const lights = allCare.filter((g) =>
+  /^svc-op-(room|boot|glove|door)$/.test(g.id),
+);
+assert.equal(lights.length, 19);
+assert.equal(new Set(lights.map((g) => g.variant + g.id)).size, 19);
+for (const g of lights) {
+  assert.match(g.steps[0], /LED/);
+  assert.match(g.tools, /Schlitzschraubendreher/);
+  if (g.id === "svc-op-door") assert.match(g.variant, /^Movano B/);
+  if (g.id === "svc-op-glove") assert.equal(g.variant, "Vivaro B · 2019");
+  if (g.id === "svc-op-boot") {
+    assert.equal(
+      g.steps.join(" ").includes("Stecker"),
+      g.variant.startsWith("Movano"),
+    );
+    assert.equal(
+      g.steps.join(" ").includes("Klemme"),
+      g.variant.startsWith("Agila"),
+    );
+  }
 }
 const byJob = (brand, model, year, engine, id) =>
   profilesFor({ brand, model, year, engine })
@@ -1035,7 +1060,7 @@ assert.deepEqual(expansion, {
   Smart: 42,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 163,
+  Opel: 182,
   Volkswagen: 155,
 });
 for (const [brand, model, year, engine] of [

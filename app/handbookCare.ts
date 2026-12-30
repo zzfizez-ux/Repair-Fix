@@ -409,6 +409,65 @@ const opelReadouts: Record<
   "Crossland X · 2019.75": [84, "left"],
   "KARL · 2019": [69, "lever"],
 };
+const lightMethods = {
+  switch: [t.ftRoom, t.opRoomSwitch, t.opRoomSwap, t.opRoomBack],
+  front: [t.opFront, t.opRoomLever, t.opRoomSwap, t.opRoomBack],
+  boot: [t.opBoot, t.opRoomLever, t.opRoomSwap, t.opRoomBack],
+  spring: [t.opBoot, t.opRoomLever, t.opRoomSpring, t.opRoomSwap, t.opRoomBack],
+  headlining: [t.opFront, t.opRoomAgila, t.opRoomAgilaBack],
+  reading: [t.opRead, t.opRoomRoof, t.opRoomSwap, t.opRoomLensBack],
+  lens: [t.opBoot, t.opRoomLens, t.opRoomSwap, t.opRoomLensBack],
+  clips: [t.ftRoom, t.opRoomViv, t.opRoomSwap, t.opRoomUnitBack],
+  cover: [t.opBoot, t.opRoomCover, t.opRoomSwap, t.opRoomCoverBack],
+  glove: [t.opGlove, t.opRoomUnit, t.opRoomSwap, t.opRoomUnitBack],
+  plug: [
+    t.opBoot,
+    t.opRoomLever,
+    t.opRoomPlug,
+    t.opRoomSwap,
+    t.opRoomPlugBack,
+    t.opRoomBack,
+  ],
+  door: [t.opDoor, t.opRoomLever, t.opRoomDoor, t.opRoomSwap, t.opRoomDoorBack],
+};
+type LightJob = [
+  id: "op-room" | "op-boot" | "op-door" | "op-glove",
+  page: number,
+  method: keyof typeof lightMethods,
+];
+const agilaLights = (page: number): LightJob[] => [
+  ["op-room", page, "headlining"],
+  ["op-boot", page, "spring"],
+];
+const movanoLights = (page: number, door: number): LightJob[] => [
+  ["op-room", page, "front"],
+  ["op-boot", page, "plug"],
+  ["op-door", door, "door"],
+];
+const opelLights: Record<string, LightJob[]> = {
+  "Agila B · 2011": agilaLights(107),
+  "Agila B · 2012.5": agilaLights(108),
+  "Movano B · 02/2017": movanoLights(204, 205),
+  "Movano B · 2020": movanoLights(306, 306),
+  "Antara · 2014.5": [
+    ["op-room", 178, "reading"],
+    ["op-boot", 179, "lens"],
+  ],
+  "Vivaro B · 2019": [
+    ["op-room", 193, "clips"],
+    ["op-boot", 193, "cover"],
+    ["op-glove", 194, "glove"],
+  ],
+  "KARL · 2019": [
+    ["op-room", 147, "switch"],
+    ["op-boot", 147, "boot"],
+  ],
+  "Mokka A · 2016": [
+    ["op-room", 189, "switch"],
+    ["op-boot", 189, "boot"],
+  ],
+};
+
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -533,6 +592,17 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
     const [page, method] = readout;
     const { id, ...content } = opelDisplays[method];
     list.push(add(id, page, { ...content, category: "Wartung" }));
+  }
+  for (const [id, page, method] of opelLights[label] ?? []) {
+    const [title, ...work] = lightMethods[method];
+    list.push(
+      add(id, page, {
+        title,
+        category: "Elektrik",
+        tools: t.opRoomTools,
+        steps: [t.ftRoomSafe, t.opRoomMatch, ...work, t.ftRoomTest],
+      }),
+    );
   }
   return list;
 }
