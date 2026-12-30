@@ -528,5 +528,11 @@
   "opCamWash": "Spüle losen Schmutz mit klarem Wasser ab. Verwende weder Dampf noch Hochdruck. Kratze Eis nicht von der Linse.",
   "opCamWipe": "Wische die Linse vorsichtig mit dem weichen Tuch ab. Entferne keine Abdeckung und verstelle die Kamera nicht.",
   "opCamCheck": "Bleibt das Bild gestört, lass die Kamera prüfen. Kontrolliere vor dem Rückwärtsfahren die Umgebung selbst. Die Kamera erfasst nur einen Teil davon.",
-  "opCamHatch": "Suche die Rückfahrkamera in der Heckklappe. Bei Rundumsicht liegt die hintere Linse zwischen den Kennzeichenleuchten."
+  "opCamHatch": "Suche die Rückfahrkamera in der Heckklappe. Bei Rundumsicht liegt die hintere Linse zwischen den Kennzeichenleuchten.",
+  "brCowl": "Wasserkasten unter der Frontscheibe von Laub befreien",
+  "brCowlTools": "Von Hand · optional Staubsauger für trockenes Laub",
+  "brCowlSafe": "Parke sicher. Schalte Wischer, Regensensor und Zündung aus. Warte, bis die Wischer stillstehen und der Motorraum abgekühlt ist.",
+  "brCowlFind": "Suche die Abdeckung am unteren Rand der Frontscheibe bei den Wischern. Arbeite nur an frei zugänglichen Flächen. Hebe die Abdeckung nicht an.",
+  "brCowlRemove": "Nimm lose Blätter und andere lose Rückstände von Hand ab. Trockenes Laub kannst du auch absaugen. Drücke nichts in die Öffnungen.",
+  "brCowlStop": "Spüle den Wasserkasten nicht aus und verwende keinen Hochdruckreiniger. Bei stehendem Wasser oder Schmutz unter der Abdeckung lass den Bereich in einer Werkstatt prüfen und reinigen."
 }

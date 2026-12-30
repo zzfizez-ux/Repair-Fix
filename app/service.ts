@@ -1310,6 +1310,7 @@ function editionProfiles() {
     plate,
     coolant,
     washer,
+    cowl,
     windowReset,
     backCover,
   } of vwBrasil) {
@@ -1468,6 +1469,18 @@ function editionProfiles() {
             ),
           );
         }
+        if (cowl)
+          list.push(
+            guide(
+              v,
+              page(book, cowl),
+              "inlet",
+              t.brCowl,
+              t.brCowlTools,
+              [t.brCowlSafe, t.brCowlFind, t.brCowlRemove, t.brCowlStop],
+              "Pflege",
+            ),
+          );
         return list.map((g) => ({ ...g, steps: [t.brOnly, ...g.steps] }));
       },
     );

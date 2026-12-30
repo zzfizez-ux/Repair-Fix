@@ -7054,5 +7054,41 @@
     "Cherchez la caméra de recul dans le hayon. Avec la vision panoramique, l’objectif arrière est entre les feux de plaque.",
     "Znajdź kamerę cofania w tylnej klapie. W wersji z widokiem panoramicznym tylny obiektyw jest między lampkami tablicy.",
     "Caută camera de marșarier în hayon. La sistemul panoramic obiectivul din spate este între lămpile plăcuței."
+  ],
+  "Wasserkasten unter der Frontscheibe von Laub befreien": [
+    "Clear leaves from the windscreen scuttle",
+    "Enlever les feuilles au pied du pare-brise",
+    "Usuwanie liści z podszybia",
+    "Îndepărtarea frunzelor de la baza parbrizului"
+  ],
+  "Von Hand · optional Staubsauger für trockenes Laub": [
+    "By hand · optional vacuum cleaner for dry leaves",
+    "À la main · aspirateur facultatif pour les feuilles sèches",
+    "Ręcznie · opcjonalnie odkurzacz do suchych liści",
+    "Manual · opțional aspirator pentru frunze uscate"
+  ],
+  "Parke sicher. Schalte Wischer, Regensensor und Zündung aus. Warte, bis die Wischer stillstehen und der Motorraum abgekühlt ist.": [
+    "Park safely. Switch off the wipers, rain sensor and ignition. Wait until the wipers stop and the engine bay has cooled.",
+    "Stationnez en sécurité. Coupez les essuie-glaces, le capteur de pluie et le contact. Attendez l’arrêt des essuie-glaces et le refroidissement du compartiment moteur.",
+    "Zaparkuj bezpiecznie. Wyłącz wycieraczki, czujnik deszczu i zapłon. Poczekaj, aż wycieraczki się zatrzymają, a komora silnika ostygnie.",
+    "Parchează în siguranță. Oprește ștergătoarele, senzorul de ploaie și contactul. Așteaptă să se oprească ștergătoarele și să se răcească compartimentul motor."
+  ],
+  "Suche die Abdeckung am unteren Rand der Frontscheibe bei den Wischern. Arbeite nur an frei zugänglichen Flächen. Hebe die Abdeckung nicht an.": [
+    "Locate the scuttle cover at the base of the windscreen by the wipers. Work only on exposed surfaces. Do not lift the cover.",
+    "Repérez la grille au pied du pare-brise, près des essuie-glaces. Intervenez uniquement sur les surfaces accessibles. Ne soulevez pas la grille.",
+    "Znajdź osłonę podszybia przy wycieraczkach u dołu przedniej szyby. Czyść tylko dostępne powierzchnie. Nie podnoś osłony.",
+    "Identifică grila de la baza parbrizului, lângă ștergătoare. Curăță doar suprafețele accesibile. Nu ridica grila."
+  ],
+  "Nimm lose Blätter und andere lose Rückstände von Hand ab. Trockenes Laub kannst du auch absaugen. Drücke nichts in die Öffnungen.": [
+    "Pick off loose leaves and debris by hand. You can also vacuum up dry leaves. Keep debris out of the openings.",
+    "Retirez à la main les feuilles et débris non collés. Vous pouvez aussi aspirer les feuilles sèches. Ne poussez rien dans les ouvertures.",
+    "Zbierz ręcznie luźne liście i inne zanieczyszczenia. Suche liście możesz też usunąć odkurzaczem. Nie wciskaj niczego w otwory.",
+    "Îndepărtează cu mâna frunzele și resturile desprinse. Poți folosi și aspiratorul pentru frunze uscate. Nu împinge nimic în orificii."
+  ],
+  "Spüle den Wasserkasten nicht aus und verwende keinen Hochdruckreiniger. Bei stehendem Wasser oder Schmutz unter der Abdeckung lass den Bereich in einer Werkstatt prüfen und reinigen.": [
+    "Do not flush the scuttle or use a pressure washer. If you see standing water or dirt under the cover, have a workshop inspect and clean the area.",
+    "Ne rincez pas le caisson et n’utilisez pas de nettoyeur haute pression. En cas d’eau stagnante ou de saletés sous la grille, faites contrôler et nettoyer la zone en atelier.",
+    "Nie płucz podszybia ani nie używaj myjki ciśnieniowej. Jeśli widać stojącą wodę lub brud pod osłoną, zleć kontrolę i czyszczenie w warsztacie.",
+    "Nu spăla zona cu jet de apă și nu folosi un aparat de înaltă presiune. Dacă observi apă acumulată sau murdărie sub grilă, cere verificarea și curățarea la un service."
   ]
 }
