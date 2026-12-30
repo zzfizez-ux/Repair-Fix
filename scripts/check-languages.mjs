@@ -231,6 +231,7 @@ for (const brand of core) {
                         "svc-op-range",
                         "svc-op-line",
                         "svc-op-mini",
+                        "svc-op-wash",
                         "svc-oil",
                       ]
                     : []),
@@ -404,7 +405,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 11 : 10,
+          repeaterPage ? 12 : 11,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -452,6 +453,23 @@ for (const g of lights) {
       g.variant.startsWith("Agila"),
     );
   }
+}
+const washerGuides = allCare.filter((g) => g.id === "svc-op-wash");
+assert.equal(washerGuides.length, 26);
+assert.equal(new Set(washerGuides.map((g) => g.variant)).size, 26);
+for (const g of washerGuides) {
+  const steps = g.steps.join(" ");
+  assert.match(steps, /Motorkühlmittel/);
+  assert.match(g.tools, /Frostschutz/);
+  assert.equal(
+    steps.includes("Isopropanol"),
+    /^(Vivaro B|Movano B|Cascada)/.test(g.variant),
+  );
+  assert.equal(steps.includes("MAX"), g.variant === "Combo E · 2019.75");
+  assert.equal(
+    steps.includes("¾"),
+    ["Antara · 2014.5", "Ampera · 2014"].includes(g.variant),
+  );
 }
 const byJob = (brand, model, year, engine, id) =>
   profilesFor({ brand, model, year, engine })
@@ -1060,7 +1078,7 @@ assert.deepEqual(expansion, {
   Smart: 42,
   BMW: 63,
   "Mercedes-Benz": 37,
-  Opel: 182,
+  Opel: 202,
   Volkswagen: 155,
 });
 for (const [brand, model, year, engine] of [

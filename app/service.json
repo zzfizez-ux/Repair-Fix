@@ -462,5 +462,15 @@
   "opRoomPlug": "Ziehe den Stecker am Gehäuse ab, ohne an den Kabeln zu ziehen. Nimm die Abdeckung ab.",
   "opRoomPlugBack": "Setze die Abdeckung auf und schließe den Stecker wieder an.",
   "opRoomDoor": "Drehe die Fassung gegen den Uhrzeigersinn, bis sie sich löst.",
-  "opRoomDoorBack": "Befestige die Fassung wieder und setze die Leuchte in die Türverkleidung ein."
+  "opRoomDoorBack": "Befestige die Fassung wieder und setze die Leuchte in die Türverkleidung ein.",
+  "opWash": "Scheibenwaschflüssigkeit nachfüllen",
+  "opWashTools": "Freigegebenes Scheibenwaschkonzentrat mit Frostschutz · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille",
+  "opWashPark": "Parke sicher. Schalte Antrieb und Zündung ganz aus. Lass den Motorraum abkühlen. Sichere die Haube laut Handbuch. Halte Abstand zum Lüfter und zu Hochvoltteilen.",
+  "opWashFind": "Suche im Handbuch den Einfüllstutzen der Scheibenwaschanlage. Prüfe das Sprühsymbol am Deckel. Bei Unsicherheit keinen Deckel öffnen. Niemals Motorkühlmittel einfüllen.",
+  "opWashMix": "Trage Handschuhe und Schutzbrille. Mische das Konzentrat nach Etikett mit sauberem Wasser für die tiefste erwartete Temperatur. Fertigmischungen nicht verdünnen.",
+  "opWashMax": "Der Füllstand muss unter der MAX-Markierung bleiben.",
+  "opWashIso": "Wähle ein Mittel ohne Isopropanol. Es kann die Außenleuchten beschädigen.",
+  "opWashCold": "Fülle bei Kälte nur bis zu ¾ des Behälters. Bei Frost nicht auf die Scheibe sprühen. Eis kann die Sicht behindern.",
+  "opWashExtreme": "Bei extremer Kälte den Behälter nur zu ¾ füllen, damit Platz zum Ausdehnen bleibt.",
+  "opWashFill": "Öffne nur den Waschbehälter. Fülle langsam nach, ohne zu verschütten. Schließe Deckel und Haube sicher. Bei einer Undichtigkeit nicht weiter nachfüllen und die Anlage prüfen lassen."
 }

@@ -6658,5 +6658,65 @@
     "Fixez la douille et remontez la lampe dans la garniture de porte.",
     "Zamocuj oprawkę i włóż lampkę w tapicerkę drzwi.",
     "Fixează dulia și montează lampa în capitonajul ușii."
+  ],
+  "Scheibenwaschflüssigkeit nachfüllen": [
+    "Top up windscreen washer fluid",
+    "Faire l’appoint de lave-glace",
+    "Uzupełnianie płynu do spryskiwaczy",
+    "Completarea lichidului de parbriz"
+  ],
+  "Freigegebenes Scheibenwaschkonzentrat mit Frostschutz · sauberes Wasser · Messbecher · Schutzhandschuhe · Schutzbrille": [
+    "Approved screenwash concentrate with frost protection · clean water · measuring jug · protective gloves · safety glasses",
+    "Lave-glace concentré antigel homologué · eau propre · verre doseur · gants et lunettes de protection",
+    "Zatwierdzony koncentrat zimowego płynu do spryskiwaczy · czysta woda · miarka · rękawice i okulary ochronne",
+    "Concentrat de spălare parbriz omologat cu protecție la îngheț · apă curată · vas gradat · mănuși și ochelari de protecție"
+  ],
+  "Parke sicher. Schalte Antrieb und Zündung ganz aus. Lass den Motorraum abkühlen. Sichere die Haube laut Handbuch. Halte Abstand zum Lüfter und zu Hochvoltteilen.": [
+    "Park safely. Switch off the drive system and ignition completely. Let the engine bay cool. Secure the bonnet as shown in the manual. Keep clear of the fan and high-voltage parts.",
+    "Stationnez en sécurité. Coupez la propulsion et le contact. Laissez refroidir le compartiment moteur. Bloquez le capot selon le manuel. Restez à distance du ventilateur et des éléments haute tension.",
+    "Zaparkuj bezpiecznie. Wyłącz całkowicie napęd i zapłon. Poczekaj, aż komora silnika ostygnie. Zabezpiecz maskę zgodnie z instrukcją. Trzymaj się z dala od wentylatora i elementów wysokiego napięcia.",
+    "Parchează în siguranță. Oprește complet propulsia și contactul. Lasă compartimentul motor să se răcească. Asigură capota conform manualului. Păstrează distanța față de ventilator și piesele de înaltă tensiune."
+  ],
+  "Suche im Handbuch den Einfüllstutzen der Scheibenwaschanlage. Prüfe das Sprühsymbol am Deckel. Bei Unsicherheit keinen Deckel öffnen. Niemals Motorkühlmittel einfüllen.": [
+    "Locate the washer filler in the manual. Check the spray symbol on the cap. If unsure, do not open any cap. Never add engine coolant.",
+    "Repérez l’orifice du lave-glace dans le manuel. Vérifiez le pictogramme de pulvérisation sur le bouchon. En cas de doute, n’ouvrez rien. N’ajoutez jamais de liquide de refroidissement.",
+    "Znajdź w instrukcji wlew spryskiwaczy. Sprawdź symbol spryskiwacza na korku. W razie wątpliwości nie otwieraj żadnego korka. Nigdy nie wlewaj płynu chłodniczego.",
+    "Identifică în manual gura de umplere pentru spălătorul de parbriz. Verifică simbolul de pulverizare de pe capac. Dacă ai dubii, nu deschide niciun capac. Nu turna niciodată lichid de răcire."
+  ],
+  "Trage Handschuhe und Schutzbrille. Mische das Konzentrat nach Etikett mit sauberem Wasser für die tiefste erwartete Temperatur. Fertigmischungen nicht verdünnen.": [
+    "Wear gloves and safety glasses. Mix concentrate with clean water as labelled for the lowest expected temperature. Do not dilute ready-mixed fluid.",
+    "Mettez des gants et des lunettes de protection. Diluez le concentré avec de l’eau propre selon l’étiquette pour la température minimale prévue. Ne diluez pas un produit prêt à l’emploi.",
+    "Załóż rękawice i okulary ochronne. Zmieszaj koncentrat z czystą wodą zgodnie z etykietą dla najniższej spodziewanej temperatury. Nie rozcieńczaj gotowego płynu.",
+    "Poartă mănuși și ochelari de protecție. Amestecă produsul concentrat cu apă curată conform etichetei pentru temperatura minimă estimată. Nu dilua lichidul gata preparat."
+  ],
+  "Der Füllstand muss unter der MAX-Markierung bleiben.": [
+    "Keep the level below the MAX mark.",
+    "Restez en dessous du repère MAX.",
+    "Poziom musi pozostać poniżej oznaczenia MAX.",
+    "Nivelul trebuie să rămână sub marcajul MAX."
+  ],
+  "Wähle ein Mittel ohne Isopropanol. Es kann die Außenleuchten beschädigen.": [
+    "Choose a product without isopropanol. This alcohol can damage the exterior lights.",
+    "Choisissez un produit sans isopropanol. Cet alcool risque d’endommager les feux extérieurs.",
+    "Wybierz płyn bez izopropanolu. Ten alkohol może uszkodzić lampy zewnętrzne.",
+    "Alege un produs fără izopropanol. Acest alcool poate deteriora lămpile exterioare."
+  ],
+  "Fülle bei Kälte nur bis zu ¾ des Behälters. Bei Frost nicht auf die Scheibe sprühen. Eis kann die Sicht behindern.": [
+    "In cold weather fill only to ¾ of the reservoir. Do not spray the windscreen in freezing conditions. Ice can block your view.",
+    "Par temps froid, limitez le remplissage aux ¾ du réservoir. Par gel, ne pulvérisez rien sur le pare-brise. La glace peut gêner la visibilité.",
+    "W chłodne dni napełniaj zbiornik tylko do ¾. Podczas mrozu nie spryskuj szyby. Lód może ograniczyć widoczność.",
+    "Pe vreme rece umple rezervorul doar până la ¾. Nu pulveriza pe parbriz pe ger. Gheața poate reduce vizibilitatea."
+  ],
+  "Bei extremer Kälte den Behälter nur zu ¾ füllen, damit Platz zum Ausdehnen bleibt.": [
+    "In extreme cold fill the reservoir only to ¾ to allow for expansion.",
+    "Par grand froid, ne remplissez le réservoir qu’aux ¾ pour permettre la dilatation.",
+    "Przy silnym mrozie napełnij zbiornik tylko do ¾, aby zostawić miejsce na rozszerzanie się płynu.",
+    "La frig extrem umple rezervorul doar până la ¾ pentru a lăsa loc de dilatare."
+  ],
+  "Öffne nur den Waschbehälter. Fülle langsam nach, ohne zu verschütten. Schließe Deckel und Haube sicher. Bei einer Undichtigkeit nicht weiter nachfüllen und die Anlage prüfen lassen.": [
+    "Open only the washer reservoir. Top up slowly without spilling. Secure the cap and bonnet. If fluid leaks, stop filling and have the system checked.",
+    "Ouvrez uniquement le réservoir de lave-glace. Versez lentement sans déborder. Refermez bien le bouchon et le capot. En cas de fuite, arrêtez et faites contrôler le circuit.",
+    "Otwórz tylko zbiornik spryskiwaczy. Dolewaj powoli, nie rozlewając płynu. Zamknij korek i maskę. Jeśli płyn wycieka, przerwij dolewanie i zleć kontrolę układu.",
+    "Deschide doar rezervorul spălătorului. Completează încet fără să verși. Închide bine capacul și capota. Dacă apar scurgeri, oprește umplerea și cere verificarea instalației."
   ]
 }

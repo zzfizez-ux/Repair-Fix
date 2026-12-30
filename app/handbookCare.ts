@@ -468,6 +468,36 @@ const opelLights: Record<string, LightJob[]> = {
   ],
 };
 
+// PDF start page and any additional restriction from this edition.
+const washerPages: Record<string, [page: number, warning?: string]> = {
+  "ADAM · 2018.5": [179],
+  "Agila B · 2011": [102],
+  "Agila B · 2012.5": [102],
+  "Ampera · 2012.5": [149],
+  "Ampera · 2014": [165, t.opWashExtreme],
+  "Antara · 2014.5": [167, t.opWashCold],
+  "Astra K · 2017.5": [251],
+  "Astra K · 2018.5": [255],
+  "Astra K · 2019": [254],
+  "Astra K · 2019.5": [248],
+  "Cascada · 2017": [204, t.opWashIso],
+  "Combo E · 2019.75": [230, t.opWashMax],
+  "Corsa E · 2017.5": [209],
+  "Corsa E · 2019": [169],
+  "Crossland X · 2018.5": [205],
+  "Crossland X · 2019.75": [188],
+  "Frontera C · 03/2025": [157],
+  "Grandland X · 2018.75": [221],
+  "Insignia B · 2020": [255],
+  "KARL · 2019": [138],
+  "Meriva B · 2011.5": [158],
+  "Mokka A · 2016": [179],
+  "Movano B · 02/2017": [191, t.opWashIso],
+  "Movano B · 2020": [295, t.opWashIso],
+  "Vivaro B · 2019": [182, t.opWashIso],
+  "Zafira Tourer C · 2014": [240],
+};
+
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -601,6 +631,24 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
         category: "Elektrik",
         tools: t.opRoomTools,
         steps: [t.ftRoomSafe, t.opRoomMatch, ...work, t.ftRoomTest],
+      }),
+    );
+  }
+  const washer = washerPages[label];
+  if (washer) {
+    const [page, warning] = washer;
+    list.push(
+      add("op-wash", page, {
+        title: t.opWash,
+        category: "Wartung",
+        tools: t.opWashTools,
+        steps: [
+          t.opWashPark,
+          t.opWashFind,
+          ...(warning ? [warning] : []),
+          t.opWashMix,
+          t.opWashFill,
+        ],
       }),
     );
   }
