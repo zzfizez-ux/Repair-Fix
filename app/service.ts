@@ -1887,6 +1887,30 @@ function editionProfiles() {
 }
 
 // These additional engines get handbook procedures only. Never infer a filter fit from the chassis.
+// BMW 01 40 0 159 215, engine table PDF p. 203. Keep separate from later E9x profiles.
+function earlyE90(v: string) {
+  return [
+    guide(
+      v,
+      sources.bmw + "#page=191",
+      "repeater",
+      t.opSideTitle,
+      t.e90Lamp,
+      [t.e90Book, t.opSideSafe, t.e90Slide, t.e90Swap, t.opSideCheck],
+      "Elektrik",
+    ),
+    guide(v, sources.bmw + "#page=55", "bm-wash", t.opWash, t.e90Fluid, [
+      t.e90Book,
+      t.bmWashSafe,
+      t.bmWashProtect,
+      t.e90Mix,
+      t.bmWashHood,
+      t.e90Find,
+      t.bmWashPour,
+      t.bmWashEnd,
+    ]),
+  ];
+}
 function handbookRange(
   brand: string,
   model: string,
@@ -1905,13 +1929,17 @@ function handbookRange(
       to,
       label,
       engine.match(/\d\.\d/)![0],
-      (v) =>
-        extras(v).filter(
+      (v) => [
+        ...extras(v).filter(
           (g) =>
             /^(svc-)(key|front|rear|beam|high|lamp|coolant|due|fuse|mat|stick|inlet|sensors)$/.test(
               g.id,
             ) && !g.source.includes("autodoc."),
         ),
+        ...(brand === "BMW" && body === "E90" && from === 2005 && to === 2006
+          ? earlyE90(v)
+          : []),
+      ],
       petrol.includes(engine) ? "Benzin" : "Diesel",
       "handbook",
     );

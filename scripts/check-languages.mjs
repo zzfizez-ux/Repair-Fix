@@ -1435,7 +1435,29 @@ assert.equal(
     .source.split("#page=")[1],
   "209",
 );
-assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
+for (const year of ["2005", "2006", "2008", "2009", "2010"]) {
+  const profiles = profilesFor({
+    brand: "BMW",
+    model: "3er",
+    year,
+    engine: "",
+  });
+  const early = Number(year) <= 2006;
+  if (early) assert.equal(profiles.length, 4);
+  for (const p of profiles) {
+    const jobs = p.guides.filter((g) => g.steps[0].includes("01 40 0 159 215"));
+    assert.deepEqual(
+      jobs.map((g) => g.source.split("#page=")[1]),
+      early ? ["191", "55"] : [],
+    );
+    if (early) {
+      assert.match(jobs[0].tools, /WY5W-ST/);
+      assert.match(jobs[0].steps.join(" "), /Vorderkante zum Fahrzeugheck/);
+      assert.match(jobs[1].steps.join(" "), /6 Liter.*Position 3/);
+    }
+  }
+}
+assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 32 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,

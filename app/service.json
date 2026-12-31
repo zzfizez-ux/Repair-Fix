@@ -618,5 +618,12 @@
   "pSideFit": "Verriegle die Fassung, teste die Leuchte und schalte das Licht wieder aus. Setze zuerst die vorderen Nasen A ein. Drücke die Leuchte an, bis die Feder B spürbar einrastet. Drücke die Kappe wieder ein. Bei Fehlfunktion oder lockerem Sitz nicht fahren.",
   "pWipeStop": "Schalte Wischer samt Regensensor und Zündung aus. Ziehe den Schlüssel ab. Lass Eis vollständig auftauen. Nur arbeiten, wenn der Arm bei geschlossener Haube frei beweglich ist. Nichts erzwingen.",
   "pWipeWax": "Quietschen nach der Waschstraße? Entferne Wachsreste auf der Windschutzscheibe mit Glasreinigerkonzentrat nach Etikett. Lass beschädigte Blätter sofort ersetzen.",
-  "pWipeTools": "Weiches Tuch · dickes Schutztuch · Glasreiniger (bei Wachsresten Konzentrat)"
+  "pWipeTools": "Weiches Tuch · dickes Schutztuch · Glasreiniger (bei Wachsresten Konzentrat)",
+  "e90Book": "Nur E90 Limousine mit passendem Motor und Bordbuch 01 40 0 159 215 (03/2005). Vergleiche Leistung und Abbildung mit dem Fahrzeug. Bei Abweichungen stoppen.",
+  "e90Lamp": "5 W · WY5W oder WY5W-ST (Silver Top) wie verbaut · sauberes Tuch",
+  "e90Slide": "Drücke die Leuchte mit der Fingerkuppe an der Vorderkante zum Fahrzeugheck. Schwenke sie heraus, ohne am Kabel zu ziehen.",
+  "e90Swap": "Ziehe die Glühlampe heraus. Vergleiche die Typbezeichnung. Setze nur eine typgleiche Lampe ein. Fasse das Glas nur mit einem sauberen Tuch an. Setze die Leuchte wieder ein.",
+  "e90Fluid": "Wasser · bei Frostgefahr Scheibenfrostschutz · sauberer Mischbehälter · Handschuhe · Schutzbrille",
+  "e90Mix": "Mische das Wasser bei Frostgefahr vor dem Einfüllen mit Scheibenfrostschutz nach Etikett. Kein Motorkühlmittel verwenden. Die angegebenen 6 Liter sind das ungefähre Gesamtvolumen, keine Nachfüllmenge.",
+  "e90Find": "Prüfe Position 3 in der Motorraumübersicht auf Druckseite 180. Fülle nur am dort gezeigten Waschbehälter nach."
 }
