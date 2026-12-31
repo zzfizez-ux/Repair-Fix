@@ -7,6 +7,7 @@ type AudiEdition = {
   windowReset: { source: string; trigger: "battery" | "fault" };
   menu: "audio" | "qMenu";
   front: string;
+  cleanFront?: string;
   pos: "audioArm" | "auMenu" | "auTap" | "auHold";
   finish?: "auReturn" | "auQuick";
 } & (
@@ -31,6 +32,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00117.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00117.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiA5/A52012/en_GB/onboard/o_m00075.htm",
     opening: "drawer",
@@ -50,6 +53,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00202.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00201.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiA5/A52014/en_GB/onboard/o_m00153.htm",
     opening: "drawer",
@@ -69,6 +74,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00210.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00209.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiA5/A5Cabriolet/en_GB/onboard/o_m00153.htm",
     opening: "drawer",
@@ -87,6 +94,8 @@ export const audiEditions: AudiEdition[] = [
     },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00151.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00150.htm",
     pos: "auMenu",
     plan: "https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00864.htm",
     location: "auFoot",
@@ -103,6 +112,8 @@ export const audiEditions: AudiEdition[] = [
     },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00146.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00145.htm",
     pos: "auMenu",
     key: "https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00086.htm",
     opening: "auPair",
@@ -122,6 +133,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00101.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00101.htm",
     pos: "audioArm",
     plan: "https://www.manualesaudi.com/AudiA7/A72010/en_GB/onboard/o_m00484.htm",
     location: "auDriver",
@@ -139,6 +152,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00196.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00195.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiA7/A72015/en_GB/onboard/o_m00154.htm",
     opening: "drawer",
@@ -158,6 +173,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00194.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00193.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiA8/A82013/en_GB/onboard/o_m00148.htm",
     opening: "drawer",
@@ -176,6 +193,8 @@ export const audiEditions: AudiEdition[] = [
     },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00098.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00097.htm",
     pos: "auTap",
     finish: "auReturn",
     key: "https://www.manualesaudi.com/AudiR8/R82015/en_GB/ba/page_00062.htm",
@@ -194,6 +213,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00193.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00192.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiRS5/RS52014/en_GB/onboard/o_m00150.htm",
     opening: "drawer",
@@ -213,6 +234,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00202.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00201.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiRS6/RS62015/en_GB/onboard/o_m00158.htm",
     opening: "drawer",
@@ -232,6 +255,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "audio",
     front:
       "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00197.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00196.htm",
     pos: "audioArm",
     key: "https://www.manualesaudi.com/AudiRS7/RS72014/en_GB/onboard/o_m00155.htm",
     opening: "drawer",
@@ -251,6 +276,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00104.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00103.htm",
     pos: "auTap",
     finish: "auQuick",
     key: "https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00068.htm",
@@ -271,6 +298,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00110.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00109.htm",
     pos: "auTap",
     finish: "auReturn",
     key: "https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00074.htm",
@@ -291,6 +320,8 @@ export const audiEditions: AudiEdition[] = [
     menu: "qMenu",
     front:
       "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00121.htm",
+    cleanFront:
+      "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00120.htm",
     pos: "auTap",
     finish: "auReturn",
     key: "https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00072.htm",
@@ -310,6 +341,8 @@ export const audiEditions: AudiEdition[] = [
     },
     menu: "qMenu",
     front: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58",
+    cleanFront:
+      "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58",
     pos: "auHold",
     finish: "auReturn",
     key: "https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=40",

@@ -1188,6 +1188,26 @@ function editionProfiles() {
           ],
         ),
       ];
+      if (a.cleanFront)
+        list.push(
+          guide(
+            v,
+            a.cleanFront,
+            "au-clean-front",
+            t.auClean,
+            t.auClTools,
+            [
+              t.auClPark,
+              t[a.pos],
+              t.auClSafe,
+              t.hold,
+              t.auClWipe,
+              a.finish ? t[a.finish] : t.auClMenu,
+              t.auClTest,
+            ],
+            "Pflege",
+          ),
+        );
       if (a.key) {
         if (a.opening === "coinOpen")
           list.push(key(v, a.key, t.coin, t.coinOpen, t.up, t.snap));

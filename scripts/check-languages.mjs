@@ -214,7 +214,9 @@ for (const brand of core) {
                   "svc-mat",
                   "svc-stick",
                   ...(brand === "BMW" ? ["svc-bm-wash", "svc-bm-lens"] : []),
-                  ...(brand === "Audi" ? ["svc-au-window"] : []),
+                  ...(brand === "Audi"
+                    ? ["svc-au-window", "svc-au-clean-front"]
+                    : []),
                   ...(brand === "Volkswagen"
                     ? [
                         "svc-vw-dip",
@@ -1074,7 +1076,21 @@ const audiRows = allCare.filter(
   (g) =>
     g.variant?.endsWith(" · en-GB") && g.source.includes("manualesaudi.com/"),
 );
-assert.equal(audiRows.length, 77);
+assert.equal(audiRows.length, 93);
+const cleanFront = audiRows.filter((g) => g.id === "svc-au-clean-front");
+assert.equal(cleanFront.length, 16);
+assert.equal(new Set(cleanFront.map((g) => g.variant)).size, 16);
+for (const g of cleanFront) {
+  const front = audiRows.find(
+    (x) => x.variant === g.variant && x.id === "svc-front",
+  );
+  assert.equal(g.steps[1], front.steps[0]);
+  assert.match(g.tools, /Glasreiniger/);
+  assert.match(g.steps[2], /Servicestellung/);
+  if (/^(TT|R8|Q2)/.test(g.variant))
+    assert.equal(g.steps[5], front.steps.at(-1));
+  else assert.match(g.steps[5], /selben Menü/);
+}
 const audiWindows = audiRows.filter((g) => g.id === "svc-au-window");
 assert.equal(audiWindows.length, 16);
 assert.equal(new Set(audiWindows.map((g) => g.source)).size, 16);
@@ -1262,7 +1278,7 @@ assert.equal(
 );
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
-  Audi: 85,
+  Audi: 101,
   Smart: 47,
   BMW: 96,
   "Mercedes-Benz": 37,

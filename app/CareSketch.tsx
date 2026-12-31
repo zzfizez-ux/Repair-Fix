@@ -111,6 +111,13 @@ const cameraLens = (
     <path d="M197 111L217 76L273 86L253 120ZM210 106L222 86L249 91" />
   </>
 );
+const frontWipers = (
+  <>
+    {screen}
+    <path stroke={accent} strokeWidth="5" d="M120 32L111 86M217 32L208 86" />
+    <path d="M116 57L140 103M213 57L237 103" />
+  </>
+);
 const drawings: Record<string, React.ReactNode> = {
   "svc-op-window": windowSwitch,
   "svc-vw-window": windowSwitch,
@@ -266,13 +273,8 @@ const drawings: Record<string, React.ReactNode> = {
       <path stroke={accent} strokeWidth="6" d="M82 64Q144 51 203 59" />
     </>
   ),
-  "svc-front": (
-    <>
-      {screen}
-      <path stroke={accent} strokeWidth="5" d="M120 32L111 86M217 32L208 86" />
-      <path d="M116 57L140 103M213 57L237 103" />
-    </>
-  ),
+  "svc-front": frontWipers,
+  "svc-au-clean-front": frontWipers,
   "svc-beam": (
     <>
       <path d="M66 45H122L146 58V78L122 91H66Q48 68 66 45ZM146 40H160V96H146ZM160 55H195V81H160M195 61H220M195 75H220" />

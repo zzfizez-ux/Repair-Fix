@@ -551,5 +551,12 @@
   "bmLensPark": "Vergleiche Baureihe, Modelljahr und Handbuchausgabe. Parke sicher, sichere das Auto gegen Wegrollen und schalte Antrieb und Zündung aus.",
   "bmLensFind": "Identifiziere die Kamera anhand des Bordbuchs. Nur für frei zugängliche äußere Kameraobjektive. Keine Sensoren oder Laserscanner behandeln. Bei Unsicherheit stoppen.",
   "bmLensDab": "Befeuchte das Tuch leicht mit Glasreiniger. Sprühe nichts direkt auf die Kamera.",
-  "bmLensWipe": "Wische die Linse vorsichtig ab. Öffne keine Abdeckung und verstelle die Kamera nicht. Bleibt das Bild unscharf oder eine Warnung aktiv, lass die Kamera prüfen."
+  "bmLensWipe": "Wische die Linse vorsichtig ab. Öffne keine Abdeckung und verstelle die Kamera nicht. Bleibt das Bild unscharf oder eine Warnung aktiv, lass die Kamera prüfen.",
+  "auClean": "Frontwischerblätter reinigen",
+  "auClTools": "Weiches Tuch · Glasreiniger · dickes Schutztuch",
+  "auClPark": "Parke sicher. Vergleiche Modelljahr, Karosserie und Bedienelemente mit dem Bordbuch. Bei Abweichungen oder festgefrorenen Wischern stoppen.",
+  "auClSafe": "Hebe die Arme nur in Servicestellung an. Bei angehobenen Armen weder die Wischer betätigen noch das Fahrzeug bewegen.",
+  "auClWipe": "Gib etwas Glasreiniger auf das weiche Tuch. Wische die Gummilippe vorsichtig ab. Entferne das Schutztuch, senke den Arm langsam ab und wiederhole alles am zweiten Blatt.",
+  "auClMenu": "Wenn beide Arme wieder auf der Scheibe liegen, befeuchte die Scheibe und deaktiviere die Wischerwechselposition im selben Menü.",
+  "auClTest": "Teste im Stand auf nasser Scheibe. Bleiben Schlieren, wechsle die Blätter. Fahre nur mit freier Sicht."
 }

@@ -7192,5 +7192,47 @@
     "Essuyez délicatement l’objectif. N’ouvrez aucun cache et ne déplacez pas la caméra. Si l’image reste floue ou si une alerte persiste, faites contrôler la caméra.",
     "Delikatnie przetrzyj obiektyw. Nie otwieraj osłon ani nie zmieniaj ustawienia kamery. Jeśli obraz pozostaje nieostry lub ostrzeżenie nie znika, zleć sprawdzenie kamery.",
     "Șterge delicat obiectivul. Nu deschide capace și nu regla poziția camerei. Dacă imaginea rămâne neclară sau avertizarea persistă, solicită verificarea camerei."
+  ],
+  "Frontwischerblätter reinigen": [
+    "Clean the front wiper blades",
+    "Nettoyer les balais d’essuie-glace avant",
+    "Czyszczenie piór przednich wycieraczek",
+    "Curățarea lamelor ștergătoarelor față"
+  ],
+  "Weiches Tuch · Glasreiniger · dickes Schutztuch": [
+    "Soft cloth · glass cleaner · thick protective towel",
+    "Chiffon doux · nettoyant pour vitres · serviette épaisse de protection",
+    "Miękka ściereczka · płyn do szyb · gruby ręcznik ochronny",
+    "Lavetă moale · soluție pentru geamuri · prosop gros de protecție"
+  ],
+  "Parke sicher. Vergleiche Modelljahr, Karosserie und Bedienelemente mit dem Bordbuch. Bei Abweichungen oder festgefrorenen Wischern stoppen.": [
+    "Park safely. Match the model year, body style and controls to the handbook. Stop if anything differs or the blades are frozen to the glass.",
+    "Stationnez en sécurité. Vérifiez le millésime, la carrosserie et les commandes dans le manuel. En cas de différence ou si les balais sont collés par le gel, arrêtez.",
+    "Zaparkuj bezpiecznie. Porównaj rok modelowy, nadwozie i elementy sterowania z instrukcją. Przerwij w razie różnic lub gdy pióra przymarzły do szyby.",
+    "Parchează în siguranță. Compară anul de model, caroseria și comenzile cu manualul. Oprește-te dacă există diferențe sau dacă lamele sunt înghețate pe parbriz."
+  ],
+  "Hebe die Arme nur in Servicestellung an. Bei angehobenen Armen weder die Wischer betätigen noch das Fahrzeug bewegen.": [
+    "Only lift the arms in service position. Never operate the wipers or move the car with the arms raised.",
+    "Ne levez les bras qu’en position d’entretien. Bras levés, ne commandez pas les essuie-glaces et ne déplacez pas le véhicule.",
+    "Unoś ramiona tylko w pozycji serwisowej. Gdy są uniesione, nie włączaj wycieraczek ani nie ruszaj autem.",
+    "Ridică brațele doar în poziția de service. Cât timp sunt ridicate, nu acționa ștergătoarele și nu mișca vehiculul."
+  ],
+  "Gib etwas Glasreiniger auf das weiche Tuch. Wische die Gummilippe vorsichtig ab. Entferne das Schutztuch, senke den Arm langsam ab und wiederhole alles am zweiten Blatt.": [
+    "Apply a little glass cleaner to the soft cloth. Gently wipe the rubber edge. Remove the towel, lower the arm slowly and repeat on the other blade.",
+    "Mettez un peu de nettoyant pour vitres sur le chiffon doux. Essuyez délicatement la lèvre en caoutchouc. Retirez la serviette, abaissez doucement le bras et répétez pour le second balai.",
+    "Zwilż miękką ściereczkę płynem do szyb. Delikatnie przetrzyj gumową krawędź. Usuń ręcznik, powoli opuść ramię i powtórz czynności przy drugim piórze.",
+    "Pune puțină soluție pentru geamuri pe laveta moale. Șterge delicat muchia de cauciuc. Scoate prosopul, coboară încet brațul și repetă pentru cealaltă lamă."
+  ],
+  "Wenn beide Arme wieder auf der Scheibe liegen, befeuchte die Scheibe und deaktiviere die Wischerwechselposition im selben Menü.": [
+    "Once both arms are back on the glass, wet the windscreen and turn off the wiper change position in the same menu.",
+    "Une fois les deux bras reposés sur le pare-brise, mouillez celui-ci et désactivez la position de remplacement dans le même menu.",
+    "Gdy oba ramiona leżą na szybie, zwilż szybę i wyłącz pozycję wymiany wycieraczek w tym samym menu.",
+    "După ce ambele brațe sunt din nou pe parbriz, umezește parbrizul și dezactivează poziția de schimbare a ștergătoarelor din același meniu."
+  ],
+  "Teste im Stand auf nasser Scheibe. Bleiben Schlieren, wechsle die Blätter. Fahre nur mit freier Sicht.": [
+    "Test on wet glass while parked. Replace the blades if streaks remain. Only drive with a clear view.",
+    "Testez à l’arrêt sur pare-brise mouillé. Si des traces persistent, remplacez les balais. Ne roulez qu’avec une bonne visibilité.",
+    "Sprawdź działanie na mokrej szybie na postoju. Jeśli pozostają smugi, wymień pióra. Jedź tylko przy dobrej widoczności.",
+    "Testează pe parbrizul ud, cu mașina staționată. Dacă rămân dâre, înlocuiește lamele. Condu doar dacă ai vizibilitate bună."
   ]
 }
