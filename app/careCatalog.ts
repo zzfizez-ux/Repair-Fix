@@ -107,6 +107,9 @@ export function careFor(v: Car, edition: string, exact: Guide[]) {
     const profile = profilesFor(v).find((p) => p.label === edition);
     if (profile) rows.unshift(...profile.guides);
   }
+  // Prefer confirmed handbook instructions over the generic washer guide.
+  if (edition && rows.some((g) => g.variant && g.id.endsWith("-wash")))
+    return rows.filter((g) => g.id !== "washer");
   return rows;
 }
 export function pressureNote(v: Car, edition: string) {

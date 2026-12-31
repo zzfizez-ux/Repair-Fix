@@ -115,6 +115,7 @@ const smartBooks = [
   {
     model: "#1",
     file: "SMART_HX1_1_de",
+    fluids: 230,
     front: 94,
     back: 95,
     mat: 83,
@@ -124,6 +125,7 @@ const smartBooks = [
   {
     model: "#3",
     file: "smartHC11_1_de",
+    fluids: 226,
     front: 91,
     back: 92,
     mat: 81,
@@ -133,6 +135,7 @@ const smartBooks = [
   {
     model: "#5",
     file: "smart_HY11_1_de",
+    fluids: 272,
     front: 109,
     back: 110,
     mat: 97,
@@ -147,6 +150,7 @@ function smartProfile({
   back,
   mat,
   fuses,
+  fluids,
   remote,
 }: (typeof smartBooks)[number]) {
   const book = "https://cdn.manual.smart.com/" + file + ".pdf";
@@ -182,6 +186,28 @@ function smartProfile({
           "Elektrik",
         ),
       ];
+      // Each edition shows both the coolant scale and washer access on this spread.
+      const prep = [...(model === "#5" ? [] : [t.smEdition]), t.smCold];
+      list.push(
+        guide(label, page(fluids), "sm-wash", t.opWash, t.smWashKit, [
+          ...prep,
+          t.smMix,
+          t.smHood,
+          model === "#5" ? t.smLift : t.smSlide,
+          t.opWashFind,
+          t.bmWashPour,
+          t.smRestore,
+          t.bmWashEnd,
+        ]),
+        guide(label, page(fluids), "sm-level", t.smLevelTitle, t.book, [
+          ...prep,
+          t.smHood,
+          ...(model === "#5" ? [t.smPanel] : []),
+          t.smBounds,
+          ...(model === "#5" ? [t.smRefit] : []),
+          t.bmWashEnd,
+        ]),
+      );
       if (model === "#5")
         return list.map((g) => ({ ...g, steps: [t.hyCheck, ...g.steps] }));
       // The #1 manual directs battery replacement to a service partner.

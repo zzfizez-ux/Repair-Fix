@@ -576,5 +576,17 @@
   "opRemoveCheck": "Vergleiche vor dem Ausbau die Aufnahme mit der Abbildung im Bordbuch. Prüfe für jede Seite Länge und Anschluss des Ersatzblatts. Bei Abweichungen oder fehlender Montageanleitung stoppen.",
   "opRemoveButton": "Drücke den Knopf in der Mitte des Verbindungsstücks. Ziehe das Blatt vom Verbindungsstück weg und nimm es ab.",
   "opRemoveMount": "Halte den blanken Arm fest. Montiere das neue Blatt nach dessen Montageanleitung und prüfe die Verriegelung. Bei unsicherem Halt nicht weiterfahren.",
-  "opRemoveEnd": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole den Vorgang auf der anderen Seite. Teste im Stand auf nasser Scheibe, erst wenn beide Arme aufliegen. Fahre nur mit freier Sicht."
+  "opRemoveEnd": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole den Vorgang auf der anderen Seite. Teste im Stand auf nasser Scheibe, erst wenn beide Arme aufliegen. Fahre nur mit freier Sicht.",
+  "smEdition": "Vergleiche Modell, Modelljahr und die Handbuchversion 202602U01 auf der letzten Seite. Bei abweichenden Abbildungen stoppen.",
+  "smCold": "Parke eben, schalte den Antrieb aus und lasse den Frontraum vollständig abkühlen. Bei Dampf oder Flüssigkeitsaustritt die Haube geschlossen lassen und Pannenhilfe rufen.",
+  "smHood": "Öffne und sichere die Fronthaube nach Bordbuch. Halte Abstand zu Lüfter und Hochvoltteilen.",
+  "smWashKit": "Kunststoffverträgliche Scheibenwaschflüssigkeit mit smart-Freigabe · Schutzbrille · Handschuhe",
+  "smMix": "Wähle die zur Temperatur passende Flüssigkeit nach Etikett. Mische keine verschiedenen Produkte. Ist die Restfüllung unbekannt, stoppe. Konzentrat ist leicht entzündlich. Halte Flammen und Funken fern.",
+  "smSlide": "Suche die Abdeckung der Scheibenwaschanlage. Schiebe den Clip zur Seite und nimm die Abdeckung in Pfeilrichtung ab.",
+  "smLift": "Hebe die Abdeckung der Scheibenwaschanlage gerade nach oben ab. Stelle dich seitlich ans Fahrzeug, um den Einfülldeckel zu erreichen.",
+  "smRestore": "Setze die Abdeckung wieder sicher ein. Bei eingefrorenen Leitungen die Waschanlage nicht betätigen.",
+  "smLevelTitle": "Kühlmittelstand von außen prüfen · kalter Antrieb",
+  "smPanel": "Nimm nur die in der Kühlmittelabbildung markierte Abdeckung in Pfeilrichtung ab. Der Behälter bleibt geschlossen.",
+  "smBounds": "Lies den Stand von außen ab. Die obere Linie ist MAX, die untere MIN. Öffne den Druckverschluss nicht. Bei unklarem Stand oder außerhalb dieses Bereichs vor der Fahrt den smart-Service kontaktieren.",
+  "smRefit": "Setze die Abdeckung wieder sicher ein."
 }

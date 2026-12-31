@@ -166,7 +166,13 @@ for (const brand of core) {
           profile.label.includes(" · Brasil · ")
         )
           brazil.push(profile);
-        const rows = careFor(car, profile.label, []).filter((g) => g.variant);
+        const selected = careFor(car, profile.label, []);
+        const rows = selected.filter((g) => g.variant);
+        assert.equal(
+          selected.some((g) => g.id === "washer"),
+          !rows.some((g) => /^svc-(sm|ft|op|vw|bm)-wash$/.test(g.id)),
+          profile.label,
+        );
         assert(
           rows.length &&
             rows.every(
@@ -816,13 +822,45 @@ const hy = {
   engine: "HY11",
   power: "Elektro",
 };
+for (const [model, sourcePage] of [
+  ["#1", 230],
+  ["#3", 226],
+  ["#5", 272],
+]) {
+  const [p] = profilesFor({
+    brand: "Smart",
+    model,
+    year: "2026",
+    power: "Elektro",
+  });
+  for (const id of ["svc-sm-wash", "svc-sm-level"]) {
+    const found = p.guides.filter((g) => g.id === id);
+    assert.equal(found.length, 1);
+    const [g] = found;
+    assert.ok(g.source.endsWith("#page=" + sourcePage));
+    const steps = g.steps.join(" ");
+    assert.match(steps, /vollständig abkühlen/);
+    if (id === "svc-sm-level") {
+      assert.match(steps, /MAX.*MIN.*Druckverschluss nicht/);
+      assert.equal(steps.includes("Kühlmittelabbildung"), model === "#5");
+    } else {
+      assert.match(steps, /Mische keine verschiedenen/);
+      assert.match(
+        steps,
+        model === "#5" ? /gerade nach oben/ : /Clip zur Seite/,
+      );
+    }
+  }
+}
 const [hyProfile] = profilesFor(hy);
-assert.equal(hyProfile.guides.length, 4);
+assert.equal(hyProfile.guides.length, 6);
 for (const [job, page] of Object.entries({
   front: 109,
   rear: 110,
   mat: 97,
   fuse: 294,
+  "sm-wash": 272,
+  "sm-level": 272,
 })) {
   const item = byJob("Smart", "#5", "2026", hyProfile.label, job);
   assert.equal(
