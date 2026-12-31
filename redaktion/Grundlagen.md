@@ -88,6 +88,12 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Opel Karl · KARL | 1 | – | 1 | – | 1 | – |
 | Opel Signum · Signum | 1 | – | 1 | – | – | – |
 | Opel Tigra · Tigra TwinTop | 1 | – | 1 | – | – | – |
+| Porsche 911 · Carrera | 2 | – | 2 | – | – | – |
+| Porsche 911 · Carrera S | 2 | – | 2 | – | – | – |
+| Porsche 911 · Carrera 4 | 2 | – | 2 | – | – | – |
+| Porsche 911 · Carrera 4S | 2 | – | 2 | – | – | – |
+| Porsche 911 · Targa 4 | 1 | – | 1 | – | – | – |
+| Porsche 911 · Targa 4S | 1 | – | 1 | – | – | – |
 | Porsche Cayenne · Cayenne 9PA | 1 | – | – | – | – | – |
 | Smart fortwo · 451 | 4 | – | 4 | – | 2 | – |
 | Smart fortwo · 453 | 3 | 3 | 3 | – | 2 | – |
@@ -118,7 +124,7 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 | Volkswagen Tera · Tera | 1 | – | 1 | – | 1 | – |
 | Volkswagen Virtus · Virtus | 1 | – | 1 | – | – | – |
 | Volkswagen Voyage · Voyage | 1 | – | 1 | – | – | – |
-| **Gesamt** | 215 | 149 | 152 | 87 | 71 | 17 |
+| **Gesamt** | 225 | 149 | 162 | 87 | 71 | 17 |
 
 ## Gemeinsam gepflegte Anleitungen
 
@@ -461,6 +467,16 @@ Die Zahlen zählen Fahrzeugvarianten im Ausführungskatalog, jede einmal für de
 [Herstellerportal](https://ask.porsche.com/de/de-DE/owner-manual/)
 
 - [x] 911
+  - Carrera · Coupé · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera S · Coupé · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera 4 · Coupé · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera 4S · Coupé · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera · Cabriolet · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera S · Cabriolet · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera 4 · Cabriolet · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Carrera 4S · Cabriolet · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Targa 4 · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
+  - Targa 4S · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 (2010) [Schlüsselbatterie wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=268) · [Sicherungsbelegung nachschlagen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=261) · [Kennzeichenleuchte · Glühlampe wechseln · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=279) · [Scheibenwaschflüssigkeit nachfüllen · 911uk.com](https://911uk.com/docs/997.2_Owners_Manual.pdf#page=222)
 - [x] Boxster
 - [x] Cayman
 - [x] Panamera

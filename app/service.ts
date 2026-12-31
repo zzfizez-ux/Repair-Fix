@@ -2365,7 +2365,86 @@ function fortwoProfiles(year: number) {
     });
 }
 
+// WKD 997 021 10 (05/09), US MY2010. Engine table and separate weights
+// tables for Coupé, Cabriolet and Targa. PDF pages include the cover.
+function porsche997(label: string) {
+  const page = (n: number) =>
+    "https://911uk.com/docs/997.2_Owners_Manual.pdf#page=" + n;
+  return [
+    guide(
+      label,
+      page(268),
+      "key",
+      t.remote,
+      t.p997Cell,
+      [
+        t.p997Scope,
+        t.child,
+        t.p997Open,
+        t.ftClean,
+        t.sameCell,
+        t.snap,
+        t.checkCell,
+      ],
+      "Elektrik",
+    ),
+    guide(
+      label,
+      page(261),
+      "fuse",
+      t.map,
+      t.book,
+      [t.p997Scope, t.readOnly, t.p997Plan, t.verify, t.p997Cover],
+      "Elektrik",
+    ),
+    // Bulb chart on PDF page 271.
+    guide(
+      label,
+      page(279),
+      "lamp",
+      t.lamp,
+      t.p997Bulb,
+      [t.p997Scope, t.plateSafe, t.p997Lens, t.p997Replace, t.ftTest],
+      "Elektrik",
+    ),
+    guide(label, page(222), "p-wash", t.opWash, t.ftWashTools, [
+      t.p997Scope,
+      t.ftWashSafe,
+      t.p997Mix,
+      t.p997Find,
+      t.bmWashPour,
+      t.bmWashEnd,
+    ]),
+  ];
+}
+const carreraEditions = ["Coupé", "Cabriolet"].flatMap((body) =>
+  ["Carrera", "Carrera S", "Carrera 4", "Carrera 4S"].map((trim) => [
+    trim,
+    body,
+  ]),
+);
+const porscheEditions = [
+  ...carreraEditions,
+  ["Targa 4", ""],
+  ["Targa 4S", ""],
+].map(([trim, body]) => {
+  const litres = trim.endsWith("S") ? "3.8" : "3.6";
+  return profile(
+    "Porsche",
+    "911",
+    2010,
+    2010,
+    [trim, body, litres, "997.2", "US", "MY2010", "WKD 997 021 10"]
+      .filter(Boolean)
+      .join(" · "),
+    litres,
+    porsche997,
+    "Benzin",
+    "edition",
+  );
+});
 const profiles = [
+  ...porscheEditions,
   ...handbookEngines,
   ...editionProfiles(),
   profile(
@@ -2503,6 +2582,50 @@ export function profilesFor(v: Car) {
       +v.year > p.to
     )
       return false;
+    if (p.brand === "Porsche" && p.model === "911") {
+      if (v.power && v.power !== p.fuel) return false;
+      const normalize = (text: string) =>
+        text
+          .toLowerCase()
+          .replaceAll(",", ".")
+          .replace(/coupé/g, "coupe")
+          .replace(/\bcabrio\b/g, "cabriolet")
+          .replace(/\b4 s\b/g, "4s")
+          .replace(/\b(3\.[68])l\b/g, "$1")
+          .replace(/\busa\b/g, "us")
+          .replace(/\b(?:porsche|911|benzin|petrol|gasoline|2010)\b/g, " ")
+          .replace(/[ ·]+/g, " ")
+          .trim();
+      const parts = normalize(p.label).split(" ");
+      return [v.engine, v.variant].every((value) => {
+        const input = normalize(value || "");
+        if (!input || input === normalize(p.label)) return true;
+        const words = input.split(" ");
+        if (words.includes("carrera") || words.includes("targa")) {
+          const trim = words
+            .filter((w) => ["carrera", "targa", "4", "4s", "s"].includes(w))
+            .join(" ");
+          if (trim !== p.label.split(" · ")[0].toLowerCase()) return false;
+        }
+        return words.every(
+          (w) =>
+            [
+              "3.6",
+              "3.8",
+              "997.2",
+              "us",
+              "my2010",
+              "coupe",
+              "cabriolet",
+              "carrera",
+              "targa",
+              "4",
+              "s",
+              "4s",
+            ].includes(w) && parts.includes(w),
+        );
+      });
+    }
     if (p.brand === "Smart" && p.model === "fortwo") {
       if (v.power && v.power !== p.fuel) return false;
       const cabrio = p.label.includes("Cabrio");

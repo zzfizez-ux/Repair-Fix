@@ -170,7 +170,7 @@ for (const brand of core) {
         const rows = selected.filter((g) => g.variant);
         assert.equal(
           selected.some((g) => g.id === "washer"),
-          !rows.some((g) => /^svc-(sm|ft|op|vw|bm)-wash$/.test(g.id)),
+          !rows.some((g) => /^svc-(sm|ft|op|vw|bm|p)-wash$/.test(g.id)),
           profile.label,
         );
         assert(
@@ -219,6 +219,7 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
+                  ...(brand === "Porsche" ? ["svc-lamp", "svc-p-wash"] : []),
                   ...(brand === "BMW" ? ["svc-bm-wash", "svc-bm-lens"] : []),
                   ...(brand === "Audi"
                     ? ["svc-au-window", "svc-au-clean-front"]
@@ -1245,6 +1246,39 @@ assert(
     .steps.join(" ")
     .includes("Plus nach oben"),
 );
+const p911 = (engine = "", power = "Benzin", year = "2010") =>
+  profilesFor({ brand: "Porsche", model: "911", year, engine, power });
+assert.equal(p911().length, 10);
+assert.equal(p911("3,6").length, 5);
+assert.equal(p911("Targa 4S 3.8").length, 1);
+assert.equal(p911("Carrera Cabriolet").length, 1);
+for (const invalid of [
+  "Turbo",
+  "GT3",
+  "997.1",
+  "EU",
+  "Carrera 4 3.8",
+  "Targa 4 Coupé",
+  "Carrera 4S 3.6",
+  "991",
+  "GTS",
+  "X999",
+])
+  assert.equal(p911(invalid).length, 0);
+assert.equal(p911("", "Diesel").length, 0);
+for (const p of p911()) {
+  assert.deepEqual(
+    p911(p.label).map((x) => x.label),
+    [p.label],
+  );
+  assert.deepEqual(
+    p.guides.map((g) => Number(g.source.split("#page=")[1])),
+    [268, 261, 279, 222],
+  );
+  assert.ok(p.guides.every((g) => g.steps[0].includes("WKD 997 021 10")));
+  assert.match(p.guides[0].tools, /CR2032/);
+  assert.match(p.guides[2].tools, /C5W/);
+}
 const fortwo = (year, engine = "", power = "") =>
   profilesFor({
     brand: "Smart",
@@ -1381,6 +1415,7 @@ assert.equal(
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 101,
+  Porsche: 40,
   Smart: 47,
   BMW: 96,
   "Mercedes-Benz": 37,
@@ -1453,7 +1488,7 @@ assert.deepEqual(counts, {
 assert.equal(
   new Set(allCare.filter((g) => g.id.startsWith("svc-")).map((g) => g.variant))
     .size,
-  224,
+  234,
 );
 const golf = { brand: "Volkswagen", model: "Golf", year: "2014" };
 assert.equal(profilesFor(golf).length, 8);

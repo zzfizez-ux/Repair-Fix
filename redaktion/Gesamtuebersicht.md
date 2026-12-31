@@ -2,9 +2,9 @@
 
 [Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
 
-**29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **102 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
+**29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**1805 Zuordnungen** ergeben **3032 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**1845 Zuordnungen** ergeben **3072 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 „Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.
 
@@ -20,7 +20,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | BMW | 23 | 207 | 390 |
 | Mercedes-Benz | 14 | 611 | 1065 |
 | Opel | 22 | 351 | 351 |
-| Porsche | 1 | 1 | 2 |
+| Porsche | 2 | 41 | 42 |
 | Smart | 4 | 66 | 197 |
 | Volkswagen | 22 | 360 | 665 |
 
@@ -283,6 +283,16 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
+| 911 | 2010 | Carrera · Cabriolet · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera · Coupé · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera 4 · Cabriolet · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera 4 · Coupé · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera 4S · Cabriolet · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera 4S · Coupé · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera S · Cabriolet · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Carrera S · Coupé · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Targa 4 · 3.6 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| 911 | 2010 | Targa 4S · 3.8 · 997.2 · US · MY2010 · WKD 997 021 10 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | Cayenne | 2009–2010 | Cayenne 9PA · 3.0 TDI | Innenraumfilter wechseln |
 
 [Zur Übersicht](#fahrzeugkatalog)
@@ -394,7 +404,7 @@ Für diese auswählbaren Modelle fehlen fahrzeugspezifische Einträge. Frei eing
 | MINI | Cooper, Countryman |
 | Opel | Ascona, Calibra, Kadett, Manta, Omega, Rekord |
 | Peugeot | 206, 207, 208, 308, 508, 2008, 3008, Boxer |
-| Porsche | 911, Boxster, Cayman, Panamera, Macan, Taycan, 718, 924, 928, 944, 968, 356 |
+| Porsche | Boxster, Cayman, Panamera, Macan, Taycan, 718, 924, 928, 944, 968, 356 |
 | Renault | Clio, Mégane, Twingo, Zoe, Master, Trafic |
 | SEAT | Ibiza, Leon, Ateca |
 | Škoda | Fabia, Octavia, Superb, Enyaq |
