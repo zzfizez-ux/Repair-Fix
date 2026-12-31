@@ -558,5 +558,12 @@
   "auClSafe": "Hebe die Arme nur in Servicestellung an. Bei angehobenen Armen weder die Wischer betätigen noch das Fahrzeug bewegen.",
   "auClWipe": "Gib etwas Glasreiniger auf das weiche Tuch. Wische die Gummilippe vorsichtig ab. Entferne das Schutztuch, senke den Arm langsam ab und wiederhole alles am zweiten Blatt.",
   "auClMenu": "Wenn beide Arme wieder auf der Scheibe liegen, befeuchte die Scheibe und deaktiviere die Wischerwechselposition im selben Menü.",
-  "auClTest": "Teste im Stand auf nasser Scheibe. Bleiben Schlieren, wechsle die Blätter. Fahre nur mit freier Sicht."
+  "auClTest": "Teste im Stand auf nasser Scheibe. Bleiben Schlieren, wechsle die Blätter. Fahre nur mit freier Sicht.",
+  "brClSoft": "Weiches Tuch · dickes Schutztuch",
+  "brClDamp": "Weicher, feuchter Schwamm · dickes Schutztuch",
+  "brClDown": "Schließe die Motorhaube. Schalte die Zündung ein und wieder aus. Drücke den Wischerhebel kurz nach unten. Warte, bis die Arme in Servicestellung stillstehen.",
+  "brClSingle": "Schließe die Motorhaube und beide Vordertüren. Schalte die Zündung ein und wieder aus. Betätige den Hebel für einmaliges Wischen. Warte auf Stillstand in Servicestellung.",
+  "brClCloth": "Entferne Staub und Schmutz mit dem weichen Tuch vorsichtig vom Wischblatt. Verwende keine Lösungsmittel oder scheuernden Hilfsmittel.",
+  "brClSponge": "Wische das Blatt vorsichtig mit dem feuchten Schwamm ab. Lösungsmittel und harte Schwämme können die Graphitschicht beschädigen.",
+  "brClLower": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole die Reinigung am anderen Blatt. Betätige die Wischer erst, wenn beide Arme wieder auf der Scheibe liegen."
 }

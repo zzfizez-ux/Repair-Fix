@@ -1331,6 +1331,7 @@ function editionProfiles() {
     coolant,
     washer,
     cowl,
+    cleanFront,
     windowReset,
     backCover,
   } of vwBrasil) {
@@ -1486,6 +1487,35 @@ function editionProfiles() {
                 t.brWinEnd,
               ],
               "Elektrik",
+            ),
+          );
+        }
+        if (cleanFront) {
+          const { method, page: cleanPage } = cleanFront;
+          const cloth = method === "aeroCloth" || method === "downCloth";
+          const prep =
+            method === "aeroCloth"
+              ? [t.brAero, t.offArm]
+              : [
+                  method === "singleSponge" ? t.brClSingle : t.brClDown,
+                  t.auClSafe,
+                ];
+          list.push(
+            guide(
+              v,
+              page(book, cleanPage),
+              "vw-clean-front",
+              t.auClean,
+              cloth ? t.brClSoft : t.brClDamp,
+              [
+                t.auClPark,
+                ...prep,
+                t.hold,
+                cloth ? t.brClCloth : t.brClSponge,
+                t.brClLower,
+                t.auClTest,
+              ],
+              "Pflege",
             ),
           );
         }

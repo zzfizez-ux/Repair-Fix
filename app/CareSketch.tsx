@@ -275,6 +275,7 @@ const drawings: Record<string, React.ReactNode> = {
   ),
   "svc-front": frontWipers,
   "svc-au-clean-front": frontWipers,
+  "svc-vw-clean-front": frontWipers,
   "svc-beam": (
     <>
       <path d="M66 45H122L146 58V78L122 91H66Q48 68 66 45ZM146 40H160V96H146ZM160 55H195V81H160M195 61H220M195 75H220" />

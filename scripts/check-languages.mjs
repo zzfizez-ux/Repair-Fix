@@ -223,6 +223,7 @@ for (const brand of core) {
                         "svc-vw-level",
                         "svc-vw-wash",
                         "svc-vw-window",
+                        "svc-vw-clean-front",
                       ]
                     : []),
                   ...(brand === "Smart" && model === "fortwo"
@@ -798,38 +799,38 @@ for (const [model, year, issue, pages] of [
     "Gol",
     "2023",
     "23A.5B1.GOL.66",
-    [191, 191, 57, 203, 215, 200, 219, 214, 67, 253],
+    [191, 191, 57, 203, 215, 200, 219, 214, 67, 191, 253],
   ],
   [
     "Voyage",
     "2023",
     "23A.5B1.VOY.66",
-    [192, 57, 205, 217, 203, 221, 216, 67, 255],
+    [192, 57, 205, 217, 203, 221, 216, 67, 193, 255],
   ],
   [
     "Saveiro",
     "2023",
     "23A.5B1.SAV.66",
-    [207, 55, 221, 233, 218, 237, 232, 69, 276],
+    [207, 55, 221, 233, 218, 237, 232, 69, 208, 276],
   ],
   [
     "Virtus",
     "2024",
     "24B.5B1.VIR.66",
-    [220, 69, 224, 239, 222, 243, 237, 82, 279],
+    [220, 69, 224, 239, 222, 243, 237, 82, 220, 279],
   ],
   [
     "Nivus",
     "2024",
     "24C.5B1.NIV.66",
-    [215, 216, 67, 222, 237, 220, 241, 235, 80, 275],
+    [215, 216, 67, 222, 237, 220, 241, 235, 80, 216, 275],
   ],
-  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243, 236, 68, 283]],
+  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243, 236, 68, 217, 283]],
   [
     "Tera",
     "2026",
     "26A.5B1.TER.66",
-    [176, 177, 64, 183, 196, 179, 200, 194, 76, 232],
+    [176, 177, 64, 183, 196, 179, 200, 194, 76, 177, 232],
   ],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
@@ -903,6 +904,19 @@ for (const p of brazil) {
       );
     }
   }
+  const clean = p.guides.filter((g) => g.id === "svc-vw-clean-front");
+  assert.equal(clean.length, 1);
+  const aero = ["Saveiro", "Voyage", "Gol"].includes(p.model);
+  const single = p.model === "Taos" || (p.model === "Jetta" && p.from >= 2023);
+  assert.equal(
+    clean[0].tools.includes("Schwamm"),
+    !aero && !["Fox", "up!"].includes(p.model),
+  );
+  assert.match(
+    clean[0].steps[2],
+    aero ? /Aerowischer/ : single ? /beide Vordertüren/ : /kurz nach unten/,
+  );
+  assert.match(clean[0].steps[6], /beide Arme/);
   const cowls = p.guides.filter((g) => g.id === "svc-inlet");
   assert.equal(cowls.length, 1);
   const [cowl] = cowls;
@@ -1283,7 +1297,7 @@ assert.deepEqual(expansion, {
   BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 230,
-  Volkswagen: 221,
+  Volkswagen: 244,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

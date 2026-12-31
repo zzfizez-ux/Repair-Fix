@@ -7234,5 +7234,47 @@
     "Testez à l’arrêt sur pare-brise mouillé. Si des traces persistent, remplacez les balais. Ne roulez qu’avec une bonne visibilité.",
     "Sprawdź działanie na mokrej szybie na postoju. Jeśli pozostają smugi, wymień pióra. Jedź tylko przy dobrej widoczności.",
     "Testează pe parbrizul ud, cu mașina staționată. Dacă rămân dâre, înlocuiește lamele. Condu doar dacă ai vizibilitate bună."
+  ],
+  "Weiches Tuch · dickes Schutztuch": [
+    "Soft cloth · thick protective towel",
+    "Chiffon doux · serviette épaisse de protection",
+    "Miękka ściereczka · gruby ręcznik ochronny",
+    "Lavetă moale · prosop gros de protecție"
+  ],
+  "Weicher, feuchter Schwamm · dickes Schutztuch": [
+    "Soft damp sponge · thick protective towel",
+    "Éponge douce humide · serviette épaisse de protection",
+    "Miękka wilgotna gąbka · gruby ręcznik ochronny",
+    "Burete moale și umed · prosop gros de protecție"
+  ],
+  "Schließe die Motorhaube. Schalte die Zündung ein und wieder aus. Drücke den Wischerhebel kurz nach unten. Warte, bis die Arme in Servicestellung stillstehen.": [
+    "Close the bonnet. Switch the ignition on and off again. Briefly press the wiper lever down. Wait until the arms stop in service position.",
+    "Fermez le capot. Mettez puis coupez le contact. Poussez brièvement le levier des essuie-glaces vers le bas. Attendez l’arrêt des bras en position d’entretien.",
+    "Zamknij maskę. Włącz i wyłącz zapłon. Krótko naciśnij dźwignię wycieraczek w dół. Poczekaj, aż ramiona zatrzymają się w pozycji serwisowej.",
+    "Închide capota. Pune și apoi ia contactul. Apasă scurt maneta ștergătoarelor în jos. Așteaptă ca brațele să se oprească în poziția de service."
+  ],
+  "Schließe die Motorhaube und beide Vordertüren. Schalte die Zündung ein und wieder aus. Betätige den Hebel für einmaliges Wischen. Warte auf Stillstand in Servicestellung.": [
+    "Close the bonnet and both front doors. Switch the ignition on and off again. Use the lever for a single wipe. Wait for the arms to stop in service position.",
+    "Fermez le capot et les deux portes avant. Mettez puis coupez le contact. Commandez un seul balayage avec le levier. Attendez l’arrêt en position d’entretien.",
+    "Zamknij maskę i oboje przednich drzwi. Włącz i wyłącz zapłon. Użyj dźwigni do pojedynczego przetarcia szyby. Poczekaj na zatrzymanie ramion w pozycji serwisowej.",
+    "Închide capota și ambele uși din față. Pune și apoi ia contactul. Acționează maneta pentru o singură ștergere. Așteaptă oprirea în poziția de service."
+  ],
+  "Entferne Staub und Schmutz mit dem weichen Tuch vorsichtig vom Wischblatt. Verwende keine Lösungsmittel oder scheuernden Hilfsmittel.": [
+    "Gently remove dust and dirt from the blade with the soft cloth. Avoid solvents and abrasives.",
+    "Retirez délicatement la poussière et les saletés du balai avec le chiffon doux. Évitez les solvants et les abrasifs.",
+    "Delikatnie usuń kurz i brud z pióra miękką ściereczką. Nie używaj rozpuszczalników ani materiałów ściernych.",
+    "Îndepărtează ușor praful și murdăria de pe lamelă cu laveta moale. Evită solvenții și materialele abrazive."
+  ],
+  "Wische das Blatt vorsichtig mit dem feuchten Schwamm ab. Lösungsmittel und harte Schwämme können die Graphitschicht beschädigen.": [
+    "Gently wipe the blade with the damp sponge. Solvents and hard sponges can damage the graphite coating.",
+    "Essuyez délicatement le balai avec l’éponge humide. Les solvants et les éponges dures peuvent endommager la couche de graphite.",
+    "Delikatnie przetrzyj pióro wilgotną gąbką. Rozpuszczalniki i twarde gąbki mogą uszkodzić powłokę grafitową.",
+    "Șterge delicat lamela cu buretele umed. Solvenții și bureții duri pot deteriora stratul de grafit."
+  ],
+  "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole die Reinigung am anderen Blatt. Betätige die Wischer erst, wenn beide Arme wieder auf der Scheibe liegen.": [
+    "Remove the towel and lower the arm slowly. Repeat on the other blade. Only operate the wipers once both arms are back on the glass.",
+    "Retirez la serviette et abaissez doucement le bras. Répétez sur l’autre balai. N’actionnez les essuie-glaces qu’une fois les deux bras reposés sur le pare-brise.",
+    "Usuń ręcznik i powoli opuść ramię. Powtórz czyszczenie drugiego pióra. Włącz wycieraczki dopiero wtedy, gdy oba ramiona leżą na szybie.",
+    "Scoate prosopul și coboară încet brațul. Repetă curățarea pentru cealaltă lamă. Acționează ștergătoarele numai după ce ambele brațe sunt din nou pe parbriz."
   ]
 }
