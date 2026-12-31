@@ -135,6 +135,7 @@ const drawings: Record<string, React.ReactNode> = {
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
   "svc-bm-wash": washerSymbol,
+  "svc-au-wash": washerSymbol,
   "svc-sm-wash": washerSymbol,
   "svc-p-wash": washerSymbol,
   "svc-sm-level": levelSketch("range"),

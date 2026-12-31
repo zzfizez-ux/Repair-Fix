@@ -170,7 +170,7 @@ for (const brand of core) {
         const rows = selected.filter((g) => g.variant);
         assert.equal(
           selected.some((g) => g.id === "washer"),
-          !rows.some((g) => /^svc-(sm|ft|op|vw|bm|p)-wash$/.test(g.id)),
+          !rows.some((g) => /^svc-(sm|ft|op|vw|bm|au|p)-wash$/.test(g.id)),
           profile.label,
         );
         assert(
@@ -1457,7 +1457,34 @@ for (const year of ["2005", "2006", "2008", "2009", "2010"]) {
     }
   }
 }
-assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 32 });
+for (const year of ["2008", "2009", "2013"]) {
+  const profiles = profilesFor({
+    brand: "Audi",
+    model: "A4",
+    year,
+    engine: "",
+  });
+  const early = year === "2008";
+  const matching = profiles.filter((p) =>
+    p.guides.some((g) => g.id === "svc-au-wash"),
+  );
+  assert.equal(matching.length, early ? 5 : 0);
+  for (const p of matching) {
+    assert.match(p.label, /^A4 B8 8K2 .*kW$/);
+    const jobs = p.guides.filter((g) => g.steps[0].includes("09/2007"));
+    assert.deepEqual(
+      jobs.map((g) => g.source.split("#page=")[1]),
+      ["57", "70", "269"],
+    );
+    assert.match(
+      jobs[0].steps.join(" "),
+      /Batterietrennung.*mindestens 1 Sekunde/,
+    );
+    assert.match(jobs[1].steps.join(" "), /CAR.*Servicestellung.*Glasreiniger/);
+    assert.match(jobs[2].steps.join(" "), /Kühlerfrostschutz.*Abb. 260/);
+  }
+}
+assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 45, BMW: 32 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,

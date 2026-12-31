@@ -625,5 +625,8 @@
   "e90Swap": "Ziehe die Glühlampe heraus. Vergleiche die Typbezeichnung. Setze nur eine typgleiche Lampe ein. Fasse das Glas nur mit einem sauberen Tuch an. Setze die Leuchte wieder ein.",
   "e90Fluid": "Wasser · bei Frostgefahr Scheibenfrostschutz · sauberer Mischbehälter · Handschuhe · Schutzbrille",
   "e90Mix": "Mische das Wasser bei Frostgefahr vor dem Einfüllen mit Scheibenfrostschutz nach Etikett. Kein Motorkühlmittel verwenden. Die angegebenen 6 Liter sind das ungefähre Gesamtvolumen, keine Nachfüllmenge.",
-  "e90Find": "Prüfe Position 3 in der Motorraumübersicht auf Druckseite 180. Fülle nur am dort gezeigten Waschbehälter nach."
+  "e90Find": "Prüfe Position 3 in der Motorraumübersicht auf Druckseite 180. Fülle nur am dort gezeigten Waschbehälter nach.",
+  "a4Scope08": "Nur A4 B8 Limousine (8K2), 2008. Vergleiche Motor, Leistung und Ausstattung mit dem englischen Bordbuch 09/2007. Bei Abweichungen stoppen.",
+  "a4Reservoir": "Vergleiche den Einfüllstutzen mit Abb. 260 auf Seite 267. Bei vorhandener Scheinwerferwaschanlage versorgt derselbe Behälter auch diese. Bei Unsicherheit keinen Deckel öffnen.",
+  "a4WashMix": "Wasser allein reicht nicht. Nutze einen geeigneten Scheibenwaschzusatz gegen Wachsreste, im Winter mit Frostschutz. Kein Kühlerfrostschutz, keine anderen Zusätze und keine lackschädigenden Verdünner oder Lösungsmittel."
 }

@@ -1911,6 +1911,57 @@ function earlyE90(v: string) {
     ]),
   ];
 }
+// Audi A4 English 09/2007, PDF pp. 325–329. Wiper menu on p. 69, cleaning on p. 70.
+function a4Saloon08(v: string) {
+  const page = (n: number) => sources.audi + "#page=" + n;
+  return [
+    guide(
+      v,
+      page(57),
+      "au-window",
+      t.opWindow,
+      t.opWindowTools,
+      [
+        t.a4Scope08,
+        t.auWinPower,
+        t.opWindowSafe,
+        t.parked,
+        t.auWinClose,
+        t.auWinAgain,
+        t.auWinCheck,
+      ],
+      "Elektrik",
+    ),
+    guide(
+      v,
+      page(70),
+      "au-clean-front",
+      t.auClean,
+      t.auClTools,
+      [
+        t.a4Scope08,
+        t.auClPark,
+        t.audiPos,
+        t.auClSafe,
+        t.hold,
+        t.auClWipe,
+        t.auClMenu,
+        t.auClTest,
+      ],
+      "Pflege",
+    ),
+    guide(v, page(269), "au-wash", t.opWash, t.opWashTools, [
+      t.a4Scope08,
+      t.bmWashSafe,
+      t.bmWashProtect,
+      t.a4WashMix,
+      t.opWashMix,
+      t.bmWashHood,
+      t.a4Reservoir,
+      t.opWashFill,
+    ]),
+  ];
+}
 function handbookRange(
   brand: string,
   model: string,
@@ -1938,6 +1989,12 @@ function handbookRange(
         ),
         ...(brand === "BMW" && body === "E90" && from === 2005 && to === 2006
           ? earlyE90(v)
+          : []),
+        ...(brand === "Audi" &&
+        body === "A4 B8 8K2" &&
+        from === 2008 &&
+        to === 2008
+          ? a4Saloon08(v)
           : []),
       ],
       petrol.includes(engine) ? "Benzin" : "Diesel",
