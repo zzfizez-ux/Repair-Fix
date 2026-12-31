@@ -559,6 +559,70 @@ const rearCameras: Record<
   "Zafira Tourer C · 2014": [217, t.opCamHandle],
 };
 
+const bladeCleaning: Record<
+  string,
+  { page: number; fluid?: boolean; park?: string; reach?: boolean }
+> = {
+  "Astra K · 2017.5": { page: 296 },
+  "Astra K · 2018.5": { page: 300 },
+  "Astra K · 2019": { page: 299 },
+  "Astra K · 2019.5": { page: 294 },
+  "Corsa E · 2017.5": { page: 250 },
+  "Corsa E · 2019": { page: 210 },
+  "Insignia B · 2020": { page: 298 },
+  "Zafira Tourer C · 2014": { page: 279 },
+  "ADAM · 2018.5": { page: 223 },
+  "Mokka A · 2016": { page: 215 },
+  "Meriva B · 2011.5": { page: 194 },
+  "Combo E · 2019.75": { page: 265, reach: true },
+  "Grandland X · 2018.75": { page: 254 },
+  "Vivaro B · 2019": { page: 217, reach: true },
+  "Movano B · 02/2017": { page: 231, reach: true },
+  "Movano B · 2020": { page: 334, reach: true },
+  "Ampera · 2012.5": { page: 183 },
+  "Ampera · 2014": { page: 198 },
+  "Antara · 2014.5": { page: 207 },
+  "Agila B · 2011": { page: 125 },
+  "Agila B · 2012.5": { page: 125 },
+  "Cascada · 2017": { page: 244 },
+  "Crossland X · 2018.5": { page: 240 },
+  "Crossland X · 2019.75": { page: 224 },
+  "Frontera C · 03/2025": { page: 176 },
+  "KARL · 2019": { page: 172 },
+  "Vectra C · 2007 · AT": { page: 281, fluid: true, park: t.opClEight },
+  "GT Roadster · MY 9.0 · KTA-2651/2-D": { page: 155, fluid: true },
+  "Signum · 2007 · AT": { page: 277, fluid: true, park: t.opClEight },
+  "Tigra TwinTop · MY 9.0 · KTA-2616/6-D": { page: 153 },
+};
+function frontPark(label: string) {
+  return (
+    frontMounts[label]?.park ??
+    (label === "Grandland X · 2018.75" || label === "Crossland X · 2019.75"
+      ? t.verticalPark
+      : undefined)
+  );
+}
+export function opelBladeCare(label: string, book: string): Guide[] {
+  const spec = bladeCleaning[label];
+  if (!spec) return [];
+  const park = spec.park ?? frontPark(label);
+  return [
+    attach(label, book)("op-clean-front", spec.page, {
+      title: t.auClean,
+      category: "Pflege",
+      tools: spec.fluid ? t.opClTools : t.auClTools,
+      steps: [
+        t.auClPark,
+        ...(spec.reach ? [t.opClReach] : []),
+        t.opClOff,
+        ...(park ? [park] : []),
+        t.hold,
+        ...(spec.fluid ? [t.opClFluid, t.brClLower] : [t.auClWipe]),
+        t.auClTest,
+      ],
+    }),
+  ];
+}
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -578,17 +642,13 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
         ],
       }),
     );
-  list.push(add("inlet", air, inlet));
+  list.push(add("inlet", air, inlet), ...opelBladeCare(label, book));
   const front = frontMounts[label];
   const frontPage = front?.page ?? button;
   const [title, remove, fit] = care.push.text;
   if (frontPage) {
     const [tools, compare, lift, lower] = care.wiperCommon.text;
-    const park =
-      front?.park ??
-      (edition?.model === "Grandland" || label === "Crossland X · 2019.75"
-        ? t.verticalPark
-        : undefined);
+    const park = frontPark(label);
     list.push(
       add("front", frontPage, {
         title: front?.release ? t.front : title,

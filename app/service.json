@@ -565,5 +565,10 @@
   "brClSingle": "Schließe die Motorhaube und beide Vordertüren. Schalte die Zündung ein und wieder aus. Betätige den Hebel für einmaliges Wischen. Warte auf Stillstand in Servicestellung.",
   "brClCloth": "Entferne Staub und Schmutz mit dem weichen Tuch vorsichtig vom Wischblatt. Verwende keine Lösungsmittel oder scheuernden Hilfsmittel.",
   "brClSponge": "Wische das Blatt vorsichtig mit dem feuchten Schwamm ab. Lösungsmittel und harte Schwämme können die Graphitschicht beschädigen.",
-  "brClLower": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole die Reinigung am anderen Blatt. Betätige die Wischer erst, wenn beide Arme wieder auf der Scheibe liegen."
+  "brClLower": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole die Reinigung am anderen Blatt. Betätige die Wischer erst, wenn beide Arme wieder auf der Scheibe liegen.",
+  "opClOff": "Schalte die Wischer einschließlich Automatik aus. Lass die Haube geschlossen. Hebe die Arme nur bei ausgeschalteter Zündung und mit genügend Platz zur Haube an. Bei angehobenen Armen die Wischer nicht betätigen.",
+  "opClEight": "Schalte die Zündung aus und lass den Schlüssel im Zündschloss. Drücke den Wischerhebel innerhalb von acht Sekunden nach unten. Lass ihn los, sobald die Wischer senkrecht stehen, und warte auf Stillstand.",
+  "opClReach": "Arbeite nur, wenn du beide Wischer vom Boden aus sicher erreichst. Sonst lass die Reinigung in einer Werkstatt durchführen.",
+  "opClTools": "Weiches Tuch · Opel Reinigungs- und Frostschutzmittel für die Scheibenwaschanlage · dickes Schutztuch",
+  "opClFluid": "Verwende das Opel-Mittel für die Scheibenwaschanlage nach Etikett. Keinen Kühlerfrostschutz verwenden. Wische die Gummilippe mit dem weichen, damit angefeuchteten Tuch vorsichtig ab."
 }

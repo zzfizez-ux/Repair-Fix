@@ -248,6 +248,7 @@ for (const brand of core) {
                         "svc-op-mini",
                         "svc-op-wash",
                         "svc-op-camera",
+                        "svc-op-clean-front",
                         "svc-op-window",
                         "svc-oil",
                       ]
@@ -422,7 +423,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 14 : 13,
+          repeaterPage ? 15 : 14,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -495,6 +496,29 @@ for (const g of windowGuides) {
     g.variant.startsWith("Ampera"),
   );
   assert.doesNotMatch(g.variant, /Antara|Agila|Movano|Vivaro/);
+}
+const opBlades = allCare.filter((g) => g.id === "svc-op-clean-front");
+assert.equal(opBlades.length, 30);
+assert.equal(new Set(opBlades.map((g) => g.variant)).size, 30);
+for (const g of opBlades) {
+  const text = g.steps.join(" ");
+  assert.equal(
+    text.includes("acht Sekunden"),
+    /^(Vectra|Signum)/.test(g.variant),
+  );
+  assert.equal(
+    text.includes("einer Minute"),
+    /^(Grandland|Combo|Frontera|Crossland X · 2019)/.test(g.variant),
+  );
+  assert.equal(
+    text.includes("Wartungsposition"),
+    g.variant.startsWith("Vivaro"),
+  );
+  assert.equal(
+    text.includes("Kühlerfrostschutz"),
+    /^(Vectra|Signum|GT)/.test(g.variant),
+  );
+  assert.match(g.tools, /Schutztuch/);
 }
 const rearCameras = allCare.filter((g) => g.id === "svc-op-camera");
 assert.equal(rearCameras.length, 20);
@@ -735,16 +759,16 @@ for (const [model, front, back, mat, fuse] of [
   );
 }
 for (const [model, year, pages, invalid] of [
-  ["GT", "2009", [21, 141, 148], "2.0 CDTI"],
-  ["Tigra", "2009", [25, 142, 150], "Tigra A"],
-  ["Vectra", "2007", [33, 252, 265], "Vectra B"],
-  ["Signum", "2007", [33, 249, 261], "Vectra C"],
+  ["GT", "2009", [21, 141, 148, 155], "2.0 CDTI"],
+  ["Tigra", "2009", [25, 142, 150, 153], "Tigra A"],
+  ["Vectra", "2007", [33, 252, 265, 281], "Vectra B"],
+  ["Signum", "2007", [33, 249, 261, 277], "Vectra C"],
 ]) {
   const car = { brand: "Opel", model, year };
   const [p] = profilesFor(car);
   assert.deepEqual(
     p.guides.map((g) => g.id),
-    ["svc-key", "svc-fuse", "svc-lamp"],
+    ["svc-key", "svc-fuse", "svc-lamp", "svc-op-clean-front"],
   );
   assert.deepEqual(
     p.guides.map((g) => Number(g.source.split("#page=")[1])),
@@ -1296,7 +1320,7 @@ assert.deepEqual(expansion, {
   Smart: 47,
   BMW: 96,
   "Mercedes-Benz": 37,
-  Opel: 230,
+  Opel: 254,
   Volkswagen: 244,
 });
 for (const [brand, model, year, engine] of [

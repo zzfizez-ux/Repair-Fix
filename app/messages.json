@@ -7276,5 +7276,35 @@
     "Retirez la serviette et abaissez doucement le bras. Répétez sur l’autre balai. N’actionnez les essuie-glaces qu’une fois les deux bras reposés sur le pare-brise.",
     "Usuń ręcznik i powoli opuść ramię. Powtórz czyszczenie drugiego pióra. Włącz wycieraczki dopiero wtedy, gdy oba ramiona leżą na szybie.",
     "Scoate prosopul și coboară încet brațul. Repetă curățarea pentru cealaltă lamă. Acționează ștergătoarele numai după ce ambele brațe sunt din nou pe parbriz."
+  ],
+  "Schalte die Wischer einschließlich Automatik aus. Lass die Haube geschlossen. Hebe die Arme nur bei ausgeschalteter Zündung und mit genügend Platz zur Haube an. Bei angehobenen Armen die Wischer nicht betätigen.": [
+    "Turn off the wipers, including automatic mode. Keep the bonnet closed. Only lift the arms with the ignition off and sufficient bonnet clearance. Never operate the wipers with the arms raised.",
+    "Coupez les essuie-glaces, y compris le mode automatique. Gardez le capot fermé. Ne levez les bras que contact coupé et si le capot ne gêne pas. N’actionnez jamais les essuie-glaces bras levés.",
+    "Wyłącz wycieraczki i tryb automatyczny. Pozostaw maskę zamkniętą. Unieś ramiona tylko przy wyłączonym zapłonie i wystarczającym odstępie od maski. Nie uruchamiaj wycieraczek z uniesionymi ramionami.",
+    "Oprește ștergătoarele, inclusiv modul automat. Ține capota închisă. Ridică brațele doar cu contactul luat și dacă au loc suficient lângă capotă. Nu acționa ștergătoarele cu brațele ridicate."
+  ],
+  "Schalte die Zündung aus und lass den Schlüssel im Zündschloss. Drücke den Wischerhebel innerhalb von acht Sekunden nach unten. Lass ihn los, sobald die Wischer senkrecht stehen, und warte auf Stillstand.": [
+    "Switch off the ignition and leave the key in the ignition lock. Within eight seconds, press the wiper lever down. Release it once the wipers are vertical and wait until they stop.",
+    "Coupez le contact en laissant la clé dans le contacteur. Dans les huit secondes, poussez le levier vers le bas. Relâchez-le dès que les balais sont verticaux et attendez leur arrêt.",
+    "Wyłącz zapłon i pozostaw kluczyk w stacyjce. W ciągu ośmiu sekund naciśnij dźwignię wycieraczek w dół. Zwolnij ją, gdy wycieraczki ustawią się pionowo, i poczekaj na ich zatrzymanie.",
+    "Ia contactul și lasă cheia în contact. În cel mult opt secunde, apasă maneta ștergătoarelor în jos. Elibereaz-o când ștergătoarele sunt verticale și așteaptă să se oprească."
+  ],
+  "Arbeite nur, wenn du beide Wischer vom Boden aus sicher erreichst. Sonst lass die Reinigung in einer Werkstatt durchführen.": [
+    "Only proceed if you can safely reach both wipers from the ground. Otherwise have a workshop clean them.",
+    "Continuez uniquement si les deux balais sont accessibles en toute sécurité depuis le sol. Sinon, confiez le nettoyage à un atelier.",
+    "Kontynuuj tylko wtedy, gdy stojąc na ziemi, bezpiecznie dosięgniesz obu wycieraczek. W przeciwnym razie zleć czyszczenie warsztatowi.",
+    "Continuă numai dacă poți ajunge în siguranță la ambele ștergătoare de la sol. În caz contrar, apelează la un atelier."
+  ],
+  "Weiches Tuch · Opel Reinigungs- und Frostschutzmittel für die Scheibenwaschanlage · dickes Schutztuch": [
+    "Soft cloth · Opel screenwash cleaner and antifreeze · thick protective towel",
+    "Chiffon doux · liquide lave-glace nettoyant et antigel Opel · serviette épaisse de protection",
+    "Miękka ściereczka · płyn do spryskiwaczy Opel z dodatkiem przeciw zamarzaniu · gruby ręcznik ochronny",
+    "Lavetă moale · soluție Opel de curățare și protecție la îngheț pentru spălătorul de parbriz · prosop gros de protecție"
+  ],
+  "Verwende das Opel-Mittel für die Scheibenwaschanlage nach Etikett. Keinen Kühlerfrostschutz verwenden. Wische die Gummilippe mit dem weichen, damit angefeuchteten Tuch vorsichtig ab.": [
+    "Follow the label on the Opel screenwash product. Never use engine coolant antifreeze. Dampen the soft cloth with the screenwash and gently wipe the rubber edge.",
+    "Suivez l’étiquette du lave-glace Opel. N’utilisez jamais d’antigel pour radiateur. Humidifiez le chiffon doux avec le lave-glace et essuyez délicatement la lèvre en caoutchouc.",
+    "Stosuj płyn do spryskiwaczy Opel zgodnie z etykietą. Nie używaj płynu do chłodnic. Zwilż miękką ściereczkę płynem do spryskiwaczy i delikatnie przetrzyj gumową krawędź.",
+    "Respectă eticheta soluției Opel pentru spălătorul de parbriz. Nu folosi antigel pentru radiator. Umezește laveta moale cu soluția de parbriz și șterge delicat muchia de cauciuc."
   ]
 }

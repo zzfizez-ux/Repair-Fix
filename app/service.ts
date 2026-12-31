@@ -6,6 +6,7 @@ import {
   mercedesCare,
   smartMat,
   opelBooks,
+  opelBladeCare,
   opelCare,
 } from "./handbookCare";
 import t from "./service.json";
@@ -1279,6 +1280,7 @@ function editionProfiles() {
         [t.plateSafe, ...a.steps],
         "Elektrik",
       ),
+      ...opelBladeCare(v, book),
     ]);
   }
   for (const edition of opelBooks) {
