@@ -497,6 +497,32 @@ for (const g of windowGuides) {
   );
   assert.doesNotMatch(g.variant, /Antara|Agila|Movano|Vivaro/);
 }
+const removals = allCare.filter(
+  (g) => g.title === "Frontwischerblätter ausbauen",
+);
+assert.equal(removals.length, 8);
+for (const g of removals) {
+  assert.equal(g.id, "svc-front");
+  assert.equal(
+    allCare.filter((other) => other.variant === g.variant && other.id === g.id)
+      .length,
+    1,
+  );
+  assert.match(
+    g.steps.at(-3),
+    g.variant.startsWith("Ampera")
+      ? /Knopf in der Mitte/
+      : g.variant.startsWith("Agila")
+        ? /Halteklammer zum Wischerarm/
+        : /Entriegelungshebel/,
+  );
+  assert.equal(
+    g.steps.join(" ").includes("acht Sekunden"),
+    /^(Vectra|Signum)/.test(g.variant),
+  );
+  assert.match(g.steps.at(-2), /Montageanleitung/);
+  assert.match(g.tools, /Schutztuch/);
+}
 const opBlades = allCare.filter((g) => g.id === "svc-op-clean-front");
 assert.equal(opBlades.length, 30);
 assert.equal(new Set(opBlades.map((g) => g.variant)).size, 30);
@@ -759,16 +785,16 @@ for (const [model, front, back, mat, fuse] of [
   );
 }
 for (const [model, year, pages, invalid] of [
-  ["GT", "2009", [21, 141, 148, 155], "2.0 CDTI"],
-  ["Tigra", "2009", [25, 142, 150, 153], "Tigra A"],
-  ["Vectra", "2007", [33, 252, 265, 281], "Vectra B"],
-  ["Signum", "2007", [33, 249, 261, 277], "Vectra C"],
+  ["GT", "2009", [21, 141, 148, 155, 156], "2.0 CDTI"],
+  ["Tigra", "2009", [25, 142, 150, 153, 169], "Tigra A"],
+  ["Vectra", "2007", [33, 252, 265, 281, 282], "Vectra B"],
+  ["Signum", "2007", [33, 249, 261, 277, 278], "Vectra C"],
 ]) {
   const car = { brand: "Opel", model, year };
   const [p] = profilesFor(car);
   assert.deepEqual(
     p.guides.map((g) => g.id),
-    ["svc-key", "svc-fuse", "svc-lamp", "svc-op-clean-front"],
+    ["svc-key", "svc-fuse", "svc-lamp", "svc-op-clean-front", "svc-front"],
   );
   assert.deepEqual(
     p.guides.map((g) => Number(g.source.split("#page=")[1])),
@@ -1320,7 +1346,7 @@ assert.deepEqual(expansion, {
   Smart: 47,
   BMW: 96,
   "Mercedes-Benz": 37,
-  Opel: 254,
+  Opel: 262,
   Volkswagen: 244,
 });
 for (const [brand, model, year, engine] of [

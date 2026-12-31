@@ -602,12 +602,25 @@ function frontPark(label: string) {
       : undefined)
   );
 }
+// These manuals illustrate removal. The replacement adapter determines the fitting steps.
+const bladeRemoval: Record<string, [page: number, release: string]> = {
+  "Vectra C · 2007 · AT": [282, t.opWLever],
+  "Signum · 2007 · AT": [278, t.opWLever],
+  "GT Roadster · MY 9.0 · KTA-2651/2-D": [156, t.opWLever],
+  "Tigra TwinTop · MY 9.0 · KTA-2616/6-D": [169, t.opWLever],
+  "Ampera · 2012.5": [152, t.opRemoveButton],
+  "Ampera · 2014": [168, t.opRemoveButton],
+  "Agila B · 2011": [103, t.opWTowards],
+  "Agila B · 2012.5": [104, t.opWTowards],
+};
 export function opelBladeCare(label: string, book: string): Guide[] {
   const spec = bladeCleaning[label];
   if (!spec) return [];
   const park = spec.park ?? frontPark(label);
-  return [
-    attach(label, book)("op-clean-front", spec.page, {
+  const add = attach(label, book);
+  const removal = bladeRemoval[label];
+  const guides = [
+    add("op-clean-front", spec.page, {
       title: t.auClean,
       category: "Pflege",
       tools: spec.fluid ? t.opClTools : t.auClTools,
@@ -622,6 +635,27 @@ export function opelBladeCare(label: string, book: string): Guide[] {
       ],
     }),
   ];
+  if (removal) {
+    const [page, release] = removal;
+    guides.push(
+      add("front", page, {
+        title: t.opRemove,
+        category: "Wartung",
+        tools: t.opRemoveTools,
+        steps: [
+          t.auClPark,
+          t.opRemoveCheck,
+          t.opClOff,
+          ...(park ? [park] : []),
+          t.hold,
+          release,
+          t.opRemoveMount,
+          t.opRemoveEnd,
+        ],
+      }),
+    );
+  }
+  return guides;
 }
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];

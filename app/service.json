@@ -570,5 +570,11 @@
   "opClEight": "Schalte die Zündung aus und lass den Schlüssel im Zündschloss. Drücke den Wischerhebel innerhalb von acht Sekunden nach unten. Lass ihn los, sobald die Wischer senkrecht stehen, und warte auf Stillstand.",
   "opClReach": "Arbeite nur, wenn du beide Wischer vom Boden aus sicher erreichst. Sonst lass die Reinigung in einer Werkstatt durchführen.",
   "opClTools": "Weiches Tuch · Opel Reinigungs- und Frostschutzmittel für die Scheibenwaschanlage · dickes Schutztuch",
-  "opClFluid": "Verwende das Opel-Mittel für die Scheibenwaschanlage nach Etikett. Keinen Kühlerfrostschutz verwenden. Wische die Gummilippe mit dem weichen, damit angefeuchteten Tuch vorsichtig ab."
+  "opClFluid": "Verwende das Opel-Mittel für die Scheibenwaschanlage nach Etikett. Keinen Kühlerfrostschutz verwenden. Wische die Gummilippe mit dem weichen, damit angefeuchteten Tuch vorsichtig ab.",
+  "opRemove": "Frontwischerblätter ausbauen",
+  "opRemoveTools": "Passende Ersatzblätter mit Montageanleitung · dickes Schutztuch",
+  "opRemoveCheck": "Vergleiche vor dem Ausbau die Aufnahme mit der Abbildung im Bordbuch. Prüfe für jede Seite Länge und Anschluss des Ersatzblatts. Bei Abweichungen oder fehlender Montageanleitung stoppen.",
+  "opRemoveButton": "Drücke den Knopf in der Mitte des Verbindungsstücks. Ziehe das Blatt vom Verbindungsstück weg und nimm es ab.",
+  "opRemoveMount": "Halte den blanken Arm fest. Montiere das neue Blatt nach dessen Montageanleitung und prüfe die Verriegelung. Bei unsicherem Halt nicht weiterfahren.",
+  "opRemoveEnd": "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole den Vorgang auf der anderen Seite. Teste im Stand auf nasser Scheibe, erst wenn beide Arme aufliegen. Fahre nur mit freier Sicht."
 }

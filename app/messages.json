@@ -7306,5 +7306,41 @@
     "Suivez l’étiquette du lave-glace Opel. N’utilisez jamais d’antigel pour radiateur. Humidifiez le chiffon doux avec le lave-glace et essuyez délicatement la lèvre en caoutchouc.",
     "Stosuj płyn do spryskiwaczy Opel zgodnie z etykietą. Nie używaj płynu do chłodnic. Zwilż miękką ściereczkę płynem do spryskiwaczy i delikatnie przetrzyj gumową krawędź.",
     "Respectă eticheta soluției Opel pentru spălătorul de parbriz. Nu folosi antigel pentru radiator. Umezește laveta moale cu soluția de parbriz și șterge delicat muchia de cauciuc."
+  ],
+  "Frontwischerblätter ausbauen": [
+    "Remove the front wiper blades",
+    "Déposer les balais d’essuie-glace avant",
+    "Demontaż piór przednich wycieraczek",
+    "Demontarea lamelor ștergătoarelor față"
+  ],
+  "Passende Ersatzblätter mit Montageanleitung · dickes Schutztuch": [
+    "Matching replacement blades with fitting instructions · thick protective towel",
+    "Balais de rechange adaptés avec notice de montage · serviette épaisse de protection",
+    "Pasujące pióra z instrukcją montażu · gruby ręcznik ochronny",
+    "Lamele de schimb compatibile cu instrucțiuni de montaj · prosop gros de protecție"
+  ],
+  "Vergleiche vor dem Ausbau die Aufnahme mit der Abbildung im Bordbuch. Prüfe für jede Seite Länge und Anschluss des Ersatzblatts. Bei Abweichungen oder fehlender Montageanleitung stoppen.": [
+    "Before removal, compare the attachment with the handbook illustration. Check replacement length and connector on each side. Stop if they differ or fitting instructions are missing.",
+    "Avant la dépose, comparez la fixation à l’illustration du manuel. Vérifiez la longueur et le raccord du balai neuf de chaque côté. En cas de différence ou si la notice de montage manque, arrêtez.",
+    "Przed demontażem porównaj mocowanie z ilustracją w instrukcji auta. Sprawdź długość i złącze nowego pióra po każdej stronie. W razie różnic lub braku instrukcji montażu przerwij pracę.",
+    "Înainte de demontare, compară prinderea cu imaginea din manual. Verifică lungimea și conectorul lamelei noi pe fiecare parte. Oprește-te dacă diferă sau dacă lipsesc instrucțiunile de montaj."
+  ],
+  "Drücke den Knopf in der Mitte des Verbindungsstücks. Ziehe das Blatt vom Verbindungsstück weg und nimm es ab.": [
+    "Press the button in the centre of the connector. Pull the blade away from the connector and remove it.",
+    "Appuyez sur le bouton au centre du raccord. Écartez le balai du raccord et retirez-le.",
+    "Naciśnij przycisk pośrodku łącznika. Odciągnij pióro od łącznika i zdejmij je.",
+    "Apasă butonul din centrul conectorului. Trage lamela în direcția opusă conectorului și scoate-o."
+  ],
+  "Halte den blanken Arm fest. Montiere das neue Blatt nach dessen Montageanleitung und prüfe die Verriegelung. Bei unsicherem Halt nicht weiterfahren.": [
+    "Keep hold of the bare arm. Fit the new blade according to its instructions and check that it locks in place. Do not drive if it is loose.",
+    "Maintenez le bras nu. Montez le balai neuf selon sa notice et vérifiez le verrouillage. Ne roulez pas si la fixation est incertaine.",
+    "Trzymaj ramię bez pióra. Zamontuj nowe pióro zgodnie z dołączoną instrukcją i sprawdź blokadę. Nie jedź, jeśli mocowanie jest niepewne.",
+    "Ține ferm brațul fără lamelă. Montează lamela nouă conform instrucțiunilor acesteia și verifică blocarea. Nu conduce dacă fixarea este nesigură."
+  ],
+  "Entferne das Schutztuch und senke den Arm langsam ab. Wiederhole den Vorgang auf der anderen Seite. Teste im Stand auf nasser Scheibe, erst wenn beide Arme aufliegen. Fahre nur mit freier Sicht.": [
+    "Remove the towel and lower the arm slowly. Repeat on the other side. Only test on wet glass while parked with both arms down. Drive only with a clear view.",
+    "Retirez la serviette et abaissez doucement le bras. Répétez de l’autre côté. Testez à l’arrêt sur pare-brise mouillé, les deux bras reposés. Ne roulez qu’avec une bonne visibilité.",
+    "Usuń ręcznik i powoli opuść ramię. Powtórz po drugiej stronie. Sprawdź działanie na postoju na mokrej szybie dopiero po opuszczeniu obu ramion. Jedź tylko przy dobrej widoczności.",
+    "Scoate prosopul și coboară încet brațul. Repetă pe cealaltă parte. Testează pe parbrizul ud, cu mașina staționată, numai după ce ambele brațe sunt coborâte. Condu doar dacă ai vizibilitate bună."
   ]
 }
