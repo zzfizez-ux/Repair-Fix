@@ -213,7 +213,7 @@ for (const brand of core) {
                   "svc-rear",
                   "svc-mat",
                   "svc-stick",
-                  ...(brand === "BMW" ? ["svc-bm-wash"] : []),
+                  ...(brand === "BMW" ? ["svc-bm-wash", "svc-bm-lens"] : []),
                   ...(brand === "Audi" ? ["svc-au-window"] : []),
                   ...(brand === "Volkswagen"
                     ? [
@@ -1043,7 +1043,15 @@ const bmwPages = allCare.filter(
     g.source.includes("kfz-handbuch.de/bmw/") &&
     / · (?:[24]er|i[3457]|i?X[2467M]?|iX[13]|Z4|M2) · /.test(g.variant || ""),
 );
-assert.equal(bmwPages.length, 72);
+assert.equal(bmwPages.length, 88);
+const lenses = bmwPages.filter((g) => g.id === "svc-bm-lens");
+assert.equal(lenses.length, 16);
+assert.equal(new Set(lenses.map((g) => g.variant.split(" · ")[1])).size, 16);
+for (const g of lenses) {
+  assert.doesNotMatch(g.variant, / · i5 · /);
+  assert.match(g.tools, /Glasreiniger/);
+  assert.match(g.steps.join(" "), /Keine Sensoren oder Laserscanner/);
+}
 const bmwWash = bmwPages.filter((g) => g.id === "svc-bm-wash");
 assert.equal(bmwWash.length, 17);
 assert.equal(new Set(bmwWash.map((g) => g.variant.split(" · ")[1])).size, 17);
@@ -1256,7 +1264,7 @@ assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 85,
   Smart: 47,
-  BMW: 80,
+  BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 230,
   Volkswagen: 221,

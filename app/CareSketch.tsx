@@ -97,24 +97,26 @@ const windowSwitch = (
     <path stroke={accent} d="M238 63L243 54H256V63Z" />
   </>
 );
+const cameraLens = (
+  <>
+    <path
+      d="M56 34Q56 24 66 24H174Q184 24 184 34V104Q184 114 174 114H66Q56 114 56 104Z"
+      opacity=".55"
+    />
+    <circle cx="120" cy="69" r="37" />
+    <g stroke={accent}>
+      <circle cx="120" cy="69" r="25" />
+      <path d="M107 67Q108 58 117 56M205 50Q194 39 212 17Q232 43 219 51Q212 56 205 50ZM244 64Q236 57 249 41Q263 59 254 65Q249 68 244 64Z" />
+    </g>
+    <path d="M197 111L217 76L273 86L253 120ZM210 106L222 86L249 91" />
+  </>
+);
 const drawings: Record<string, React.ReactNode> = {
   "svc-op-window": windowSwitch,
   "svc-vw-window": windowSwitch,
   "svc-au-window": windowSwitch,
-  "svc-op-camera": (
-    <>
-      <path
-        d="M56 34Q56 24 66 24H174Q184 24 184 34V104Q184 114 174 114H66Q56 114 56 104Z"
-        opacity=".55"
-      />
-      <circle cx="120" cy="69" r="37" />
-      <g stroke={accent}>
-        <circle cx="120" cy="69" r="25" />
-        <path d="M107 67Q108 58 117 56M205 50Q194 39 212 17Q232 43 219 51Q212 56 205 50ZM244 64Q236 57 249 41Q263 59 254 65Q249 68 244 64Z" />
-      </g>
-      <path d="M197 111L217 76L273 86L253 120ZM210 106L222 86L249 91" />
-    </>
-  ),
+  "svc-op-camera": cameraLens,
+  "svc-bm-lens": cameraLens,
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
   "svc-bm-wash": washerSymbol,

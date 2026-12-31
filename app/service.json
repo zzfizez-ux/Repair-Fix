@@ -545,5 +545,11 @@
   "bmWashBadge": "Lass die Frontklappe geschlossen. Entriegele das Fahrzeug und drücke auf das vordere BMW-Emblem. Der Deckel des Waschbehälters öffnet sich. Bei Widerstand stoppen.",
   "bmWashNeck": "Ziehe den Einfüllstutzen mit geschlossenem Deckel heraus. Öffne erst dann den Deckel. Fülle vorsichtig nach, schließe ihn vollständig und drücke den Stutzen wieder nach unten.",
   "bmWashEnd": "Schließe die Frontklappe nach Bordbuch. Prüfe vor der Fahrt, ob sie sicher verriegelt ist.",
-  "bmWashPour": "Öffne den Deckel, falls er noch geschlossen ist. Fülle die Mischung vorsichtig nach, ohne etwas zu verschütten. Schließe den Deckel vollständig."
+  "bmWashPour": "Öffne den Deckel, falls er noch geschlossen ist. Fülle die Mischung vorsichtig nach, ohne etwas zu verschütten. Schließe den Deckel vollständig.",
+  "bmLens": "Außenkamera · Objektiv reinigen",
+  "bmLensTools": "Sauberes, weiches Tuch · etwas Glasreiniger",
+  "bmLensPark": "Vergleiche Baureihe, Modelljahr und Handbuchausgabe. Parke sicher, sichere das Auto gegen Wegrollen und schalte Antrieb und Zündung aus.",
+  "bmLensFind": "Identifiziere die Kamera anhand des Bordbuchs. Nur für frei zugängliche äußere Kameraobjektive. Keine Sensoren oder Laserscanner behandeln. Bei Unsicherheit stoppen.",
+  "bmLensDab": "Befeuchte das Tuch leicht mit Glasreiniger. Sprühe nichts direkt auf die Kamera.",
+  "bmLensWipe": "Wische die Linse vorsichtig ab. Öffne keine Abdeckung und verstelle die Kamera nicht. Bleibt das Bild unscharf oder eine Warnung aktiv, lass die Kamera prüfen."
 }

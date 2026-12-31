@@ -7156,5 +7156,41 @@
     "Ouvrez le couvercle s’il est encore fermé. Versez le mélange avec précaution, sans en renverser. Refermez complètement le couvercle.",
     "Otwórz pokrywę, jeśli jest jeszcze zamknięta. Ostrożnie dolej mieszankę, nie rozlewając jej. Dokładnie zamknij pokrywę.",
     "Deschide capacul dacă este încă închis. Toarnă amestecul cu grijă, fără să verși pe lângă rezervor. Închide complet capacul."
+  ],
+  "Außenkamera · Objektiv reinigen": [
+    "Exterior camera · clean the lens",
+    "Caméra extérieure · nettoyer l’objectif",
+    "Kamera zewnętrzna · czyszczenie obiektywu",
+    "Cameră exterioară · curățarea obiectivului"
+  ],
+  "Sauberes, weiches Tuch · etwas Glasreiniger": [
+    "Clean soft cloth · a little glass cleaner",
+    "Chiffon doux et propre · un peu de nettoyant pour vitres",
+    "Czysta, miękka ściereczka · odrobina płynu do szyb",
+    "Lavetă moale și curată · puțină soluție pentru geamuri"
+  ],
+  "Vergleiche Baureihe, Modelljahr und Handbuchausgabe. Parke sicher, sichere das Auto gegen Wegrollen und schalte Antrieb und Zündung aus.": [
+    "Check the series, model year and handbook edition. Park safely, secure the car against rolling and switch off the drive system and ignition.",
+    "Vérifiez la série, le millésime et l’édition du manuel. Stationnez en sécurité, immobilisez la voiture et coupez la propulsion et le contact.",
+    "Sprawdź serię, rok modelowy i wydanie instrukcji. Zaparkuj bezpiecznie, zabezpiecz auto przed stoczeniem i wyłącz napęd oraz zapłon.",
+    "Verifică seria, anul de model și ediția manualului. Parchează în siguranță, asigură mașina împotriva deplasării și oprește propulsia și contactul."
+  ],
+  "Identifiziere die Kamera anhand des Bordbuchs. Nur für frei zugängliche äußere Kameraobjektive. Keine Sensoren oder Laserscanner behandeln. Bei Unsicherheit stoppen.": [
+    "Identify the camera in the handbook. Only clean an exposed exterior camera lens. Do not treat sensors or laser scanners. Stop if unsure.",
+    "Repérez la caméra à l’aide du manuel. Nettoyez uniquement l’objectif extérieur directement accessible. Ne touchez ni aux capteurs ni aux scanners laser. En cas de doute, arrêtez.",
+    "Znajdź kamerę według instrukcji. Czyść tylko łatwo dostępny obiektyw kamery zewnętrznej. Nie czyść w ten sposób czujników ani skanerów laserowych. W razie wątpliwości przerwij pracę.",
+    "Identifică poziția camerei în manual. Curăță doar obiectivul accesibil direct din exterior. Nu aplica metoda pe senzori sau scanere laser. Dacă ai dubii, oprește-te."
+  ],
+  "Befeuchte das Tuch leicht mit Glasreiniger. Sprühe nichts direkt auf die Kamera.": [
+    "Lightly dampen the cloth with glass cleaner. Do not spray the camera directly.",
+    "Humidifiez légèrement le chiffon avec du nettoyant pour vitres. Ne pulvérisez rien directement sur la caméra.",
+    "Lekko zwilż ściereczkę płynem do szyb. Nie rozpylaj go bezpośrednio na kamerę.",
+    "Umezește ușor laveta cu soluție pentru geamuri. Nu pulveriza direct pe cameră."
+  ],
+  "Wische die Linse vorsichtig ab. Öffne keine Abdeckung und verstelle die Kamera nicht. Bleibt das Bild unscharf oder eine Warnung aktiv, lass die Kamera prüfen.": [
+    "Gently wipe the lens. Do not open covers or adjust the camera. If the image stays blurry or a warning persists, have the camera checked.",
+    "Essuyez délicatement l’objectif. N’ouvrez aucun cache et ne déplacez pas la caméra. Si l’image reste floue ou si une alerte persiste, faites contrôler la caméra.",
+    "Delikatnie przetrzyj obiektyw. Nie otwieraj osłon ani nie zmieniaj ustawienia kamery. Jeśli obraz pozostaje nieostry lub ostrzeżenie nie znika, zleć sprawdzenie kamery.",
+    "Șterge delicat obiectivul. Nu deschide capace și nu regla poziția camerei. Dacă imaginea rămâne neclară sau avertizarea persistă, solicită verificarea camerei."
   ]
 }

@@ -1639,6 +1639,18 @@ function editionProfiles() {
             t.lower,
           ]),
         );
+      if (entry.lens)
+        list.push(
+          guide(
+            v,
+            source(entry.lens),
+            "bm-lens",
+            t.bmLens,
+            t.bmLensTools,
+            [t.bmLensPark, t.bmLensFind, t.bmLensDab, t.bmLensWipe],
+            "Pflege",
+          ),
+        );
       if (entry.washer) {
         const { page, minimum, access } = entry.washer;
         list.push(
