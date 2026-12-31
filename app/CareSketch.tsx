@@ -122,6 +122,14 @@ const drawings: Record<string, React.ReactNode> = {
   "svc-op-window": windowSwitch,
   "svc-vw-window": windowSwitch,
   "svc-au-window": windowSwitch,
+  "svc-p-window": windowSwitch,
+  "svc-p-level": (
+    <>
+      <rect x="68" y="16" width="184" height="106" rx="14" />
+      <path stroke={accent} d="M108 43Q68 93 108 95Q148 93 108 43Z" />
+      <path d="M150 40H230M150 98H230M165 54H215M165 69H215M165 84H215" />
+    </>
+  ),
   "svc-op-camera": cameraLens,
   "svc-bm-lens": cameraLens,
   "svc-op-wash": washerSymbol,

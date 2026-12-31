@@ -2415,6 +2415,39 @@ function porsche997(label: string) {
       t.bmWashPour,
       t.bmWashEnd,
     ]),
+    guide(label, page(135), "due", t.due, t.display, [
+      t.p997Scope,
+      t.parked,
+      t.p997Info,
+      t.p997Service,
+      t.record,
+    ]),
+    guide(
+      label,
+      page(28),
+      "p-window",
+      t.opWindow,
+      t.opWindowTools,
+      [
+        t.p997Scope,
+        t.opWindowScope,
+        t.opWindowSafe,
+        t.p997Block,
+        t.parked,
+        ...(label.includes("Cabriolet") ? [t.p997Cab] : []),
+        t.p997Close,
+        t.p997Store,
+        t.opWindowEnd,
+      ],
+      "Elektrik",
+    ),
+    guide(label, page(155), "p-level", t.p997Level, t.display, [
+      t.p997Scope,
+      t.p997Safe,
+      t.p997Idle,
+      t.p997Oil,
+      t.p997Low,
+    ]),
   ];
 }
 const carreraEditions = ["Coupé", "Cabriolet"].flatMap((body) =>

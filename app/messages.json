@@ -7474,5 +7474,71 @@
     "Ouvrez le coffre avant. Le réservoir de lave-glace à bouchon bleu vissé se trouve au fond à gauche. Comparez avec l’illustration. En cas de doute, n’ouvrez aucun bouchon.",
     "Otwórz przedni bagażnik. Z tyłu po lewej jest zbiornik spryskiwaczy z niebieską nakrętką. Porównaj z ilustracją. W razie wątpliwości nie odkręcaj żadnego korka.",
     "Deschide portbagajul din față. În spate, în stânga, se află rezervorul spălătorului cu capac albastru filetat. Compară cu imaginea. Dacă ai dubii, nu deschide niciun capac."
+  ],
+  "Drücke den Bordcomputerhebel nach vorn, um das Auswahlfeld D zu öffnen. Wähle INFO und drücke den Hebel erneut nach vorn.": [
+    "Push the on-board computer lever forward to open selection field D. Select INFO and push forward again.",
+    "Poussez le levier de l’ordinateur de bord vers l’avant pour ouvrir le champ D. Sélectionnez INFO et poussez à nouveau vers l’avant.",
+    "Popchnij dźwignię komputera pokładowego do przodu, aby otworzyć pole D. Wybierz INFO i ponownie popchnij dźwignię do przodu.",
+    "Împinge maneta computerului de bord înainte pentru a deschide câmpul D. Selectează INFO și împinge din nou înainte."
+  ],
+  "Wähle „Service“ und drücke den Hebel nach vorn. Lies die verbleibenden Meilen und Tage ab.": [
+    "Select “Service” and push the lever forward. Read the remaining miles and days.",
+    "Sélectionnez « Service » et poussez le levier vers l’avant. Relevez les miles et les jours restants.",
+    "Wybierz „Service” i popchnij dźwignię do przodu. Odczytaj pozostałą liczbę mil i dni.",
+    "Selectează „Service” și împinge maneta înainte. Citește câte mile și zile mai sunt până la revizie."
+  ],
+  "Nur nach Wiederanschluss der Batterie. Bei Blockade oder Rücklauf sofort abbrechen. Erneutes Drücken innerhalb von 10 Sekunden schließt mit voller Kraft ohne Einklemmschutz!": [
+    "Only after battery reconnection. Stop if the glass jams or reverses. Pressing again within 10 seconds closes with full force without anti-trap protection!",
+    "Uniquement après reconnexion de la batterie. Arrêtez si la vitre se bloque ou redescend. Un nouvel appui dans les 10 secondes ferme la vitre à pleine force sans protection antipincement !",
+    "Tylko po ponownym podłączeniu akumulatora. Przerwij, jeśli szyba się zablokuje lub cofnie. Ponowne naciśnięcie w ciągu 10 sekund zamyka szybę z pełną siłą bez ochrony przed przytrzaśnięciem!",
+    "Numai după reconectarea bateriei. Oprește-te dacă geamul se blochează sau coboară la loc. O nouă apăsare în 10 secunde închide geamul cu forță maximă, fără protecție la prindere!"
+  ],
+  "Cabriolet mit offenem Verdeck: Schließe zuerst die Türfenster. Wähle mit Schalter C vorn oder hinten und prüfe vor jeder Betätigung die LED.": [
+    "Cabriolet with top open: close the door windows first. Select front or rear with switch C and check the LED before each operation.",
+    "Cabriolet décapoté : fermez d’abord les vitres des portes. Sélectionnez l’avant ou l’arrière avec la commande C et vérifiez le voyant avant chaque manœuvre.",
+    "Cabriolet z otwartym dachem: najpierw zamknij szyby drzwi. Przełącznikiem C wybierz przód lub tył i przed każdym ruchem sprawdź diodę.",
+    "Cabriolet cu plafonul deschis: închide întâi geamurile ușilor. Selectează fața sau spatele cu butonul C și verifică LED-ul înainte de fiecare acționare."
+  ],
+  "Drücke die Fensterwippe bis zur ersten Stufe nach oben, bis die Scheibe einmal ganz geschlossen ist. Lass los.": [
+    "Press the window rocker up to the first detent until the window closes fully once. Release it.",
+    "Poussez la commande de vitre vers le haut au premier cran jusqu’à fermeture complète de la vitre. Relâchez.",
+    "Naciśnij przełącznik szyby w górę do pierwszego stopnia, aż szyba całkowicie się zamknie. Puść przełącznik.",
+    "Apasă comutatorul în sus până la prima treaptă până când geamul se închide complet. Eliberează-l."
+  ],
+  "Nur wenn die Scheibe ohne Hindernis vollständig geschlossen hat, drücke die Wippe erneut nach oben, um die Endposition zu speichern.": [
+    "Only if the window closed fully without obstruction, press up again to store the end position.",
+    "Uniquement si la vitre s’est fermée complètement sans obstacle, poussez encore vers le haut pour mémoriser la fin de course.",
+    "Tylko jeśli szyba zamknęła się całkowicie bez przeszkód, ponownie naciśnij przełącznik w górę, aby zapisać położenie końcowe.",
+    "Doar dacă geamul s-a închis complet fără obstacole, apasă din nou în sus pentru a memora poziția finală."
+  ],
+  "Motorölstand im Bordcomputer messen": [
+    "Measure engine oil level on the on-board computer",
+    "Mesurer le niveau d’huile moteur sur l’ordinateur de bord",
+    "Pomiar poziomu oleju silnikowego w komputerze pokładowym",
+    "Măsurarea nivelului uleiului de motor pe computerul de bord"
+  ],
+  "Nur im Freien, nie in einer Garage (Abgasgefahr). Halte auf waagerechtem Boden an, ziehe die Feststellbremse an und bleibe am Steuer.": [
+    "Outdoors only, never in a garage (exhaust hazard). Stop on level ground, apply the parking brake and stay at the wheel.",
+    "Uniquement dehors, jamais dans un garage (gaz d’échappement). Arrêtez-vous à plat, serrez le frein de stationnement et restez au volant.",
+    "Tylko na zewnątrz, nigdy w garażu (ryzyko zatrucia spalinami). Zatrzymaj się na poziomym podłożu, zaciągnij hamulec postojowy i zostań za kierownicą.",
+    "Numai în aer liber, niciodată în garaj (pericol de intoxicare). Oprește pe teren orizontal, aplică frâna de parcare și rămâi la volan."
+  ],
+  "Nur bei bereits betriebswarmem Motor (mindestens 60 °C / 140 °F) im Leerlauf messen. Bei Öldruckwarnung Motor sofort ausschalten und Hilfe holen.": [
+    "Measure only with the engine already at operating temperature (at least 60 °C / 140 °F) and idling. If oil pressure warning appears, shut off immediately and get help.",
+    "Mesurez uniquement moteur déjà chaud (au moins 60 °C / 140 °F) au ralenti. En cas d’alerte de pression d’huile, coupez immédiatement le moteur et demandez de l’aide.",
+    "Mierz tylko przy rozgrzanym silniku (co najmniej 60 °C / 140 °F) na biegu jałowym. Przy ostrzeżeniu o ciśnieniu oleju natychmiast wyłącz silnik i wezwij pomoc.",
+    "Măsoară doar cu motorul deja la temperatura de funcționare (minimum 60 °C / 140 °F), la ralanti. La avertizarea de presiune a uleiului, oprește imediat motorul și cere ajutor."
+  ],
+  "Drücke den Bordcomputerhebel nach vorn, wähle OIL und drücke erneut nach vorn. Warte das Ende der Messung ab.": [
+    "Push the on-board computer lever forward, select OIL and push forward again. Wait until measurement finishes.",
+    "Poussez le levier de l’ordinateur de bord vers l’avant, choisissez OIL et poussez à nouveau vers l’avant. Attendez la fin de la mesure.",
+    "Popchnij dźwignię komputera pokładowego do przodu, wybierz OIL i ponownie popchnij do przodu. Poczekaj na koniec pomiaru.",
+    "Împinge maneta computerului de bord înainte, alege OIL și împinge din nou înainte. Așteaptă terminarea măsurării."
+  ],
+  "Bis zur oberen Linie gefüllt bedeutet Maximum. Kein Öl nachfüllen! Nur das unterste Segment leuchtet: Minimum. Blinkt es, liegt der Stand darunter. Bei Minimum, darunter oder unklarer Anzeige Motor abstellen, nicht weiterfahren und sofort Fachhilfe holen.": [
+    "Filled to the top line means maximum. Do not add oil! Only the bottom segment lit means minimum. Flashing means below minimum. At or below minimum or if unclear, switch off, do not drive and get professional help immediately.",
+    "Rempli jusqu’au trait supérieur : maximum. N’ajoutez pas d’huile ! Seul le segment inférieur allumé indique le minimum. S’il clignote, le niveau est inférieur. Au minimum, en dessous ou en cas de doute, coupez le moteur, ne roulez pas et contactez immédiatement un spécialiste.",
+    "Wypełnienie do górnej linii oznacza maksimum. Nie dolewaj oleju! Tylko dolny segment świeci: minimum. Gdy miga, poziom jest niższy. Przy minimum, poniżej lub w razie wątpliwości wyłącz silnik, nie jedź dalej i natychmiast wezwij fachową pomoc.",
+    "Plin până la linia de sus înseamnă maxim. Nu adăuga ulei! Doar segmentul inferior aprins indică minimul. Dacă clipește, nivelul este sub minim. La minim, sub minim sau în caz de dubiu, oprește motorul, nu continua deplasarea și cere imediat ajutor de specialitate."
   ]
 }
