@@ -7540,5 +7540,59 @@
     "Rempli jusqu’au trait supérieur : maximum. N’ajoutez pas d’huile ! Seul le segment inférieur allumé indique le minimum. S’il clignote, le niveau est inférieur. Au minimum, en dessous ou en cas de doute, coupez le moteur, ne roulez pas et contactez immédiatement un spécialiste.",
     "Wypełnienie do górnej linii oznacza maksimum. Nie dolewaj oleju! Tylko dolny segment świeci: minimum. Gdy miga, poziom jest niższy. Przy minimum, poniżej lub w razie wątpliwości wyłącz silnik, nie jedź dalej i natychmiast wezwij fachową pomoc.",
     "Plin până la linia de sus înseamnă maxim. Nu adăuga ulei! Doar segmentul inferior aprins indică minimul. Dacă clipește, nivelul este sub minim. La minim, sub minim sau în caz de dubiu, oprește motorul, nu continua deplasarea și cere imediat ajutor de specialitate."
+  ],
+  "Glühlampe der Seitenmarkierungsleuchte wechseln": [
+    "Replace the side marker bulb",
+    "Remplacer l’ampoule du feu de position latéral",
+    "Wymiana żarówki bocznego światła obrysowego",
+    "Înlocuirea becului lămpii laterale de poziție"
+  ],
+  "WY5W · passender Schraubendreher · sauberes Tuch": [
+    "WY5W · suitable screwdriver · clean cloth",
+    "WY5W · tournevis adapté · chiffon propre",
+    "WY5W · odpowiedni wkrętak · czysta ściereczka",
+    "WY5W · șurubelniță potrivită · lavetă curată"
+  ],
+  "Sichere das Auto gegen Wegrollen. Nur für die abgebildete Leuchte vor dem Vorderrad mit WY5W (Tabelle auf Seite 269). Bei abweichender Lampe stoppen. Bi-Xenon-Scheinwerfer nicht berühren – Hochspannung!": [
+    "Secure the car against rolling. Only for the illustrated lamp ahead of the front wheel with WY5W (chart on page 269). Stop if the bulb differs. Keep clear of the bi-xenon headlights – high voltage!",
+    "Immobilisez le véhicule. Uniquement pour le feu illustré devant la roue avant avec ampoule WY5W (tableau page 269). Arrêtez si l’ampoule diffère. Ne touchez pas aux phares bi-xénon – haute tension !",
+    "Zabezpiecz auto przed stoczeniem. Tylko do pokazanej lampy przed przednim kołem z żarówką WY5W (tabela na stronie 269). Przy innej żarówce przerwij. Nie dotykaj reflektorów biksenonowych – wysokie napięcie!",
+    "Asigură mașina împotriva deplasării. Doar pentru lampa ilustrată din fața roții din față, cu bec WY5W (tabel la pagina 269). Oprește-te dacă becul diferă. Nu atinge farurile bi-xenon – înaltă tensiune!"
+  ],
+  "Nimm die Kappe in der Radhausschale mit dem Schraubendreher ab. Führe ihn durch die Öffnung in Fahrtrichtung parallel zum Lampengehäuse. Drücke die Haltefeder frei.": [
+    "Remove the wheel arch liner cap with the screwdriver. Guide it through the opening towards the front, parallel to the lamp housing. Press to release the retaining spring.",
+    "Retirez le cache du passage de roue avec le tournevis. Introduisez celui-ci dans l’ouverture vers l’avant, parallèlement au boîtier du feu. Appuyez pour libérer le ressort de retenue.",
+    "Zdejmij zaślepkę nadkola wkrętakiem. Wsuń go w otwór w kierunku jazdy, równolegle do obudowy lampy. Naciśnij sprężynę mocującą, aby ją zwolnić.",
+    "Scoate capacul din căptușeala pasajului roții cu șurubelnița. Introdu șurubelnița prin orificiu spre față, paralel cu carcasa lămpii. Apasă pentru a elibera arcul de fixare."
+  ],
+  "Schwenke die Leuchte heraus. Drehe die Fassung aus dem Bajonettverschluss. Ziehe die alte Lampe heraus. Fasse die neue nur mit dem sauberen Tuch an und setze sie ein.": [
+    "Swing the lamp out. Twist the socket out of its bayonet fitting. Pull out the old bulb. Use the clean cloth to handle and fit the new bulb.",
+    "Faites pivoter le feu vers l’extérieur. Tournez la douille pour dégager la baïonnette. Retirez l’ampoule. Utilisez le chiffon propre pour saisir et poser l’ampoule neuve.",
+    "Odchyl lampę na zewnątrz. Obróć oprawkę, aby zwolnić bagnet. Wyciągnij żarówkę. Nową chwyć przez czystą ściereczkę i włóż do oprawki.",
+    "Basculează lampa în afară. Rotește soclul pentru a desface prinderea tip baionetă. Trage becul vechi afară. Prinde becul nou cu laveta curată și montează-l."
+  ],
+  "Verriegle die Fassung, teste die Leuchte und schalte das Licht wieder aus. Setze zuerst die vorderen Nasen A ein. Drücke die Leuchte an, bis die Feder B spürbar einrastet. Drücke die Kappe wieder ein. Bei Fehlfunktion oder lockerem Sitz nicht fahren.": [
+    "Lock the socket, test the lamp and switch the lights off again. Fit the front tabs A first. Press the lamp in until you feel spring B engage. Press the cap back in. Do not drive if loose or faulty.",
+    "Verrouillez la douille, testez le feu puis éteignez-le. Engagez d’abord les ergots avant A. Enfoncez le feu jusqu’à sentir le ressort B s’enclencher. Remettez le cache en appuyant. Ne roulez pas si le feu bouge ou fonctionne mal.",
+    "Zablokuj oprawkę, sprawdź lampę i wyłącz światła. Wsuń najpierw przednie zaczepy A. Dociśnij lampę, aż poczujesz zatrzaśnięcie sprężyny B. Wciśnij zaślepkę. Nie jedź, jeśli lampa jest luźna lub niesprawna.",
+    "Blochează soclul, testează lampa și stinge luminile. Introdu mai întâi clemele din față A. Apasă lampa până simți că arcul B se fixează. Apasă capacul la loc. Nu conduce dacă lampa are joc sau nu funcționează corect."
+  ],
+  "Schalte Wischer samt Regensensor und Zündung aus. Ziehe den Schlüssel ab. Lass Eis vollständig auftauen. Nur arbeiten, wenn der Arm bei geschlossener Haube frei beweglich ist. Nichts erzwingen.": [
+    "Switch off the wipers, rain sensor and ignition. Remove the key. Let ice thaw completely. Proceed only if the arm can move freely with the hood closed. Never force it.",
+    "Coupez les essuie-glaces, le capteur de pluie et le contact. Retirez la clé. Laissez dégeler complètement. Vérifiez que le bras bouge librement capot fermé. Ne forcez pas.",
+    "Wyłącz wycieraczki, czujnik deszczu i zapłon. Wyjmij kluczyk. Poczekaj na całkowite odmarznięcie. Pracuj tylko wtedy, gdy ramię porusza się swobodnie przy zamkniętej masce. Nie używaj siły.",
+    "Oprește ștergătoarele, senzorul de ploaie și contactul. Scoate cheia. Lasă gheața să se dezghețe complet. Lucrează doar dacă brațul se poate mișca liber cu capota închisă. Nu forța."
+  ],
+  "Quietschen nach der Waschstraße? Entferne Wachsreste auf der Windschutzscheibe mit Glasreinigerkonzentrat nach Etikett. Lass beschädigte Blätter sofort ersetzen.": [
+    "Squeaking after a car wash? Remove wax residue from the windshield with concentrated glass cleaner as directed on its label. Have damaged blades replaced immediately.",
+    "Grincements après le lavage automatique ? Retirez les résidus de cire du pare-brise avec un nettoyant vitres concentré selon l’étiquette. Faites remplacer immédiatement les balais abîmés.",
+    "Wycieraczki piszczą po myjni? Usuń wosk z przedniej szyby koncentratem do mycia szyb zgodnie z etykietą. Uszkodzone pióra zleć natychmiast do wymiany.",
+    "Scârțâie după spălarea automată? Îndepărtează ceara de pe parbriz cu soluție concentrată pentru geamuri conform etichetei. Cere înlocuirea imediată a lamelor deteriorate."
+  ],
+  "Weiches Tuch · dickes Schutztuch · Glasreiniger (bei Wachsresten Konzentrat)": [
+    "Soft cloth · thick protective towel · glass cleaner (concentrate for wax residue)",
+    "Chiffon doux · serviette épaisse de protection · nettoyant vitres (concentré pour la cire)",
+    "Miękka ściereczka · gruby ręcznik ochronny · płyn do szyb (koncentrat do usunięcia wosku)",
+    "Lavetă moale · prosop gros de protecție · soluție pentru geamuri (concentrat pentru ceară)"
   ]
 }

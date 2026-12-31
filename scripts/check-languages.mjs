@@ -220,7 +220,14 @@ for (const brand of core) {
                   "svc-mat",
                   "svc-stick",
                   ...(brand === "Porsche"
-                    ? ["svc-lamp", "svc-p-wash", "svc-p-window", "svc-p-level"]
+                    ? [
+                        "svc-lamp",
+                        "svc-p-wash",
+                        "svc-p-window",
+                        "svc-p-level",
+                        "svc-p-side",
+                        "svc-p-clean-front",
+                      ]
                     : []),
                   ...(brand === "BMW" ? ["svc-bm-wash", "svc-bm-lens"] : []),
                   ...(brand === "Audi"
@@ -1275,7 +1282,7 @@ for (const p of p911()) {
   );
   assert.deepEqual(
     p.guides.map((g) => Number(g.source.split("#page=")[1])),
-    [268, 261, 279, 222, 135, 28, 155],
+    [268, 261, 279, 222, 135, 28, 155, 278, 225],
   );
   assert.ok(p.guides.every((g) => g.steps[0].includes("WKD 997 021 10")));
   assert.match(p.guides[0].tools, /CR2032/);
@@ -1285,6 +1292,15 @@ for (const p of p911()) {
   assert.match(win, /10 Sekunden/);
   assert.equal(win.includes("Schalter C"), p.label.includes("Cabriolet"));
   assert.match(p.guides[6].steps.join(" "), /60 °C.*OIL.*Minimum/);
+  assert.match(p.guides[7].tools, /WY5W/);
+  assert.match(
+    p.guides[7].steps.join(" "),
+    /Hochspannung.*Haltefeder.*Bajonett.*Nasen A.*Feder B/,
+  );
+  assert.match(
+    p.guides[8].steps.join(" "),
+    /Regensensor.*auftauen.*fest.*Wachsreste.*freier Sicht/,
+  );
 }
 const fortwo = (year, engine = "", power = "") =>
   profilesFor({
@@ -1422,7 +1438,7 @@ assert.equal(
 assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 30, BMW: 24 });
 assert.deepEqual(expansion, {
   Audi: 101,
-  Porsche: 70,
+  Porsche: 90,
   Smart: 47,
   BMW: 96,
   "Mercedes-Benz": 37,

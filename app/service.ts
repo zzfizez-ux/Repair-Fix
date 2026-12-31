@@ -2448,6 +2448,40 @@ function porsche997(label: string) {
       t.p997Oil,
       t.p997Low,
     ]),
+    // Side marker illustration on printed p. 276, bulb chart on p. 269.
+    guide(
+      label,
+      page(278),
+      "p-side",
+      t.pSide,
+      t.pSideTools,
+      [
+        t.p997Scope,
+        t.plateSafe,
+        t.pSideCheck,
+        t.pSideSpring,
+        t.pSideSwap,
+        t.pSideFit,
+      ],
+      "Elektrik",
+    ),
+    guide(
+      label,
+      page(225),
+      "p-clean-front",
+      t.auClean,
+      t.pWipeTools,
+      [
+        t.p997Scope,
+        t.auClPark,
+        t.pWipeStop,
+        t.hold,
+        t.auClWipe,
+        t.pWipeWax,
+        t.auClTest,
+      ],
+      "Pflege",
+    ),
   ];
 }
 const carreraEditions = ["Coupé", "Cabriolet"].flatMap((body) =>

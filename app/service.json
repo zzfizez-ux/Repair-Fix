@@ -609,5 +609,14 @@
   "p997Safe": "Nur im Freien, nie in einer Garage (Abgasgefahr). Halte auf waagerechtem Boden an, ziehe die Feststellbremse an und bleibe am Steuer.",
   "p997Idle": "Nur bei bereits betriebswarmem Motor (mindestens 60 °C / 140 °F) im Leerlauf messen. Bei Öldruckwarnung Motor sofort ausschalten und Hilfe holen.",
   "p997Oil": "Drücke den Bordcomputerhebel nach vorn, wähle OIL und drücke erneut nach vorn. Warte das Ende der Messung ab.",
-  "p997Low": "Bis zur oberen Linie gefüllt bedeutet Maximum. Kein Öl nachfüllen! Nur das unterste Segment leuchtet: Minimum. Blinkt es, liegt der Stand darunter. Bei Minimum, darunter oder unklarer Anzeige Motor abstellen, nicht weiterfahren und sofort Fachhilfe holen."
+  "p997Low": "Bis zur oberen Linie gefüllt bedeutet Maximum. Kein Öl nachfüllen! Nur das unterste Segment leuchtet: Minimum. Blinkt es, liegt der Stand darunter. Bei Minimum, darunter oder unklarer Anzeige Motor abstellen, nicht weiterfahren und sofort Fachhilfe holen.",
+  "pSide": "Glühlampe der Seitenmarkierungsleuchte wechseln",
+  "pSideTools": "WY5W · passender Schraubendreher · sauberes Tuch",
+  "pSideCheck": "Sichere das Auto gegen Wegrollen. Nur für die abgebildete Leuchte vor dem Vorderrad mit WY5W (Tabelle auf Seite 269). Bei abweichender Lampe stoppen. Bi-Xenon-Scheinwerfer nicht berühren – Hochspannung!",
+  "pSideSpring": "Nimm die Kappe in der Radhausschale mit dem Schraubendreher ab. Führe ihn durch die Öffnung in Fahrtrichtung parallel zum Lampengehäuse. Drücke die Haltefeder frei.",
+  "pSideSwap": "Schwenke die Leuchte heraus. Drehe die Fassung aus dem Bajonettverschluss. Ziehe die alte Lampe heraus. Fasse die neue nur mit dem sauberen Tuch an und setze sie ein.",
+  "pSideFit": "Verriegle die Fassung, teste die Leuchte und schalte das Licht wieder aus. Setze zuerst die vorderen Nasen A ein. Drücke die Leuchte an, bis die Feder B spürbar einrastet. Drücke die Kappe wieder ein. Bei Fehlfunktion oder lockerem Sitz nicht fahren.",
+  "pWipeStop": "Schalte Wischer samt Regensensor und Zündung aus. Ziehe den Schlüssel ab. Lass Eis vollständig auftauen. Nur arbeiten, wenn der Arm bei geschlossener Haube frei beweglich ist. Nichts erzwingen.",
+  "pWipeWax": "Quietschen nach der Waschstraße? Entferne Wachsreste auf der Windschutzscheibe mit Glasreinigerkonzentrat nach Etikett. Lass beschädigte Blätter sofort ersetzen.",
+  "pWipeTools": "Weiches Tuch · dickes Schutztuch · Glasreiniger (bei Wachsresten Konzentrat)"
 }

@@ -361,6 +361,30 @@ const drawings: Record<string, React.ReactNode> = {
       />
     </>
   ),
+  "svc-p-side": (
+    <>
+      <path d="M37 107V72Q37 50 68 45L178 29H282M37 107H161A56 56 0 0 1 273 107H284" />
+      <path d="M173 107A44 44 0 0 1 261 107M196 107A21 21 0 0 1 238 107" />
+      <rect
+        stroke={accent}
+        fill={accent}
+        fillOpacity=".18"
+        x="85"
+        y="58"
+        width="69"
+        height="23"
+        rx="6"
+      />
+      <path stroke={accent} d="M101 70H138" />
+    </>
+  ),
+  "svc-p-clean-front": (
+    <>
+      {screen}
+      <path d="M145 105L105 83M237 105L198 83" />
+      <path stroke={accent} strokeWidth="5" d="M64 83H146M157 83H239" />
+    </>
+  ),
   "svc-lamp": (
     <>
       <rect x="81" y="76" width="158" height="42" rx="5" />
