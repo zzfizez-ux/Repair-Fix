@@ -667,5 +667,12 @@
   "e90FogFind": "Sichere das Auto gegen Wegrollen. Die Heckklappe muss sicher offen bleiben. Prüfe auf Seite 190, ob die Nebelschlussleuchte an Position 6 bei dir vorhanden ist. Nur mit H21W fortfahren. Position 4 ist das Rückfahrlicht (P21W).",
   "e90FogEnd": "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe im Stand mit Abblendlicht die Nebelschlussleuchte und schalte sie danach wieder aus. Bei einer Störung eine Werkstatt kontaktieren.",
   "e90FogSwap": "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift H21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.",
-  "e90FogKit": "H21W · 21 W · passender Schraubendreher · sauberes Tuch"
+  "e90FogKit": "H21W · 21 W · passender Schraubendreher · sauberes Tuch",
+  "a4Park": "Sichere das Auto gegen Wegrollen. Achte auf scharfe Kanten und übe keinen Druck auf das Glas aus. Vergleiche die defekte Lampe mit der Tabelle auf Seite 304. Bei unklarer Zuordnung oder anderer Fassung stoppen.",
+  "a4Carrier": "Öffne die Kofferraumklappe. Sie muss sicher offen bleiben. Löse die kleine Abdeckung innen mit einem Schlitzschraubendreher vorsichtig oben und unten (Abb. 307). Entriegle die Rastlasche und nimm den Lampenträger heraus (Abb. 308).",
+  "a4Plug": "Nur Rückfahrlicht mit W16W-Stecksockel. Ziehe die Lampe gerade heraus, ohne zu drehen. Prüfe die Kennzeichnung W16W. Halte die neue Lampe mit dem sauberen Tuch und stecke sie gerade ein. Bei Widerstand stoppen.",
+  "a4Lock": "Nur Nebelschlussleuchte mit H21W-Bajonettsockel. Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Prüfe die Kennzeichnung H21W. Halte die neue Lampe mit dem Tuch, drücke sie leicht hinein und drehe sie nach rechts bis zum Anschlag.",
+  "a4LidClose": "Lass den Lampenträger hörbar einrasten. Raste die Abdeckung ein, verstaue das Werkzeug und schließe die Klappe. Prüfe im Stand alle Heckleuchten. Niemand darf hinter dem Auto stehen. Bei Fehlern die Werkstatt kontaktieren.",
+  "a4W16W": "W16W · 12 V · Schlitzschraubendreher · sauberes Tuch",
+  "a4H21W": "H21W · 12 V · Schlitzschraubendreher · sauberes Tuch"
 }

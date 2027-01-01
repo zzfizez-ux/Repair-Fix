@@ -1579,7 +1579,7 @@ for (const year of ["2008", "2009", "2013"]) {
     const jobs = p.guides.filter((g) => g.steps[0].includes("09/2007"));
     assert.deepEqual(
       jobs.map((g) => g.source.split("#page=")[1]),
-      ["57", "70", "269"],
+      ["57", "70", "269", "316", "316"],
     );
     assert.match(
       jobs[0].steps.join(" "),
@@ -1587,9 +1587,15 @@ for (const year of ["2008", "2009", "2013"]) {
     );
     assert.match(jobs[1].steps.join(" "), /CAR.*Servicestellung.*Glasreiniger/);
     assert.match(jobs[2].steps.join(" "), /Kühlerfrostschutz.*Abb. 260/);
+    assert.equal(jobs[3].id, "svc-a4-reverse");
+    assert.equal(jobs[4].id, "svc-a4-fog");
+    assert.match(jobs[3].tools, /^W16W/);
+    assert.match(jobs[4].tools, /^H21W/);
+    assert.match(jobs[3].steps[4], /W16W.*ohne zu drehen/);
+    assert.match(jobs[4].steps[4], /H21W.*nach links.*nach rechts/);
   }
 }
-assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 45, BMW: 40 });
+assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 55, BMW: 40 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,

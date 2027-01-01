@@ -118,7 +118,19 @@ const frontWipers = (
     <path d="M116 57L140 103M213 57L237 103" />
   </>
 );
+// Audi A4 8K2, figs. 306–308. Highlight both boot lid sections, not a socket position.
+const a4Lid = (bulb: string) => (
+  <>
+    <path d="M18 98V62L41 32H151L174 62V98ZM18 62H174M40 62V98M152 62V98M77 72H115V87H77Z" />
+    <path stroke={accent} fill={accent} fillOpacity=".25" d="M40 66H65L48 82H40ZM152 66H127L144 82H152Z" />
+    <path d="M220 42L277 38L280 85L216 99Z" />
+    <path stroke={accent} d="M249 15V37L241 28M249 37L257 28M249 118V96L241 105M249 96L257 105" />
+    <text x="96" y="123" textAnchor="middle" fill={accent} stroke="none" fontSize="19">{bulb}</text>
+  </>
+);
 const drawings: Record<string, React.ReactNode> = {
+  "svc-a4-reverse": a4Lid("W16W"),
+  "svc-a4-fog": a4Lid("H21W"),
   "svc-op-window": windowSwitch,
   "svc-vw-window": windowSwitch,
   "svc-au-window": windowSwitch,

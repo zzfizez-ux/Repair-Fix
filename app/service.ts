@@ -2048,6 +2048,10 @@ function a4Saloon08(v: string) {
       t.a4Reservoir,
       t.opWashFill,
     ]),
+    guide(v, page(316), "a4-reverse", t.e90Reverse, t.a4W16W,
+      [t.a4Scope08, t.plateSafe, t.a4Park, t.a4Carrier, t.a4Plug, t.a4LidClose], "Elektrik"),
+    guide(v, page(316), "a4-fog", t.e90Fog, t.a4H21W,
+      [t.a4Scope08, t.plateSafe, t.a4Park, t.a4Carrier, t.a4Lock, t.a4LidClose], "Elektrik"),
   ];
 }
 function handbookRange(

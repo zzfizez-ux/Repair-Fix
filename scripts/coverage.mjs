@@ -298,6 +298,8 @@ const categories = new Map();
 const replacementIds = new Set([
   "svc-astra-electronic",
   "svc-round-key",
+  "svc-a4-reverse",
+  "svc-a4-fog",
   "svc-e90-reverse",
   "svc-e90-fog",
   "svc-cabin",
