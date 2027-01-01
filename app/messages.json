@@ -7654,5 +7654,41 @@
     "L’eau seule ne suffit pas. Utilisez un produit lave-glace qui élimine la cire, avec protection antigel en hiver. Évitez l’antigel pour radiateur, les autres additifs et les diluants ou solvants nocifs pour la peinture.",
     "Sama woda nie wystarczy. Użyj dodatku do spryskiwaczy usuwającego wosk, zimą z ochroną przed zamarzaniem. Nie stosuj płynu do chłodnic, innych dodatków ani rozcieńczalników lub rozpuszczalników niszczących lakier.",
     "Apa simplă nu este suficientă. Folosește un aditiv pentru spălarea parbrizului care îndepărtează ceara, iarna cu protecție la îngheț. Evită antigelul pentru radiator, alți aditivi și diluanții sau solvenții care atacă vopseaua."
+  ],
+  "Für Wischerblätter geeigneter Reiniger · weicher Schwamm · dickes Schutztuch": [
+    "Wiper blade cleaner · soft sponge · thick protective towel",
+    "Nettoyant pour balais d’essuie-glace · éponge douce · serviette épaisse de protection",
+    "Środek do czyszczenia piór wycieraczek · miękka gąbka · gruby ręcznik ochronny",
+    "Soluție pentru lamele ștergătoarelor · burete moale · prosop gros de protecție"
+  ],
+  "Halte den Arm auch in der eingerasteten Stellung fest. Reinige das montierte Blatt mit einem weichen Schwamm und geeignetem Reiniger. Ziehe nicht am Gummieinsatz. Er kann reißen.": [
+    "Hold the arm even when it locks upright. Clean the fitted blade with a soft sponge and suitable cleaner. Do not pull on the rubber insert. It can tear.",
+    "Maintenez le bras même en position relevée verrouillée. Nettoyez le balai en place avec une éponge douce et un produit adapté. Ne tirez pas sur la lame en caoutchouc, elle risque de se déchirer.",
+    "Trzymaj ramię nawet po zablokowaniu w górze. Umyj zamontowane pióro miękką gąbką i odpowiednim środkiem. Nie ciągnij za gumową wkładkę, bo może się rozerwać.",
+    "Ține brațul chiar și după blocarea în poziție ridicată. Curăță lama montată cu un burete moale și o soluție adecvată. Nu trage de cauciuc, se poate rupe."
+  ],
+  "Wartungsmeldung ablesen und verstehen": [
+    "Read and interpret the service reminder",
+    "Lire et comprendre le rappel d’entretien",
+    "Odczyt i znaczenie przypomnienia o przeglądzie",
+    "Citirea și interpretarea mesajului de revizie"
+  ],
+  "Lies die Meldung nur im Stand nach einem regulären Motorstart im Freien ab. Die Erinnerung erscheint vor dem fälligen Service kurz anstelle des Gesamtkilometerstands.": [
+    "Read the reminder only while stationary after a normal engine start outdoors. Shortly before service is due, it briefly replaces the total odometer reading.",
+    "Lisez le rappel uniquement à l’arrêt après un démarrage normal en plein air. À l’approche de l’entretien, il remplace brièvement le kilométrage total.",
+    "Odczytaj komunikat tylko na postoju po zwykłym uruchomieniu silnika na zewnątrz. Przed terminem przeglądu na chwilę zastępuje on wskazanie przebiegu całkowitego.",
+    "Citește mesajul doar pe loc, după pornirea normală a motorului în aer liber. Înainte de revizie apare pentru scurt timp în locul kilometrajului total."
+  ],
+  "Lies die Meldung „Main Service“ nur im Stand ab. „mi“ bezeichnet die verbleibenden Meilen, „Days“ die Tage. Ein Minuszeichen bedeutet, dass der Termin überschritten ist.": [
+    "Read “Main Service” only while stationary. “mi” indicates miles remaining and “Days” indicates days remaining. A minus sign means the service is overdue.",
+    "Lisez « Main Service » uniquement à l’arrêt. « mi » indique les miles restants et « Days » les jours restants. Un signe moins indique un entretien en retard.",
+    "Odczytaj „Main Service” tylko na postoju. „mi” oznacza pozostałe mile, a „Days” pozostałe dni. Znak minus oznacza przekroczony termin przeglądu.",
+    "Citește „Main Service” numai pe loc. „mi” indică milele rămase, iar „Days” zilele rămase. Semnul minus indică depășirea termenului de revizie."
+  ],
+  "Notiere die angezeigten Tage oder Meilen samt Servicehinweis. Setze nichts zurück. Fehlt die Meldung, prüfe den Wartungsplan. Eine leere Anzeige bestätigt keinen erledigten Service.": [
+    "Note the days or miles shown and the service indication. Do not reset anything. If there is no message, check the maintenance schedule. A blank display does not confirm completed service.",
+    "Notez le nombre de jours ou de miles et le type d’entretien affiché. Ne réinitialisez rien. Sans message, vérifiez le plan d’entretien. L’absence de rappel ne confirme pas que la révision a été faite.",
+    "Zapisz liczbę dni lub mil oraz rodzaj przeglądu. Niczego nie zeruj. Jeśli nie ma komunikatu, sprawdź harmonogram. Brak przypomnienia nie potwierdza wykonania przeglądu.",
+    "Notează zilele sau milele afișate și tipul reviziei. Nu reseta nimic. Dacă lipsește mesajul, verifică planul de întreținere. Absența mesajului nu confirmă efectuarea reviziei."
   ]
 }

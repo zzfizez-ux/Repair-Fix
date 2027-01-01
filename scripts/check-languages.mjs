@@ -248,6 +248,7 @@ for (const brand of core) {
                         "svc-ft-room453",
                         "svc-ft-side",
                         "svc-ft-wash",
+                        "svc-ft-clean-front",
                       ]
                     : []),
                   "svc-sensors",
@@ -1323,7 +1324,7 @@ for (let year = 2009; year <= 2018; year++) {
     assert.equal(
       p.guides.length,
       (year === 2016 ? 4 : cabrio ? 4 : 5) +
-        (year <= 2015 ? 2 : 1) +
+        (year <= 2015 ? 4 : 1) +
         Number(year <= 2016),
     );
     const room = p.guides.find(
@@ -1342,6 +1343,25 @@ for (let year = 2009; year <= 2018; year++) {
       assert.equal(wash.steps.join(" ").includes("SummerFit"), year === 2016);
       assert.equal(wash.steps.join(" ").includes("Fahrerseite"), year <= 2015);
       assert.match(wash.steps.at(-1), /nicht fahren/);
+    }
+    const clean = p.guides.find((g) => g.id === "svc-ft-clean-front");
+    assert.equal(Boolean(clean), year <= 2015);
+    if (clean) {
+      const ev = p.fuel === "Elektro";
+      const due = p.guides.find((g) => g.id === "svc-due");
+      const duePage = ev
+        ? [91, 95, 95][year - 2013]
+        : [94, 90, 93, 93, 92, 92, 92][year - 2009];
+      assert(due.source.endsWith("#page=" + duePage));
+      assert.match(due.steps[1], ev ? /Minuszeichen/ : /Motorstart/);
+      assert.equal(
+        clean.source,
+        p.guides.find((g) => g.id === "svc-front").source,
+      );
+      assert.match(
+        clean.steps.join(" "),
+        /Schlüssel ab.*Schwamm.*Gummieinsatz.*freier Sicht/,
+      );
     }
     const side = p.guides.find((g) => g.id === "svc-ft-side");
     const [roomPage, sidePage] =
@@ -1488,7 +1508,7 @@ assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 45, BMW: 32 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,
-  Smart: 47,
+  Smart: 55,
   BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 262,

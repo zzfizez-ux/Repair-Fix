@@ -2127,6 +2127,7 @@ const fortwoRanges: FortwoRange[] = [
     electric: false,
     years: {
       2009: {
+        due: 94,
         washer: 118,
         room: 176,
         repeater: 174,
@@ -2137,6 +2138,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 198,
       },
       2010: {
+        due: 90,
         washer: 114,
         room: 172,
         repeater: 170,
@@ -2147,6 +2149,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 194,
       },
       2011: {
+        due: 93,
         washer: 126,
         room: 188,
         repeater: 186,
@@ -2157,6 +2160,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2012: {
+        due: 93,
         washer: 124,
         room: 186,
         repeater: 184,
@@ -2167,6 +2171,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2013: {
+        due: 92,
         washer: 125,
         room: 186,
         repeater: 184,
@@ -2177,6 +2182,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2014: {
+        due: 92,
         washer: 125,
         room: 186,
         repeater: 184,
@@ -2187,6 +2193,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2015: {
+        due: 92,
         washer: 125,
         room: 186,
         repeater: 184,
@@ -2203,6 +2210,7 @@ const fortwoRanges: FortwoRange[] = [
     electric: true,
     years: {
       2013: {
+        due: 91,
         washer: 122,
         room: 180,
         repeater: 178,
@@ -2213,6 +2221,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 203,
       },
       2014: {
+        due: 95,
         washer: 128,
         room: 187,
         repeater: 185,
@@ -2223,6 +2232,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2015: {
+        due: 95,
         washer: 128,
         room: 187,
         repeater: 185,
@@ -2328,6 +2338,27 @@ function fortwoProfiles(year: number) {
                     ],
                   ),
                 );
+              // Each 451 manual gives cleaning and replacement on the same PDF page.
+              if (old && pages.front)
+                list.push(
+                  guide(
+                    label,
+                    page(pages.front),
+                    "ft-clean-front",
+                    t.auClean,
+                    t.ft451Tools,
+                    [
+                      market,
+                      t.auClPark,
+                      t.offArm,
+                      t.hold,
+                      t.ft451Clean,
+                      t.brClLower,
+                      t.auClTest,
+                    ],
+                    "Pflege",
+                  ),
+                );
               if (body === "Coupé")
                 list.push(
                   guide(label, page(pages.rear), "rear", t.rear, t.rearTool, [
@@ -2354,12 +2385,25 @@ function fortwoProfiles(year: number) {
               );
               if (pages.due)
                 list.push(
-                  guide(label, page(pages.due), "due", t.due, t.display, [
-                    market,
-                    t.parked,
-                    t.ftDue,
-                    t.record,
-                  ]),
+                  old
+                    ? guide(
+                        label,
+                        page(pages.due),
+                        "due",
+                        t.ft451Due,
+                        t.display,
+                        [
+                          market,
+                          electric ? t.ft451EV : t.ft451Gas,
+                          t.ft451Note,
+                        ],
+                      )
+                    : guide(label, page(pages.due), "due", t.due, t.display, [
+                        market,
+                        t.parked,
+                        t.ftDue,
+                        t.record,
+                      ]),
                 );
               if (pages.lamp)
                 list.push(

@@ -628,5 +628,11 @@
   "e90Find": "Prüfe Position 3 in der Motorraumübersicht auf Druckseite 180. Fülle nur am dort gezeigten Waschbehälter nach.",
   "a4Scope08": "Nur A4 B8 Limousine (8K2), 2008. Vergleiche Motor, Leistung und Ausstattung mit dem englischen Bordbuch 09/2007. Bei Abweichungen stoppen.",
   "a4Reservoir": "Vergleiche den Einfüllstutzen mit Abb. 260 auf Seite 267. Bei vorhandener Scheinwerferwaschanlage versorgt derselbe Behälter auch diese. Bei Unsicherheit keinen Deckel öffnen.",
-  "a4WashMix": "Wasser allein reicht nicht. Nutze einen geeigneten Scheibenwaschzusatz gegen Wachsreste, im Winter mit Frostschutz. Kein Kühlerfrostschutz, keine anderen Zusätze und keine lackschädigenden Verdünner oder Lösungsmittel."
+  "a4WashMix": "Wasser allein reicht nicht. Nutze einen geeigneten Scheibenwaschzusatz gegen Wachsreste, im Winter mit Frostschutz. Kein Kühlerfrostschutz, keine anderen Zusätze und keine lackschädigenden Verdünner oder Lösungsmittel.",
+  "ft451Tools": "Für Wischerblätter geeigneter Reiniger · weicher Schwamm · dickes Schutztuch",
+  "ft451Clean": "Halte den Arm auch in der eingerasteten Stellung fest. Reinige das montierte Blatt mit einem weichen Schwamm und geeignetem Reiniger. Ziehe nicht am Gummieinsatz. Er kann reißen.",
+  "ft451Due": "Wartungsmeldung ablesen und verstehen",
+  "ft451Gas": "Lies die Meldung nur im Stand nach einem regulären Motorstart im Freien ab. Die Erinnerung erscheint vor dem fälligen Service kurz anstelle des Gesamtkilometerstands.",
+  "ft451EV": "Lies die Meldung „Main Service“ nur im Stand ab. „mi“ bezeichnet die verbleibenden Meilen, „Days“ die Tage. Ein Minuszeichen bedeutet, dass der Termin überschritten ist.",
+  "ft451Note": "Notiere die angezeigten Tage oder Meilen samt Servicehinweis. Setze nichts zurück. Fehlt die Meldung, prüfe den Wartungsplan. Eine leere Anzeige bestätigt keinen erledigten Service."
 }

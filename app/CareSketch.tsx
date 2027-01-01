@@ -286,6 +286,7 @@ const drawings: Record<string, React.ReactNode> = {
     </>
   ),
   "svc-front": frontWipers,
+  "svc-ft-clean-front": frontWipers,
   "svc-au-clean-front": frontWipers,
   "svc-op-clean-front": frontWipers,
   "svc-vw-clean-front": frontWipers,
