@@ -657,6 +657,35 @@ export function opelBladeCare(label: string, book: string): Guide[] {
   }
   return guides;
 }
+// Opel PDF pages including cover, one pair per verified edition.
+const exteriorPages: Record<string, [lights: number, rims: number]> = {
+  "Astra K · 2017.5": [295, 296],
+  "Astra K · 2018.5": [300, 300],
+  "Astra K · 2019": [299, 299],
+  "Astra K · 2019.5": [294, 294],
+  "Corsa E · 2017.5": [250, 251],
+  "Corsa E · 2019": [210, 210],
+  "Insignia B · 2020": [297, 298],
+  "Zafira Tourer C · 2014": [279, 279],
+  "ADAM · 2018.5": [222, 223],
+  "Mokka A · 2016": [215, 216],
+  "Meriva B · 2011.5": [193, 194],
+  "Combo E · 2019.75": [265, 266],
+  "Grandland X · 2018.75": [254, 254],
+  "Vivaro B · 2019": [216, 217],
+  "Movano B · 02/2017": [231, 232],
+  "Movano B · 2020": [333, 334],
+  "Ampera · 2012.5": [182, 183],
+  "Ampera · 2014": [198, 198],
+  "Antara · 2014.5": [207, 207],
+  "Agila B · 2011": [124, 125],
+  "Agila B · 2012.5": [125, 125],
+  "Cascada · 2017": [244, 244],
+  "Crossland X · 2018.5": [240, 240],
+  "Crossland X · 2019.75": [223, 224],
+  "Frontera C · 03/2025": [176, 176],
+  "KARL · 2019": [172, 172],
+};
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition
@@ -677,6 +706,23 @@ export function opelCare(label: string, book: string, edition?: OpelBook) {
       }),
     );
   list.push(add("inlet", air, inlet), ...opelBladeCare(label, book));
+  const exterior = exteriorPages[label];
+  if (exterior)
+    list.push(
+      add("op-light-cover", exterior[0], {
+        title: t.opLightCover,
+        tools: t.opLightKit,
+        category: "Pflege",
+        steps: [t.bmLensPark, t.opLightCool, t.opLightWet, t.opLightFinish],
+      }),
+      add("op-rim", exterior[1], {
+        title: t.opRim,
+        tools: t.opRimKit,
+        category: "Pflege",
+        steps: [t.bmLensPark, t.opRimCool, t.opRimWet, t.opRimWash],
+      }),
+    );
+
   const front = frontMounts[label];
   const frontPage = front?.page ?? button;
   const [title, remove, fit] = care.push.text;

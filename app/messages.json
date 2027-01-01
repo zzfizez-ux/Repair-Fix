@@ -7732,5 +7732,65 @@
     "Essuyez chaque capteur à l’extérieur sans appuyer. Ne démontez et ne déplacez rien. Si le défaut persiste, faites contrôler l’aide au stationnement. Vérifiez vous-même les alentours en manœuvrant.",
     "Przetrzyj każdy czujnik z zewnątrz bez nacisku. Niczego nie demontuj ani nie przesuwaj. Jeśli usterka się utrzymuje, zleć kontrolę układu. Podczas manewrów samodzielnie sprawdzaj otoczenie.",
     "Șterge fiecare senzor la exterior fără să apeși. Nu demonta și nu deplasa nimic. Dacă problema persistă, cere verificarea sistemului de parcare. Verifică personal împrejurimile în timpul manevrelor."
+  ],
+  "Kunststoffabdeckungen der Außenleuchten reinigen": [
+    "Clean plastic exterior light lenses",
+    "Nettoyer les optiques extérieures en plastique",
+    "Czyszczenie plastikowych kloszy lamp zewnętrznych",
+    "Curățarea dispersoarelor din plastic ale luminilor exterioare"
+  ],
+  "Sauberes Wasser · weiches sauberes Tuch": [
+    "Clean water · soft clean cloth",
+    "Eau propre · chiffon doux et propre",
+    "Czysta woda · czysta miękka ściereczka",
+    "Apă curată · lavetă moale și curată"
+  ],
+  "Schalte das Licht aus und lass die Leuchten abkühlen. Nur die Kunststoffflächen von außen reinigen. Bei Rissen oder Feuchtigkeit im Gehäuse die Leuchte prüfen lassen.": [
+    "Switch off the lights and let them cool. Clean only the outside of the plastic lenses. Have the light checked if it is cracked or there is moisture inside.",
+    "Éteignez les feux et laissez-les refroidir. Nettoyez uniquement la face extérieure du plastique. Faites contrôler le feu en cas de fissure ou d’humidité interne.",
+    "Wyłącz światła i poczekaj, aż ostygną. Czyść plastikowe klosze tylko z zewnątrz. Jeśli są pęknięte lub w środku jest wilgoć, zleć kontrolę lampy.",
+    "Stinge luminile și lasă-le să se răcească. Curăță plasticul doar la exterior. Dacă observi fisuri sau umezeală în interior, cere verificarea lămpii."
+  ],
+  "Spüle losen Schmutz mit Wasser ab. Nie trocken reiben. Verzichte auf Eiskratzer und auf scheuernde, ätzende oder aggressive Reiniger.": [
+    "Rinse loose dirt away with water. Never rub dry. Do not use ice scrapers or abrasive, corrosive or harsh cleaners.",
+    "Rincez à l’eau pour éliminer les saletés non adhérentes. Ne frottez jamais à sec. Évitez les grattoirs à glace et les nettoyants abrasifs, corrosifs ou agressifs.",
+    "Spłucz wodą luźny brud. Nigdy nie pocieraj na sucho. Nie używaj skrobaczki do lodu ani środków ściernych, żrących lub agresywnych.",
+    "Clătește cu apă murdăria desprinsă. Nu freca niciodată pe uscat. Nu folosi raclete de gheață sau produse abrazive, corozive ori agresive."
+  ],
+  "Wische die nasse Abdeckung mit dem feuchten Tuch ohne Druck ab. Spüle das Tuch bei Schmutz aus. Bleibt die Abdeckung trüb, lass sie prüfen. Nicht abschleifen.": [
+    "Gently wipe the wet lens with the damp cloth. Rinse the cloth when dirty. If the lens stays cloudy, have it inspected. Do not sand it.",
+    "Essuyez délicatement l’optique mouillée avec le chiffon humide. Rincez le chiffon dès qu’il se salit. Si l’optique reste opaque, faites-la contrôler. Ne la poncez pas.",
+    "Przetrzyj mokry klosz wilgotną ściereczką bez nacisku. Wypłucz ją, gdy się zabrudzi. Jeśli klosz pozostaje matowy, zleć kontrolę. Nie szlifuj go.",
+    "Șterge ușor suprafața udă cu laveta umedă. Clătește laveta când se murdărește. Dacă plasticul rămâne opac, cere o verificare. Nu îl șlefui."
+  ],
+  "Lackierte Felgen reinigen": [
+    "Clean painted wheel rims",
+    "Nettoyer les jantes peintes",
+    "Czyszczenie lakierowanych felg",
+    "Curățarea jantelor vopsite"
+  ],
+  "pH-neutraler Felgenreiniger für lackierte Felgen · Wasser · weicher Schwamm · Schutzhandschuhe": [
+    "pH-neutral wheel cleaner for painted rims · water · soft sponge · protective gloves",
+    "Nettoyant pour jantes peintes à pH neutre · eau · éponge douce · gants de protection",
+    "Preparat do felg lakierowanych o neutralnym pH · woda · miękka gąbka · rękawice ochronne",
+    "Soluție cu pH neutru pentru jante vopsite · apă · burete moale · mănuși de protecție"
+  ],
+  "Lass die Räder abkühlen. Prüfe, ob die Felgen lackiert sind und der Reiniger dafür geeignet ist. Bei unbekannter Beschichtung stoppen. Die Räder bleiben montiert.": [
+    "Let the wheels cool. Check that the rims are painted and the cleaner is suitable. Stop if the finish is unknown. Leave the wheels fitted.",
+    "Laissez refroidir les roues. Vérifiez que les jantes sont peintes et que le produit convient. En cas de doute sur le revêtement, arrêtez. Laissez les roues en place.",
+    "Poczekaj, aż koła ostygną. Sprawdź, czy felgi są lakierowane i czy środek się nadaje. Jeśli nie znasz powłoki, przerwij. Nie zdejmuj kół.",
+    "Lasă roțile să se răcească. Verifică dacă jantele sunt vopsite și produsul este compatibil. Oprește-te dacă nu cunoști finisajul. Lasă roțile montate."
+  ],
+  "Trage Schutzhandschuhe. Spüle losen Schmutz mit einem sanften Wasserstrahl ab. Keinen Hochdruckreiniger an Rädern oder Reifen verwenden.": [
+    "Wear protective gloves. Rinse off loose dirt with a gentle stream of water. Do not use a pressure washer on wheels or tyres.",
+    "Portez des gants de protection. Rincez les saletés au jet doux. N’utilisez pas de nettoyeur haute pression sur les roues ou les pneus.",
+    "Załóż rękawice ochronne. Spłucz luźne zabrudzenia delikatnym strumieniem wody. Nie używaj myjki ciśnieniowej do kół ani opon.",
+    "Poartă mănuși de protecție. Îndepărtează murdăria cu un jet slab de apă. Nu folosi un aparat de înaltă presiune pe roți sau anvelope."
+  ],
+  "Reinige nur die lackierten Felgenflächen mit pH-neutralem Felgenreiniger und weichem Schwamm. Beachte die Einwirkzeit auf dem Etikett. Halte den Reiniger von Bremsen und Reifen fern und spüle ihn gründlich ab.": [
+    "Use pH-neutral wheel cleaner and a soft sponge only on painted rim surfaces. Follow the contact time on the label. Keep cleaner off brakes and tyres and rinse thoroughly.",
+    "Nettoyez uniquement les surfaces peintes des jantes avec un produit à pH neutre et une éponge douce. Respectez le temps indiqué sur l’étiquette. Évitez tout contact du produit avec les freins et les pneus puis rincez soigneusement.",
+    "Czyść tylko lakierowane powierzchnie felg miękką gąbką i preparatem o neutralnym pH. Przestrzegaj czasu działania z etykiety. Nie dopuść do kontaktu preparatu z hamulcami ani oponami. Dokładnie spłucz.",
+    "Curăță doar suprafețele vopsite ale jantelor cu soluție cu pH neutru și un burete moale. Respectă timpul indicat pe etichetă. Evită contactul soluției cu frânele și anvelopele. Clătește bine."
   ]
 }

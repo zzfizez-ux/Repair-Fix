@@ -266,6 +266,8 @@ for (const brand of core) {
                         "svc-op-mini",
                         "svc-op-wash",
                         "svc-op-camera",
+                        "svc-op-light-cover",
+                        "svc-op-rim",
                         "svc-op-clean-front",
                         "svc-op-window",
                         "svc-oil",
@@ -441,7 +443,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 15 : 14,
+          repeaterPage ? 17 : 16,
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);
@@ -450,6 +452,20 @@ for (const brand of core) {
   }
 }
 assert.equal(editionsChecked, 6);
+const covers = allCare.filter((g) => g.id === "svc-op-light-cover");
+const rims = allCare.filter((g) => g.id === "svc-op-rim");
+assert.equal(new Set(covers.map((g) => g.variant)).size, 26);
+assert.equal(rims.length, covers.length);
+for (const cover of covers) {
+  const rim = rims.find((g) => g.variant === cover.variant);
+  assert.match(cover.steps.join(" "), /Kunststoff.*trocken.*Eiskratzer/);
+  assert.match(rim.tools, /pH-neutral/);
+  assert.match(rim.steps.join(" "), /Hochdruckreiniger.*Bremsen/);
+  assert.equal(cover.source.split("#")[0], rim.source.split("#")[0]);
+  assert.equal(cover.category, "Pflege");
+  assert.equal(rim.category, "Pflege");
+}
+
 const opLevels = allCare.filter((g) => /^svc-op-(line|range|mini)$/.test(g.id));
 assert.equal(new Set(opLevels.map((g) => g.variant)).size, 23);
 for (const g of opLevels) {
@@ -1553,7 +1569,7 @@ assert.deepEqual(expansion, {
   Smart: 55,
   BMW: 96,
   "Mercedes-Benz": 37,
-  Opel: 262,
+  Opel: 302,
   Volkswagen: 268,
 });
 for (const [brand, model, year, engine] of [

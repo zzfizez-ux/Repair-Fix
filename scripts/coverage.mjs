@@ -292,6 +292,22 @@ assert.equal(
 );
 const assigned = inventory.reduce((n, p) => n + p.guides.length, 0);
 assert(assigned >= 1000, "Katalog unter 1.000 Zuordnungen");
+const assignments = new Set();
+const categories = new Map();
+for (const profile of inventory) {
+  for (const guide of profile.guides) {
+    const key = JSON.stringify([
+      profile.brand,
+      profile.model,
+      profile.label,
+      guide.title,
+    ]);
+    assert(!assignments.has(key), "Doppelte Zuordnung ohne Baujahr: " + key);
+    assignments.add(key);
+    categories.set(guide.category, (categories.get(guide.category) ?? 0) + 1);
+  }
+}
+assert.equal(assignments.size, assigned);
 const overview = [
   "# Fahrzeugkatalog",
   "",
@@ -310,6 +326,16 @@ const overview = [
     " Zuordnungen** ergeben **" +
     unique.size +
     " Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.",
+  "",
+  "### Zuordnungen nach Bereich",
+  "",
+  "Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Gesamtzahl umfasst auch Pflege, Wartung und Prüfungen.",
+  "",
+  "| Bereich | Zuordnungen |",
+  "| --- | ---: |",
+  ...[...categories]
+    .sort((a, b) => b[1] - a[1])
+    .map(([category, count]) => "| " + category + " | " + count + " |"),
   "",
   "„Handbuchausgabe“ gilt für die gezeigte Ausstattung. Bei „Motorvariante mit Handbuch“ wurden nur Arbeiten aus dem Bordbuch zugeordnet. Ein passender Motor allein bestätigt weder einen Lampentyp noch einen Filterzugang. Kürzel wie en-ca kennzeichnen die Sprach- und Regionsversion der Quelle. Vergleiche die Bedienelemente mit den Abbildungen der verlinkten Ausgabe. Bei den VW-Vergleichsanleitungen muss zusätzlich der Motor passen.",
   "",

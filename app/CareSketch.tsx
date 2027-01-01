@@ -131,6 +131,23 @@ const drawings: Record<string, React.ReactNode> = {
     </>
   ),
   "svc-op-camera": cameraLens,
+  "svc-op-light-cover": (
+    <>
+      <path d="M37 106L45 48L78 25H226L258 48L274 106M50 46L182 59L209 91H63Q42 91 45 67Z" />
+      <path stroke={accent} d="M56 56L174 67L188 82H68Q55 82 56 56Z" />
+      <path stroke={accent} d="M238 45Q211 79 238 79Q265 79 238 45Z" />
+    </>
+  ),
+  "svc-op-rim": (
+    <>
+      {wheel}
+      <circle cx="145" cy="68" r="37" stroke={accent} strokeWidth="4" />
+      <path
+        stroke={accent}
+        d="M232 30Q202 70 232 70Q262 70 232 30ZM220 86H266L256 108H210Z"
+      />
+    </>
+  ),
   "svc-vw-camera": cameraLens,
   "svc-bm-lens": cameraLens,
   "svc-op-wash": washerSymbol,

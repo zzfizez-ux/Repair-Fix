@@ -641,5 +641,15 @@
   "brFoxTools": "Trockenes weiches Tuch · handelsüblicher Glasreiniger auf Alkoholbasis",
   "brFoxLens": "Nur bei dieser Fox-Ausgabe die Linse mit etwas Glasreiniger auf Alkoholbasis befeuchten. Mit dem trockenen Tuch vorsichtig abwischen. Die Kamera nicht verstellen.",
   "brParkFind": "Sichere das Auto gegen Wegrollen. Schalte Antrieb und Zündung aus. Prüfe im Bordbuch, wo die Ultraschallsensoren der Einparkhilfe sitzen. Nur eindeutig erkennbare, frei zugängliche Sensorflächen reinigen. Bei Radar oder unklarer Zuordnung stoppen.",
-  "brParkWipe": "Wische jede Sensorfläche außen ohne Druck ab. Nichts ausbauen oder verschieben. Bleibt die Störung bestehen, lass die Einparkhilfe prüfen. Kontrolliere beim Rangieren die Umgebung selbst."
+  "brParkWipe": "Wische jede Sensorfläche außen ohne Druck ab. Nichts ausbauen oder verschieben. Bleibt die Störung bestehen, lass die Einparkhilfe prüfen. Kontrolliere beim Rangieren die Umgebung selbst.",
+  "opLightCover": "Kunststoffabdeckungen der Außenleuchten reinigen",
+  "opLightKit": "Sauberes Wasser · weiches sauberes Tuch",
+  "opLightCool": "Schalte das Licht aus und lass die Leuchten abkühlen. Nur die Kunststoffflächen von außen reinigen. Bei Rissen oder Feuchtigkeit im Gehäuse die Leuchte prüfen lassen.",
+  "opLightWet": "Spüle losen Schmutz mit Wasser ab. Nie trocken reiben. Verzichte auf Eiskratzer und auf scheuernde, ätzende oder aggressive Reiniger.",
+  "opLightFinish": "Wische die nasse Abdeckung mit dem feuchten Tuch ohne Druck ab. Spüle das Tuch bei Schmutz aus. Bleibt die Abdeckung trüb, lass sie prüfen. Nicht abschleifen.",
+  "opRim": "Lackierte Felgen reinigen",
+  "opRimKit": "pH-neutraler Felgenreiniger für lackierte Felgen · Wasser · weicher Schwamm · Schutzhandschuhe",
+  "opRimCool": "Lass die Räder abkühlen. Prüfe, ob die Felgen lackiert sind und der Reiniger dafür geeignet ist. Bei unbekannter Beschichtung stoppen. Die Räder bleiben montiert.",
+  "opRimWet": "Trage Schutzhandschuhe. Spüle losen Schmutz mit einem sanften Wasserstrahl ab. Keinen Hochdruckreiniger an Rädern oder Reifen verwenden.",
+  "opRimWash": "Reinige nur die lackierten Felgenflächen mit pH-neutralem Felgenreiniger und weichem Schwamm. Beachte die Einwirkzeit auf dem Etikett. Halte den Reiniger von Bremsen und Reifen fern und spüle ihn gründlich ab."
 }
