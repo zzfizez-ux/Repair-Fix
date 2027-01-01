@@ -21,7 +21,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Frontwischer wechseln · zwei Halteclips](#arbeit-11) | 1 | 1 | 12 | 1 | 0 |
 | [Frontwischerblätter ausbauen](#arbeit-12) | 1 | 6 | 8 | 4 | 0 |
 | [Frontwischerblätter reinigen](#arbeit-13) | 5 | 47 | 88 | 20 | 0 |
-| [Frontwischerblätter wechseln](#arbeit-14) | 6 | 57 | 152 | 29 | 1 |
+| [Frontwischerblätter wechseln](#arbeit-14) | 6 | 57 | 155 | 31 | 1 |
 | [Fußmatte ausbauen und befestigen](#arbeit-15) | 2 | 17 | 66 | 3 | 1 |
 | [Gepäckraumabdeckung aus- und einbauen](#arbeit-16) | 1 | 2 | 2 | 1 | 0 |
 | [Glühlampe der Seitenmarkierungsleuchte wechseln](#arbeit-17) | 1 | 1 | 10 | 1 | 0 |
@@ -930,88 +930,101 @@ Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 **Gruppe 16 · Marken: 1 · Zuordnungen: 2**
 
+Werkzeug und Material · Frontwischerpaar für A3 Sportback 8VA · dickes Handtuch
+
+- Audi A3 · 2014–2016 · A3 Sportback 8VA · 1.4 TFSI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
+- Audi A3 · 2014–2016 · A3 Sportback 8VA · 2.0 TDI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
+
+**Gruppe 17 · Marken: 1 · Zuordnungen: 2**
+
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 - Audi A5 · 2016 · A5 · 2016 · en-GB · [Quelle](https://www.manualesaudi.com/AudiA5/A52016/en_GB/ba/page_00151.htm)
 - Audi A5 · 2017 · A5 · 2017 · en-GB · [Quelle](https://www.manualesaudi.com/AudiA5/A52017/en_GB/ba/page_00146.htm)
 
-**Gruppe 17 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 18 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 - Audi A6 · 2014–2015 · A6 C7 4G2 · 2.0 TDI · [Quelle](https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00205.htm)
 - Audi A6 · 2014–2015 · A6 C7 4G2 · 3.0 TDI · [Quelle](https://www.manualesaudi.com/AudiA6/AudiA62014/en_GB/onboard/o_m00205.htm)
 
-**Gruppe 18 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 19 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 - Opel Movano · 2017 · Movano B · 02/2017 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Movano_B/2016_2021/2017_02/manual_user/ID-OMVBOLSE1702-de_22_online.pdf#page=196)
 - Opel Movano · 2020 · Movano B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Movano_B/2016_2021/2020/manual_user/ID-OMVBOLSE1907-de_30_online.pdf#page=299)
 
-**Gruppe 19 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 20 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 - Smart fortwo · 2009–2015 · 451 · Coupé · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=177)
 - Smart fortwo · 2013–2015 · 451 · Coupé · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=181)
 
-**Gruppe 20 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 21 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 - Smart fortwo · 2009–2015 · 451 · Cabrio · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=177)
 - Smart fortwo · 2013–2015 · 451 · Cabrio · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=181)
 
-**Gruppe 21 · Marken: 1 · Zuordnungen: 1**
-
-Werkzeug und Material · Passende Frontwischer · dickes Handtuch
-
-- Audi Q2 · 2016 · Q2 · 81A012720AB · 11/2016 · en-GB · [Quelle](https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58)
-
 **Gruppe 22 · Marken: 1 · Zuordnungen: 1**
 
-Werkzeug und Material · Passende Frontwischer · dickes Handtuch
+Werkzeug und Material · Frontwischerpaar für A3 Sportback 8VA · dickes Handtuch
 
-- Audi TT · 2014 · TT Coupé · 2014 · en-GB · [Quelle](https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00104.htm)
+- Audi A3 · 2013–2016 · A3 Sportback 8VA · 1.6 TDI · Ablauf nach Baujahr · [2013](https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm) · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
 
 **Gruppe 23 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- BMW 2er · 2024 · F44 · 2er · 06/2024 · [Quelle](https://www.kfz-handbuch.de/bmw/2er-reihe-gran-coupe/f44/674852079c67c602637307?p=359)
+- Audi Q2 · 2016 · Q2 · 81A012720AB · 11/2016 · en-GB · [Quelle](https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=58)
 
 **Gruppe 24 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- BMW i3 · 2018 · I01 · i3 · 02/2018 · [Quelle](https://www.kfz-handbuch.de/bmw/i3/i01-facelift/65d1f5e807ad9605886876?p=261)
+- Audi TT · 2014 · TT Coupé · 2014 · en-GB · [Quelle](https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00104.htm)
 
 **Gruppe 25 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- Opel Insignia · 2020 · Insignia B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Insignia_B/2017_2022/2020/manual_user/ID-OINBOLSE1908-de_18_online.pdf#page=259)
+- BMW 2er · 2024 · F44 · 2er · 06/2024 · [Quelle](https://www.kfz-handbuch.de/bmw/2er-reihe-gran-coupe/f44/674852079c67c602637307?p=359)
 
 **Gruppe 26 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- Opel Antara · 2014 · Antara · 2014.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Antara/2011_2016/2014_5/manual_user/om_antara_kta-2648_8-de_eu_my14_ed1113_7_de_de_online%5Bantara%5D.pdf#page=172)
+- BMW i3 · 2018 · I01 · i3 · 02/2018 · [Quelle](https://www.kfz-handbuch.de/bmw/i3/i01-facelift/65d1f5e807ad9605886876?p=261)
 
 **Gruppe 27 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- Opel Karl · 2019 · KARL · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=141)
+- Opel Insignia · 2020 · Insignia B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Insignia_B/2017_2022/2020/manual_user/ID-OINBOLSE1908-de_18_online.pdf#page=259)
 
 **Gruppe 28 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
-- Smart fortwo · 2017–2018 · 453 · Coupé · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2017/smart_owners_manual.pdf#page=150)
+- Opel Antara · 2014 · Antara · 2014.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Antara/2011_2016/2014_5/manual_user/om_antara_kta-2648_8-de_eu_my14_ed1113_7_de_de_online%5Bantara%5D.pdf#page=172)
 
 **Gruppe 29 · Marken: 1 · Zuordnungen: 1**
+
+Werkzeug und Material · Passende Frontwischer · dickes Handtuch
+
+- Opel Karl · 2019 · KARL · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Karl/2015_2021/2019/manual_user/ID-OKAAOLSE1806-de_11_online.pdf#page=141)
+
+**Gruppe 30 · Marken: 1 · Zuordnungen: 1**
+
+Werkzeug und Material · Passende Frontwischer · dickes Handtuch
+
+- Smart fortwo · 2017–2018 · 453 · Coupé · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2017/smart_owners_manual.pdf#page=150)
+
+**Gruppe 31 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
@@ -3784,13 +3797,13 @@ Werkzeug und Material · Typgleiche Glühlampe · saubere Handschuhe
 
 Werkzeug und Material · WY5W · geeignetes Lösewerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch
 
-- Smart fortwo · 2009–2015 · 451 · Coupé · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=174)
+- Smart fortwo · 2009–2015 · 451 · Coupé · Benzin · US · Ablauf nach Baujahr · [2009](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=174) · [2010](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2010/owners_manual.pdf#page=170) · [2011](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2011/owners_manual.pdf#page=186) · [2012](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2012/owners_manual.pdf#page=184) · [2013](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/owners_manual.pdf#page=184) · [2014](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2014/owners_manual.pdf#page=184) · [2015](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2015/owners_manual.pdf#page=184)
 
 **Gruppe 10 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · WY5W · geeignetes Lösewerkzeug · Schutzbrille · Handschuhe · fusselfreies Tuch
 
-- Smart fortwo · 2009–2015 · 451 · Cabrio · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=174)
+- Smart fortwo · 2009–2015 · 451 · Cabrio · Benzin · US · Ablauf nach Baujahr · [2009](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=174) · [2010](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2010/owners_manual.pdf#page=170) · [2011](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2011/owners_manual.pdf#page=186) · [2012](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2012/owners_manual.pdf#page=184) · [2013](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/owners_manual.pdf#page=184) · [2014](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2014/owners_manual.pdf#page=184) · [2015](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2015/owners_manual.pdf#page=184)
 
 **Gruppe 11 · Marken: 1 · Zuordnungen: 1**
 

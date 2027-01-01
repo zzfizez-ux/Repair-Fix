@@ -336,6 +336,15 @@ for (const brand of core) {
           assert.match(job.steps[1], /mindestens 3 Minuten/);
           assert.match(job.steps[5], /A = .*B = .*C = /);
         }
+        if (profile.label.startsWith("A3 Sportback 8VA · ")) {
+          const front = rows.find((g) => g.id === "svc-front");
+          assert(front && y >= 2013 && y <= 2016);
+          assert(front.tools.includes("8VA"));
+          assert(front.source.includes(String(y === 2015 ? 2014 : y)));
+          assert.match(front.steps[2], y === 2016 ? /mindestens 2 Sekunden/ :
+            y === 2015 ? /nur zum Vergleich/ : /kurz in Stellung 4/);
+          assert.match(front.steps[5], /Verriegelungsknopf.*hörbaren Einrasten/);
+        }
         const tsiAir = rows.filter((g) => g.id === "svc-b8-tsi-air");
         const b8Petrol = /^Passat B8 (3G2|Variant 3G5) · 1\.4 TSI$/.test(profile.label);
         assert.equal(tsiAir.length, b8Petrol ? 1 : 0);
@@ -1695,7 +1704,7 @@ assert.deepEqual(counts, {
   "svc-b8-plugs": 2,
   "svc-b8-dip": 6,
   "svc-key": 33,
-  "svc-front": 36,
+  "svc-front": 39,
   "svc-lamp": 7,
   "svc-beam": 3,
   "svc-high": 6,

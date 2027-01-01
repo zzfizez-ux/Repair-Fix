@@ -4,9 +4,9 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2034 Zuordnungen** ergeben **3329 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2037 Zuordnungen** ergeben **3339 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
-**762 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
+**765 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
 ### Zuordnungen nach Bereich
 
@@ -14,7 +14,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 
 | Bereich | Zuordnungen |
 | --- | ---: |
-| Wartung | 677 |
+| Wartung | 680 |
 | Elektrik | 667 |
 | Pflege | 270 |
 | Kühlung | 149 |
@@ -32,7 +32,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 
 | Marke | Modelle mit Einträgen | Zuordnungen | Davon Teilewechsel | Einzelne Jahreszeilen |
 | --- | ---: | ---: | ---: | ---: |
-| Audi | 16 | 234 | 101 | 387 |
+| Audi | 16 | 237 | 104 | 397 |
 | BMW | 23 | 223 | 112 | 422 |
 | Mercedes-Benz | 14 | 611 | 201 | 1065 |
 | Opel | 22 | 407 | 128 | 407 |
@@ -60,12 +60,12 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
 | A1 | 2010 | A1 · MMI 2010 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
-| A3 | 2013–2016 | A3 Sportback 8VA · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| A3 | 2013–2016 | A3 Sportback 8VA · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Frontwischerblätter wechseln |
 | A3 | 2014–2016 | A3 8VS · 1.4 TFSI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
 | A3 | 2014–2016 | A3 8VS · 1.6 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
 | A3 | 2014–2016 | A3 8VS · 2.0 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
-| A3 | 2014–2016 | A3 Sportback 8VA · 1.4 TFSI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
-| A3 | 2014–2016 | A3 Sportback 8VA · 2.0 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| A3 | 2014–2016 | A3 Sportback 8VA · 1.4 TFSI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Frontwischerblätter wechseln |
+| A3 | 2014–2016 | A3 Sportback 8VA · 2.0 TDI | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Frontwischerblätter wechseln |
 | A4 | 2008 | A4 B8 8K2 · 1.8 TFSI 118 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Frontwischerblätter reinigen · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
 | A4 | 2008 | A4 B8 8K2 · 2.0 TDI 105 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Frontwischerblätter reinigen · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
 | A4 | 2008 | A4 B8 8K2 · 2.7 TDI 140 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Frontwischerblätter reinigen · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |

@@ -34,6 +34,12 @@ Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start
 - **Wartung mit Teilewechsel** · Passat B8 3G2 und Variant 3G5, 2015–2017, 1.4 TSI ohne Hybrid. [VW Maintenance 11/2020, Abschnitte 4.71.1 und 4.71.2](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=196) mit Werkzeugliste und Abbildungen S. 192–199. Nur bei bestätigtem Motorcode, passender Bauform und freigegebenen Teilen. CZEA hat gegenüber CZCA und CZDA zusätzliche Anschlüsse beim Aus- und Einbau. [NGK-Montagehinweise](https://www.ngkntk.com/products/spark-plugs) ergänzen die Gewindeprüfung. Zwei Zuordnungen, eine Anleitung, keine Motorinstandsetzung.
 - **Keine Übertragung** · Für A3 8VS und 8VA, Golf VI und VII einschließlich Variant, Sharan II, Passat B7, Caddy IV und Scirocco III sind Motorcode, Zugangsweg, Spulenbefestigung und beide Drehmomente je Ausführung separat zu belegen. Vor einem Spulentausch als Reparatur fehlen eine fahrzeugspezifische Fehlerdiagnose und die bestätigte Endprüfung. Eine Fehlzündung allein belegt keinen Spulendefekt.
 
+### Prüfergebnis vom 1. Januar 2027 · Audi A3 Sportback 8VA
+
+- **Frontwischer** · 1.6 TDI ab 2013, 1.4 TFSI und 2.0 TDI ab 2014, jeweils bis 2016 im Katalog. [Bosch-Katalog, A3 Sportback 8VA](https://www.autodoplnky.cz/picture/download/bosch-katalog-2018.pdf#page=41) führt die Befestigung ab September 2012 unabhängig vom Motor. Maßgeblich sind Lenkradseite, fahrzeugbezogene Teilefreigabe, Druckknopf und passende Hebelstellung.
+- **Unterschiede** · Audi beschreibt für [2013](https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm) und [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) kurzes Antippen, für [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm) mindestens zwei Sekunden. Für 2015 fehlt die eigene Ausgabe. Der Link auf 2014 dient nur dem Abgleich der Befestigung. Servicestellung nach fahrzeugeigenem Bordbuch. Keine Übertragung der Zeiten auf A3 Limousine, A4 oder Golf. Heckwischer bleiben separat.
+- **Zählung** · Drei neue Zuordnungen für Teilewechsel. Das Jahr steuert die Ausgabe und zählt nicht als eigene Reparatur.
+
 ## Stand vom 21. Dezember 2026
 
 | Abschnitt | Umgesetzt | Grenze |
@@ -65,7 +71,7 @@ Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](G
 
 Im Bestand der 40 Filtervarianten gibt es jetzt 33 Zuordnungen für Schlüssel, 36 für Frontwischer, 13 für Motorluftfilter (davon zwei bereits vorhanden), sieben für Kennzeichenlampen und drei für das rechte Halogen-Abblendlicht. Nicht als Anzahl eigenständiger Anleitungen zählen. Bei BMW gilt der Batteriewechsel nur für Komfortzugang mit Batteriedeckel. Quellen anderer Handbuchjahre dienen ausschließlich zum Abgleich der abgebildeten Bauart.
 
-Offen bleiben insbesondere der Passat-B8-Schlüssel wegen widersprüchlicher Zelltypen, A3-Sportback-Frontwischer, weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.
+Offen bleiben insbesondere der Passat-B8-Schlüssel wegen widersprüchlicher Zelltypen, weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.
 
 ### Serviceanzeigen, Sicherungen, Flüssigkeiten, Heckwischer und Fernlicht
 

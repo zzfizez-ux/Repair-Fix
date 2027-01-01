@@ -2876,6 +2876,21 @@ const profiles = [
     ["E 220 d 2.0"],
   ),
 ];
+// Keep the service-position timing tied to the handbook edition, not the engine.
+function a3SportbackFront(label: string, year: number) {
+  const sources: Record<number, [string, string]> = {
+    2013: ["https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm", t.a3BladeEarly],
+    2014: ["https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm", t.a3BladeEarly],
+    2015: ["https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm", t.a3BladeCompare],
+    2016: ["https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm", t.a3BladeLate],
+  };
+  if (!sources[year]) return [];
+  const [url, position] = sources[year];
+  return [guide(label, url, "front", t.front, t.a3BladeTools, [
+    t.a3BladeScope, t.park, position, t.auClSafe, t.hold, t.a3BladeLock, t.finishArm,
+  ])];
+}
+
 export function profilesFor(v: Car) {
   const motor = [v.engine, v.variant]
     .join(" ")
@@ -2894,7 +2909,7 @@ export function profilesFor(v: Car) {
     v.brand === "Smart" && v.model === "fortwo"
       ? fortwoProfiles(+v.year)
       : profiles;
-  return candidates.filter((p) => {
+  const matched = candidates.filter((p) => {
     if (
       p.brand !== v.brand ||
       p.model !== v.model ||
@@ -3296,4 +3311,10 @@ export function profilesFor(v: Car) {
           (/^[ace] /.test(code) && label.includes(code)),
     );
   });
+  if (v.brand !== "Audi" || v.model !== "A3") return matched;
+  return matched.map((p) =>
+    p.label.startsWith("A3 Sportback 8VA · ")
+      ? { ...p, yearlySources: true, guides: [...p.guides, ...a3SportbackFront(p.label, +v.year)] }
+      : p,
+  );
 }

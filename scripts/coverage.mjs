@@ -235,6 +235,7 @@ const lines = [
 ];
 const table = [];
 const unique = new Set();
+const annualGuides = new Map();
 for (const brand of makes) {
   const models = covered.filter((m) => m.brand === brand);
   if (!models.length) continue;
@@ -265,6 +266,10 @@ for (const brand of makes) {
                 ?.guides.find((item) => item.id === g.id)
             : g;
           assert(yearly && yearly.title === g.title);
+          if (p.yearlySources) {
+            if (!annualGuides.has(g)) annualGuides.set(g, []);
+            annualGuides.get(g).push({ year, guide: yearly });
+          }
           lines.push([
             brand,
             p.model,
@@ -364,9 +369,15 @@ for (const p of inventory) {
   for (const g of p.guides) {
     if (!work.has(g.title)) work.set(g.title, new Map());
     const variants = work.get(g.title);
-    const signature = JSON.stringify([g.tools, g.steps, g.illustration ?? g.id]);
+    const contentKey = (item) =>
+      JSON.stringify([item.tools, item.steps, item.illustration ?? item.id]);
+    const editions = annualGuides.get(g) ?? [];
+    const varies = editions.some(({ guide }) => contentKey(guide) !== contentKey(g));
+    const signature = varies
+      ? JSON.stringify(editions.map(({ year, guide }) => [year, contentKey(guide)]))
+      : contentKey(g);
     if (!variants.has(signature)) variants.set(signature, []);
-    variants.get(signature).push({ p, g });
+    variants.get(signature).push({ p, g, differingYears: varies ? editions : [] });
   }
 }
 const byName = (a, b) => a.localeCompare(b, "de");
@@ -411,7 +422,12 @@ for (const title of [...work.keys()].sort(byName)) {
       const { p, g } = row;
       const years = p.from === p.to ? p.from : p.from + "–" + p.to;
       assert(g.source && g.steps?.length);
-      details.push(`- ${vehicle(row)} · ${years} · ${p.label} · [Quelle](${g.source})`);
+      const evidence = row.differingYears.length
+        ? "Ablauf nach Baujahr · " + row.differingYears
+            .map(({ year, guide }) => `[${year}](${guide.source})`)
+            .join(" · ")
+        : `[Quelle](${g.source})`;
+      details.push(`- ${vehicle(row)} · ${years} · ${p.label} · ${evidence}`);
     }
     details.push("");
   }
