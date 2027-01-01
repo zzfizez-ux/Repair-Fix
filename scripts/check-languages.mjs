@@ -325,6 +325,16 @@ for (const brand of core) {
           }
         }
         const body = profile.label.split(" · ")[0];
+        const tsiAir = rows.filter((g) => g.id === "svc-b8-tsi-air");
+        const b8Petrol = /^Passat B8 (3G2|Variant 3G5) · 1\.4 TSI$/.test(profile.label);
+        assert.equal(tsiAir.length, b8Petrol ? 1 : 0);
+        if (b8Petrol) {
+          assert(y >= 2015 && y <= 2017);
+          assert.match(tsiAir[0].steps[0], /CZCA.*CZDA.*CZEA/);
+          assert.match(tsiAir[0].tools, /6499.*6494/);
+          assert.match(tsiAir[0].steps[5], /1,5 Nm/);
+          assert(tsiAir[0].source.endsWith("#page=104"));
+        }
         const recent = [
           "Golf VI 5K1",
           "Golf VIII CD1",
@@ -1658,6 +1668,7 @@ assert.deepEqual(counts, {
   "svc-sensors": 5,
   "svc-cabin": 40,
   "svc-intake": 13,
+  "svc-b8-tsi-air": 2,
   "svc-key": 33,
   "svc-front": 36,
   "svc-lamp": 7,

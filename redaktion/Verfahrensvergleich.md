@@ -43,7 +43,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Leselicht vorn oder hinten · Glühlampe wechseln](#arbeit-33) | 1 | 1 | 1 | 1 | 0 |
 | [Leuchte in der Vordertürverkleidung · Glühlampe wechseln](#arbeit-34) | 1 | 1 | 2 | 1 | 0 |
 | [Lufteinlass unter der Frontscheibe freihalten](#arbeit-35) | 2 | 27 | 76 | 2 | 1 |
-| [Motorluftfilter wechseln](#arbeit-36) | 2 | 4 | 8 | 2 | 0 |
+| [Motorluftfilter wechseln](#arbeit-36) | 2 | 5 | 10 | 3 | 0 |
 | [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 14 | 3 | 1 |
 | [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 42 | 104 | 9 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
@@ -2290,6 +2290,13 @@ Werkzeug und Material · Luftfilter · T25 · 10-mm-Nuss · Ratsche · Schlitzsc
 
 - BMW 1er · 2008–2010 · E87 · 120i 2.0 · [Quelle](https://club.autodoc.de/pdf-manuals/club/bmw/1-schragheck-e87/air-filter/pdf/DE-anleitung-bmw-1-schragheck-e87-luftfilter-wechseln.pdf#page=2)
 - BMW 3er · 2008–2010 · E90 · 320i 2.0 · [Quelle](https://club.autodoc.de/pdf-manuals/club/e-90/saloon/engine-air-filter/pdf/DE-anleitung-bmw-e90-luftfilter-wechseln.pdf#page=2)
+
+**Gruppe 3 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Originalfilter nach FIN · Federbandschellenzange VAS 6499 · Drehmomentschraubendreher VAS 6494 mit passendem Bit · silikonfreies Montagegleitmittel · Staubsauger
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=104)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=104)
 
 
 <a name="arbeit-37"></a>

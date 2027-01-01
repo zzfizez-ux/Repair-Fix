@@ -674,5 +674,11 @@
   "a4Lock": "Nur Nebelschlussleuchte mit H21W-Bajonettsockel. Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Prüfe die Kennzeichnung H21W. Halte die neue Lampe mit dem Tuch, drücke sie leicht hinein und drehe sie nach rechts bis zum Anschlag.",
   "a4LidClose": "Lass den Lampenträger hörbar einrasten. Raste die Abdeckung ein, verstaue das Werkzeug und schließe die Klappe. Prüfe im Stand alle Heckleuchten. Niemand darf hinter dem Auto stehen. Bei Fehlern die Werkstatt kontaktieren.",
   "a4W16W": "W16W · 12 V · Schlitzschraubendreher · sauberes Tuch",
-  "a4H21W": "H21W · 12 V · Schlitzschraubendreher · sauberes Tuch"
+  "a4H21W": "H21W · 12 V · Schlitzschraubendreher · sauberes Tuch",
+  "p8Tools": "Originalfilter nach FIN · Federbandschellenzange VAS 6499 · Drehmomentschraubendreher VAS 6494 mit passendem Bit · silikonfreies Montagegleitmittel · Staubsauger",
+  "p8Check": "Nur Passat B8 1.4 TSI, Limousine oder Variant, ohne Hybridantrieb. Prüfe den Motorcode am Fahrzeugdatenträger. Nur CZCA (92 kW), CZDA oder CZEA (110 kW) mit Gehäuse wie in VW 4.32.1, S. 100–102. Bei Unklarheit stoppen.",
+  "p8Lift": "Fotografiere die Anschlüsse. Ziehe den Ansaugschlauch oben ab. Löse beide Schellen mit der Zange. Hebe das Gehäuse gemäß Pfeil auf S. 101 von den Kugelzapfen, ziehe beide Luftschläuche ab und lege das Gehäuse sauber ab. Halte Schmutz vom Ansaugweg fern.",
+  "p8Open": "Löse die Gehäuseschrauben. Entriegle die empfindlichen Rastnasen einzeln und nimm Oberteil und Filter ab. Prüfe Gehäuse, Luftweg, Luftmassenmesser und Wasserablauf (S. 108). Sauge losen Schmutz nur im Gehäuse ab. Bei Verstopfung, Sensorschmutz oder Schäden nicht weiterarbeiten.",
+  "p8Torque": "Zentriere den neuen Einsatz im Oberteil (1). Setze das Unterteil (3) an und raste die Nasen einzeln ein. Ziehe nur die Gehäuseschrauben (4) mit 1,5 Nm an. Prüfe die Gummilager (5) und ersetze beschädigte Lager vor dem Einbau.",
+  "p8Join": "Drücke das Gehäuse mittig auf die Kugelzapfen. Montiere beide Luftleitungen mit Schellen in Originalausführung, dann den oberen Ansaugschlauch mit silikonfreiem Gleitmittel. Ladeluftanschlüsse öl- und fettfrei halten. Mit dem Foto vergleichen. Bei losem Sitz nicht starten."
 }

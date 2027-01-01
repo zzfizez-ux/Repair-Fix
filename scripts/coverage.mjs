@@ -304,6 +304,7 @@ const replacementIds = new Set([
   "svc-e90-fog",
   "svc-cabin",
   "svc-intake",
+  "svc-b8-tsi-air",
   "svc-rear",
   "push",
   "tabs",

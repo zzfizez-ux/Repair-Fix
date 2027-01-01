@@ -468,6 +468,18 @@ function extras(label: string): Guide[] {
         t.passClip,
         t.passTool,
       );
+      if (engine === "1.4 TSI")
+        rows.push(
+          guide(
+            label,
+            "https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=104",
+            "b8-tsi-air",
+            t.air,
+            t.p8Tools,
+            [t.p8Check, t.fit, t.cool, t.p8Lift, t.p8Open, t.p8Torque, t.p8Join, t.endBox],
+            "Motor",
+          ),
+        );
       if (!wagon && engine.includes("TDI")) intake(sources.m11);
       if (wagon && engine === "2.0 TDI")
         rows.push(

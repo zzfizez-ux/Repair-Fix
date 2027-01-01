@@ -279,6 +279,18 @@ const drawings: Record<string, React.ReactNode> = {
   ),
   "svc-cabin": filterElement,
   "svc-intake": filterElement,
+  "svc-b8-tsi-air": (
+    <>
+      <path d="M58 34V15H214V34ZM58 81V99H214V81ZM214 83H251V95H214M78 127V109M72 127H84M194 127V109M188 127H200" />
+      <g stroke={accent}>
+        <rect x="69" y="46" width="134" height="22" rx="3" />
+        <path d="M136 65V36L129 43M136 36L143 43" />
+      </g>
+      {[[1,39,30],[2,39,63],[3,39,96],[4,39,125]].map(([n,x,y]) => (
+        <text key={n} x={x} y={y} stroke="none" fill="currentColor" fontSize="16">{n}</text>
+      ))}
+    </>
+  ),
   "svc-round-key": (
     <>
       <ellipse cx="76" cy="75" rx="57" ry="43" />

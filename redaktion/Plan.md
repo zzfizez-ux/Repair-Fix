@@ -17,6 +17,12 @@ Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start
 | Innenraumfilter | Audi A3 und VW Golf | Bei verwandten Baureihen Filterzugang, Lenkradseite und Verschlüsse abgleichen. |
 | Erste Motorinstandsetzung | Motorcode noch offen | Frei zugängliche Hersteller-Reparaturanweisung mit vollständigen technischen Daten finden. Ein Bordbuch allein genügt dafür nicht. |
 
+### Prüfergebnis vom 1. Januar 2027 · Motorluftfilter
+
+- **Freigegeben für die Wartung** · Passat B8 3G2 und Variant 3G5, Suchfenster 2015–2017, 1.4 TSI ohne Hybrid, nur CZCA, CZDA oder CZEA bei passendem Gehäuse. [VW Maintenance 11/2020, Abschnitt 4.32.1, S. 100–102](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=104). Die beiden Zuordnungen zählen als Wartung mit Teilewechsel.
+- **Offen** · Golf VI/VII, Golf VII Variant, Sharan, Passat B7, Caddy, Scirocco und Audi A3 1.4 TFSI haben keinen Gültigkeitsnachweis aus diesem Passat-Handbuch. Je Baureihe Motorcode, Schlauchführung, Kugelzapfen, Rastnasen und Drehmoment separat abgleichen. Beim Passat B8 Variant 1.6 TDI erst die Gehäuseversion nach [Abschnitt 4.32.4 bis 4.32.6](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=108) klären. Die Dieselverfahren bleiben getrennt.
+- **Motorinstandsetzung** · Das [VW-Werkstatthandbuch EA211 08/2020](https://www.todomecanica.com/component/k2/download/9496_c7e68cb82ae384c8e0e8b2afafb818d1.html#page=1) nennt CZCA und CZDA, aber keinen Passat B8 auf dem Titelblatt. Keine Übertragung auf den Passat. Für die genannten Baureihen zuerst den konkreten Modell-Motor-Bezug, Bauzeit und Reparaturgruppe samt Spezialwerkzeug, Anzugsfolge und Endprüfung nachweisen.
+
 ## Stand vom 21. Dezember 2026
 
 | Abschnitt | Umgesetzt | Grenze |
