@@ -1,6 +1,6 @@
 # Fahrzeugkatalog
 
-[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)
+[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md) · [Verfahrensvergleich](Verfahrensvergleich.md)
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
@@ -448,4 +448,4 @@ Diese Modellprofile und ADAC-Berichte helfen beim Einordnen der Suchfenster. Die
 
 Die [Mercedes-Prüfliste](Modelle.md) und die [Recherche nach Arbeit](Arbeiten.md) enthalten auch offene Fundstellen. Sie zählen erst nach Übernahme in den ausgelieferten Katalog. Private Garagen, Community-Beiträge und unveröffentlichte Entwürfe bleiben außen vor.
 
-Mit `node scripts/coverage.mjs --write` beide Listen aktualisieren. `npm run check` prüft, ob die Dateien zum Katalog passen.
+Mit `node scripts/coverage.mjs --write` die Übersichten aktualisieren. `npm run check` prüft, ob die Dateien zum Katalog passen.

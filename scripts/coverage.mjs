@@ -356,10 +356,71 @@ for (const profile of inventory) {
   }
 }
 assert.equal(assignments.size, assigned);
+// Compare published German content. Never create fitments from a text match.
+const work = new Map();
+for (const p of inventory) {
+  for (const g of p.guides) {
+    if (!work.has(g.title)) work.set(g.title, new Map());
+    const variants = work.get(g.title);
+    const signature = JSON.stringify([g.tools, g.steps, g.illustration ?? g.id]);
+    if (!variants.has(signature)) variants.set(signature, []);
+    variants.get(signature).push({ p, g });
+  }
+}
+const byName = (a, b) => a.localeCompare(b, "de");
+const comparison = [
+  "# Verfahrensvergleich",
+  "",
+  "[Fahrzeugkatalog](Gesamtuebersicht.md) · [Jahresgenaue Quellen](Fahrzeuge.csv) · [Arbeitsplan](Plan.md)",
+  "",
+  "Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutschem Titel, identischen Werkzeugangaben und Schritten sowie gleicher Skizzen- oder Anleitungskennung. Abweichende Texte bleiben getrennt. Auch unterschiedlich benannte Arbeiten können verwandt sein.",
+  "",
+  "**Ein Texttreffer belegt keine Passform.** Vor einer Übertragung die Quelle jeder Ausführung prüfen. Bauzeit, Karosserie, Motor, Ausstattung, Zugang, Befestigung, technische Werte und Warnungen müssen passen. Die Zeiträume sind Suchfenster. Bei wechselnden Handbuchausgaben die Jahresliste nutzen.",
+  "",
+  "| Arbeit | Marken | Modelle | Zuordnungen | Gruppen | Davon markenübergreifend |",
+  "| --- | ---: | ---: | ---: | ---: | ---: |",
+];
+const details = [];
+let compared = 0;
+let workNumber = 0;
+const brandsIn = (rows) => new Set(rows.map(({ p }) => p.brand)).size;
+const vehicle = ({ p }) => p.brand + " " + p.model;
+for (const title of [...work.keys()].sort(byName)) {
+  const groups = [...work.get(title).values()].sort(
+    (a, b) => brandsIn(b) - brandsIn(a) || b.length - a.length,
+  );
+  const anchor = "arbeit-" + (++workNumber);
+  const rows = groups.flat();
+  const shared = groups.filter((group) => brandsIn(group) > 1).length;
+  compared += rows.length;
+  comparison.push(
+    `| [${title}](#${anchor}) | ${brandsIn(rows)} | ${new Set(rows.map(vehicle)).size} | ${rows.length} | ${groups.length} | ${shared} |`,
+  );
+  details.push("", `<a name="${anchor}"></a>`, "", "## " + title, "");
+  for (const [i, group] of groups.entries()) {
+    const { g } = group[0];
+    details.push(
+      `**Gruppe ${i + 1} · Marken: ${brandsIn(group)} · Zuordnungen: ${group.length}**`,
+      "",
+      "Werkzeug und Material · " + (g.tools || "Keine Angabe"),
+      "",
+    );
+    for (const row of group.sort((a, b) => byName(vehicle(a), vehicle(b)))) {
+      const { p, g } = row;
+      const years = p.from === p.to ? p.from : p.from + "–" + p.to;
+      assert(g.source && g.steps?.length);
+      details.push(`- ${vehicle(row)} · ${years} · ${p.label} · [Quelle](${g.source})`);
+    }
+    details.push("");
+  }
+}
+assert.equal(compared, assignments.size);
+comparison.push(...details);
+
 const overview = [
   "# Fahrzeugkatalog",
   "",
-  "[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md)",
+  "[Repair&Fix öffnen](https://zzfizez-ux.github.io/Repair-Fix/) · [Nach Baujahr und Arbeit filtern (CSV)](Fahrzeuge.csv) · [Quellen nach Baureihe](Grundlagen.md) · [Verfahrensvergleich](Verfahrensvergleich.md)",
   "",
   "**" +
     makes.length +
@@ -462,10 +523,11 @@ const overview = [
   "",
   "Die [Mercedes-Prüfliste](Modelle.md) und die [Recherche nach Arbeit](Arbeiten.md) enthalten auch offene Fundstellen. Sie zählen erst nach Übernahme in den ausgelieferten Katalog. Private Garagen, Community-Beiträge und unveröffentlichte Entwürfe bleiben außen vor.",
   "",
-  "Mit `node scripts/coverage.mjs --write` beide Listen aktualisieren. `npm run check` prüft, ob die Dateien zum Katalog passen.",
+  "Mit `node scripts/coverage.mjs --write` die Übersichten aktualisieren. `npm run check` prüft, ob die Dateien zum Katalog passen.",
   "",
 ];
 for (const [path, content] of [
+  ["redaktion/Verfahrensvergleich.md", comparison.join("\n")],
   ["redaktion/Gesamtuebersicht.md", overview.join("\n")],
   [
     "redaktion/Fahrzeuge.csv",

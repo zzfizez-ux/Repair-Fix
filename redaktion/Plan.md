@@ -2,6 +2,21 @@
 
 Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start Ziel, Datenquelle, Kosten und Abnahmekriterien festhalten. Pro Abschnitt nur zusammengehörige Änderungen umsetzen. Vor Veröffentlichung normale Fälle, unvollständige Angaben, Sprachwechsel, Mobilansicht und Zugriffsrechte testen. Den veröffentlichten Stand anschließend vergleichen.
 
+## Monatsplan vom 1. Januar bis zum 1. Februar 2027
+
+1. **Nach Arbeit suchen.** Im [Verfahrensvergleich](Verfahrensvergleich.md) verwandte Titel und markenübergreifende Gruppen prüfen. Mit den Quellen in der [Jahresliste](Fahrzeuge.csv) abgleichen. Je Arbeit auch bisher fehlende Modelle und andere Marken recherchieren.
+2. **Belege sammeln.** Pro Kandidat Modell, Baureihe, Karosserie, Produktionszeit, Motorcode und relevante Ausstattung festhalten. Werkzeug, Befestigung, Bauteil, Zugang, Risiken und Abschlussprüfung einzeln vergleichen. Grundschritte nur bei Übereinstimmung teilen. Abweichungen separat pflegen. Offene Fälle mit fehlendem Nachweis hier dokumentieren.
+3. **Motorarbeiten vorbereiten.** Ab der ersten Woche parallel zur Filterwartung kostenlose Hersteller-Reparaturunterlagen für eine konkrete Motorfamilie suchen. Danach eine begrenzte Instandsetzung wählen. Vor Freigabe müssen Diagnose, Gültigkeit, Spezialwerkzeug, Ersatzteile, Einmalteile, Anzugsreihenfolge, Drehmomente und Winkel, Sicherheitsvorgaben sowie Endkontrolle belegt sein, soweit für die Arbeit relevant. Fehlende Angaben sperren die Freigabe.
+4. **Prüfen und veröffentlichen.** Alle passenden Varianten bündeln, nahe unpassende Varianten als Gegenprobe testen. Fünf Sprachen, Skizzen, Quellen, Dubletten, Build und Live-Stand prüfen. Zum Abschluss echte Reparaturen von Wartung, Teilewechseln und Prüfungen unterscheiden.
+
+### Offene Prüfungen
+
+| Arbeit | Ausgangspunkt | Nächster Nachweis |
+| --- | --- | --- |
+| Motorluftfilter TDI | Audi A3 und VW Golf mit gemeinsamen Katalogschritten | Weitere Ausführungen mit denselben Gehäusen und Befestigungen suchen. Motorbezeichnung allein reicht nicht. |
+| Innenraumfilter | Audi A3 und VW Golf | Bei verwandten Baureihen Filterzugang, Lenkradseite und Verschlüsse abgleichen. |
+| Erste Motorinstandsetzung | Motorcode noch offen | Frei zugängliche Hersteller-Reparaturanweisung mit vollständigen technischen Daten finden. Ein Bordbuch allein genügt dafür nicht. |
+
 ## Stand vom 21. Dezember 2026
 
 | Abschnitt | Umgesetzt | Grenze |
