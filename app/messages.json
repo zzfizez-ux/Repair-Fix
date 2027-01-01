@@ -7858,5 +7858,35 @@
     "Enclenchez le support jusqu’au clic. Reposez la garniture et les bouchons, puis fermez le coffre. Vérifiez le feu de recul à l’arrêt avant de rouler. Personne ne doit rester derrière le véhicule. En cas de défaut, contactez un atelier.",
     "Zatrzaśnij oprawę, aż usłyszysz kliknięcie. Zamocuj osłonę zaślepkami i zamknij bagażnik. Przed jazdą sprawdź światło cofania na postoju. Nikt nie może stać za autem. W razie usterki skontaktuj się z warsztatem.",
     "Fixează suportul până auzi un clic. Montează capitonajul și dopurile, apoi închide portbagajul. Verifică lampa de marșarier pe loc înainte de plecare. Nimeni nu trebuie să stea în spatele mașinii. În caz de defecțiune, contactează un service."
+  ],
+  "Nebelschlussleuchte · Glühlampe wechseln": [
+    "Replace the rear fog light bulb",
+    "Remplacer l’ampoule du feu arrière de brouillard",
+    "Wymiana żarówki tylnego światła przeciwmgłowego",
+    "Înlocuirea becului lămpii de ceață spate"
+  ],
+  "Sichere das Auto gegen Wegrollen. Die Heckklappe muss sicher offen bleiben. Prüfe auf Seite 190, ob die Nebelschlussleuchte an Position 6 bei dir vorhanden ist. Nur mit H21W fortfahren. Position 4 ist das Rückfahrlicht (P21W).": [
+    "Secure the car against rolling. Make sure the boot lid stays open. Check page 190 and confirm your car has the rear fog light at position 6. Proceed only with H21W. Position 4 is the reversing light (P21W).",
+    "Immobilisez le véhicule. Vérifiez que le couvercle du coffre reste ouvert. À la page 190, repérez le feu arrière de brouillard en position 6 et confirmez sa présence sur votre voiture. Continuez uniquement avec une H21W. La position 4 correspond au feu de recul (P21W).",
+    "Zabezpiecz auto przed stoczeniem. Sprawdź, czy pokrywa bagażnika pozostaje otwarta. Porównaj rysunek na stronie 190 z autem. Tylne światło przeciwmgłowe musi być w pozycji 6. Kontynuuj tylko z żarówką H21W. Pozycja 4 to światło cofania (P21W).",
+    "Asigură mașina împotriva deplasării. Verifică dacă rămâne deschis capacul portbagajului. Compară cu imaginea de la pagina 190 și confirmă prezența lămpii de ceață spate în poziția 6. Continuă doar cu H21W. Poziția 4 este lumina de marșarier (P21W)."
+  ],
+  "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe im Stand mit Abblendlicht die Nebelschlussleuchte und schalte sie danach wieder aus. Bei einer Störung eine Werkstatt kontaktieren.": [
+    "Make sure the bulb holder clicks into place. Refit the trim and plugs and close the boot. With the car parked and dipped headlights on, test the rear fog light, then switch it off. Contact a workshop if it fails.",
+    "Enclenchez le porte-ampoules jusqu’au déclic. Remettez la garniture et les attaches, puis fermez le coffre. À l’arrêt, allumez les feux de croisement, testez le feu arrière de brouillard puis éteignez-le. En cas de panne, contactez un atelier.",
+    "Zatrzaśnij oprawę, aż usłyszysz kliknięcie. Zamocuj tapicerkę spinkami i zamknij bagażnik. Na postoju włącz światła mijania, sprawdź tylne światło przeciwmgłowe i wyłącz je. W razie usterki skontaktuj się z warsztatem.",
+    "Fixează suportul până auzi un clic. Montează capitonajul cu clemele și închide portbagajul. Cu mașina staționată și faza scurtă aprinsă, verifică lampa de ceață spate, apoi stinge-o. În caz de defecțiune, contactează un atelier."
+  ],
+  "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift H21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.": [
+    "Press the bulb in gently, turn anticlockwise and remove it. Compare the base and H21W marking. Hold the new bulb by its base or with the cloth and lock it in the opposite direction.",
+    "Appuyez légèrement sur l’ampoule, tournez à gauche et retirez-la. Comparez le culot et la référence H21W. Tenez la nouvelle ampoule par le culot ou avec le chiffon et verrouillez-la en tournant dans le sens inverse.",
+    "Lekko wciśnij żarówkę, obróć w lewo i wyjmij. Porównaj trzonek i oznaczenie H21W. Chwyć nową żarówkę za trzonek lub przez ściereczkę i zablokuj, obracając w przeciwną stronę.",
+    "Apasă ușor becul, rotește spre stânga și scoate-l. Compară soclul și marcajul H21W. Ține becul nou de soclu sau cu laveta și blochează-l rotind în sens invers."
+  ],
+  "H21W · 21 W · passender Schraubendreher · sauberes Tuch": [
+    "H21W · 21 W · suitable screwdriver · clean cloth",
+    "H21W · 21 W · tournevis adapté · chiffon propre",
+    "H21W · 21 W · odpowiedni wkrętak · czysta ściereczka",
+    "H21W · 21 W · șurubelniță potrivită · lavetă curată"
   ]
 }

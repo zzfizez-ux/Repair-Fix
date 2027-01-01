@@ -427,6 +427,16 @@ const drawings: Record<string, React.ReactNode> = {
       <path stroke={accent} strokeWidth="5" d="M64 83H146M157 83H239" />
     </>
   ),
+  "svc-e90-fog": (
+    <>
+      <path d="M22 104Q24 44 55 42L185 53L182 103ZM101 31L127 114M28 75L183 80M30 90L182 93" />
+      <path stroke={accent} fill={accent} fillOpacity=".3" d="M121 92L182 93L182 103L124 103Z" />
+      <path stroke={accent} d="M202 81L162 98L173 87M162 98L179 100" />
+      <circle cx="217" cy="71" r="18" stroke={accent} />
+      <text x="217" y="78" textAnchor="middle" fill={accent} stroke="none" fontSize="21">6</text>
+      <text x="265" y="39" textAnchor="middle" fill={accent} stroke="none" fontSize="19">H21W</text>
+    </>
+  ),
   "svc-e90-reverse": (
     <>
       <path d="M22 104Q24 44 55 42L185 53L182 103ZM101 31L127 114M28 75L183 80M30 90L182 93" />

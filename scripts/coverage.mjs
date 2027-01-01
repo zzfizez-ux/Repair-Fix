@@ -299,6 +299,7 @@ const replacementIds = new Set([
   "svc-astra-electronic",
   "svc-round-key",
   "svc-e90-reverse",
+  "svc-e90-fog",
   "svc-cabin",
   "svc-intake",
   "svc-rear",

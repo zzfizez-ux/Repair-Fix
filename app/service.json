@@ -662,5 +662,10 @@
   "e90ReverseFind": "Sichere das Auto gegen Wegrollen. Prüfe, ob die Heckklappe sicher offen bleibt. Suche Position 4 in der Abbildung auf Seite 190. Nur für die P21W in der Klappe. Position 6 ist die Nebelschlussleuchte (H21W). Bei Unsicherheit stoppen.",
   "e90ReverseOpen": "Hebe die Kunststoffstopfen der inneren Klappenverkleidung vorsichtig mit dem Schraubendreher heraus. Nimm die Verkleidung ab. Löse den Clip am Lampenträger wie abgebildet und nimm den Träger heraus.",
   "e90ReverseSwap": "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift P21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.",
-  "e90ReverseEnd": "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe das Rückfahrlicht vor der Fahrt im Stand. Niemand darf hinter dem Auto stehen. Bei einer Störung die Werkstatt kontaktieren."
+  "e90ReverseEnd": "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe das Rückfahrlicht vor der Fahrt im Stand. Niemand darf hinter dem Auto stehen. Bei einer Störung die Werkstatt kontaktieren.",
+  "e90Fog": "Nebelschlussleuchte · Glühlampe wechseln",
+  "e90FogFind": "Sichere das Auto gegen Wegrollen. Die Heckklappe muss sicher offen bleiben. Prüfe auf Seite 190, ob die Nebelschlussleuchte an Position 6 bei dir vorhanden ist. Nur mit H21W fortfahren. Position 4 ist das Rückfahrlicht (P21W).",
+  "e90FogEnd": "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe im Stand mit Abblendlicht die Nebelschlussleuchte und schalte sie danach wieder aus. Bei einer Störung eine Werkstatt kontaktieren.",
+  "e90FogSwap": "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift H21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.",
+  "e90FogKit": "H21W · 21 W · passender Schraubendreher · sauberes Tuch"
 }

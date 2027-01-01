@@ -4,9 +4,9 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2010 Zuordnungen** ergeben **3281 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2014 Zuordnungen** ergeben **3289 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
-**744 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter und Filter. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
+**748 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter und Filter. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
 ### Zuordnungen nach Bereich
 
@@ -15,7 +15,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Bereich | Zuordnungen |
 | --- | ---: |
 | Wartung | 677 |
-| Elektrik | 653 |
+| Elektrik | 657 |
 | Pflege | 270 |
 | Kühlung | 149 |
 | Motor | 132 |
@@ -33,7 +33,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Marke | Modelle mit Einträgen | Zuordnungen | Davon Teilewechsel | Einzelne Jahreszeilen |
 | --- | ---: | ---: | ---: | ---: |
 | Audi | 16 | 224 | 91 | 377 |
-| BMW | 23 | 219 | 108 | 414 |
+| BMW | 23 | 223 | 112 | 422 |
 | Mercedes-Benz | 14 | 611 | 201 | 1065 |
 | Opel | 22 | 407 | 128 | 407 |
 | Porsche | 2 | 91 | 31 | 92 |
@@ -108,10 +108,10 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | 1er | 2008–2010 | E87 · 120i 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln · Fernlicht rechts wechseln · nur Halogen |
 | 1er | 2022 | F40 · 02/2022 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln |
 | 2er | 2024 | F44 · 2er · 06/2024 | Nächsten Wartungstermin ablesen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Außenkamera · Objektiv reinigen · Scheibenwaschflüssigkeit nachfüllen |
-| 3er | 2005–2006 | E90 · 320d 2.0 120 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln |
-| 3er | 2005–2006 | E90 · 320i 2.0 110 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln |
-| 3er | 2005–2006 | E90 · 325i 2.5 160 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln |
-| 3er | 2005–2006 | E90 · 330i 3.0 190 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln |
+| 3er | 2005–2006 | E90 · 320d 2.0 120 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
+| 3er | 2005–2006 | E90 · 320i 2.0 110 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
+| 3er | 2005–2006 | E90 · 325i 2.5 160 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
+| 3er | 2005–2006 | E90 · 330i 3.0 190 kW | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen · Rückfahrlicht · Glühlampe wechseln · Nebelschlussleuchte · Glühlampe wechseln |
 | 3er | 2008–2010 | E90 · 318d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2008–2010 | E90 · 320d 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
 | 3er | 2008–2010 | E90 · 320i 2.0 | Innenraumfilter wechseln · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Kennzeichenleuchte · Glühlampe wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · Sicherungsbelegung nachschlagen · Kühlmittelstand prüfen · kalter Motor |
