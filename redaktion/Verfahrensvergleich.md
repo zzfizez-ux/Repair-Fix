@@ -69,6 +69,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Wartungsmeldung ablesen und verstehen](#arbeit-59) | 1 | 1 | 4 | 4 | 0 |
 | [Wasserkasten unter der Frontscheibe von Laub befreien](#arbeit-60) | 1 | 13 | 23 | 1 | 0 |
 | [Wischerblatt hinten wechseln](#arbeit-61) | 1 | 4 | 6 | 4 | 0 |
+| [Zündkerzen wechseln · 1.4 TSI](#arbeit-62) | 1 | 1 | 2 | 1 | 0 |
 
 <a name="arbeit-1"></a>
 
@@ -4275,3 +4276,15 @@ Werkzeug und Material · Kein Spezialwerkzeug · passendes Heckwischerblatt mit 
 Werkzeug und Material · Kein Spezialwerkzeug · passendes Heckwischerblatt mit zwei Halteclips
 
 - Mercedes-Benz E-Klasse · 2016 · S213 T-Modell · 09/2016 · Heckwischer mit zwei Clips · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf#page=141)
+
+
+<a name="arbeit-62"></a>
+
+## Zündkerzen wechseln · 1.4 TSI
+
+**Gruppe 1 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · 4 Zündkerzen und Silikonpaste nach FIN und VW-Teilekatalog · Abzieher T10530 · Zündkerzennuss 3122 B · Drehmomentschlüssel für 8 und 22 Nm · passende Nuss und Schellenzange
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=196)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=196)

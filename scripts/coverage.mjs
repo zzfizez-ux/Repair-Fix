@@ -305,6 +305,7 @@ const replacementIds = new Set([
   "svc-cabin",
   "svc-intake",
   "svc-b8-tsi-air",
+  "svc-b8-plugs",
   "svc-rear",
   "push",
   "tabs",
@@ -439,7 +440,7 @@ const overview = [
   "",
   "**" +
     changes +
-    " Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter und Filter. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.",
+    " Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.",
   "",
   "### Zuordnungen nach Bereich",
   "",

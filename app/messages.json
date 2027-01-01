@@ -7996,5 +7996,59 @@
     "Au-dessus du repère supérieur A, le niveau est trop élevé. Au repère C ou hors de la plage de mesure, ne roulez pas. Faites corriger le niveau par un professionnel avant de démarrer.",
     "Powyżej górnego znaku A poziom jest za wysoki. Przy C lub poza zakresem pomiarowym nie jedź dalej. Przed rozruchem zleć specjaliście skorygowanie poziomu oleju.",
     "Peste marcajul superior A, nivelul este prea ridicat. La C sau în afara domeniului de măsurare, nu circula. Cere unui specialist să corecteze nivelul înainte de pornire."
+  ],
+  "Zündkerzen wechseln · 1.4 TSI": [
+    "Replace spark plugs · 1.4 TSI",
+    "Remplacer les bougies d’allumage · 1.4 TSI",
+    "Wymiana świec zapłonowych · 1.4 TSI",
+    "Înlocuirea bujiilor · 1.4 TSI"
+  ],
+  "4 Zündkerzen und Silikonpaste nach FIN und VW-Teilekatalog · Abzieher T10530 · Zündkerzennuss 3122 B · Drehmomentschlüssel für 8 und 22 Nm · passende Nuss und Schellenzange": [
+    "4 spark plugs and silicone paste matched by VIN in the VW parts catalogue · T10530 puller · 3122 B spark plug socket · torque wrench covering 8 and 22 Nm · matching socket and clamp pliers",
+    "4 bougies et pâte silicone selon le VIN et le catalogue VW · extracteur T10530 · douille à bougie 3122 B · clé dynamométrique pour 8 et 22 Nm · douille et pince à colliers adaptées",
+    "4 świece i pasta silikonowa dobrane według VIN w katalogu VW · ściągacz T10530 · nasadka do świec 3122 B · klucz dynamometryczny do 8 i 22 Nm · odpowiednia nasadka i szczypce do opasek",
+    "4 bujii și pastă siliconică alese după VIN în catalogul VW · extractor T10530 · tubulară pentru bujii 3122 B · cheie dinamometrică pentru 8 și 22 Nm · tubulară și clește pentru coliere potrivite"
+  ],
+  "Nur Passat B8 1.4 TSI ohne Hybridantrieb. Prüfe den Motorcode am Fahrzeugdatenträger. CZCA oder CZDA siehe VW 4.71.1 (S. 192–195), CZEA siehe 4.71.2 (S. 195–199). Bei unklarer Teilefreigabe oder abweichendem Aufbau stoppen.": [
+    "Only for a non-hybrid Passat B8 1.4 TSI. Check the engine code on the vehicle data sticker. For CZCA or CZDA see VW 4.71.1 (pp. 192–195), for CZEA see 4.71.2 (pp. 195–199). Stop if parts approval is unclear or the layout differs.",
+    "Passat B8 1.4 TSI non hybride uniquement. Vérifiez le code moteur sur l’étiquette du véhicule. Pour CZCA ou CZDA voir VW 4.71.1 (p. 192–195), pour CZEA voir 4.71.2 (p. 195–199). Arrêtez si les pièces ne sont pas confirmées ou si le montage diffère.",
+    "Tylko Passat B8 1.4 TSI bez napędu hybrydowego. Sprawdź kod silnika na naklejce danych pojazdu. Dla CZCA lub CZDA patrz VW 4.71.1 (str. 192–195), dla CZEA patrz 4.71.2 (str. 195–199). Przerwij, jeśli części nie są potwierdzone lub układ jest inny.",
+    "Doar Passat B8 1.4 TSI fără sistem hibrid. Verifică pe eticheta vehiculului codul motorului. Pentru CZCA sau CZDA vezi VW 4.71.1 (pag. 192–195), pentru CZEA vezi 4.71.2 (pag. 195–199). Oprește-te dacă piesele nu sunt confirmate sau configurația diferă."
+  ],
+  "Sichere das Auto gegen Wegrollen. Stelle Motor und Zündung ab und entferne den Schlüssel. Die Zündanlage führt im Betrieb Hochspannung. Verhindere jeden Start während der Arbeit.": [
+    "Secure the car against rolling. Switch off the engine and ignition and remove the key. The ignition system carries high voltage in operation. Prevent starting throughout the job.",
+    "Immobilisez la voiture. Coupez le moteur et le contact et éloignez la clé. L’allumage fonctionne sous haute tension. Empêchez tout démarrage pendant les travaux.",
+    "Zabezpiecz auto przed stoczeniem. Wyłącz silnik i zapłon, odłóż kluczyk z dala od auta. Układ zapłonowy pracuje pod wysokim napięciem. Uniemożliw rozruch podczas pracy.",
+    "Asigură mașina împotriva deplasării. Oprește motorul, ia contactul și îndepărtează cheia. Aprinderea funcționează la tensiune înaltă. Previne orice pornire în timpul lucrului."
+  ],
+  "Fotografiere die Anschlüsse. Löse beide Schellen und nimm das Luftrohr ab. Nur bei CZEA zusätzlich die Stecker (2) und den Luftschlauch (1) unten auf S. 195 lösen.": [
+    "Photograph the connections. Release both clamps and remove the air pipe. On CZEA only, also disconnect the plugs (2) and air hose (1) shown at the bottom of p. 195.",
+    "Photographiez les raccords. Desserrez les deux colliers et déposez le conduit d’air. Sur CZEA uniquement, débranchez aussi les connecteurs (2) et le flexible (1) en bas de la p. 195.",
+    "Zrób zdjęcie połączeń. Zwolnij obie opaski i zdejmij rurę powietrza. Tylko w CZEA odłącz też wtyczki (2) i przewód powietrza (1) pokazane na dole str. 195.",
+    "Fotografiază racordurile. Slăbește ambele coliere și scoate conducta de aer. Doar la CZEA, decuplează și mufele (2) și furtunul de aer (1) din partea de jos a pag. 195."
+  ],
+  "Markiere die Spulen nach Zylinder. Entriegle die Stecker und löse die Spulenschrauben. Setze T10530 bis zum Anschlag in die Spulenöffnung, ziehe die Rändelmutter an und ziehe jede Spule in Pfeilrichtung heraus (S. 193 oder 196). Kabel nicht knicken.": [
+    "Label the coils by cylinder. Unplug the connectors and remove the coil bolts. Insert T10530 fully into each coil opening, tighten the knurled nut and pull in the direction shown on p. 193 or 196. Do not kink the wires.",
+    "Repérez les bobines par cylindre. Débranchez les connecteurs et dévissez les bobines. Insérez le T10530 à fond dans chaque bobine, serrez l’écrou moleté et tirez dans le sens de la flèche (p. 193 ou 196). Ne pliez pas les fils.",
+    "Oznacz cewki według cylindrów. Odłącz wtyczki i wykręć śruby cewek. Wsuń T10530 do oporu w otwór każdej cewki, dokręć nakrętkę radełkowaną i wyciągnij cewkę zgodnie ze strzałką (str. 193 lub 196). Nie zaginaj przewodów.",
+    "Marchează bobinele după cilindru. Decuplează mufele și scoate șuruburile bobinelor. Introdu complet T10530 în orificiul fiecărei bobine, strânge piulița moletată și trage în sensul săgeții (pag. 193 sau 196). Nu îndoi cablurile."
+  ],
+  "Nur am kalten Motor mit sauberen Kerzenschächten arbeiten. Drehe die Kerzen mit 3122 B heraus. Setze die neuen Kerzen mit sauberen, trockenen Gewinden von Hand gerade bis zum Sitz ein. Bei Widerstand stoppen. Ziehe jede Kerze mit 22 Nm an.": [
+    "Work only on a cold engine with clean plug wells. Remove the plugs with 3122 B. Start the new plugs straight by hand with clean, dry threads and turn until seated. Stop if they bind. Tighten each plug to 22 Nm.",
+    "Travaillez moteur froid, puits propres. Déposez les bougies avec la douille 3122 B. Vissez les nouvelles bougies bien droites à la main jusqu’au siège, filetages propres et secs. En cas de résistance, arrêtez. Serrez chaque bougie à 22 Nm.",
+    "Pracuj na zimnym silniku z czystymi studzienkami świec. Wykręć świece nasadką 3122 B. Wkręć nowe świece prosto ręką do osadzenia, z czystym i suchym gwintem. Przy oporze przerwij. Dokręć każdą świecę momentem 22 Nm.",
+    "Lucrează doar cu motorul rece și locașurile curate. Scoate bujiile cu 3122 B. Înfiletează manual bujiile noi drept, până la așezare, cu filetele curate și uscate. Oprește-te dacă întâmpini rezistență. Strânge fiecare bujie la 22 Nm."
+  ],
+  "Trage die freigegebene Silikonpaste als dünnen Ring auf die Dichtmanschette der Spule auf (Pfeil S. 194 oder 198). Gewinde frei lassen. Richte die Spulen aus und drücke sie gleichmäßig von Hand auf. Ziehe jede Spulenschraube mit 8 Nm an und verbinde die Stecker.": [
+    "Apply a thin ring of approved silicone paste to the coil sealing boot (arrow on p. 194 or 198). Keep it off the threads. Align the coils and press them on evenly by hand. Tighten each coil bolt to 8 Nm and reconnect the plugs.",
+    "Déposez un mince cordon circulaire de pâte silicone homologuée sur le manchon d’étanchéité de la bobine (flèche p. 194 ou 198). Évitez les filetages. Alignez et emboîtez les bobines uniformément à la main. Serrez chaque vis de bobine à 8 Nm et rebranchez les connecteurs.",
+    "Nałóż cienki pierścień zatwierdzonej pasty silikonowej na uszczelnienie cewki (strzałka na str. 194 lub 198). Nie smaruj gwintów. Ustaw cewki i wciśnij równomiernie ręką. Dokręć każdą śrubę cewki momentem 8 Nm i podłącz wtyczki.",
+    "Aplică un inel subțire de pastă siliconică aprobată pe manșonul de etanșare al bobinei (săgeata de la pag. 194 sau 198). Evită filetele. Aliniază bobinele și apasă uniform cu mâna. Strânge fiecare șurub de bobină la 8 Nm și reconectează mufele."
+  ],
+  "Nur bei CZEA zuerst Luftschlauch und Zusatzstecker wieder anschließen (S. 198). Bei allen Varianten Luftrohr und beide Schellen montieren. Vergleiche alle Anschlüsse mit dem Foto und entferne das Werkzeug. Bei losem Sitz nicht starten. Bei Fehlzündungen sofort abstellen und prüfen lassen.": [
+    "On CZEA only, first reconnect the air hose and extra plugs (p. 198). On all versions refit the air pipe and both clamps. Check all connections against the photo and remove tools. Do not start if anything is loose. If the engine misfires, stop it immediately and seek professional help.",
+    "Sur CZEA uniquement, rebranchez d’abord le flexible et les connecteurs supplémentaires (p. 198). Sur toutes les versions, remontez le conduit et les deux colliers. Comparez les raccords à la photo et rangez les outils. Ne démarrez pas si une pièce est desserrée. En cas de ratés, coupez immédiatement le moteur et faites-le contrôler.",
+    "Tylko w CZEA najpierw podłącz przewód powietrza i dodatkowe wtyczki (str. 198). We wszystkich wersjach załóż rurę i obie opaski. Porównaj połączenia ze zdjęciem i usuń narzędzia. W razie luzu nie uruchamiaj silnika. Jeśli zapłon wypada, natychmiast wyłącz silnik i zleć kontrolę.",
+    "Doar la CZEA, reconectează întâi furtunul și mufele suplimentare (pag. 198). La toate versiunile montează conducta și ambele coliere. Compară racordurile cu fotografia și strânge uneltele. Nu porni dacă există piese slăbite. La rateuri oprește imediat motorul și cere o verificare de specialitate."
   ]
 }

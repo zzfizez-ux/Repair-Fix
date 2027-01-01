@@ -339,6 +339,18 @@ for (const brand of core) {
         const tsiAir = rows.filter((g) => g.id === "svc-b8-tsi-air");
         const b8Petrol = /^Passat B8 (3G2|Variant 3G5) · 1\.4 TSI$/.test(profile.label);
         assert.equal(tsiAir.length, b8Petrol ? 1 : 0);
+        const plugs = rows.filter((g) => g.id === "svc-b8-plugs");
+        assert.equal(plugs.length, b8Petrol ? 1 : 0);
+        if (b8Petrol) {
+          const [job] = plugs;
+          assert(job.source.endsWith("#page=196"));
+          assert.match(job.tools, /T10530.*3122 B/);
+          assert.match(job.steps[0], /CZCA.*CZDA.*CZEA/);
+          assert.match(job.steps[3], /Nur bei CZEA/);
+          assert.match(job.steps[5], /Kerze mit 22 Nm/);
+          assert.match(job.steps[6], /Spulenschraube mit 8 Nm/);
+          assert.match(job.steps[7], /Nur bei CZEA/);
+        }
         if (b8Petrol) {
           assert(y >= 2015 && y <= 2017);
           assert.match(tsiAir[0].steps[0], /CZCA.*CZDA.*CZEA/);
@@ -1680,6 +1692,7 @@ assert.deepEqual(counts, {
   "svc-cabin": 40,
   "svc-intake": 13,
   "svc-b8-tsi-air": 2,
+  "svc-b8-plugs": 2,
   "svc-b8-dip": 6,
   "svc-key": 33,
   "svc-front": 36,

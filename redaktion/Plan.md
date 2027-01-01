@@ -29,6 +29,11 @@ Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start
 - **Vergleich** · Bei Opel, Mercedes-Benz und weiteren VW-Modellen variieren Messskala und Wartezeit. Nur die gemeinsamen Schritte zum Abwischen, Einsetzen und Ablesen sowie passende Warnungen und die A/B/C-Legende übernehmen. Für Passat B7, Hybridmodelle und abweichende Messstäbe ist eine eigene Prüfung nötig.
 - **Offen für Diesel** · [VW-Werkstattunterlagen, Spiegel mit Textauszug](https://device.report/m/84e51f8664b37d6989acc96719db1c90df771ab7d54e242d54eee795f52bab98) nennen Passat und Variant sowie DCXA. S. 466–469 behandeln das Luftfiltergehäuse. Die Gehäuseversion pro Fahrzeug bleibt offen. Für den Luftmassenmesser G70 verweist das Inhaltsverzeichnis auf Abschnitt 6.4, S. 491. Vor einer Reparaturanleitung vollständige Abbildungen, Diagnose, Motorzuordnung, Dichtung, Werkzeug, Anzugsvorgaben und Funktionsprüfung absichern. Keine Freigabe aus dem Inhaltsverzeichnis.
 
+### Prüfergebnis vom 1. Januar 2027 · Zündkerzen
+
+- **Wartung mit Teilewechsel** · Passat B8 3G2 und Variant 3G5, 2015–2017, 1.4 TSI ohne Hybrid. [VW Maintenance 11/2020, Abschnitte 4.71.1 und 4.71.2](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=196) mit Werkzeugliste und Abbildungen S. 192–199. Nur bei bestätigtem Motorcode, passender Bauform und freigegebenen Teilen. CZEA hat gegenüber CZCA und CZDA zusätzliche Anschlüsse beim Aus- und Einbau. [NGK-Montagehinweise](https://www.ngkntk.com/products/spark-plugs) ergänzen die Gewindeprüfung. Zwei Zuordnungen, eine Anleitung, keine Motorinstandsetzung.
+- **Keine Übertragung** · Für A3 8VS und 8VA, Golf VI und VII einschließlich Variant, Sharan II, Passat B7, Caddy IV und Scirocco III sind Motorcode, Zugangsweg, Spulenbefestigung und beide Drehmomente je Ausführung separat zu belegen. Vor einem Spulentausch als Reparatur fehlen eine fahrzeugspezifische Fehlerdiagnose und die bestätigte Endprüfung. Eine Fehlzündung allein belegt keinen Spulendefekt.
+
 ## Stand vom 21. Dezember 2026
 
 | Abschnitt | Umgesetzt | Grenze |

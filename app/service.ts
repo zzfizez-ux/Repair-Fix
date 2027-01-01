@@ -488,6 +488,18 @@ function extras(label: string): Guide[] {
             [t.p8Check, t.fit, t.cool, t.p8Lift, t.p8Open, t.p8Torque, t.p8Join, t.endBox],
             "Motor",
           ),
+          guide(
+            label,
+            book(passatMaintenance, 196),
+            "b8-plugs",
+            t.p8Plug,
+            t.p8PlugKit,
+            [
+              t.p8PlugScope, t.p8PlugOff, t.cool, t.p8PlugAccess,
+              t.p8PlugPull, t.p8PlugSeat, t.p8PlugSeal, t.p8PlugEnd,
+            ],
+            "Motor",
+          ),
         );
       if (!wagon && engine.includes("TDI")) intake(sources.m11);
       if (wagon && engine === "2.0 TDI")

@@ -293,6 +293,19 @@ const drawings: Record<string, React.ReactNode> = {
   ),
   "svc-cabin": filterElement,
   "svc-intake": filterElement,
+  "svc-b8-plugs": (
+    <>
+      <path d="M56 18H90V33H103V50H86V91H61V50H43V33H56ZM61 82H86M61 91V105H86V91M48 33V24H34V33" />
+      <path stroke={accent} d="M61 101H86M99 100L120 81" />
+      <path d="M184 20H196V33H201V56H179V33H184ZM179 39H201M179 46H201M174 56H206L210 70H170ZM178 70V105H202V70M190 105V111M178 105V118H190" />
+      {[76,82,88,94,100].map(y => <path key={y} d={`M178 ${y}l24 -4`} />)}
+      <g stroke="none" fill="currentColor" fontSize="16">
+        <text x="9" y="16">8 Nm</text>
+        <text x="235" y="68">22 Nm</text>
+      </g>
+      <path stroke={accent} d="M28 20L40 28M228 63H212" />
+    </>
+  ),
   "svc-b8-tsi-air": (
     <>
       <path d="M58 34V15H214V34ZM58 81V99H214V81ZM214 83H251V95H214M78 127V109M72 127H84M194 127V109M188 127H200" />
