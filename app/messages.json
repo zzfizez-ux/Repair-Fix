@@ -7690,5 +7690,47 @@
     "Notez le nombre de jours ou de miles et le type d’entretien affiché. Ne réinitialisez rien. Sans message, vérifiez le plan d’entretien. L’absence de rappel ne confirme pas que la révision a été faite.",
     "Zapisz liczbę dni lub mil oraz rodzaj przeglądu. Niczego nie zeruj. Jeśli nie ma komunikatu, sprawdź harmonogram. Brak przypomnienia nie potwierdza wykonania przeglądu.",
     "Notează zilele sau milele afișate și tipul reviziei. Nu reseta nimic. Dacă lipsește mesajul, verifică planul de întreținere. Absența mesajului nu confirmă efectuarea reviziei."
+  ],
+  "Sauberes weiches Tuch · lösemittelfreier Reiniger für die jeweilige Oberfläche": [
+    "Clean soft cloth · solvent-free cleaner suitable for the surface",
+    "Chiffon doux et propre · nettoyant sans solvant adapté à la surface",
+    "Czysta miękka ściereczka · środek bez rozpuszczalników odpowiedni do danej powierzchni",
+    "Lavetă moale și curată · soluție fără solvenți adecvată suprafeței"
+  ],
+  "Gib etwas passenden lösemittelfreien Reiniger auf das weiche Tuch. Nicht kratzen und keinen Hochdruckstrahl verwenden.": [
+    "Apply a little suitable solvent-free cleaner to the soft cloth. Do not scrape or use a pressure jet.",
+    "Appliquez un peu de nettoyant adapté sans solvant sur le chiffon doux. Ne grattez pas et évitez tout jet haute pression.",
+    "Nanieś na miękką ściereczkę niewielką ilość odpowiedniego środka bez rozpuszczalników. Nie skrob ani nie używaj strumienia pod wysokim ciśnieniem.",
+    "Aplică pe laveta moale puțină soluție adecvată fără solvenți. Nu răzui și nu folosi jet de înaltă presiune."
+  ],
+  "Nur für eine frei zugängliche Linse am Heck. Öffne keine Abdeckung. Bei Eis oder festsitzendem Schmutz hier stoppen.": [
+    "Only for an exposed rear lens. Do not open any covers. Stop if there is ice or stubborn dirt.",
+    "Uniquement pour une lentille accessible à l’arrière. N’ouvrez aucun cache. Arrêtez en cas de glace ou de saletés incrustées.",
+    "Tylko do odsłoniętego obiektywu z tyłu. Nie otwieraj osłon. Przerwij, jeśli widzisz lód lub zaschnięty brud.",
+    "Doar pentru lentila accesibilă din spate. Nu deschide capace. Oprește-te dacă există gheață sau murdărie persistentă."
+  ],
+  "Trockenes weiches Tuch · handelsüblicher Glasreiniger auf Alkoholbasis": [
+    "Dry soft cloth · standard alcohol-based glass cleaner",
+    "Chiffon doux et sec · nettoyant pour vitres courant à base d’alcool",
+    "Sucha miękka ściereczka · zwykły płyn do szyb na bazie alkoholu",
+    "Lavetă moale și uscată · soluție obișnuită pentru geamuri pe bază de alcool"
+  ],
+  "Nur bei dieser Fox-Ausgabe die Linse mit etwas Glasreiniger auf Alkoholbasis befeuchten. Mit dem trockenen Tuch vorsichtig abwischen. Die Kamera nicht verstellen.": [
+    "Only for this Fox edition, moisten the lens with a little alcohol-based glass cleaner. Wipe gently with the dry cloth. Do not adjust the camera.",
+    "Uniquement pour cette édition de la Fox, humidifiez la lentille avec un peu de nettoyant pour vitres à base d’alcool. Essuyez doucement avec le chiffon sec. Ne déplacez pas la caméra.",
+    "Tylko w tej wersji Foxa zwilż obiektyw odrobiną płynu do szyb na bazie alkoholu. Delikatnie wytrzyj suchą ściereczką. Nie zmieniaj ustawienia kamery.",
+    "Doar pentru această ediție Fox, umezește lentila cu puțină soluție pentru geamuri pe bază de alcool. Șterge ușor cu laveta uscată. Nu modifica poziția camerei."
+  ],
+  "Sichere das Auto gegen Wegrollen. Schalte Antrieb und Zündung aus. Prüfe im Bordbuch, wo die Ultraschallsensoren der Einparkhilfe sitzen. Nur eindeutig erkennbare, frei zugängliche Sensorflächen reinigen. Bei Radar oder unklarer Zuordnung stoppen.": [
+    "Secure the car against rolling. Switch off the drive system and ignition. Locate the ultrasonic parking sensors in the handbook. Clean only clearly identified, exposed sensor surfaces. Stop for radar or if unsure.",
+    "Immobilisez le véhicule. Coupez la motorisation et le contact. Repérez les capteurs à ultrasons de stationnement dans la notice. Nettoyez uniquement les surfaces accessibles et identifiées. Arrêtez en présence d’un radar ou en cas de doute.",
+    "Zabezpiecz auto przed stoczeniem. Wyłącz napęd i zapłon. Znajdź w instrukcji ultradźwiękowe czujniki parkowania. Czyść tylko dostępne i rozpoznane powierzchnie czujników. W przypadku radaru lub wątpliwości przerwij.",
+    "Asigură mașina împotriva deplasării. Oprește propulsia și contactul. Identifică în manual senzorii de parcare cu ultrasunete. Curăță doar suprafețele accesibile și identificate clar. Oprește-te dacă este un radar sau ai dubii."
+  ],
+  "Wische jede Sensorfläche außen ohne Druck ab. Nichts ausbauen oder verschieben. Bleibt die Störung bestehen, lass die Einparkhilfe prüfen. Kontrolliere beim Rangieren die Umgebung selbst.": [
+    "Gently wipe the outside of each sensor without pressing. Do not remove or move parts. If the fault persists, have the parking aid checked. Check your surroundings yourself when manoeuvring.",
+    "Essuyez chaque capteur à l’extérieur sans appuyer. Ne démontez et ne déplacez rien. Si le défaut persiste, faites contrôler l’aide au stationnement. Vérifiez vous-même les alentours en manœuvrant.",
+    "Przetrzyj każdy czujnik z zewnątrz bez nacisku. Niczego nie demontuj ani nie przesuwaj. Jeśli usterka się utrzymuje, zleć kontrolę układu. Podczas manewrów samodzielnie sprawdzaj otoczenie.",
+    "Șterge fiecare senzor la exterior fără să apeși. Nu demonta și nu deplasa nimic. Dacă problema persistă, cere verificarea sistemului de parcare. Verifică personal împrejurimile în timpul manevrelor."
   ]
 }

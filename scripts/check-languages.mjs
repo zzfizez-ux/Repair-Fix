@@ -240,6 +240,7 @@ for (const brand of core) {
                         "svc-vw-wash",
                         "svc-vw-window",
                         "svc-vw-clean-front",
+                        "svc-vw-camera",
                       ]
                     : []),
                   ...(brand === "Smart" && model === "fortwo"
@@ -916,20 +917,25 @@ for (const [model, year, issue, pages] of [
     "Virtus",
     "2024",
     "24B.5B1.VIR.66",
-    [220, 69, 224, 239, 222, 243, 237, 82, 220, 279],
+    [220, 69, 224, 239, 222, 243, 237, 82, 220, 279, 279, 279],
   ],
   [
     "Nivus",
     "2024",
     "24C.5B1.NIV.66",
-    [215, 216, 67, 222, 237, 220, 241, 235, 80, 216, 275],
+    [215, 216, 67, 222, 237, 220, 241, 235, 80, 216, 275, 275, 275],
   ],
-  ["Taos", "2024", "2GK012766AB", [218, 56, 223, 239, 243, 236, 68, 217, 283]],
+  [
+    "Taos",
+    "2024",
+    "2GK012766AB",
+    [218, 56, 223, 239, 243, 236, 68, 217, 283, 283, 283],
+  ],
   [
     "Tera",
     "2026",
     "26A.5B1.TER.66",
-    [176, 177, 64, 183, 196, 179, 200, 194, 76, 177, 232],
+    [176, 177, 64, 183, 196, 179, 200, 194, 76, 177, 232, 232, 232],
   ],
 ]) {
   const [p] = profilesFor({ brand: "Volkswagen", model, year, engine: issue });
@@ -959,7 +965,43 @@ const vwPlates = new Map([
   ["Virtus 2024", 222],
   ["Tera 2026", 179],
 ]);
+const opticsPages = new Map(
+  Object.entries({
+    "T-Cross 2020": 236,
+    "T-Cross 2021": 248,
+    "T-Cross 2023": 311,
+    "Amarok 2025": 249,
+    "Amarok 2026": 253,
+    "Fox 2018": 136,
+    "Fox 2020": 117,
+    "Jetta 2023": 280,
+    "Jetta 2024": 291,
+    "Nivus 2024": 275,
+    "Taos 2024": 283,
+    "Tera 2026": 232,
+    "Virtus 2024": 279,
+  }),
+);
 for (const p of brazil) {
+  const opticsPage = opticsPages.get(p.model + " " + p.from);
+  const cam = p.guides.find((g) => g.id === "svc-vw-camera");
+  const park = p.guides.find((g) => g.id === "svc-sensors");
+  const fox = p.model === "Fox";
+  assert.equal(Boolean(cam), Boolean(opticsPage), p.label);
+  assert.equal(Boolean(park), Boolean(opticsPage) && !fox, p.label);
+  if (cam) {
+    assert(cam.source.endsWith("#page=" + opticsPage));
+    assert.match(cam.tools, fox ? /Alkoholbasis/ : /lösemittelfreier/);
+    assert.equal(cam.steps.join(" ").includes("Alkoholbasis"), fox);
+    assert.match(cam.steps.join(" "), /frei zugängliche Linse/);
+  }
+  if (park) {
+    assert.equal(park.source, cam.source);
+    assert.match(
+      park.steps.join(" "),
+      /Ultraschallsensoren.*Radar.*lösemittelfreien/,
+    );
+  }
   const lamps = p.guides.filter((g) => g.id === "svc-lamp");
   const target = vwPlates.get(p.model + " " + p.from);
   assert.equal(lamps.length, target ? 1 : 0);
@@ -1512,7 +1554,7 @@ assert.deepEqual(expansion, {
   BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 262,
-  Volkswagen: 244,
+  Volkswagen: 268,
 });
 for (const [brand, model, year, engine] of [
   ["Volkswagen", "Polo", "2012", "Polo VI"],

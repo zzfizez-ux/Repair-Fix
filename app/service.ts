@@ -1358,6 +1358,7 @@ function editionProfiles() {
     plate,
     coolant,
     washer,
+    optics,
     cowl,
     cleanFront,
     windowReset,
@@ -1546,6 +1547,39 @@ function editionProfiles() {
               "Pflege",
             ),
           );
+        }
+        if (optics) {
+          const source = page(book, optics.page);
+          const fox = optics.method === "foxLens";
+          list.push(
+            guide(
+              v,
+              source,
+              "vw-camera",
+              t.opCamera,
+              fox ? t.brFoxTools : t.brOptTools,
+              [
+                t.opCamSafe,
+                t.brLensAccess,
+                t.opCamReach,
+                ...(fox ? [t.brFoxLens] : [t.brOptPrep, t.opCamWipe]),
+                t.opCamCheck,
+              ],
+              "Pflege",
+            ),
+          );
+          if (!fox)
+            list.push(
+              guide(
+                v,
+                source,
+                "sensors",
+                t.sensorTitle,
+                t.brOptTools,
+                [t.brParkFind, t.brOptPrep, t.brParkWipe],
+                "Pflege",
+              ),
+            );
         }
         if (cowl)
           list.push(

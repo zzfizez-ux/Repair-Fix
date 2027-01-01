@@ -6,6 +6,8 @@ export type OilReading = {
   wait: "several" | "five";
 };
 type VWBook = {
+  // Only the solvent-free care sections cover both parking sensors and camera.
+  optics?: { page: number; method: "solventFree" | "foxLens" };
   cleanFront?: {
     page: number;
     method: "downSponge" | "singleSponge" | "downCloth" | "aeroCloth";
@@ -40,6 +42,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "23A.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/my23/_T-Cross_BR_23A.5B1.TCR_66_Print.pdf",
+    optics: { page: 311, method: "solventFree" },
     cleanFront: { page: 249, method: "downSponge" },
     cowl: 311,
     windowReset: { page: 84, hold: "several" },
@@ -56,6 +59,7 @@ export const vwBrasil: VWBook[] = [
     year: 2021,
     issue: "21C.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY%202021_21C.5B1.TCR.66.pdf",
+    optics: { page: 248, method: "solventFree" },
     cleanFront: { page: 185, method: "downSponge" },
     cowl: 248,
     windowReset: { page: 80, hold: "several" },
@@ -72,6 +76,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20C.5B1.TCR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-t-cross/T-Cross_MY20_20C.5B1.TCR.66_Manual%20de%20instru%C3%A7%C3%B5es_v2.pdf",
+    optics: { page: 236, method: "solventFree" },
     cleanFront: { page: 174, method: "downSponge" },
     cowl: 236,
     windowReset: { page: 79, hold: "several" },
@@ -88,6 +93,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.AMK.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/my26/Manual%20de%20instru%C3%A7%C3%B5es_Amarok_MY26_Brasil.pdf",
+    optics: { page: 253, method: "solventFree" },
     cleanFront: { page: 188, method: "downSponge" },
     cowl: 254,
     windowReset: { page: 76, hold: "several" },
@@ -103,6 +109,7 @@ export const vwBrasil: VWBook[] = [
     year: 2025,
     issue: "06/2024",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-amarok/MY25/Manual_de_instrucoes_Amarok_MY25.pdf",
+    optics: { page: 249, method: "solventFree" },
     cleanFront: { page: 183, method: "downSponge" },
     cowl: 250,
     windowReset: { page: 76, hold: "several" },
@@ -118,6 +125,7 @@ export const vwBrasil: VWBook[] = [
     year: 2020,
     issue: "20B.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/MY%202020_20B.5B1.FOX.66.pdf",
+    optics: { page: 117, method: "foxLens" },
     cleanFront: { page: 164, method: "downCloth" },
     cowl: 154,
     windowReset: { page: 68, hold: "atLeastOne" },
@@ -134,6 +142,7 @@ export const vwBrasil: VWBook[] = [
     year: 2018,
     issue: "181.5B1.FOX.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-fox/my-2018_181-5b1-fox-66.pdf",
+    optics: { page: 136, method: "foxLens" },
     cleanFront: { page: 181, method: "downCloth" },
     cowl: 172,
     windowReset: { page: 73, hold: "atLeastOne" },
@@ -195,6 +204,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "GLI · 17A012766AM",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my24/Manual_de_instrucoes_Jetta_MY24.pdf",
+    optics: { page: 291, method: "solventFree" },
     cleanFront: { page: 225, method: "singleSponge" },
     cowl: 291,
     windowReset: { page: 78, hold: "several" },
@@ -208,6 +218,7 @@ export const vwBrasil: VWBook[] = [
     year: 2023,
     issue: "GLI · 17A012766AK",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta-gli/my23/Manual_de_Instrucoeses_Jetta_MY_23.pdf",
+    optics: { page: 280, method: "solventFree" },
     cleanFront: { page: 217, method: "singleSponge" },
     cowl: 279,
     windowReset: { page: 78, hold: "several" },
@@ -277,6 +288,7 @@ export const vwBrasil: VWBook[] = [
     year: 2026,
     issue: "26A.5B1.TER.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-tera/Manual_de_instrucoes_Tera_26A.5B1.TER.66.pdf",
+    optics: { page: 232, method: "solventFree" },
     cleanFront: { page: 177, method: "downSponge" },
     cowl: 232,
     windowReset: { page: 76, hold: "several" },
@@ -294,6 +306,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "2GK012766AB",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-taos/my24/Manual_de_instrucoes_TAOS_MY_24.pdf",
+    optics: { page: 283, method: "solventFree" },
     cleanFront: { page: 217, method: "singleSponge" },
     cowl: 283,
     windowReset: { page: 68, hold: "several" },
@@ -310,6 +323,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24C.5B1.NIV.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-nivus/my24/24C_5B1_NIV_66_manual_de_instrucoes_nivus.pdf",
+    optics: { page: 275, method: "solventFree" },
     cleanFront: { page: 216, method: "downSponge" },
     cowl: 275,
     windowReset: { page: 80, hold: "several" },
@@ -327,6 +341,7 @@ export const vwBrasil: VWBook[] = [
     year: 2024,
     issue: "24B.5B1.VIR.66",
     book: "https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf",
+    optics: { page: 279, method: "solventFree" },
     cleanFront: { page: 220, method: "downSponge" },
     cowl: 279,
     windowReset: { page: 82, hold: "several" },

@@ -634,5 +634,12 @@
   "ft451Due": "Wartungsmeldung ablesen und verstehen",
   "ft451Gas": "Lies die Meldung nur im Stand nach einem regulären Motorstart im Freien ab. Die Erinnerung erscheint vor dem fälligen Service kurz anstelle des Gesamtkilometerstands.",
   "ft451EV": "Lies die Meldung „Main Service“ nur im Stand ab. „mi“ bezeichnet die verbleibenden Meilen, „Days“ die Tage. Ein Minuszeichen bedeutet, dass der Termin überschritten ist.",
-  "ft451Note": "Notiere die angezeigten Tage oder Meilen samt Servicehinweis. Setze nichts zurück. Fehlt die Meldung, prüfe den Wartungsplan. Eine leere Anzeige bestätigt keinen erledigten Service."
+  "ft451Note": "Notiere die angezeigten Tage oder Meilen samt Servicehinweis. Setze nichts zurück. Fehlt die Meldung, prüfe den Wartungsplan. Eine leere Anzeige bestätigt keinen erledigten Service.",
+  "brOptTools": "Sauberes weiches Tuch · lösemittelfreier Reiniger für die jeweilige Oberfläche",
+  "brOptPrep": "Gib etwas passenden lösemittelfreien Reiniger auf das weiche Tuch. Nicht kratzen und keinen Hochdruckstrahl verwenden.",
+  "brLensAccess": "Nur für eine frei zugängliche Linse am Heck. Öffne keine Abdeckung. Bei Eis oder festsitzendem Schmutz hier stoppen.",
+  "brFoxTools": "Trockenes weiches Tuch · handelsüblicher Glasreiniger auf Alkoholbasis",
+  "brFoxLens": "Nur bei dieser Fox-Ausgabe die Linse mit etwas Glasreiniger auf Alkoholbasis befeuchten. Mit dem trockenen Tuch vorsichtig abwischen. Die Kamera nicht verstellen.",
+  "brParkFind": "Sichere das Auto gegen Wegrollen. Schalte Antrieb und Zündung aus. Prüfe im Bordbuch, wo die Ultraschallsensoren der Einparkhilfe sitzen. Nur eindeutig erkennbare, frei zugängliche Sensorflächen reinigen. Bei Radar oder unklarer Zuordnung stoppen.",
+  "brParkWipe": "Wische jede Sensorfläche außen ohne Druck ab. Nichts ausbauen oder verschieben. Bleibt die Störung bestehen, lass die Einparkhilfe prüfen. Kontrolliere beim Rangieren die Umgebung selbst."
 }

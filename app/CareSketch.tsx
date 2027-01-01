@@ -131,6 +131,7 @@ const drawings: Record<string, React.ReactNode> = {
     </>
   ),
   "svc-op-camera": cameraLens,
+  "svc-vw-camera": cameraLens,
   "svc-bm-lens": cameraLens,
   "svc-op-wash": washerSymbol,
   "svc-vw-wash": washerSymbol,
