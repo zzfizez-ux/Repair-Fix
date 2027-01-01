@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2026 Zuordnungen** ergeben **3305 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2032 Zuordnungen** ergeben **3323 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 **760 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter und Filter. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
@@ -18,7 +18,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Elektrik | 667 |
 | Pflege | 270 |
 | Kühlung | 149 |
-| Motor | 134 |
+| Motor | 140 |
 | Innenraum | 127 |
 | Karosserie | 2 |
 
@@ -38,7 +38,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Opel | 22 | 407 | 128 | 407 |
 | Porsche | 2 | 91 | 31 | 92 |
 | Smart | 4 | 74 | 39 | 237 |
-| Volkswagen | 22 | 386 | 148 | 695 |
+| Volkswagen | 22 | 392 | 148 | 713 |
 
 ## Gemeinsame Anleitungen
 
@@ -361,12 +361,12 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Passat | 2011–2013 | Passat B7 362 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Passat | 2011–2013 | Passat B7 362 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI |
 | Passat | 2011–2013 | Passat B7 362 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI |
-| Passat | 2015–2017 | Passat B8 3G2 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
-| Passat | 2015–2017 | Passat B8 3G2 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
-| Passat | 2015–2017 | Passat B8 3G2 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
-| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.4 TSI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
-| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.6 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
-| Passat | 2015–2017 | Passat B8 Variant 3G5 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| Passat | 2015–2017 | Passat B8 3G2 · 1.4 TSI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
+| Passat | 2015–2017 | Passat B8 3G2 · 1.6 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
+| Passat | 2015–2017 | Passat B8 3G2 · 2.0 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
+| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.4 TSI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Motorluftfilter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.6 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| Passat | 2015–2017 | Passat B8 Variant 3G5 · 2.0 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Tiguan | 2018–2019 | Tiguan II AD1 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Touareg | 2008–2009 | Touareg I 7L6 · 3.0 V6 TDI | Innenraumfilter wechseln |
 | Touran | 2008–2009 | Touran I 1T2 · 2.0 TDI | Innenraumfilter wechseln |

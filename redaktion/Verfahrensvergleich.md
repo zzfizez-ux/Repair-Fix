@@ -45,7 +45,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Lufteinlass unter der Frontscheibe freihalten](#arbeit-35) | 2 | 27 | 76 | 2 | 1 |
 | [Motorluftfilter wechseln](#arbeit-36) | 2 | 5 | 10 | 3 | 0 |
 | [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 14 | 3 | 1 |
-| [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 42 | 104 | 9 | 1 |
+| [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 43 | 110 | 12 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
 | [Motorölstand im Bordcomputer prüfen](#arbeit-40) | 1 | 6 | 6 | 1 | 0 |
 | [Nächsten Servicetermin mit ASSYST PLUS ablesen](#arbeit-41) | 1 | 13 | 16 | 1 | 0 |
@@ -2480,6 +2480,27 @@ Werkzeug und Material · Ölmessstab mit zwei Markierungen · fusselfreies Tuch 
 - Opel Vivaro · 2019 · Vivaro B · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Vivaro_B/2014_2019/2019/manual_user/ID-OVIBOLSE1808-de_17_online.pdf#page=179)
 
 **Gruppe 9 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+
+**Gruppe 10 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+
+**Gruppe 11 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
+
+**Gruppe 12 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
 

@@ -680,5 +680,10 @@
   "p8Lift": "Fotografiere die Anschlüsse. Ziehe den Ansaugschlauch oben ab. Löse beide Schellen mit der Zange. Hebe das Gehäuse gemäß Pfeil auf S. 101 von den Kugelzapfen, ziehe beide Luftschläuche ab und lege das Gehäuse sauber ab. Halte Schmutz vom Ansaugweg fern.",
   "p8Open": "Löse die Gehäuseschrauben. Entriegle die empfindlichen Rastnasen einzeln und nimm Oberteil und Filter ab. Prüfe Gehäuse, Luftweg, Luftmassenmesser und Wasserablauf (S. 108). Sauge losen Schmutz nur im Gehäuse ab. Bei Verstopfung, Sensorschmutz oder Schäden nicht weiterarbeiten.",
   "p8Torque": "Zentriere den neuen Einsatz im Oberteil (1). Setze das Unterteil (3) an und raste die Nasen einzeln ein. Ziehe nur die Gehäuseschrauben (4) mit 1,5 Nm an. Prüfe die Gummilager (5) und ersetze beschädigte Lager vor dem Einbau.",
-  "p8Join": "Drücke das Gehäuse mittig auf die Kugelzapfen. Montiere beide Luftleitungen mit Schellen in Originalausführung, dann den oberen Ansaugschlauch mit silikonfreiem Gleitmittel. Ladeluftanschlüsse öl- und fettfrei halten. Mit dem Foto vergleichen. Bei losem Sitz nicht starten."
+  "p8Join": "Drücke das Gehäuse mittig auf die Kugelzapfen. Montiere beide Luftleitungen mit Schellen in Originalausführung, dann den oberen Ansaugschlauch mit silikonfreiem Gleitmittel. Ladeluftanschlüsse öl- und fettfrei halten. Mit dem Foto vergleichen. Bei losem Sitz nicht starten.",
+  "p8Dip14": "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.",
+  "p8Dip16": "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.",
+  "p8Dip20": "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.",
+  "p8Wait": "Parke sicher auf ebener Fläche und sichere das Fahrzeug gegen Wegrollen. Schalte Motor und Zündung aus. Warte mindestens 3 Minuten, damit das Öl zurückfließt. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.",
+  "p8Limit": "Über der oberen Markierung A liegt der Stand zu hoch. Bei C oder außerhalb des Messbereichs nicht weiterfahren. Lass den Ölstand vor dem Start fachgerecht korrigieren."
 }

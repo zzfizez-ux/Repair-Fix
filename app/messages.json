@@ -7966,5 +7966,35 @@
     "Emboîtez le boîtier bien centré sur les rotules. Remontez les deux conduits avec des colliers de type d’origine, puis le flexible supérieur avec du lubrifiant sans silicone. Gardez les raccords de suralimentation exempts d’huile et de graisse. Comparez avec la photo. Si une pièce bouge, ne démarrez pas.",
     "Wciśnij obudowę centralnie na trzpienie kulowe. Zamontuj oba przewody z opaskami typu fabrycznego, a następnie górny przewód dolotowy ze środkiem bez silikonu. Złącza doładowania muszą być wolne od oleju i smaru. Porównaj ze zdjęciem. Przy luzach nie uruchamiaj silnika.",
     "Apasă carcasa centrat pe pivoții sferici. Montează ambele conducte cu coliere de tip original, apoi furtunul de admisie superior cu lubrifiant fără silicon. Nu lăsa ulei sau grăsime pe racordurile de supraalimentare. Compară cu fotografia. Nu porni motorul dacă există joc."
+  ],
+  "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.": [
+    "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Only with a matching engine code and dipstick as shown on page 116. Excludes hybrids. Stop if anything differs.",
+    "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Uniquement avec le code moteur correspondant et la jauge illustrée page 116. Hors hybrides. Arrêtez en cas de différence.",
+    "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Tylko przy zgodnym kodzie silnika i bagnecie jak na stronie 116. Nie dotyczy hybryd. W razie różnic przerwij pracę.",
+    "Passat B8 · 1.4 TSI · CZCA / CZDA / CZEA · Doar cu un cod de motor corespunzător și joja ilustrată la pagina 116. Nu se aplică hibridelor. Oprește-te dacă există diferențe."
+  ],
+  "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.": [
+    "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Only with a matching engine code and dipstick as shown on page 116. Excludes hybrids. Stop if anything differs.",
+    "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Uniquement avec le code moteur correspondant et la jauge illustrée page 116. Hors hybrides. Arrêtez en cas de différence.",
+    "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Tylko przy zgodnym kodzie silnika i bagnecie jak na stronie 116. Nie dotyczy hybryd. W razie różnic przerwij pracę.",
+    "Passat B8 · 1.6 TDI · CLHC / DCXA / DCZA · Doar cu un cod de motor corespunzător și joja ilustrată la pagina 116. Nu se aplică hibridelor. Oprește-te dacă există diferențe."
+  ],
+  "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Nur bei passendem Motorcode und Messstab wie auf Seite 116. Kein Hybrid. Bei Abweichungen stoppen.": [
+    "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Only with a matching engine code and dipstick as shown on page 116. Excludes hybrids. Stop if anything differs.",
+    "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Uniquement avec le code moteur correspondant et la jauge illustrée page 116. Hors hybrides. Arrêtez en cas de différence.",
+    "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Tylko przy zgodnym kodzie silnika i bagnecie jak na stronie 116. Nie dotyczy hybryd. W razie różnic przerwij pracę.",
+    "Passat B8 · 2.0 TDI · CRLB / DDAA / DFCA / DFGA · Doar cu un cod de motor corespunzător și joja ilustrată la pagina 116. Nu se aplică hibridelor. Oprește-te dacă există diferențe."
+  ],
+  "Parke sicher auf ebener Fläche und sichere das Fahrzeug gegen Wegrollen. Schalte Motor und Zündung aus. Warte mindestens 3 Minuten, damit das Öl zurückfließt. Bei Öldruckwarnung den Motor aus lassen und Pannenhilfe rufen.": [
+    "Park on level ground and secure the car against rolling. Switch off the engine and ignition. Wait at least 3 minutes for the oil to drain back. If there is an oil pressure warning, leave the engine off and call roadside assistance.",
+    "Stationnez sur un sol plat et immobilisez le véhicule. Coupez le moteur et le contact. Attendez au moins 3 minutes pour laisser l’huile redescendre. En cas d’alerte de pression d’huile, laissez le moteur arrêté et appelez l’assistance.",
+    "Zaparkuj na równej powierzchni i zabezpiecz auto przed stoczeniem. Wyłącz silnik i zapłon. Poczekaj co najmniej 3 minuty, aż olej spłynie. Jeśli pojawi się ostrzeżenie o ciśnieniu oleju, nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Parchează pe teren drept și asigură mașina împotriva deplasării. Oprește motorul și ia contactul. Așteaptă cel puțin 3 minute pentru scurgerea uleiului în baie. La o avertizare de presiune a uleiului, lasă motorul oprit și cheamă asistența rutieră."
+  ],
+  "Über der oberen Markierung A liegt der Stand zu hoch. Bei C oder außerhalb des Messbereichs nicht weiterfahren. Lass den Ölstand vor dem Start fachgerecht korrigieren.": [
+    "Above the upper mark A the level is too high. At C or outside the measuring range, do not drive. Have the level corrected by a professional before starting.",
+    "Au-dessus du repère supérieur A, le niveau est trop élevé. Au repère C ou hors de la plage de mesure, ne roulez pas. Faites corriger le niveau par un professionnel avant de démarrer.",
+    "Powyżej górnego znaku A poziom jest za wysoki. Przy C lub poza zakresem pomiarowym nie jedź dalej. Przed rozruchem zleć specjaliście skorygowanie poziomu oleju.",
+    "Peste marcajul superior A, nivelul este prea ridicat. La C sau în afara domeniului de măsurare, nu circula. Cere unui specialist să corecteze nivelul înainte de pornire."
   ]
 }

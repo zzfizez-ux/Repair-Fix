@@ -3,6 +3,7 @@ import { bmwEditions } from "./bmwEditions";
 import { vwBrasil } from "./vwBrasil";
 import {
   brazilOil,
+  passatOil,
   mercedesCare,
   smartMat,
   opelBooks,
@@ -304,6 +305,8 @@ const sources = {
   y10: "https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-bmw/",
   a3: "https://motoriefaidate.it/guida-auto/sostituzione-batteria-chiave-audi-a3/",
 };
+const passatMaintenance =
+  "https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf";
 const intakeSteps = [
   t.fit,
   t.cool,
@@ -462,6 +465,12 @@ function extras(label: string): Guide[] {
     case "Passat B8 3G2":
     case "Passat B8 Variant 3G5": {
       const wagon = body.endsWith("3G5");
+      const dipScope = new Map([
+        ["1.4 TSI", t.p8Dip14],
+        ["1.6 TDI", t.p8Dip16],
+        ["2.0 TDI", t.p8Dip20],
+      ]).get(engine);
+      if (dipScope) rows.push(passatOil(label, passatMaintenance, dipScope));
       front(
         book(wagon ? sources.a2 : sources.w1, 2),
         t.position,
@@ -472,7 +481,7 @@ function extras(label: string): Guide[] {
         rows.push(
           guide(
             label,
-            "https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=104",
+            book(passatMaintenance, 104),
             "b8-tsi-air",
             t.air,
             t.p8Tools,

@@ -28,6 +28,18 @@ function attach(variant: string, url: string) {
   });
 }
 
+// VW Maintenance 11/2020, §4.38, printed pp. 116–117. Only the A/B/C dipsticks.
+export function passatOil(label: string, book: string, scope: string) {
+  return attach(label, book)("b8-dip", 120, {
+    ...stick,
+    tools: t.brDipTools,
+    steps: [
+      scope, t.p8Wait, stick.steps[1], stick.steps[2], stick.steps[3],
+      t.brRange, t.p8Limit, t.brEnd,
+    ],
+  });
+}
+
 export function brazilOil(label: string, book: string, oil: OilReading) {
   const ranges = { four: t.brFour, high: t.brHigh, noFill: t.brRange };
   return attach(label, book)("vw-dip", oil.page, {

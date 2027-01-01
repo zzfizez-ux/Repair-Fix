@@ -207,6 +207,20 @@ const drawings: Record<string, React.ReactNode> = {
   "svc-op-range": levelSketch("range"),
   "svc-op-line": levelSketch("line"),
   "svc-op-mini": levelSketch("mini"),
+  "svc-b8-dip": (
+    <>
+      <path d="M92 10V25L86 32V109L92 116V126H106V116L112 109V32L106 25V10M199 10V109L205 126H212L218 109V10" />
+      {[86, 199].map((x, i) => (
+        <g key={x}>
+          <rect x={x} y="39" width={i ? 19 : 26} height="61" fill={accent} fillOpacity=".22" stroke={accent} />
+          <path d={`M${x} 39h-16M${x} 100h-16`} />
+          {["A", "B", "C"].map((char, n) => (
+            <text key={char} x={x-36} y={45+n*30} fill="currentColor" stroke="none" fontSize="18">{char}</text>
+          ))}
+        </g>
+      ))}
+    </>
+  ),
   "svc-vw-dip": (
     <>
       <g transform="rotate(-12 160 68)">

@@ -325,6 +325,17 @@ for (const brand of core) {
           }
         }
         const body = profile.label.split(" · ")[0];
+        const b8Dip = rows.filter((g) => g.id === "svc-b8-dip");
+        const b8Match = /^Passat B8 (3G2|Variant 3G5) · (1\.4 TSI|1\.6 TDI|2\.0 TDI)$/.exec(profile.label);
+        assert.equal(b8Dip.length, b8Match ? 1 : 0);
+        if (b8Match) {
+          const [job] = b8Dip;
+          assert(y >= 2015 && y <= 2017);
+          assert(job.source.endsWith("#page=120"));
+          assert(job.steps[0].includes(b8Match[2]));
+          assert.match(job.steps[1], /mindestens 3 Minuten/);
+          assert.match(job.steps[5], /A = .*B = .*C = /);
+        }
         const tsiAir = rows.filter((g) => g.id === "svc-b8-tsi-air");
         const b8Petrol = /^Passat B8 (3G2|Variant 3G5) · 1\.4 TSI$/.test(profile.label);
         assert.equal(tsiAir.length, b8Petrol ? 1 : 0);
@@ -1669,6 +1680,7 @@ assert.deepEqual(counts, {
   "svc-cabin": 40,
   "svc-intake": 13,
   "svc-b8-tsi-air": 2,
+  "svc-b8-dip": 6,
   "svc-key": 33,
   "svc-front": 36,
   "svc-lamp": 7,
