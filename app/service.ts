@@ -2886,9 +2886,11 @@ function a3SportbackFront(label: string, year: number) {
   };
   if (!sources[year]) return [];
   const [url, position] = sources[year];
-  return [guide(label, url, "front", t.front, t.a3BladeTools, [
+  const front = guide(label, url, "front", t.front, t.a3BladeTools, [
     t.a3BladeScope, t.park, position, t.auClSafe, t.hold, t.a3BladeLock, t.finishArm,
-  ])];
+  ]);
+  if (year === 2015) front.comparisonYear = 2014;
+  return [front];
 }
 
 export function profilesFor(v: Car) {

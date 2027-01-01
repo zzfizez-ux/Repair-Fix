@@ -90,7 +90,9 @@ for (const brand of [
                 y +
                 ") " +
                 p.guides
-                  .map((g) => "[" + g.title + "](" + g.source + ")")
+                  .map((g) => "[" + g.title +
+                    (g.comparisonYear ? " · Vergleich " + g.comparisonYear : "") +
+                    "](" + g.source + ")")
                   .join(" · "),
             );
           }
@@ -276,7 +278,7 @@ for (const brand of makes) {
             year,
             p.label,
             p.fuel || "",
-            p.kind,
+            yearly.comparisonYear ? p.kind + " · Vergleichsausgabe " + yearly.comparisonYear : p.kind,
             g.category,
             g.title,
             g.tools,
@@ -424,7 +426,10 @@ for (const title of [...work.keys()].sort(byName)) {
       assert(g.source && g.steps?.length);
       const evidence = row.differingYears.length
         ? "Ablauf nach Baujahr · " + row.differingYears
-            .map(({ year, guide }) => `[${year}](${guide.source})`)
+            .map(({ year, guide }) => {
+              const label = guide.comparisonYear ? year + " · Vergleich " + guide.comparisonYear : year;
+              return `[${label}](${guide.source})`;
+            })
             .join(" · ")
         : `[Quelle](${g.source})`;
       details.push(`- ${vehicle(row)} · ${years} · ${p.label} · ${evidence}`);

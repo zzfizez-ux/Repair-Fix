@@ -42,6 +42,7 @@ const strings = [
 ];
 export const labels = strings.map((s) => s.split("|"));
 export type Guide = {
+  comparisonYear?: number;
   illustration?: string | null;
   printed_page?: number | null;
   guide_fitments?: Fitment[];

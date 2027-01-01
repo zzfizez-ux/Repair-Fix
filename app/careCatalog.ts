@@ -3,7 +3,7 @@ export { profilesFor };
 import care from "./care.json";
 import type { Guide } from "./data";
 export const handbooks: Record<string, string> = {
-  Audi: "https://ownersmanual.audi.com/home/de_DE?origin=AudiDE&vin=",
+  Audi: "https://ownersmanual.audi.com/home/",
   BMW: "https://baonline.bmw.com/?brand=bmw&locale=de-DE",
   "Mercedes-Benz":
     "https://www.mercedes-benz.de/passengercars/services/manuals.html",

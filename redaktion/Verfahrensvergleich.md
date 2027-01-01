@@ -932,8 +932,8 @@ Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 Werkzeug und Material · Frontwischerpaar für A3 Sportback 8VA · dickes Handtuch
 
-- Audi A3 · 2014–2016 · A3 Sportback 8VA · 1.4 TFSI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
-- Audi A3 · 2014–2016 · A3 Sportback 8VA · 2.0 TDI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
+- Audi A3 · 2014–2016 · A3 Sportback 8VA · 1.4 TFSI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015 · Vergleich 2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
+- Audi A3 · 2014–2016 · A3 Sportback 8VA · 2.0 TDI · Ablauf nach Baujahr · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015 · Vergleich 2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
 
 **Gruppe 17 · Marken: 1 · Zuordnungen: 2**
 
@@ -974,7 +974,7 @@ Werkzeug und Material · Passende Frontwischer · dickes Handtuch
 
 Werkzeug und Material · Frontwischerpaar für A3 Sportback 8VA · dickes Handtuch
 
-- Audi A3 · 2013–2016 · A3 Sportback 8VA · 1.6 TDI · Ablauf nach Baujahr · [2013](https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm) · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
+- Audi A3 · 2013–2016 · A3 Sportback 8VA · 1.6 TDI · Ablauf nach Baujahr · [2013](https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm) · [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2015 · Vergleich 2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) · [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm)
 
 **Gruppe 23 · Marken: 1 · Zuordnungen: 1**
 

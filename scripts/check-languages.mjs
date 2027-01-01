@@ -37,6 +37,7 @@ const {
   ManualReader,
   Admin,
 } = module.exports;
+assert.equal(module.exports.handbooks.Audi, "https://ownersmanual.audi.com/home/");
 const { createElement: h } = require("react"),
   { renderToStaticMarkup: render } = require("react-dom/server");
 const read = (file) =>
@@ -340,6 +341,7 @@ for (const brand of core) {
           const front = rows.find((g) => g.id === "svc-front");
           assert(front && y >= 2013 && y <= 2016);
           assert(front.tools.includes("8VA"));
+          assert.equal(front.comparisonYear, y === 2015 ? 2014 : undefined);
           assert(front.source.includes(String(y === 2015 ? 2014 : y)));
           assert.match(front.steps[2], y === 2016 ? /mindestens 2 Sekunden/ :
             y === 2015 ? /nur zum Vergleich/ : /kurz in Stellung 4/);

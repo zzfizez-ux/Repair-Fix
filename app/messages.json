@@ -8086,5 +8086,29 @@
     "Maintenez aussi le balai. Appuyez sur le bouton de verrouillage et retirez le balai dans le sens de la flèche de la notice. Insérez le balai neuf adapté jusqu’au déclic.",
     "Przytrzymaj również pióro. Naciśnij przycisk blokady i wysuń pióro zgodnie ze strzałką na ilustracji w instrukcji. Wsuń odpowiednie nowe pióro do słyszalnego kliknięcia.",
     "Ține și lamela. Apasă butonul de blocare și scoate lamela în direcția săgeții din manual. Introdu lamela nouă potrivită până auzi un clic."
+  ],
+  "Audi-Bordbuch nach Modell oder FIN suchen ↗": [
+    "Find the Audi manual by model or VIN ↗",
+    "Rechercher la notice Audi par modèle ou VIN ↗",
+    "Znajdź instrukcję Audi według modelu lub VIN ↗",
+    "Caută manualul Audi după model sau VIN ↗"
+  ],
+  "Bordbuch für dieses Modelljahr prüfen": [
+    "Check the manual for this model year",
+    "Vérifiez la notice de ce millésime",
+    "Sprawdź instrukcję dla tego roku modelowego",
+    "Verifică manualul pentru acest an de model"
+  ],
+  "Die Vergleichsausgabe zeigt nur die Befestigung. Prüfe die Servicestellung im Bordbuch deines Fahrzeugs, bevor du die Wischer anhebst.": [
+    "Use the comparison edition only to check the fitting. Before lifting the wipers, check the service position in your vehicle’s manual.",
+    "Utilisez la notice de comparaison uniquement pour vérifier la fixation. Avant de relever les essuie-glaces, vérifiez la position de maintenance dans la notice de votre véhicule.",
+    "Wydanie porównawcze służy wyłącznie do sprawdzenia mocowania. Przed podniesieniem wycieraczek sprawdź pozycję serwisową w instrukcji swojego pojazdu.",
+    "Folosește ediția de referință doar pentru a verifica prinderea. Înainte de a ridica ștergătoarele, verifică poziția de service în manualul mașinii tale."
+  ],
+  "Vergleichsausgabe": [
+    "Comparison edition",
+    "Notice de comparaison",
+    "Wydanie porównawcze",
+    "Ediție de referință"
   ]
 }

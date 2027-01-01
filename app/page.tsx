@@ -99,6 +99,13 @@ export default function Home() {
       !/^https:\/\/(public-servicebox.opel.com|static.oneweb.mercedes-benz.com|cdn.manual.smart.com)\//.test(
         guide.source,
       ));
+  const audiManual = v.brand === "Audi" && Number(v.year) >= 2008 &&
+    guide.id.startsWith("svc-") && guide.variant ? (
+      <a className="manualHome" href={handbooks.Audi} target="_blank" rel="noreferrer">
+        <BookOpen size={16} aria-hidden="true" />
+        {tr("Audi-Bordbuch nach Modell oder FIN suchen ↗")}
+      </a>
+    ) : null;
   const [resending, Resending] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const illustratedGuide =
@@ -1084,7 +1091,13 @@ export default function Home() {
                           )}
                         </p>
                       )}
-                    {comparison && (
+                    {guide.comparisonYear ? (
+                      <div className="sourcepage">
+                        <strong>{tr("Bordbuch für dieses Modelljahr prüfen")} · {v.year}</strong>
+                        <p>{tr("Die Vergleichsausgabe zeigt nur die Befestigung. Prüfe die Servicestellung im Bordbuch deines Fahrzeugs, bevor du die Wischer anhebst.")}</p>
+                        {audiManual}
+                      </div>
+                    ) : comparison && (
                       <p className="sourcepage">
                         {tr(
                           "Vergleichsanleitung. Prüfe vor dem Start die Bilder der Quelle und die Ausführung am Fahrzeug. Bei Abweichungen stoppen.",
@@ -1093,7 +1106,9 @@ export default function Home() {
                     )}
                     {guide.source.startsWith("https://") ? (
                       <a target="_blank" rel="noreferrer" href={guide.source}>
-                        {comparison
+                        {guide.comparisonYear
+                          ? tr("Vergleichsausgabe") + " " + guide.comparisonYear + " ↗"
+                          : comparison
                           ? autodoc
                             ? "AUTODOC ↗"
                             : tr("Quelle öffnen ↗")
@@ -1104,6 +1119,7 @@ export default function Home() {
                     ) : (
                       <small>{guide.source}</small>
                     )}
+                    {!guide.comparisonYear && audiManual}
                     <h3>{t[3]}</h3>
                     <p>{guide.tools}</p>
                     <ol>
@@ -1155,6 +1171,15 @@ export default function Home() {
                 {step + 1} / {guide.steps.length}
                 <CareSketch id={guide.id} />
                 {step === 0 && note && <p>{tr(note.label)}</p>}
+                {guide.comparisonYear && (
+                  <div className="sourcepage">
+                    {tr("Bordbuch für dieses Modelljahr prüfen")} · {v.year}
+                    {audiManual}
+                    <a href={guide.source} target="_blank" rel="noreferrer">
+                      {tr("Vergleichsausgabe")} {guide.comparisonYear} ↗
+                    </a>
+                  </div>
+                )}
                 <h2>
                   {level
                     ? guide.steps[step]?.split(". ")[0]

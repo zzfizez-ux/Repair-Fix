@@ -40,6 +40,12 @@ Jede Änderung folgt dem Ablauf **Planen → Machen → Prüfen**. Vor dem Start
 - **Unterschiede** · Audi beschreibt für [2013](https://www.instruccionesaudi.com/A3/manual-a3-2013/de_DE/boardbook/de_DE/onboard/o_m00130.htm) und [2014](https://www.manualesaudi.com/AudiA3/AudiA3-2014/de_DE/onboard/o_m00212.htm) kurzes Antippen, für [2016](https://www.manualesaudi.com/AudiA3/AudiA3-2016/de_DE/ba/page_00142.htm) mindestens zwei Sekunden. Für 2015 fehlt die eigene Ausgabe. Der Link auf 2014 dient nur dem Abgleich der Befestigung. Servicestellung nach fahrzeugeigenem Bordbuch. Keine Übertragung der Zeiten auf A3 Limousine, A4 oder Golf. Heckwischer bleiben separat.
 - **Zählung** · Drei neue Zuordnungen für Teilewechsel. Das Jahr steuert die Ausgabe und zählt nicht als eigene Reparatur.
 
+### Quellenprüfung vom 2. Januar 2027 · Audi
+
+- Für den **A3 Sportback 8VA von 2015** bleibt die Dauer der Hebelbetätigung offen. Die unterschiedlichen Angaben in den Ausgaben 2014 und 2016 belegen keinen genauen Umstellungstermin. Limousinen- und China-Ausgaben wurden nicht übertragen.
+- [Audi Deutschland](https://www.audi.de/de/service-zubehoer/bordbuch-bedienungsanleitungen/) nennt ab Modelljahr 2008 die registrierungsfreie [Bordbuchsuche nach Modell oder FIN](https://ownersmanual.audi.com/home/). Der Link übermittelt keine Fahrzeugdaten. Die Ausgabe 2014 dient bei den drei betroffenen Zuordnungen nur zum Befestigungsvergleich. Im eigenen Bordbuch nach „Scheibenwischerblätter vorn wechseln“ suchen und die Servicestellung abgleichen.
+- Die Fahrzeugliste kennzeichnet die Vergleichsausgabe im Feld „Zuordnung“. Katalogzahlen bleiben unverändert.
+
 ## Stand vom 21. Dezember 2026
 
 | Abschnitt | Umgesetzt | Grenze |
