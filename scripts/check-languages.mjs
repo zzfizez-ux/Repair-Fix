@@ -436,6 +436,21 @@ for (const brand of core) {
           "Corsa E · 2017.5": 219,
           "Corsa E · 2019": 179,
         }[specific.variant];
+        const electronic = additions.find(
+          (g) => g.id === "svc-astra-electronic",
+        );
+        assert.equal(Boolean(electronic), series === "Astra K");
+        if (electronic) {
+          assert.equal(electronic.source, url + "#page=25");
+          assert.match(electronic.tools, /CR2032/);
+          assert.match(
+            electronic.steps.join(" "),
+            /Rückseite.*Kindern.*6 mm.*Widerstand.*Polmarkierung/,
+          );
+          const folding = additions.find((g) => g.id === "svc-key");
+          assert.equal(folding.source, url + "#page=24");
+          assert.notEqual(folding.title, electronic.title);
+        }
         const side = additions.find((g) => g.id === "svc-repeater");
         assert.equal(
           side?.source,
@@ -443,7 +458,7 @@ for (const brand of core) {
         );
         assert.equal(
           new Set(additions.map((g) => g.id)).size,
-          repeaterPage ? 17 : 16,
+          (repeaterPage ? 17 : 16) + Number(series === "Astra K"),
         );
         assert(additions.every((g) => g.source.startsWith(url + "#page=")));
         allCare.push(...additions);

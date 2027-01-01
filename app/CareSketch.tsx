@@ -284,6 +284,28 @@ const drawings: Record<string, React.ReactNode> = {
       />
     </>
   ),
+  "svc-astra-electronic": (
+    <>
+      <rect x="28" y="46" width="136" height="62" rx="27" />
+      <path d="M56 58H119Q139 58 139 77T119 96H56Q39 96 39 77T56 58Z" />
+      <rect x="110" y="68" width="16" height="18" rx="4" />
+      <path d="M164 70H236L246 59H275Q289 59 289 77T275 95H246L236 84H164" />
+      <g stroke={accent}>
+        <path d="M145 70H164V84H145Z" strokeDasharray="3 4" />
+        <path d="M145 59V33M164 59V33M145 38H164M197 52H229M208 44L197 52L208 60" />
+        <text
+          x="154"
+          y="25"
+          textAnchor="middle"
+          fill={accent}
+          stroke="none"
+          fontSize="18"
+        >
+          ≈ 6 mm
+        </text>
+      </g>
+    </>
+  ),
   "svc-key": (
     <>
       <rect x="56" y="35" width="112" height="67" rx="21" />

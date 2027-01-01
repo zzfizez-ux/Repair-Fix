@@ -75,6 +75,28 @@ export function opelServices(
       ],
       "Elektrik",
     ),
+    // Astra K: printed page 23, distinct from the folding key on page 22.
+    ...(astra
+      ? [
+          guide(
+            name,
+            page(25),
+            "astra-electronic",
+            t.astraKey,
+            t.astraKit,
+            [
+              t.astraMatch,
+              t.child,
+              t.opBlade,
+              t.astraDepth,
+              t.cell,
+              t.astraShut,
+              t.checkCell,
+            ],
+            "Elektrik",
+          ),
+        ]
+      : []),
     guide(
       name,
       page(lamp),

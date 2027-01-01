@@ -294,6 +294,9 @@ const assigned = inventory.reduce((n, p) => n + p.guides.length, 0);
 assert(assigned >= 1000, "Katalog unter 1.000 Zuordnungen");
 const assignments = new Set();
 const categories = new Map();
+// Narrow, reproducible title metric. Exclude removal-only and workshop referrals.
+const changesByBrand = new Map();
+let changes = 0;
 for (const profile of inventory) {
   for (const guide of profile.guides) {
     const key = JSON.stringify([
@@ -304,6 +307,13 @@ for (const profile of inventory) {
     ]);
     assert(!assignments.has(key), "Doppelte Zuordnung ohne Baujahr: " + key);
     assignments.add(key);
+    if (/\bwechseln\b/i.test(guide.title)) {
+      changes++;
+      changesByBrand.set(
+        profile.brand,
+        (changesByBrand.get(profile.brand) ?? 0) + 1,
+      );
+    }
     categories.set(guide.category, (categories.get(guide.category) ?? 0) + 1);
   }
 }
@@ -327,6 +337,10 @@ const overview = [
     unique.size +
     " Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.",
   "",
+  "**" +
+    changes +
+    " Zuordnungen zum Teilewechsel** enthalten das Wort „wechseln“ im deutschen Titel. Diese Teilmenge umfasst auch Wartungsteile. Andere Reparaturarten und reine Werkstattverweise werden hier nicht gezählt.",
+  "",
   "### Zuordnungen nach Bereich",
   "",
   "Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Gesamtzahl umfasst auch Pflege, Wartung und Prüfungen.",
@@ -349,8 +363,8 @@ const overview = [
   "",
   "## Zuordnungen nach Marke",
   "",
-  "| Marke | Modelle mit Einträgen | Zuordnungen | Einzelne Jahreszeilen |",
-  "| --- | ---: | ---: | ---: |",
+  "| Marke | Modelle mit Einträgen | Zuordnungen | Davon Teilewechsel | Einzelne Jahreszeilen |",
+  "| --- | ---: | ---: | ---: | ---: |",
   ...makes.flatMap((brand) => {
     const items = inventory.filter((p) => p.brand === brand);
     return items.length
@@ -361,6 +375,8 @@ const overview = [
             new Set(items.map((p) => p.model)).size +
             " | " +
             items.reduce((n, p) => n + p.guides.length, 0) +
+            " | " +
+            (changesByBrand.get(brand) ?? 0) +
             " | " +
             items.reduce(
               (n, p) => n + p.guides.length * (1 + p.to - p.from),

@@ -7792,5 +7792,35 @@
     "Nettoyez uniquement les surfaces peintes des jantes avec un produit à pH neutre et une éponge douce. Respectez le temps indiqué sur l’étiquette. Évitez tout contact du produit avec les freins et les pneus puis rincez soigneusement.",
     "Czyść tylko lakierowane powierzchnie felg miękką gąbką i preparatem o neutralnym pH. Przestrzegaj czasu działania z etykiety. Nie dopuść do kontaktu preparatu z hamulcami ani oponami. Dokładnie spłucz.",
     "Curăță doar suprafețele vopsite ale jantelor cu soluție cu pH neutru și un burete moale. Respectă timpul indicat pe etichetă. Evită contactul soluției cu frânele și anvelopele. Clătește bine."
+  ],
+  "Schlüsselbatterie wechseln · elektronischer Schlüssel": [
+    "Replace the battery in the electronic key",
+    "Remplacer la pile de la clé électronique",
+    "Wymiana baterii w kluczyku elektronicznym",
+    "Înlocuirea bateriei cheii electronice"
+  ],
+  "CR2032 · herausnehmbares Schlüsselblatt": [
+    "CR2032 · removable key blade",
+    "CR2032 · lame de clé amovible",
+    "CR2032 · wyjmowany grot kluczyka",
+    "CR2032 · lama detașabilă a cheii"
+  ],
+  "Nur für den abgebildeten elektronischen Schlüssel des Astra K mit Taste auf der Rückseite. Bei ausklappbarem Bart wähle die Anleitung für den Klappschlüssel.": [
+    "Only for the illustrated Astra K electronic key with a button on the back. For a folding blade, use the folding key guide.",
+    "Uniquement pour la clé électronique de l’Astra K illustrée avec bouton au dos. Pour une lame rabattable, consultez le guide de la clé pliante.",
+    "Tylko do pokazanego kluczyka elektronicznego Astry K z przyciskiem z tyłu. Jeśli grot jest składany, wybierz instrukcję kluczyka składanego.",
+    "Doar pentru cheia electronică Astra K din imagine, cu buton pe spate. Pentru o lamă rabatabilă, alege ghidul cheii pliabile."
+  ],
+  "Stecke das Blatt nicht tiefer ein. Sonst kann das Gehäuse brechen. Bei Widerstand nicht weiterdrehen.": [
+    "Do not insert the blade any further. This can damage the case. Stop turning if you feel resistance.",
+    "N’enfoncez pas la lame davantage, vous risqueriez d’endommager le boîtier. En cas de résistance, arrêtez de tourner.",
+    "Nie wsuwaj grotu głębiej, bo możesz uszkodzić obudowę. Jeśli poczujesz opór, przestań obracać.",
+    "Nu introduce lama mai adânc, deoarece poți deteriora carcasa. Dacă simți rezistență, nu mai roti."
+  ],
+  "Schließe das Gehäuse und schiebe das Schlüsselblatt wieder vollständig ein.": [
+    "Close the case and slide the key blade fully back in.",
+    "Refermez le boîtier et réinsérez complètement la lame.",
+    "Zamknij obudowę i wsuń grot do końca.",
+    "Închide carcasa și introdu complet lama cheii."
   ]
 }

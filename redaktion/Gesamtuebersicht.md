@@ -4,7 +4,9 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2002 Zuordnungen** ergeben **3269 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2006 Zuordnungen** ergeben **3273 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+
+**740 Zuordnungen zum Teilewechsel** enthalten das Wort „wechseln“ im deutschen Titel. Diese Teilmenge umfasst auch Wartungsteile. Andere Reparaturarten und reine Werkstattverweise werden hier nicht gezählt.
 
 ### Zuordnungen nach Bereich
 
@@ -13,7 +15,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Bereich | Zuordnungen |
 | --- | ---: |
 | Wartung | 677 |
-| Elektrik | 645 |
+| Elektrik | 649 |
 | Pflege | 270 |
 | Kühlung | 149 |
 | Motor | 132 |
@@ -28,15 +30,15 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 
 ## Zuordnungen nach Marke
 
-| Marke | Modelle mit Einträgen | Zuordnungen | Einzelne Jahreszeilen |
-| --- | ---: | ---: | ---: |
-| Audi | 16 | 224 | 377 |
-| BMW | 23 | 215 | 406 |
-| Mercedes-Benz | 14 | 611 | 1065 |
-| Opel | 22 | 403 | 403 |
-| Porsche | 2 | 91 | 92 |
-| Smart | 4 | 74 | 237 |
-| Volkswagen | 22 | 384 | 689 |
+| Marke | Modelle mit Einträgen | Zuordnungen | Davon Teilewechsel | Einzelne Jahreszeilen |
+| --- | ---: | ---: | ---: | ---: |
+| Audi | 16 | 224 | 91 | 377 |
+| BMW | 23 | 215 | 104 | 406 |
+| Mercedes-Benz | 14 | 611 | 201 | 1065 |
+| Opel | 22 | 407 | 128 | 407 |
+| Porsche | 2 | 91 | 31 | 92 |
+| Smart | 4 | 74 | 39 | 237 |
+| Volkswagen | 22 | 384 | 146 | 689 |
 
 ## Gemeinsame Anleitungen
 
@@ -260,10 +262,10 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
-| Astra | 2017 | Astra K · 2017.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
-| Astra | 2018 | Astra K · 2018.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
-| Astra | 2019 | Astra K · 2019 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
-| Astra | 2019 | Astra K · 2019.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
+| Astra | 2017 | Astra K · 2017.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Schlüsselbatterie wechseln · elektronischer Schlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
+| Astra | 2018 | Astra K · 2018.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Schlüsselbatterie wechseln · elektronischer Schlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
+| Astra | 2019 | Astra K · 2019 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Schlüsselbatterie wechseln · elektronischer Schlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
+| Astra | 2019 | Astra K · 2019.5 | Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Schlüsselbatterie wechseln · elektronischer Schlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
 | Corsa | 2017 | Corsa E · 2017.5 | Frontwischer wechseln · seitliche Rastnasen · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
 | Corsa | 2019 | Corsa E · 2019 | Frontwischer wechseln · seitliche Rastnasen · Heckwischerblatt wechseln · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Klappschlüssel · Kennzeichenleuchte · Glühlampe wechseln · Sicherung für einen Stromkreis finden · Serviceanzeige · Ölrestlebensdauer ablesen · 12-V-Starthilfepunkte erkennen |
 | Insignia | 2020 | Insignia B · 2020 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Kühlmittelstand prüfen · kalter Motor · Serviceanzeige · Ölrestlebensdauer ablesen · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen |
