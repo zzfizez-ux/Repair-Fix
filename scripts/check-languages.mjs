@@ -1541,12 +1541,18 @@ for (const year of ["2005", "2006", "2008", "2009", "2010"]) {
     const jobs = p.guides.filter((g) => g.steps[0].includes("01 40 0 159 215"));
     assert.deepEqual(
       jobs.map((g) => g.source.split("#page=")[1]),
-      early ? ["191", "55"] : [],
+      early ? ["191", "55", "191"] : [],
     );
     if (early) {
       assert.match(jobs[0].tools, /WY5W-ST/);
       assert.match(jobs[0].steps.join(" "), /Vorderkante zum Fahrzeugheck/);
       assert.match(jobs[1].steps.join(" "), /6 Liter.*Position 3/);
+      assert.equal(jobs[2].id, "svc-e90-reverse");
+      assert.match(jobs[2].tools, /P21W/);
+      assert.match(
+        jobs[2].steps.join(" "),
+        /Position 4.*Position 6.*H21W.*hörbar/,
+      );
     }
   }
 }
@@ -1577,7 +1583,7 @@ for (const year of ["2008", "2009", "2013"]) {
     assert.match(jobs[2].steps.join(" "), /Kühlerfrostschutz.*Abb. 260/);
   }
 }
-assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 45, BMW: 32 });
+assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 45, BMW: 36 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,

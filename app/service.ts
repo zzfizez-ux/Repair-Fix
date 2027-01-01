@@ -1965,6 +1965,22 @@ function earlyE90(v: string) {
       t.bmWashPour,
       t.bmWashEnd,
     ]),
+    guide(
+      v,
+      sources.bmw + "#page=191",
+      "e90-reverse",
+      t.e90Reverse,
+      t.e90ReverseKit,
+      [
+        t.e90Book,
+        t.plateSafe,
+        t.e90ReverseFind,
+        t.e90ReverseOpen,
+        t.e90ReverseSwap,
+        t.e90ReverseEnd,
+      ],
+      "Elektrik",
+    ),
   ];
 }
 // Audi A4 English 09/2007, PDF pp. 325–329. Wiper menu on p. 69, cleaning on p. 70.

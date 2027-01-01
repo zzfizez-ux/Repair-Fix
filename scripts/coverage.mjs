@@ -294,7 +294,42 @@ const assigned = inventory.reduce((n, p) => n + p.guides.length, 0);
 assert(assigned >= 1000, "Katalog unter 1.000 Zuordnungen");
 const assignments = new Set();
 const categories = new Map();
-// Narrow, reproducible title metric. Exclude removal-only and workshop referrals.
+// Opt in by procedure, including the six fixed catalogue templates.
+const replacementIds = new Set([
+  "svc-astra-electronic",
+  "svc-round-key",
+  "svc-e90-reverse",
+  "svc-cabin",
+  "svc-intake",
+  "svc-rear",
+  "push",
+  "tabs",
+  "svc-lamp",
+  "svc-high",
+  "svc-beam",
+  "svc-repeater",
+  "svc-p-side",
+  "svc-op-room",
+  "svc-op-boot",
+  "svc-op-glove",
+  "svc-op-door",
+  "svc-ft-room451",
+  "svc-ft-room453",
+  "svc-ft-side",
+  "d3a99755-d6a0-4070-a88c-0e99137cacac",
+  "2565f81a-e773-57f1-9b67-52ac450b4796",
+  "165e0f46-1d07-583d-83be-af2292b3fdd9",
+  "ab741812-c823-50af-ab1e-4de59fe74f50",
+  "436a276a-01dd-56a2-a5ff-0e8191739f4c",
+  "1220b36c-2aec-5432-8325-238d52a2a38a",
+]);
+const texts = JSON.parse(readFileSync("app/service.json", "utf8"));
+function isReplacement(guide) {
+  if (guide.id === "svc-key") return !guide.steps.includes(texts.brTech);
+  if (guide.id === "svc-front")
+    return !guide.steps.includes(texts.opRemoveMount);
+  return replacementIds.has(guide.id);
+}
 const changesByBrand = new Map();
 let changes = 0;
 for (const profile of inventory) {
@@ -307,7 +342,7 @@ for (const profile of inventory) {
     ]);
     assert(!assignments.has(key), "Doppelte Zuordnung ohne Baujahr: " + key);
     assignments.add(key);
-    if (/\bwechseln\b/i.test(guide.title)) {
+    if (isReplacement(guide)) {
       changes++;
       changesByBrand.set(
         profile.brand,
@@ -339,7 +374,7 @@ const overview = [
   "",
   "**" +
     changes +
-    " Zuordnungen zum Teilewechsel** enthalten das Wort „wechseln“ im deutschen Titel. Diese Teilmenge umfasst auch Wartungsteile. Andere Reparaturarten und reine Werkstattverweise werden hier nicht gezählt.",
+    " Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter und Filter. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.",
   "",
   "### Zuordnungen nach Bereich",
   "",

@@ -656,5 +656,11 @@
   "astraKit": "CR2032 · herausnehmbares Schlüsselblatt",
   "astraMatch": "Nur für den abgebildeten elektronischen Schlüssel des Astra K mit Taste auf der Rückseite. Bei ausklappbarem Bart wähle die Anleitung für den Klappschlüssel.",
   "astraDepth": "Stecke das Blatt nicht tiefer ein. Sonst kann das Gehäuse brechen. Bei Widerstand nicht weiterdrehen.",
-  "astraShut": "Schließe das Gehäuse und schiebe das Schlüsselblatt wieder vollständig ein."
+  "astraShut": "Schließe das Gehäuse und schiebe das Schlüsselblatt wieder vollständig ein.",
+  "e90Reverse": "Rückfahrlicht · Glühlampe wechseln",
+  "e90ReverseKit": "P21W · 21 W · passender Schraubendreher · sauberes Tuch",
+  "e90ReverseFind": "Sichere das Auto gegen Wegrollen. Prüfe, ob die Heckklappe sicher offen bleibt. Suche Position 4 in der Abbildung auf Seite 190. Nur für die P21W in der Klappe. Position 6 ist die Nebelschlussleuchte (H21W). Bei Unsicherheit stoppen.",
+  "e90ReverseOpen": "Hebe die Kunststoffstopfen der inneren Klappenverkleidung vorsichtig mit dem Schraubendreher heraus. Nimm die Verkleidung ab. Löse den Clip am Lampenträger wie abgebildet und nimm den Träger heraus.",
+  "e90ReverseSwap": "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift P21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.",
+  "e90ReverseEnd": "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe das Rückfahrlicht vor der Fahrt im Stand. Niemand darf hinter dem Auto stehen. Bei einer Störung die Werkstatt kontaktieren."
 }

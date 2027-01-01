@@ -7822,5 +7822,41 @@
     "Refermez le boîtier et réinsérez complètement la lame.",
     "Zamknij obudowę i wsuń grot do końca.",
     "Închide carcasa și introdu complet lama cheii."
+  ],
+  "Rückfahrlicht · Glühlampe wechseln": [
+    "Replace the reversing light bulb",
+    "Remplacer l’ampoule du feu de recul",
+    "Wymiana żarówki światła cofania",
+    "Înlocuirea becului lămpii de marșarier"
+  ],
+  "P21W · 21 W · passender Schraubendreher · sauberes Tuch": [
+    "P21W · 21 W · suitable screwdriver · clean cloth",
+    "P21W · 21 W · tournevis adapté · chiffon propre",
+    "P21W · 21 W · odpowiedni wkrętak · czysta ściereczka",
+    "P21W · 21 W · șurubelniță potrivită · lavetă curată"
+  ],
+  "Sichere das Auto gegen Wegrollen. Prüfe, ob die Heckklappe sicher offen bleibt. Suche Position 4 in der Abbildung auf Seite 190. Nur für die P21W in der Klappe. Position 6 ist die Nebelschlussleuchte (H21W). Bei Unsicherheit stoppen.": [
+    "Secure the car against rolling. Check that the boot lid stays open securely. Find position 4 in the diagram on page 190. Only for the P21W in the lid. Position 6 is the rear fog light (H21W). Stop if unsure.",
+    "Immobilisez le véhicule. Vérifiez que le couvercle du coffre reste bien ouvert. Repérez le numéro 4 du schéma page 190. Uniquement pour la P21W du couvercle. Le numéro 6 désigne le feu antibrouillard arrière (H21W). En cas de doute, arrêtez.",
+    "Zabezpiecz auto przed stoczeniem. Sprawdź, czy pokrywa bagażnika pozostaje stabilnie otwarta. Znajdź pozycję 4 na rysunku na stronie 190. Tylko dla P21W w pokrywie. Pozycja 6 to tylne światło przeciwmgłowe (H21W). W razie wątpliwości przerwij.",
+    "Asigură mașina împotriva deplasării. Verifică dacă portbagajul rămâne deschis în siguranță. Identifică poziția 4 în schema de la pagina 190. Doar pentru P21W din capac. Poziția 6 este lampa de ceață spate (H21W). Dacă ai dubii, oprește-te."
+  ],
+  "Hebe die Kunststoffstopfen der inneren Klappenverkleidung vorsichtig mit dem Schraubendreher heraus. Nimm die Verkleidung ab. Löse den Clip am Lampenträger wie abgebildet und nimm den Träger heraus.": [
+    "Gently prise out the plastic plugs in the inner boot lid trim with the screwdriver. Remove the trim. Release the bulb carrier clip as shown and remove the carrier.",
+    "Avec le tournevis, soulevez délicatement les bouchons en plastique de la garniture intérieure du couvercle du coffre. Retirez la garniture. Libérez le clip du porte-ampoules comme illustré et retirez le support.",
+    "Ostrożnie podważ wkrętakiem plastikowe zaślepki wewnętrznej osłony pokrywy bagażnika. Zdejmij osłonę. Zwolnij zatrzask oprawy żarówek zgodnie z ilustracją i wyjmij oprawę.",
+    "Scoate cu grijă dopurile de plastic ale capitonajului interior al capacului portbagajului cu șurubelnița. Îndepărtează capitonajul. Eliberează clema suportului de becuri ca în imagine și scoate suportul."
+  ],
+  "Drücke die Lampe leicht hinein, drehe sie nach links und nimm sie heraus. Vergleiche den Sockel und die Aufschrift P21W. Fasse die neue Lampe am Sockel oder mit dem Tuch an und verriegle sie in umgekehrter Richtung.": [
+    "Press the bulb in gently, turn anticlockwise and remove it. Compare the base and P21W marking. Hold the new bulb by its base or with the cloth and lock it in the opposite direction.",
+    "Appuyez légèrement sur l’ampoule, tournez à gauche et retirez-la. Comparez le culot et la référence P21W. Tenez la nouvelle ampoule par le culot ou avec le chiffon et verrouillez-la en tournant dans le sens inverse.",
+    "Lekko wciśnij żarówkę, obróć w lewo i wyjmij. Porównaj trzonek i oznaczenie P21W. Chwyć nową żarówkę za trzonek lub przez ściereczkę i zablokuj, obracając w przeciwną stronę.",
+    "Apasă ușor becul, rotește spre stânga și scoate-l. Compară soclul și marcajul P21W. Ține becul nou de soclu sau cu laveta și blochează-l rotind în sens invers."
+  ],
+  "Lass den Lampenträger hörbar einrasten. Befestige die Verkleidung mit den Stopfen und schließe die Klappe. Prüfe das Rückfahrlicht vor der Fahrt im Stand. Niemand darf hinter dem Auto stehen. Bei einer Störung die Werkstatt kontaktieren.": [
+    "Listen for the carrier to click into place. Refit the trim and plugs and close the boot lid. Check the reversing light while stationary before driving. Keep everyone clear of the area behind the car. Contact a workshop if faulty.",
+    "Enclenchez le support jusqu’au clic. Reposez la garniture et les bouchons, puis fermez le coffre. Vérifiez le feu de recul à l’arrêt avant de rouler. Personne ne doit rester derrière le véhicule. En cas de défaut, contactez un atelier.",
+    "Zatrzaśnij oprawę, aż usłyszysz kliknięcie. Zamocuj osłonę zaślepkami i zamknij bagażnik. Przed jazdą sprawdź światło cofania na postoju. Nikt nie może stać za autem. W razie usterki skontaktuj się z warsztatem.",
+    "Fixează suportul până auzi un clic. Montează capitonajul și dopurile, apoi închide portbagajul. Verifică lampa de marșarier pe loc înainte de plecare. Nimeni nu trebuie să stea în spatele mașinii. În caz de defecțiune, contactează un service."
   ]
 }
