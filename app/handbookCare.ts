@@ -40,6 +40,17 @@ export function passatOil(label: string, book: string, scope: string) {
   });
 }
 
+// Only the two-mark illustration and title match. The 451 has rear access.
+export function fortwoOil(label: string, source: string, market: string, year: number): Guide {
+  return {
+    ...stick, id: "svc-stick", variant: label, source, tools: t.ftOilKit,
+    steps: [
+      market, ...(year === 2009 ? [t.ftOilRecall] : []),
+      t.ftOilPark, t.ftOilCool, t.ftOilOpen, t.ftOilRead, t.ftOilBoth, t.ftOilClose,
+    ],
+  };
+}
+
 export function brazilOil(label: string, book: string, oil: OilReading) {
   const ranges = { four: t.brFour, high: t.brHigh, noFill: t.brRange };
   return attach(label, book)("vw-dip", oil.page, {

@@ -724,5 +724,13 @@
   "p8Screen": "Nur bei V1 zuerst das Schneesieb (17) nach S. 105 einsetzen. Bei beiden Versionen den Filter mittig und ohne eingeklemmte Dichtung einsetzen. Deckel ohne Kraft auflegen. Nur die Deckelschrauben mit 1,5 Nm anziehen.",
   "atTigraEnd": "Lies die Ölspur zwischen MIN und MAX ab. Bei unklarem Ergebnis erneut messen. Stecke den Messstab nach dem Ablesen bis zum Griffanschlag ein und drehe ihn eine halbe Umdrehung. Verriegele die Haube. Bei Stand am Minimum, darunter oder über Maximum vor der Fahrt prüfen lassen. Keine pauschale Menge nachfüllen.",
   "atOilScope": "Vergleiche Motorcode und Messstab mit deinem Bordbuch. Nur bei eindeutig zugeordnetem Motorölmessstab mit MIN und MAX fortfahren. Die Einbaulage kann je nach Motor abweichen.",
-  "atZ30": "Beim Z 30 DT zeigt erst die nächste Handbuchseite den Messstab (Bild 17780 J)."
+  "atZ30": "Beim Z 30 DT zeigt erst die nächste Handbuchseite den Messstab (Bild 17780 J).",
+  "ftOilKit": "Messstab mit MIN/MAX · fusselfreies Tuch · Handschuhe · passendes Werkzeug für die Deckelschraube",
+  "ftOilRecall": "Modelljahr 2009: Lass den US-Rückruf 18V273 zur Motorraumdämmung anhand der FIN prüfen. Bei offenem oder unklarem Status zuerst den Service kontaktieren.",
+  "ftOilPark": "Nur 451 mit 1,0-l-Benzinmotor. Parke eben, ziehe die Feststellbremse an, wähle P und schalte Motor und Zündung aus. Bei Öldruckwarnung nicht neu starten. Pannenhilfe rufen.",
+  "ftOilCool": "Warte mindestens fünf Minuten und bis Motor und Abdeckung vollständig abgekühlt sind. Bei Überhitzung nicht öffnen. Bei Rauch oder Feuer Abstand halten und die Feuerwehr rufen.",
+  "ftOilOpen": "Öffne die Heckklappe. Hebe den Gepäckraumboden an der Schlaufe an und hänge den Haken oben an der Aufnahme der Gepäckraumabdeckung ein. Bei unsicherem Halt stoppen. Löse die Schraube und nimm den Motorraumdeckel ab.",
+  "ftOilRead": "Meide Zündanlage und bewegliche Teile. Ziehe den Messstab auf der Beifahrerseite heraus und wische ihn sauber. Stecke ihn ganz ein. Warte etwa eine Minute und ziehe ihn erneut heraus.",
+  "ftOilBoth": "Die Ölspur muss auf beiden Seiten zwischen MIN und MAX liegen. Wiederhole die Messung bei Zweifel. Stecke den Stab ganz ein. Bei unklarem oder abweichendem Stand vor der Fahrt fachlich prüfen lassen.",
+  "ftOilClose": "Entferne Tuch und Werkzeug. Schiebe den Deckel nach vorn in die Laschen und ziehe die Schraube fest. Prüfe den Sitz. Hänge den Haken aus, senke den Boden ab und schiebe beide Ränder unter die Seitenverkleidungen. Schließe die Heckklappe."
 }

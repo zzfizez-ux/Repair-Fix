@@ -1483,11 +1483,21 @@ for (let year = 2009; year <= 2018; year++) {
       p.guides.length,
       (year === 2016 ? 4 : cabrio ? 4 : 5) +
         (year <= 2015 ? 4 : 1) +
-        Number(year <= 2016),
+        Number(year <= 2016) + Number(year <= 2015 && p.fuel === "Benzin"),
     );
     const room = p.guides.find(
       (g) => g.id === (year <= 2015 ? "svc-ft-room451" : "svc-ft-room453"),
     );
+    const oil = p.guides.filter((g) => g.id === "svc-stick");
+    assert.equal(oil.length, Number(year <= 2015 && p.fuel === "Benzin"));
+    if (oil.length) {
+      const [job] = oil;
+      assert(job.source.endsWith(year + "/owners_manual.pdf#page=" + [113,109,121,119,119,119,119][year-2009]));
+      const text = job.steps.join(" ");
+      assert.equal(text.includes("18V273"), year === 2009);
+      assert.match(text, /fünf Minuten.*vollständig abgekühlt.*Gepäckraumboden.*eine Minute.*beiden Seiten.*Laschen/);
+      assert.match(job.tools, /Deckelschraube/);
+    }
     const wash = p.guides.find((g) => g.id === "svc-ft-wash");
     const washPage =
       p.fuel === "Elektro"
@@ -1599,6 +1609,8 @@ for (const [year, engine] of [
   [2017, "petrol"],
   [2018, "forfour"],
   [2013, "CDI"],
+  [2015, "1.0 turbo"],
+  [2014, "0.9L"],
 ])
   assert.equal(fortwo(year, engine).length, 0);
 assert.equal(
@@ -1684,7 +1696,7 @@ assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 55, BMW: 40 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,
-  Smart: 55,
+  Smart: 57,
   BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 306,

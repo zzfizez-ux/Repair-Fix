@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2054 Zuordnungen** ergeben **3382 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2056 Zuordnungen** ergeben **3396 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 **772 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
@@ -17,7 +17,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Wartung | 680 |
 | Elektrik | 673 |
 | Pflege | 270 |
-| Motor | 153 |
+| Motor | 155 |
 | Kühlung | 149 |
 | Innenraum | 127 |
 | Karosserie | 2 |
@@ -37,7 +37,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Mercedes-Benz | 14 | 611 | 201 | 1065 |
 | Opel | 22 | 411 | 128 | 411 |
 | Porsche | 2 | 91 | 31 | 92 |
-| Smart | 4 | 74 | 39 | 237 |
+| Smart | 4 | 76 | 39 | 251 |
 | Volkswagen | 22 | 407 | 157 | 758 |
 
 ## Gemeinsame Anleitungen
@@ -317,8 +317,8 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 
 | Modell | Baujahr | Ausführung | Arbeiten |
 | --- | --- | --- | --- |
-| fortwo | 2009–2015 | 451 · Cabrio · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
-| fortwo | 2009–2015 | 451 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| fortwo | 2009–2015 | 451 · Cabrio · Benzin · US | Motorölstand am Messstab prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
+| fortwo | 2009–2015 | 451 · Coupé · Benzin · US | Motorölstand am Messstab prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | fortwo | 2013–2015 | 451 · Cabrio · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | fortwo | 2013–2015 | 451 · Coupé · Elektro · US | Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Frontwischerblätter reinigen · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Wartungsmeldung ablesen und verstehen · Kennzeichenleuchte · Glühlampe wechseln · Innenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |
 | fortwo | 2016 | 453 · Coupé · Benzin · US | Schlüsselbatterie wechseln · Heckwischerblatt wechseln · Sicherungsbelegung nachschlagen · Nächsten Wartungstermin ablesen · Innenleuchte · Glühlampe wechseln · Scheibenwaschflüssigkeit nachfüllen |

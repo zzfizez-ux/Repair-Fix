@@ -8254,5 +8254,53 @@
     "Pour le Z 30 DT, la jauge figure à la page suivante de la notice (figure 17780 J).",
     "W silniku Z 30 DT bagnet pokazano na następnej stronie instrukcji (rys. 17780 J).",
     "Pentru Z 30 DT, joja apare pe pagina următoare din manual (figura 17780 J)."
+  ],
+  "Messstab mit MIN/MAX · fusselfreies Tuch · Handschuhe · passendes Werkzeug für die Deckelschraube": [
+    "Dipstick with MIN/MAX marks · lint-free cloth · gloves · tool matching the cover screw",
+    "Jauge MIN/MAX · chiffon non pelucheux · gants · outil adapté à la vis du couvercle",
+    "Bagnet MIN/MAX · niestrzępiąca się ściereczka · rękawice · narzędzie do śruby pokrywy",
+    "Jojă MIN/MAX · lavetă fără scame · mănuși · unealtă potrivită pentru șurubul capacului"
+  ],
+  "Modelljahr 2009: Lass den US-Rückruf 18V273 zur Motorraumdämmung anhand der FIN prüfen. Bei offenem oder unklarem Status zuerst den Service kontaktieren.": [
+    "Model year 2009: Have US recall 18V273 for the engine compartment insulation checked by VIN. If open or uncertain, contact service first.",
+    "Année-modèle 2009 : fais vérifier le rappel américain 18V273 sur l’isolation du compartiment moteur avec le VIN. Si le rappel reste ouvert ou en cas de doute, contacte d’abord le service après-vente.",
+    "Rok modelowy 2009: poproś o sprawdzenie po VIN amerykańskiej akcji 18V273 dotyczącej izolacji komory silnika. Jeśli akcja jest otwarta lub status nieznany, najpierw skontaktuj się z serwisem.",
+    "An model 2009: cere verificarea după VIN a campaniei SUA 18V273 pentru izolația compartimentului motor. Dacă este deschisă sau situația este neclară, contactează întâi service-ul."
+  ],
+  "Nur 451 mit 1,0-l-Benzinmotor. Parke eben, ziehe die Feststellbremse an, wähle P und schalte Motor und Zündung aus. Bei Öldruckwarnung nicht neu starten. Pannenhilfe rufen.": [
+    "Only for the 451 with a 1.0 L gasoline engine. Park on level ground, apply the parking brake, select P and switch off the engine and ignition. If the oil pressure warning appeared, do not restart. Call roadside assistance.",
+    "Uniquement pour la 451 essence 1,0 l. Stationne à plat, serre le frein de stationnement, sélectionne P et coupe le moteur et le contact. En cas d’alerte de pression d’huile, ne redémarre pas. Appelle le dépannage.",
+    "Tylko 451 z silnikiem benzynowym 1,0 l. Zaparkuj na równej powierzchni, zaciągnij hamulec postojowy, wybierz P i wyłącz silnik oraz zapłon. Przy ostrzeżeniu o ciśnieniu oleju nie uruchamiaj ponownie silnika. Wezwij pomoc drogową.",
+    "Doar 451 cu motor pe benzină de 1,0 l. Parchează pe teren drept, aplică frâna de parcare, selectează P și oprește motorul și contactul. La avertizarea de presiune a uleiului nu reporni motorul. Cheamă asistența rutieră."
+  ],
+  "Warte mindestens fünf Minuten und bis Motor und Abdeckung vollständig abgekühlt sind. Bei Überhitzung nicht öffnen. Bei Rauch oder Feuer Abstand halten und die Feuerwehr rufen.": [
+    "Wait at least five minutes and until the engine and cover are completely cool. Do not open if overheated. If there is smoke or fire, move away and call the fire department.",
+    "Attends au moins cinq minutes et le refroidissement complet du moteur et du couvercle. N’ouvre pas en cas de surchauffe. En cas de fumée ou de feu, éloigne-toi et appelle les pompiers.",
+    "Odczekaj co najmniej pięć minut i poczekaj, aż silnik i pokrywa całkowicie ostygną. Nie otwieraj przy przegrzaniu. W razie dymu lub ognia oddal się i wezwij straż pożarną.",
+    "Așteaptă cel puțin cinci minute și până când motorul și capacul s-au răcit complet. Nu deschide în caz de supraîncălzire. La fum sau foc îndepărtează-te și cheamă pompierii."
+  ],
+  "Öffne die Heckklappe. Hebe den Gepäckraumboden an der Schlaufe an und hänge den Haken oben an der Aufnahme der Gepäckraumabdeckung ein. Bei unsicherem Halt stoppen. Löse die Schraube und nimm den Motorraumdeckel ab.": [
+    "Open the tailgate. Lift the cargo floor by the strap and secure the hook in the upper mount of the cargo cover. Stop if unstable. Remove the screw and lift off the engine cover.",
+    "Ouvre le hayon. Soulève le plancher du coffre par la sangle et fixe le crochet au support supérieur du cache-bagages. Arrête si la fixation est instable. Retire la vis et le couvercle du compartiment moteur.",
+    "Otwórz klapę bagażnika. Unieś podłogę za pasek i zaczep haczyk w górnym mocowaniu rolety. Przerwij, jeśli mocowanie jest niestabilne. Wykręć śrubę i zdejmij pokrywę komory silnika.",
+    "Deschide hayonul. Ridică podeaua portbagajului de chingă și fixează cârligul în suportul superior al ruloului portbagajului. Oprește-te dacă prinderea nu este stabilă. Scoate șurubul și capacul compartimentului motor."
+  ],
+  "Meide Zündanlage und bewegliche Teile. Ziehe den Messstab auf der Beifahrerseite heraus und wische ihn sauber. Stecke ihn ganz ein. Warte etwa eine Minute und ziehe ihn erneut heraus.": [
+    "Keep clear of ignition components and moving parts. Pull out the passenger-side dipstick and wipe it clean. Insert it fully. Wait about one minute and pull it out again.",
+    "Évite les éléments d’allumage et les pièces mobiles. Retire la jauge côté passager et essuie-la. Enfonce-la à fond. Attends environ une minute puis retire-la à nouveau.",
+    "Unikaj elementów zapłonu i ruchomych części. Wyjmij bagnet po stronie pasażera i wytrzyj go. Wsuń do oporu. Odczekaj około minuty i ponownie wyjmij bagnet.",
+    "Evită sistemul de aprindere și piesele mobile. Scoate joja de pe partea pasagerului și șterge-o. Introdu-o complet. Așteaptă aproximativ un minut și scoate-o din nou."
+  ],
+  "Die Ölspur muss auf beiden Seiten zwischen MIN und MAX liegen. Wiederhole die Messung bei Zweifel. Stecke den Stab ganz ein. Bei unklarem oder abweichendem Stand vor der Fahrt fachlich prüfen lassen.": [
+    "The oil trace must be between MIN and MAX on both sides. Repeat if unsure. Reinsert the dipstick fully. If the reading is unclear or out of range, have it checked before driving.",
+    "La trace doit être entre MIN et MAX sur les deux faces. Recommence en cas de doute. Réinsère la jauge à fond. Si le niveau est incertain ou hors limites, fais-le contrôler avant de rouler.",
+    "Ślad oleju musi być między MIN a MAX po obu stronach. W razie wątpliwości powtórz pomiar. Wsuń bagnet do końca. Przy niejasnym wyniku lub poziomie poza zakresem zleć kontrolę przed jazdą.",
+    "Urma de ulei trebuie să fie între MIN și MAX pe ambele fețe. Repetă măsurarea dacă ai dubii. Introdu complet joja. Dacă nivelul este neclar sau în afara limitelor, cere o verificare înainte de a conduce."
+  ],
+  "Entferne Tuch und Werkzeug. Schiebe den Deckel nach vorn in die Laschen und ziehe die Schraube fest. Prüfe den Sitz. Hänge den Haken aus, senke den Boden ab und schiebe beide Ränder unter die Seitenverkleidungen. Schließe die Heckklappe.": [
+    "Remove the cloth and tools. Slide the cover forward into its tabs and tighten the screw. Check that it is secure. Unhook and lower the floor, then tuck both edges under the side panels. Close the tailgate.",
+    "Retire le chiffon et les outils. Glisse le couvercle vers l’avant dans les pattes et serre la vis. Vérifie sa fixation. Décroche et abaisse le plancher, glisse les deux bords sous les garnitures latérales et ferme le hayon.",
+    "Usuń ściereczkę i narzędzia. Wsuń pokrywę do przodu w zaczepy i dokręć śrubę. Sprawdź mocowanie. Odepnij haczyk, opuść podłogę i wsuń jej krawędzie pod boczne osłony. Zamknij klapę.",
+    "Scoate laveta și uneltele. Glisează capacul înainte în cleme și strânge șurubul. Verifică fixarea. Desprinde cârligul, coboară podeaua și introdu ambele margini sub panourile laterale. Închide hayonul."
   ]
 }

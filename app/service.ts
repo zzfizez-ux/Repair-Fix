@@ -9,6 +9,7 @@ import {
   opelBooks,
   opelBladeCare,
   opelAtOil,
+  fortwoOil,
   opelCare,
 } from "./handbookCare";
 import t from "./service.json";
@@ -2272,6 +2273,7 @@ const handbookEngines = [
 // PDF indices include covers. A change of edition changes the citation, not
 // the number of assignments. Only the listed US body styles and fittings are covered.
 type FortwoBook = {
+  oilAccess?: number;
   washer?: number;
   room: number;
   repeater?: number;
@@ -2293,6 +2295,7 @@ const fortwoRanges: FortwoRange[] = [
     electric: false,
     years: {
       2009: {
+        oilAccess: 113,
         due: 94,
         washer: 118,
         room: 176,
@@ -2304,6 +2307,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 198,
       },
       2010: {
+        oilAccess: 109,
         due: 90,
         washer: 114,
         room: 172,
@@ -2315,6 +2319,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 194,
       },
       2011: {
+        oilAccess: 121,
         due: 93,
         washer: 126,
         room: 188,
@@ -2326,6 +2331,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2012: {
+        oilAccess: 119,
         due: 93,
         washer: 124,
         room: 186,
@@ -2337,6 +2343,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2013: {
+        oilAccess: 119,
         due: 92,
         washer: 125,
         room: 186,
@@ -2348,6 +2355,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 210,
       },
       2014: {
+        oilAccess: 119,
         due: 92,
         washer: 125,
         room: 186,
@@ -2359,6 +2367,7 @@ const fortwoRanges: FortwoRange[] = [
         fuse: 209,
       },
       2015: {
+        oilAccess: 119,
         due: 92,
         washer: 125,
         room: 186,
@@ -2467,6 +2476,8 @@ function fortwoProfiles(year: number) {
             "",
             (label) => {
               const list: Guide[] = [];
+              if (old && !electric && pages.oilAccess)
+                list.push(fortwoOil(label, page(pages.oilAccess), market, year));
               if (pages.key)
                 list.push(
                   guide(
@@ -3007,6 +3018,7 @@ export function profilesFor(v: Car) {
     }
     if (p.brand === "Smart" && p.model === "fortwo") {
       if (v.power && v.power !== p.fuel) return false;
+      if (p.label.startsWith("451") && /turbo|\b0[.,]9|\b1[.,][1-9]/.test(motor)) return false;
       const cabrio = p.label.includes("Cabrio");
       if (
         (!cabrio &&
