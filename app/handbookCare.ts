@@ -40,6 +40,17 @@ export function passatOil(label: string, book: string, scope: string) {
   });
 }
 
+// US edition A-2016, pp. 149–150. No second waiting period after wiping.
+export function fortwo453Oil(label: string, source: string): Guide {
+  return {
+    ...stick, id: "svc-stick", variant: label, source, tools: t.brDipTools,
+    steps: [
+      t.usFortwo, t.ft453Park, t.ft453Wait, t.ft453Safe, t.ft453Open,
+      stick.steps[2], stick.steps[3], t.ft453Level, t.ft453Close,
+    ],
+  };
+}
+
 // Only the two-mark illustration and title match. The 451 has rear access.
 export function fortwoOil(label: string, source: string, market: string, year: number): Guide {
   return {

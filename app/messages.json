@@ -8302,5 +8302,41 @@
     "Retire le chiffon et les outils. Glisse le couvercle vers l’avant dans les pattes et serre la vis. Vérifie sa fixation. Décroche et abaisse le plancher, glisse les deux bords sous les garnitures latérales et ferme le hayon.",
     "Usuń ściereczkę i narzędzia. Wsuń pokrywę do przodu w zaczepy i dokręć śrubę. Sprawdź mocowanie. Odepnij haczyk, opuść podłogę i wsuń jej krawędzie pod boczne osłony. Zamknij klapę.",
     "Scoate laveta și uneltele. Glisează capacul înainte în cleme și strânge șurubul. Verifică fixarea. Desprinde cârligul, coboară podeaua și introdu ambele margini sub panourile laterale. Închide hayonul."
+  ],
+  "Nur 453 Benziner ohne Subwoofer im Kofferraum. Parke eben, ziehe die Feststellbremse an und lege einen Gang ein (Automatik auf P). Schalte Motor und Zündung aus und ziehe den Schlüssel ab. Bei Öldruckwarnung nicht neu starten, Pannenhilfe rufen.": [
+    "Only for a gasoline 453 without a trunk subwoofer. Park on level ground, apply the parking brake and engage a gear (P for automatic). Switch off the engine and ignition and remove the key. If the oil pressure warning came on, do not restart. Call roadside assistance.",
+    "Uniquement pour la 453 essence sans caisson de basses dans le coffre. Stationne à plat, serre le frein de stationnement et engage une vitesse (P en boîte automatique). Coupe le moteur et le contact, puis retire la clé. En cas d’alerte de pression d’huile, ne redémarre pas et appelle le dépannage.",
+    "Tylko benzynowy 453 bez subwoofera w bagażniku. Zaparkuj na równym podłożu, zaciągnij hamulec postojowy i włącz bieg (P w automacie). Wyłącz silnik i zapłon, wyjmij kluczyk. Po ostrzeżeniu o ciśnieniu oleju nie uruchamiaj silnika i wezwij pomoc drogową.",
+    "Doar 453 pe benzină fără subwoofer în portbagaj. Parchează pe teren drept, aplică frâna de parcare și cuplează o treaptă (P la cutia automată). Oprește motorul și contactul și scoate cheia. La avertizarea de presiune a uleiului nu reporni motorul. Cheamă asistența rutieră."
+  ],
+  "Warte nach dem Abstellen etwa 5 Minuten bei Betriebstemperatur, sonst etwa 30 Minuten. Öffne den Motorraum erst, wenn Motor und Deckel abgekühlt sind. Bei Feuer geschlossen lassen, Abstand halten und die Feuerwehr rufen.": [
+    "After switching off, wait about 5 minutes if the engine was at operating temperature, otherwise about 30 minutes. Open the engine compartment only once the engine and cover have cooled. In case of fire, keep it closed, move away and call the fire department.",
+    "Après l’arrêt, attends environ 5 minutes si le moteur était à température de fonctionnement, sinon environ 30 minutes. Attends que le moteur et le couvercle aient refroidi avant d’ouvrir. En cas d’incendie, laisse le compartiment fermé, éloigne-toi et appelle les pompiers.",
+    "Po wyłączeniu silnika odczekaj około 5 minut, jeśli osiągnął temperaturę roboczą, w przeciwnym razie około 30 minut. Otwórz komorę dopiero po ostygnięciu silnika i pokrywy. W razie pożaru nie otwieraj jej, oddal się i wezwij straż pożarną.",
+    "După oprire așteaptă circa 5 minute dacă motorul era la temperatura de funcționare, altfel circa 30 de minute. Deschide compartimentul doar după răcirea motorului și a capacului. În caz de incendiu lasă-l închis, îndepărtează-te și cheamă pompierii."
+  ],
+  "Öffne beide Teile der Heckklappe. Hebe den Teppich an beiden Seiten an. Hänge den Haken bei vorhandener Gepäckraumabdeckung oben in die Halterung ein. Bei unsicherem Halt oder nötigem Ausbau der Gepäckraumabdeckung stoppen. Löse die Schrauben von Hand und nimm den Motorraumdeckel ab.": [
+    "Open both parts of the tailgate. Lift the carpet on both sides. If a cargo cover is fitted, secure the hook in its upper bracket. Stop if unstable or if the cargo cover needs removal. Undo the screws by hand and remove the engine cover.",
+    "Ouvre les deux parties du hayon. Soulève la moquette des deux côtés. Si un cache-bagages est présent, accroche le crochet à son support supérieur. Arrête si la fixation est instable ou si le cache-bagages doit être déposé. Dévisse les vis à la main et retire le couvercle moteur.",
+    "Otwórz obie części klapy bagażnika. Unieś wykładzinę z obu stron. Jeśli jest osłona bagażnika, zaczep haczyk w jej górnym uchwycie. Przerwij, jeśli mocowanie jest niestabilne lub trzeba zdjąć osłonę. Odkręć śruby ręką i zdejmij pokrywę silnika.",
+    "Deschide ambele părți ale hayonului. Ridică mocheta din ambele părți. Dacă există un rulou de portbagaj, prinde cârligul în suportul superior al acestuia. Oprește-te dacă prinderea este instabilă sau trebuie demontat ruloul. Desfă șuruburile cu mâna și scoate capacul motorului."
+  ],
+  "Lege Uhr und Schmuck ab. Halte Haare, Kleidung und Hände von beweglichen Teilen fern. Der Lüfter kann selbst bei ausgeschalteter Zündung anlaufen.": [
+    "Remove your watch and jewelry. Keep hair, clothing and hands away from moving parts. The fan can start even with the ignition off.",
+    "Retire montre et bijoux. Tiens cheveux, vêtements et mains à distance des pièces mobiles. Le ventilateur peut démarrer même contact coupé.",
+    "Zdejmij zegarek i biżuterię. Trzymaj włosy, ubranie i ręce z dala od ruchomych części. Wentylator może ruszyć nawet przy wyłączonym zapłonie.",
+    "Scoate ceasul și bijuteriile. Ține părul, hainele și mâinile departe de piesele în mișcare. Ventilatorul poate porni chiar și cu contactul oprit."
+  ],
+  "Die Ölspur soll zwischen MIN und MAX liegen. Wiederhole die Messung bei Zweifel und setze den Messstab ganz ein. Bei unklarem oder abweichendem Stand vor der Fahrt fachlich prüfen lassen.": [
+    "The oil trace should be between MIN and MAX. Repeat if unsure and reinsert the dipstick fully. If the reading is unclear or out of range, have it checked before driving.",
+    "La trace doit être entre MIN et MAX. En cas de doute, répète la mesure et réinsère la jauge à fond. Si le niveau est incertain ou hors limites, fais-le contrôler avant de rouler.",
+    "Ślad oleju powinien być między MIN a MAX. W razie wątpliwości powtórz pomiar i wsuń bagnet do oporu. Przy niejasnym wyniku lub poziomie poza zakresem zleć kontrolę przed jazdą.",
+    "Urma de ulei trebuie să fie între MIN și MAX. Repetă măsurarea dacă ai dubii și introdu complet joja. Dacă nivelul este neclar sau în afara limitelor, cere o verificare înainte de a conduce."
+  ],
+  "Entferne das Tuch. Schiebe den Deckel bis zum Anschlag nach vorn und ziehe alle Schrauben von Hand fest. Prüfe den Sitz. Bei losem Deckel nicht starten. Abgase können in den Innenraum gelangen und Vergiftungen verursachen. Löse ggf. den Haken, lege den Teppich unter die Seitenverkleidungen und schließe die Heckklappe.": [
+    "Remove the cloth. Slide the cover fully forward and tighten all screws by hand. Check the fit. Do not start with a loose cover. Exhaust gases can enter the cabin and cause poisoning. Release the hook if used, tuck the carpet under the side panels and close the tailgate.",
+    "Retire le chiffon. Pousse le couvercle à fond vers l’avant et serre toutes les vis à la main. Vérifie la fixation. Si le couvercle bouge, ne démarre pas. Les gaz d’échappement peuvent pénétrer dans l’habitacle et provoquer une intoxication. Décroche le crochet si nécessaire, glisse la moquette sous les garnitures latérales et ferme le hayon.",
+    "Usuń ściereczkę. Przesuń pokrywę do oporu w przód i dokręć ręką wszystkie śruby. Sprawdź mocowanie. Jeśli pokrywa jest luźna, nie uruchamiaj silnika. Spaliny mogą dostać się do kabiny i spowodować zatrucie. Odepnij haczyk, jeśli był użyty, wsuń wykładzinę pod boczne osłony i zamknij klapę.",
+    "Scoate laveta. Împinge capacul complet înainte și strânge toate șuruburile cu mâna. Verifică fixarea. Nu porni motorul dacă ai capacul slăbit. Gazele de evacuare pot pătrunde în habitaclu și provoca intoxicații. Desprinde cârligul dacă l-ai folosit, introdu mocheta sub panourile laterale și închide hayonul."
   ]
 }

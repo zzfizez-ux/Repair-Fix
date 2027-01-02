@@ -45,7 +45,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Lufteinlass unter der Frontscheibe freihalten](#arbeit-35) | 2 | 27 | 76 | 2 | 1 |
 | [Motorluftfilter wechseln](#arbeit-36) | 2 | 5 | 10 | 3 | 0 |
 | [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 15 | 4 | 1 |
-| [Motorölstand am Messstab prüfen](#arbeit-38) | 4 | 48 | 116 | 17 | 1 |
+| [Motorölstand am Messstab prüfen](#arbeit-38) | 4 | 48 | 117 | 18 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
 | [Motorölstand im Bordcomputer prüfen](#arbeit-40) | 1 | 6 | 6 | 1 | 0 |
 | [Motorraum von oben auf Lecks und Schäden prüfen](#arbeit-41) | 1 | 1 | 6 | 3 | 0 |
@@ -2558,6 +2558,12 @@ Werkzeug und Material · Messstab mit MIN/MAX · fusselfreies Tuch · Handschuhe
 Werkzeug und Material · Messstab mit MIN/MAX · fusselfreies Tuch · Handschuhe · passendes Werkzeug für die Deckelschraube
 
 - Smart fortwo · 2009–2015 · 451 · Cabrio · Benzin · US · Ablauf nach Baujahr · [2009](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=113) · [2010](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2010/owners_manual.pdf#page=109) · [2011](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2011/owners_manual.pdf#page=121) · [2012](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2012/owners_manual.pdf#page=119) · [2013](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/owners_manual.pdf#page=119) · [2014](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2014/owners_manual.pdf#page=119) · [2015](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2015/owners_manual.pdf#page=119)
+
+**Gruppe 18 · Marken: 1 · Zuordnungen: 1**
+
+Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
+
+- Smart fortwo · 2016 · 453 · Coupé · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2016/owners_manual.pdf#page=151)
 
 
 <a name="arbeit-39"></a>

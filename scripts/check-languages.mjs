@@ -1469,6 +1469,11 @@ const fortwo = (year, engine = "", power = "") =>
     engine,
     power,
   });
+for (const equipment of ["mit Subwoofer", "sub-woofer", "caisson de basses"]) {
+  const [car] = fortwo(2016, equipment);
+  assert.deepEqual(car.guides, fortwo(2016)[0].guides.filter(g => g.id !== "svc-stick"));
+}
+assert(fortwo(2016, "ohne Subwoofer")[0].guides.some(g => g.id === "svc-stick"));
 for (let year = 2009; year <= 2018; year++) {
   const profiles = fortwo(year);
   const bodies = year === 2016 ? 1 : 2;
@@ -1483,14 +1488,21 @@ for (let year = 2009; year <= 2018; year++) {
       p.guides.length,
       (year === 2016 ? 4 : cabrio ? 4 : 5) +
         (year <= 2015 ? 4 : 1) +
-        Number(year <= 2016) + Number(year <= 2015 && p.fuel === "Benzin"),
+        Number(year <= 2016) + Number(year <= 2016 && p.fuel === "Benzin"),
     );
     const room = p.guides.find(
       (g) => g.id === (year <= 2015 ? "svc-ft-room451" : "svc-ft-room453"),
     );
     const oil = p.guides.filter((g) => g.id === "svc-stick");
-    assert.equal(oil.length, Number(year <= 2015 && p.fuel === "Benzin"));
-    if (oil.length) {
+    assert.equal(oil.length, Number(year <= 2016 && p.fuel === "Benzin"));
+    if (year === 2016) {
+      const [job] = oil;
+      assert(job.source.endsWith("2016/owners_manual.pdf#page=151"));
+      const text = job.steps.join(" ");
+      assert.match(text, /ohne Subwoofer.*5 Minuten.*30 Minuten.*von Hand.*MIN und MAX.*Abgase/);
+      assert.doesNotMatch(text, /eine Minute|Laschen|18V273/);
+      assert(!job.tools.includes("Deckelschraube"));
+    } else if (oil.length) {
       const [job] = oil;
       assert(job.source.endsWith(year + "/owners_manual.pdf#page=" + [113,109,121,119,119,119,119][year-2009]));
       const text = job.steps.join(" ");
@@ -1601,6 +1613,8 @@ for (let year = 2009; year <= 2018; year++) {
 for (const [year, engine] of [
   [2014, "453"],
   [2016, "cabrio"],
+  [2016, "1.0L"],
+  [2016, "132.910"],
   [2014, "Coupé Cabrio"],
   [2015, "convertible diesel"],
   [2017, "EQ"],
@@ -1696,7 +1710,7 @@ assert.deepEqual(handbook, { "Mercedes-Benz": 334, Audi: 55, BMW: 40 });
 assert.deepEqual(expansion, {
   Audi: 101,
   Porsche: 90,
-  Smart: 57,
+  Smart: 58,
   BMW: 96,
   "Mercedes-Benz": 37,
   Opel: 306,

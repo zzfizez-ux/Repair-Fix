@@ -10,6 +10,7 @@ import {
   opelBladeCare,
   opelAtOil,
   fortwoOil,
+  fortwo453Oil,
   opelCare,
 } from "./handbookCare";
 import t from "./service.json";
@@ -2423,7 +2424,7 @@ const fortwoRanges: FortwoRange[] = [
     series: "453",
     electric: false,
     years: {
-      2016: { washer: 155, room: 76, key: 54, rear: 78, fuse: 177, due: 156 },
+      2016: { oilAccess: 151, washer: 155, room: 76, key: 54, rear: 78, fuse: 177, due: 156 },
     },
   },
   {
@@ -2476,6 +2477,8 @@ function fortwoProfiles(year: number) {
             "",
             (label) => {
               const list: Guide[] = [];
+              if (!old && !electric && year === 2016 && body === "Coupé" && pages.oilAccess)
+                list.push(fortwo453Oil(label, page(pages.oilAccess)));
               if (old && !electric && pages.oilAccess)
                 list.push(fortwoOil(label, page(pages.oilAccess), market, year));
               if (pages.key)
@@ -3018,6 +3021,8 @@ export function profilesFor(v: Car) {
     }
     if (p.brand === "Smart" && p.model === "fortwo") {
       if (v.power && v.power !== p.fuel) return false;
+      if (p.fuel === "Benzin" && p.label.startsWith("453") &&
+          /\b1\.0(?:l|\b)|\b132\.910\b/.test(motor)) return false;
       if (p.label.startsWith("451") && /turbo|\b0[.,]9|\b1[.,][1-9]/.test(motor)) return false;
       const cabrio = p.label.includes("Cabrio");
       if (
@@ -3380,6 +3385,12 @@ export function profilesFor(v: Car) {
           (/^[ace] /.test(code) && label.includes(code)),
     );
   });
+  // The subwoofer only changes access to the engine under the cargo floor.
+  if (v.brand === "Smart" && v.model === "fortwo" && v.year === "2016") {
+    const equipment = motor.replace(/\b(?:ohne|without|no|sans|bez|fără)\s+(?:sub[ -]?woofer[a]?|bassbox|caisson de basses)\b/g, "");
+    if (/sub[ -]?woofer|bassbox|caisson de basses/.test(equipment))
+      return matched.map(p => ({ ...p, guides: p.guides.filter(g => g.id !== "svc-stick") }));
+  }
   if (v.brand !== "Audi" || v.model !== "A3") return matched;
   return matched.map((p) =>
     p.label.startsWith("A3 Sportback 8VA · ")
