@@ -907,22 +907,34 @@ for (const [model, front, back, mat, fuse] of [
   );
 }
 for (const [model, year, pages, invalid] of [
-  ["GT", "2009", [21, 141, 148, 155, 156], "2.0 CDTI"],
-  ["Tigra", "2009", [25, 142, 150, 153, 169], "Tigra A"],
-  ["Vectra", "2007", [33, 252, 265, 281, 282], "Vectra B"],
-  ["Signum", "2007", [33, 249, 261, 277, 278], "Vectra C"],
+  ["GT", "2009", [21, 141, 148, 155, 156, 151], "2.0 CDTI"],
+  ["Tigra", "2009", [25, 142, 150, 153, 169, 165], "Tigra A"],
+  ["Vectra", "2007", [33, 252, 265, 281, 282, 276], "Vectra B"],
+  ["Signum", "2007", [33, 249, 261, 277, 278, 272], "Vectra C"],
 ]) {
   const car = { brand: "Opel", model, year };
   const [p] = profilesFor(car);
   assert.deepEqual(
     p.guides.map((g) => g.id),
-    ["svc-key", "svc-fuse", "svc-lamp", "svc-op-clean-front", "svc-front"],
+    ["svc-key", "svc-fuse", "svc-lamp", "svc-op-clean-front", "svc-front", "svc-stick"],
   );
   assert.deepEqual(
     p.guides.map((g) => Number(g.source.split("#page=")[1])),
     pages,
   );
   assert(p.guides.every((g) => g.source.startsWith("https://www.opel.at/")));
+  const dip = p.guides.at(-1);
+  assert.match(dip.steps[0], /mindestens fünf Minuten/);
+  assert.equal(dip.steps.at(-1).includes("halbe Umdrehung"), model === "Tigra");
+  assert.equal(dip.steps.some(s => s.includes("17780 J")), ["Vectra", "Signum"].includes(model));
+  const engine = {GT:"Z20NHH", Tigra:"Z 13 DT", Vectra:"Z16XEP", Signum:"Z30DT"}[model];
+  assert.equal(profilesFor({ ...car, engine }).length, 1);
+  assert.equal(profilesFor({ ...car, engine: "Z99XYZ" }).length, 0);
+  assert.equal(profilesFor({ ...car, variant: p.label, engine }).length, 1);
+  assert.equal(profilesFor({ ...car, engine: "1.8 CDTI" }).length, 0);
+  assert.equal(profilesFor({ ...car, engine: "4.0L" }).length, 0);
+  assert.equal(profilesFor({ ...car, engine: "Z16XEP" }).length, Number(model === "Vectra"));
+  assert.equal(profilesFor({ ...car, engine: "Z 30 DT", power: "Benzin" }).length, 0);
   for (const mismatch of [
     { engine: invalid },
     { power: "Elektro" },
@@ -1675,7 +1687,7 @@ assert.deepEqual(expansion, {
   Smart: 55,
   BMW: 96,
   "Mercedes-Benz": 37,
-  Opel: 302,
+  Opel: 306,
   Volkswagen: 268,
 });
 for (const [brand, model, year, engine] of [

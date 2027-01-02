@@ -8236,5 +8236,23 @@
     "Sur V1 uniquement, pose d’abord la grille pare-neige (17) selon la p. 105. Pour les deux versions, centre le filtre sans pincer le joint. Pose le couvercle sans forcer. Serre uniquement les vis du couvercle à 1,5 Nm.",
     "Tylko w V1 najpierw włóż siatkę przeciwśnieżną (17) według s. 105. W obu wersjach wyśrodkuj filtr bez przycięcia uszczelki. Załóż pokrywę bez użycia siły. Dokręć tylko śruby pokrywy momentem 1,5 Nm.",
     "Doar la V1 montează întâi sita de protecție împotriva zăpezii (17) conform p. 105. La ambele versiuni centrează filtrul fără a prinde garnitura. Așază capacul fără a forța. Strânge doar șuruburile capacului la 1,5 Nm."
+  ],
+  "Lies die Ölspur zwischen MIN und MAX ab. Bei unklarem Ergebnis erneut messen. Stecke den Messstab nach dem Ablesen bis zum Griffanschlag ein und drehe ihn eine halbe Umdrehung. Verriegele die Haube. Bei Stand am Minimum, darunter oder über Maximum vor der Fahrt prüfen lassen. Keine pauschale Menge nachfüllen.": [
+    "Read the oil trace against MIN and MAX. Repeat if unclear. After reading, insert the dipstick up to the handle stop and turn it half a turn. Latch the bonnet. If the level is at or below MIN or above MAX, have it checked before driving. Do not add a preset amount.",
+    "Lis la trace d’huile par rapport à MIN et MAX. En cas de doute, répète la mesure. Après lecture, réinsère la jauge jusqu’à la butée de la poignée et tourne-la d’un demi-tour. Verrouille le capot. Si le niveau est à MIN, en dessous ou au-dessus de MAX, fais-le contrôler avant de rouler. N’ajoute pas de quantité forfaitaire.",
+    "Odczytaj ślad oleju względem MIN i MAX. W razie wątpliwości powtórz pomiar. Po odczycie wsuń bagnet do oporu przy uchwycie i obróć go o pół obrotu. Zatrzaśnij maskę. Przy poziomie na MIN, poniżej MIN lub powyżej MAX zleć kontrolę przed jazdą. Nie dolewaj z góry ustalonej ilości.",
+    "Citește urma de ulei în raport cu MIN și MAX. Repetă măsurarea dacă nu este clară. După citire introdu joja până la opritorul mânerului și rotește-o o jumătate de tură. Închide bine capota. Dacă nivelul este la MIN, sub MIN sau peste MAX, cere o verificare înainte de a conduce. Nu adăuga o cantitate prestabilită."
+  ],
+  "Vergleiche Motorcode und Messstab mit deinem Bordbuch. Nur bei eindeutig zugeordnetem Motorölmessstab mit MIN und MAX fortfahren. Die Einbaulage kann je nach Motor abweichen.": [
+    "Compare the engine code and dipstick with your handbook. Proceed only if you can identify the engine oil dipstick with MIN and MAX marks. Its location varies by engine.",
+    "Compare le code moteur et la jauge avec ta notice. Continue uniquement si tu identifies clairement la jauge d’huile moteur marquée MIN et MAX. Son emplacement dépend du moteur.",
+    "Porównaj kod silnika i bagnet z instrukcją auta. Kontynuuj tylko po rozpoznaniu bagnetu oleju silnikowego z oznaczeniami MIN i MAX. Jego położenie zależy od silnika.",
+    "Compară codul motorului și joja cu manualul mașinii. Continuă doar dacă identifici clar joja de ulei a motorului cu marcajele MIN și MAX. Poziția depinde de motor."
+  ],
+  "Beim Z 30 DT zeigt erst die nächste Handbuchseite den Messstab (Bild 17780 J).": [
+    "For the Z 30 DT, see the dipstick on the next handbook page (figure 17780 J).",
+    "Pour le Z 30 DT, la jauge figure à la page suivante de la notice (figure 17780 J).",
+    "W silniku Z 30 DT bagnet pokazano na następnej stronie instrukcji (rys. 17780 J).",
+    "Pentru Z 30 DT, joja apare pe pagina următoare din manual (figura 17780 J)."
   ]
 }

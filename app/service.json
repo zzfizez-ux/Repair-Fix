@@ -721,5 +721,8 @@
   "p8V2": "Nur V2 (S. 106). Drehe die markierten Schrauben ganz heraus, lege sie sicher ab und hebe den Deckel an.",
   "p8Flap": "Nimm den Filter heraus. Falls eine Warmluftklappe vorhanden ist, muss sie über +12 °C vollständig geschlossen sein. Bei Fehlstellung stoppen. Lass keinen Schmutz in den Ansaugtrakt fallen.",
   "p8Drain": "Prüfe Gehäuse, Ablaufschlauch, Luftmassenmesser und Ansaugschlauch (S. 108). Sauge losen Schmutz nur aus dem Gehäuse. Bei verstopftem Ablauf, Nässe oder verschmutztem Sensor die Werkstatt hinzuziehen. Sensor nicht berühren.",
-  "p8Screen": "Nur bei V1 zuerst das Schneesieb (17) nach S. 105 einsetzen. Bei beiden Versionen den Filter mittig und ohne eingeklemmte Dichtung einsetzen. Deckel ohne Kraft auflegen. Nur die Deckelschrauben mit 1,5 Nm anziehen."
+  "p8Screen": "Nur bei V1 zuerst das Schneesieb (17) nach S. 105 einsetzen. Bei beiden Versionen den Filter mittig und ohne eingeklemmte Dichtung einsetzen. Deckel ohne Kraft auflegen. Nur die Deckelschrauben mit 1,5 Nm anziehen.",
+  "atTigraEnd": "Lies die Ölspur zwischen MIN und MAX ab. Bei unklarem Ergebnis erneut messen. Stecke den Messstab nach dem Ablesen bis zum Griffanschlag ein und drehe ihn eine halbe Umdrehung. Verriegele die Haube. Bei Stand am Minimum, darunter oder über Maximum vor der Fahrt prüfen lassen. Keine pauschale Menge nachfüllen.",
+  "atOilScope": "Vergleiche Motorcode und Messstab mit deinem Bordbuch. Nur bei eindeutig zugeordnetem Motorölmessstab mit MIN und MAX fortfahren. Die Einbaulage kann je nach Motor abweichen.",
+  "atZ30": "Beim Z 30 DT zeigt erst die nächste Handbuchseite den Messstab (Bild 17780 J)."
 }

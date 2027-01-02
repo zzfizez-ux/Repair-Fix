@@ -8,6 +8,7 @@ import {
   smartMat,
   opelBooks,
   opelBladeCare,
+  opelAtOil,
   opelCare,
 } from "./handbookCare";
 import t from "./service.json";
@@ -1206,6 +1207,8 @@ const opelAT = [
     model: "GT",
     year: 2009,
     label: "GT Roadster · MY 9.0 · KTA-2651/2-D",
+    dip: 151,
+    engines: "Z20NHH".split(" "),
     path: "gt/2008/manuals/gt-betriebsanleitung-my-9.pdf",
     remote: 21,
     plan: 141,
@@ -1217,6 +1220,8 @@ const opelAT = [
     model: "Tigra",
     year: 2009,
     label: "Tigra TwinTop · MY 9.0 · KTA-2616/6-D",
+    dip: 165,
+    engines: "Z14XEP Z18XE Z13DT".split(" "),
     path: "tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf",
     remote: 25,
     plan: 142,
@@ -1228,6 +1233,8 @@ const opelAT = [
     model: "Signum",
     year: 2007,
     label: "Signum · 2007 · AT",
+    dip: 272,
+    engines: "Z18XE Z18XER Z20NET Z22YH Z28NEL Z28NET Z19DTL Z19DT Z19DTH Z30DT".split(" "),
     path: "signum/2007/manuals/signum-betriebsanleitung-2007.pdf",
     remote: 33,
     plan: 249,
@@ -1239,6 +1246,8 @@ const opelAT = [
     model: "Vectra",
     year: 2007,
     label: "Vectra C · 2007 · AT",
+    dip: 276,
+    engines: "Z16XEP Z18XE Z18XER Z20NET Z22SE Z22YH Z28NEL Z28NET Z19DTL Z19DT Z19DTH Z30DT".split(" "),
     path: "vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf",
     remote: 33,
     plan: 252,
@@ -1393,6 +1402,7 @@ function editionProfiles() {
         "Elektrik",
       ),
       ...opelBladeCare(v, book),
+      opelAtOil(v, book, a.dip, a.model),
     ]);
   }
   for (const edition of opelBooks) {
@@ -3080,7 +3090,21 @@ export function profilesFor(v: Car) {
         )
           return false;
       }
-      if (p.brand === "Opel" && opelAT.some((a) => a.label === p.label)) {
+      const atBook = p.brand === "Opel" && opelAT.find((a) => a.label === p.label);
+      if (atBook) {
+        // "MY 9.0" is the handbook edition, not engine displacement.
+        const atSizes = motor.replace(/\bmy\s*\d+(?:\.\d+)?/g, "").match(/\b\d\.\d(?=l?\b)/g) || [];
+        const atCodes = motor.match(/\b[azxyb]\s*\d{2}\s*[a-z]{2,4}\b/g) || [];
+        const atEngines = atBook.engines.filter((code) => {
+          const diesel = /^Z(13|19|30)DT/.test(code);
+          const size = code[1] + "." + code[2];
+          return (!v.power || v.power === (diesel ? "Diesel" : "Benzin")) &&
+            (diesel || !/\b(?:cdti|diesel)\b/.test(motor)) &&
+            (!diesel || !/\b(?:benzin|petrol|gasoline)\b/.test(motor)) &&
+            atSizes.every((n) => n === size) &&
+            atCodes.every((c) => c.replaceAll(" ", "").toUpperCase() === code);
+        });
+        if (!atEngines.length) return false;
         if (
           (v.power && !["Benzin", "Diesel"].includes(v.power)) ||
           /\b(?:electric|ev|bev|hybrid|phev|elektro|x\d{3}|vectra [ab]|tigra a|gt [ab])\b/.test(
@@ -3108,7 +3132,7 @@ export function profilesFor(v: Car) {
           p.model === "GT" &&
           (v.power === "Diesel" ||
             /diesel|cdti/.test(motor) ||
-            sizes.some((n) => n !== "2.0"))
+            atSizes.some((n) => n !== "2.0"))
         )
           return false;
         if (/roadster/.test(motor) && p.model !== "GT") return false;

@@ -4,7 +4,7 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2050 Zuordnungen** ergeben **3378 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2054 Zuordnungen** ergeben **3382 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
 **772 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
@@ -17,7 +17,7 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Wartung | 680 |
 | Elektrik | 673 |
 | Pflege | 270 |
-| Motor | 149 |
+| Motor | 153 |
 | Kühlung | 149 |
 | Innenraum | 127 |
 | Karosserie | 2 |
@@ -35,7 +35,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Audi | 16 | 237 | 104 | 397 |
 | BMW | 23 | 223 | 112 | 422 |
 | Mercedes-Benz | 14 | 611 | 201 | 1065 |
-| Opel | 22 | 407 | 128 | 407 |
+| Opel | 22 | 411 | 128 | 411 |
 | Porsche | 2 | 91 | 31 | 92 |
 | Smart | 4 | 74 | 39 | 237 |
 | Volkswagen | 22 | 407 | 157 | 758 |
@@ -273,7 +273,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Adam | 2018 | ADAM · 2018.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Kennzeichenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Serviceanzeige · Ölrestlebensdauer ablesen · Elektrische Fensterheber neu anlernen · Scheibenwaschflüssigkeit nachfüllen |
 | Mokka | 2016 | Mokka A · 2016 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Kühlmittelstand prüfen · kalter Motor · Serviceanzeige · Ölrestlebensdauer ablesen · Innenleuchte · Glühlampe wechseln · Laderaumleuchte · Glühlampe wechseln · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen |
 | Meriva | 2011 | Meriva B · 2011.5 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Kennzeichenleuchte · Fassung mit Lampe wechseln · Kühlmittelstand prüfen · kalter Motor · Serviceanzeige · Ölrestlebensdauer ablesen · Elektrische Fensterheber neu anlernen · Scheibenwaschflüssigkeit nachfüllen |
-| Vectra | 2007 | Vectra C · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen |
+| Vectra | 2007 | Vectra C · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen · Motorölstand am Messstab prüfen |
 | Combo | 2019 | Combo E · 2019.75 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Kennzeichenleuchte · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Nächsten Wartungstermin ablesen · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen |
 | Grandland | 2018 | Grandland X · 2018.75 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Nächsten Wartungstermin ablesen · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen |
 | Vivaro | 2019 | Vivaro B · 2019 | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Nächsten Wartungstermin ablesen · Innenleuchte · Glühlampe wechseln · Laderaumleuchte · Glühlampe wechseln · Handschuhfachleuchte · Glühlampe wechseln · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen |
@@ -288,10 +288,10 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Crossland | 2018 | Crossland X · 2018.5 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Nächsten Wartungstermin ablesen · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln |
 | Crossland | 2019 | Crossland X · 2019.75 | Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Kühlmittelstand prüfen · kalter Motor · Nächsten Wartungstermin ablesen · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen · Schlüsselbatterie wechseln |
 | Frontera | 2025 | Frontera C · 03/2025 | Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischer wechseln · Entriegelungstaste · Heckwischerblatt wechseln · Kennzeichenleuchte · Glühlampe wechseln · Elektrische Fensterheber neu anlernen · Rückfahrkamera reinigen · Scheibenwaschflüssigkeit nachfüllen |
-| GT | 2009 | GT Roadster · MY 9.0 · KTA-2651/2-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen |
+| GT | 2009 | GT Roadster · MY 9.0 · KTA-2651/2-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen · Motorölstand am Messstab prüfen |
 | Karl | 2019 | KARL · 2019 | Schlüsselbatterie wechseln · Klappschlüssel · Sicherungsbelegung nachschlagen · Motorölstand am Messstab prüfen · Lufteinlass unter der Frontscheibe freihalten · Frontwischerblätter reinigen · Kunststoffabdeckungen der Außenleuchten reinigen · Lackierte Felgen reinigen · Frontwischerblätter wechseln · Heckwischerblatt wechseln · Kennzeichenleuchte · Glühlampe wechseln · Seitenblinker · Glühlampe wechseln · Kühlmittelstand prüfen · kalter Motor · Serviceanzeige · Ölrestlebensdauer ablesen · Innenleuchte · Glühlampe wechseln · Laderaumleuchte · Glühlampe wechseln · Elektrische Fensterheber neu anlernen · Scheibenwaschflüssigkeit nachfüllen |
-| Signum | 2007 | Signum · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen |
-| Tigra | 2009 | Tigra TwinTop · MY 9.0 · KTA-2616/6-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen |
+| Signum | 2007 | Signum · 2007 · AT | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen · Motorölstand am Messstab prüfen |
+| Tigra | 2009 | Tigra TwinTop · MY 9.0 · KTA-2616/6-D | Schlüsselbatterie wechseln · Sicherungsbelegung nachschlagen · Kennzeichenleuchte · Glühlampe wechseln · Frontwischerblätter reinigen · Frontwischerblätter ausbauen · Motorölstand am Messstab prüfen |
 
 [Zur Übersicht](#fahrzeugkatalog)
 

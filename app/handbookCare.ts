@@ -698,6 +698,19 @@ const exteriorPages: Record<string, [lights: number, rims: number]> = {
   "Frontera C · 03/2025": [176, 176],
   "KARL · 2019": [172, 172],
 };
+// Opel AT editions. The Tigra requires a half turn after the final reading.
+export function opelAtOil(label: string, book: string, page: number, model: string) {
+  return attach(label, book)("stick", page, {
+    ...stick,
+    steps: [
+      t.warm5, stick.steps[1], t.atOilScope,
+      ...(["Vectra", "Signum"].includes(model) ? [t.atZ30] : []),
+      stick.steps[2], stick.steps[3],
+      model === "Tigra" ? t.atTigraEnd : stick.steps[4],
+    ],
+  });
+}
+
 export function opelCare(label: string, book: string, edition?: OpelBook) {
   if (!edition && !opel[label]) return [];
   const [dip, air, button] = edition

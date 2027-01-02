@@ -45,7 +45,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Lufteinlass unter der Frontscheibe freihalten](#arbeit-35) | 2 | 27 | 76 | 2 | 1 |
 | [Motorluftfilter wechseln](#arbeit-36) | 2 | 5 | 10 | 3 | 0 |
 | [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 15 | 4 | 1 |
-| [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 43 | 110 | 12 | 1 |
+| [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 47 | 114 | 15 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
 | [Motorölstand im Bordcomputer prüfen](#arbeit-40) | 1 | 6 | 6 | 1 | 0 |
 | [Motorraum von oben auf Lecks und Schäden prüfen](#arbeit-41) | 1 | 1 | 6 | 3 | 0 |
@@ -2502,31 +2502,50 @@ Werkzeug und Material · Ölmessstab mit zwei Markierungen · fusselfreies Tuch 
 
 **Gruppe 9 · Marken: 1 · Zuordnungen: 2**
 
+Werkzeug und Material · Ölmessstab mit zwei Markierungen · fusselfreies Tuch · Schutzhandschuhe
+
+- Opel Signum · 2007 · Signum · 2007 · AT · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/signum/2007/manuals/signum-betriebsanleitung-2007.pdf#page=272)
+- Opel Vectra · 2007 · Vectra C · 2007 · AT · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf#page=276)
+
+**Gruppe 10 · Marken: 1 · Zuordnungen: 2**
+
 Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
 
 - Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 - Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 
-**Gruppe 10 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 11 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
 
 - Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 - Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 
-**Gruppe 11 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 12 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
 
 - Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 - Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=120)
 
-**Gruppe 12 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 13 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Motorölmessstab · fusselfreies Tuch · Schutzhandschuhe
 
 - Volkswagen Jetta · 2017 · Jetta · Brasil · MY2017 · 5C6012766AN · [Quelle](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/my-2017_jetta_manual-de-instru--es.pdf#page=285)
 - Volkswagen Jetta · 2018 · Jetta · Brasil · MY2018 · 5C6012766AQ · [Quelle](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-jetta/Jetta%20MY%202018.pdf#page=257)
+
+**Gruppe 14 · Marken: 1 · Zuordnungen: 1**
+
+Werkzeug und Material · Ölmessstab mit zwei Markierungen · fusselfreies Tuch · Schutzhandschuhe
+
+- Opel GT · 2009 · GT Roadster · MY 9.0 · KTA-2651/2-D · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/gt/2008/manuals/gt-betriebsanleitung-my-9.pdf#page=151)
+
+**Gruppe 15 · Marken: 1 · Zuordnungen: 1**
+
+Werkzeug und Material · Ölmessstab mit zwei Markierungen · fusselfreies Tuch · Schutzhandschuhe
+
+- Opel Tigra · 2009 · Tigra TwinTop · MY 9.0 · KTA-2616/6-D · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf#page=165)
 
 
 <a name="arbeit-39"></a>
