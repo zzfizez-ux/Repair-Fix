@@ -8110,5 +8110,35 @@
     "Notice de comparaison",
     "Wydanie porównawcze",
     "Ediție de referință"
+  ],
+  "Schlitzschraubendreher (ca. 3 mm), dünner Kunststoffheber, identische Knopfzelle": [
+    "Flat screwdriver (approx. 3 mm), thin plastic pick, identical coin cell",
+    "Tournevis plat (env. 3 mm), levier fin en plastique, pile bouton identique",
+    "Wkrętak płaski (ok. 3 mm), cienki plastikowy podważak, identyczna bateria guzikowa",
+    "Șurubelniță plată (aprox. 3 mm), spatulă subțire din plastic, baterie tip pastilă identică"
+  ],
+  "Vergleiche die Abbildungen 33 und 34 der Quelle mit deinem Bordbuch und Schlüssel. Nur bei herausnehmbarem Notschlüssel, äußerer Führung und Schiebedeckel fortfahren. VW empfiehlt den Wechsel im Fachbetrieb.": [
+    "Compare figures 33 and 34 in the source with your handbook and key. Proceed only with a removable emergency key, an outer guide and a sliding cover. VW recommends a specialist workshop.",
+    "Compare les figures 33 et 34 de la source avec ta notice et ta clé. Continue uniquement si la clé de secours est amovible et si le boîtier comporte un guide extérieur et un couvercle coulissant. VW recommande un atelier spécialisé.",
+    "Porównaj rys. 33 i 34 w źródle z instrukcją auta i kluczykiem. Kontynuuj tylko przy wyjmowanym kluczyku awaryjnym, zewnętrznej prowadnicy i przesuwnej pokrywie. VW zaleca wymianę w warsztacie specjalistycznym.",
+    "Compară figurile 33 și 34 din sursă cu manualul mașinii și cheia ta. Continuă doar dacă ai cheie de urgență detașabilă, ghidaj exterior și capac glisant. VW recomandă un atelier specializat."
+  ],
+  "Entriegle den Notschlüssel und ziehe ihn heraus. Führe die 3-mm-Klinge entlang der äußeren Führung etwa 12 mm in Pfeilrichtung ein (Abb. 33 A). Drehe vorsichtig im Uhrzeigersinn, bis der Deckel aufspringt.": [
+    "Release and pull out the emergency key. Insert the 3 mm blade about 12 mm along the outer guide following the arrow (fig. 33 A). Turn gently clockwise until the cover pops up.",
+    "Déverrouille et retire la clé de secours. Glisse la lame de 3 mm sur environ 12 mm dans le guide extérieur en suivant la flèche (fig. 33 A). Tourne doucement dans le sens horaire pour libérer le couvercle.",
+    "Odblokuj i wyjmij kluczyk awaryjny. Wsuń końcówkę o szerokości 3 mm na ok. 12 mm wzdłuż zewnętrznej prowadnicy zgodnie ze strzałką (rys. 33 A). Obracaj delikatnie w prawo, aż pokrywa odskoczy.",
+    "Deblochează și scoate cheia de urgență. Introdu lama de 3 mm circa 12 mm de-a lungul ghidajului exterior în sensul săgeții (fig. 33 A). Rotește ușor în sens orar până se desprinde capacul."
+  ],
+  "Schiebe den Deckel in Pfeilrichtung ab (Abb. 33 B). Lass die Zelle zunächst im Fach.": [
+    "Slide the cover off following the arrow (fig. 33 B). Leave the cell in place for now.",
+    "Fais coulisser le couvercle dans le sens de la flèche (fig. 33 B) et retire-le. Laisse la pile en place pour le moment.",
+    "Zsuń pokrywę zgodnie ze strzałką (rys. 33 B). Na razie pozostaw baterię na miejscu.",
+    "Glisează capacul în sensul săgeții (fig. 33 B) și scoate-l. Lasă deocamdată bateria în locaș."
+  ],
+  "Hebe die Zelle mit dem Kunststoffheber in Pfeilrichtung heraus (Abb. 34). Drücke die passende neue Zelle entgegen dem Pfeil ein. Setze den Deckel wie in Abb. 33 B an und drücke ihn entgegen dem Pfeil fest, bis er einrastet. Stecke den Notschlüssel wieder ein.": [
+    "Lift the cell with the plastic pick following the arrow (fig. 34). Press the matching new cell in against the arrow. Position the cover as in fig. 33 B and press against the arrow until it clicks. Refit the emergency key.",
+    "Soulève la pile avec le levier en plastique dans le sens de la flèche (fig. 34). Enfonce la pile identique en sens inverse. Positionne le couvercle (fig. 33 B) et presse en sens inverse de la flèche jusqu’au clic. Réinsère la clé de secours.",
+    "Podważ baterię plastikowym narzędziem zgodnie ze strzałką (rys. 34). Wciśnij identyczną nową baterię w przeciwnym kierunku. Przyłóż pokrywę (rys. 33 B) i dociśnij przeciwnie do strzałki aż do zatrzaśnięcia. Wsuń kluczyk awaryjny.",
+    "Ridică bateria cu spatula de plastic în sensul săgeții (fig. 34). Apasă bateria nouă identică în sens invers. Așază capacul ca în fig. 33 B și apasă în sens opus săgeții până se fixează cu un clic. Reintrodu cheia de urgență."
   ]
 }

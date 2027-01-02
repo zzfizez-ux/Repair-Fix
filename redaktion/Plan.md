@@ -77,7 +77,9 @@ Sechs Opel-Ausgaben und sieben weitere Ausführungen sind in der [Modellliste](G
 
 Im Bestand der 40 Filtervarianten gibt es jetzt 33 Zuordnungen für Schlüssel, 36 für Frontwischer, 13 für Motorluftfilter (davon zwei bereits vorhanden), sieben für Kennzeichenlampen und drei für das rechte Halogen-Abblendlicht. Nicht als Anzahl eigenständiger Anleitungen zählen. Bei BMW gilt der Batteriewechsel nur für Komfortzugang mit Batteriedeckel. Quellen anderer Handbuchjahre dienen ausschließlich zum Abgleich der abgebildeten Bauart.
 
-Offen bleiben insbesondere der Passat-B8-Schlüssel wegen widersprüchlicher Zelltypen, weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.
+**02.01.2027 · Schlüsselbatterie Passat B8.** [Betriebsanleitung Passat/Variant](https://www.motor-talk.de/forum/aktion/Attachment.html?attachmentId=752102#page=48) und [Variant, Abb. 33–34](https://www.passatde.com/52/batterie_ersetzen.html) als Handbuchkopien verglichen. 3G2 und 3G5, 2015–2017, jeweils 1.4 TSI, 1.6 und 2.0 TDI. Motorcode ohne Einfluss auf den Schlüssel. Die Quelle ist kein jährlicher Ausstattungsnachweis. Nur nach Abgleich mit eigenem Bordbuch, Notschlüssel, äußerer Führung und Schiebedeckel. Zelltyp und Polung bleiben exemplarabhängig. Keine pauschale CR-Nummer. Katalogvergleich nach Zugang und Verschluss schließt Klappschlüssel, Audi-Schublade und Öffnung per Schlüsselbart aus. Keine Übernahme auf BMW, Mercedes oder Golf allein wegen ähnlicher Batterie. Eigene Skizze, gemeinsame Sicherheits- und Prüfschritte.
+
+Offen bleiben weitere Motorcodes und Lampenfassungen. Vor Freigabe Ausstattung und Befestigung vergleichen. Keine Übernahme der 204.006/007-Filteranleitung auf den 204.001 allein wegen der gleichen Verkaufsbezeichnung.
 
 ### Serviceanzeigen, Sicherungen, Flüssigkeiten, Heckwischer und Fernlicht
 

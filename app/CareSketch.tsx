@@ -306,6 +306,15 @@ const drawings: Record<string, React.ReactNode> = {
       <path stroke={accent} d="M28 20L40 28M228 63H212" />
     </>
   ),
+  "svc-b8-key": (
+    <>
+      <rect x="36" y="23" width="147" height="82" rx="22" />
+      <rect x="47" y="32" width="126" height="64" rx="16" strokeDasharray="5 5" />
+      <circle cx="140" cy="64" r="24" stroke={accent} />
+      <path d="M197 52h69V36h14q13 0 13 13v30q0 13-13 13h-14V73h-69Zm9 11h49" />
+      <path stroke={accent} d="M211 30h38m-9-8 9 8-9 8" />
+    </>
+  ),
   "svc-b8-tsi-air": (
     <>
       <path d="M58 34V15H214V34ZM58 81V99H214V81ZM214 83H251V95H214M78 127V109M72 127H84M194 127V109M188 127H200" />

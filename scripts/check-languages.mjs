@@ -329,6 +329,16 @@ for (const brand of core) {
         const b8Dip = rows.filter((g) => g.id === "svc-b8-dip");
         const b8Match = /^Passat B8 (3G2|Variant 3G5) · (1\.4 TSI|1\.6 TDI|2\.0 TDI)$/.exec(profile.label);
         assert.equal(b8Dip.length, b8Match ? 1 : 0);
+        const b8Keys = rows.filter((g) => g.id === "svc-b8-key");
+        assert.equal(b8Keys.length, b8Match ? 1 : 0);
+        if (b8Match) {
+          const [key] = b8Keys;
+          assert.equal(rows.filter((g) => g.title === key.title).length, 1);
+          assert.equal(key.source, "https://www.passatde.com/52/batterie_ersetzen.html");
+          assert.match(key.tools, /3 mm/);
+          assert.match(key.steps[2], /12 mm.*im Uhrzeigersinn/);
+          assert.doesNotMatch([key.tools, ...key.steps].join(" "), /CR\s*\d{4}/i);
+        }
         if (b8Match) {
           const [job] = b8Dip;
           assert(y >= 2015 && y <= 2017);
@@ -1702,6 +1712,7 @@ assert.deepEqual(counts, {
   "svc-sensors": 5,
   "svc-cabin": 40,
   "svc-intake": 13,
+  "svc-b8-key": 6,
   "svc-b8-tsi-air": 2,
   "svc-b8-plugs": 2,
   "svc-b8-dip": 6,

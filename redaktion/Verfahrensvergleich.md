@@ -56,7 +56,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Rückfahrlicht · Glühlampe wechseln](#arbeit-46) | 2 | 2 | 9 | 2 | 0 |
 | [Scheibenwaschflüssigkeit nachfüllen](#arbeit-47) | 6 | 55 | 93 | 20 | 0 |
 | [Scheibenwaschwasser nachfüllen](#arbeit-48) | 1 | 13 | 16 | 1 | 0 |
-| [Schlüsselbatterie wechseln](#arbeit-49) | 7 | 62 | 162 | 31 | 0 |
+| [Schlüsselbatterie wechseln](#arbeit-49) | 7 | 63 | 168 | 32 | 0 |
 | [Schlüsselbatterie wechseln · CR2025](#arbeit-50) | 1 | 6 | 9 | 1 | 0 |
 | [Schlüsselbatterie wechseln · CR2032](#arbeit-51) | 1 | 6 | 6 | 1 | 0 |
 | [Schlüsselbatterie wechseln · elektronischer Schlüssel](#arbeit-52) | 1 | 1 | 4 | 1 | 0 |
@@ -3496,7 +3496,18 @@ Werkzeug und Material · Typgleiche Knopfzelle · Batteriehalter
 - Audi A3 · 2014–2016 · A3 Sportback 8VA · 1.4 TFSI · [Quelle](https://motoriefaidate.it/guida-auto/sostituzione-batteria-chiave-audi-a3/)
 - Audi A3 · 2014–2016 · A3 Sportback 8VA · 2.0 TDI · [Quelle](https://motoriefaidate.it/guida-auto/sostituzione-batteria-chiave-audi-a3/)
 
-**Gruppe 11 · Marken: 1 · Zuordnungen: 5**
+**Gruppe 11 · Marken: 1 · Zuordnungen: 6**
+
+Werkzeug und Material · Schlitzschraubendreher (ca. 3 mm), dünner Kunststoffheber, identische Knopfzelle
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.6 TDI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://www.passatde.com/52/batterie_ersetzen.html)
+
+**Gruppe 12 · Marken: 1 · Zuordnungen: 5**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Notschlüssel
 
@@ -3506,7 +3517,7 @@ Werkzeug und Material · Typgleiche Knopfzelle · Notschlüssel
 - BMW 5er · 2014–2016 · F10 · 520d 2.0 · [Quelle](https://www.kfz-handbuch.de/bmw/5er-reihe/f07-f10-f10m-f11-facelift/65b65ff723164689799093?p=33)
 - BMW 5er · 2014–2016 · F10 · 530d 3.0 · [Quelle](https://www.kfz-handbuch.de/bmw/5er-reihe/f07-f10-f10m-f11-facelift/65b65ff723164689799093?p=33)
 
-**Gruppe 12 · Marken: 1 · Zuordnungen: 3**
+**Gruppe 13 · Marken: 1 · Zuordnungen: 3**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Batteriehalter
 
@@ -3514,7 +3525,7 @@ Werkzeug und Material · Typgleiche Knopfzelle · Batteriehalter
 - Audi TT · 2016 · TT Roadster · 2016 · en-GB · [Quelle](https://www.manualesaudi.com/AudiTT/TTRoadster2016/en_GB/ba/page_00072.htm)
 - Audi TT · 2017 · TT Coupé · 2017 · en-GB · [Quelle](https://www.manualesaudi.com/AudiTT/TTCoupe2017/en_GB/ba/page_00074.htm)
 
-**Gruppe 13 · Marken: 1 · Zuordnungen: 3**
+**Gruppe 14 · Marken: 1 · Zuordnungen: 3**
 
 Werkzeug und Material · CR2032
 
@@ -3522,7 +3533,7 @@ Werkzeug und Material · CR2032
 - Mercedes-Benz E-Klasse · 2017–2018 · W213 · E 220 d 2.0 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-e-class-saloon-2018-march-w213-comand-owners-manual-1.pdf#page=72)
 - Mercedes-Benz E-Klasse · 2018 · W213 · E 350 d 3.0 190 kW · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-bh/pdf/mercedes-e-class-saloon-2018-march-w213-comand-owners-manual-1.pdf#page=72)
 
-**Gruppe 14 · Marken: 1 · Zuordnungen: 3**
+**Gruppe 15 · Marken: 1 · Zuordnungen: 3**
 
 Werkzeug und Material · CR2032
 
@@ -3530,7 +3541,7 @@ Werkzeug und Material · CR2032
 - Opel Tigra · 2009 · Tigra TwinTop · MY 9.0 · KTA-2616/6-D · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/tigra/2008/manuals/tigra-betriebsanleitung-my-9.pdf#page=25)
 - Opel Vectra · 2007 · Vectra C · 2007 · AT · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/vectra/2007/manuals/vectra-betriebsanleitung-2007.pdf#page=33)
 
-**Gruppe 15 · Marken: 1 · Zuordnungen: 3**
+**Gruppe 16 · Marken: 1 · Zuordnungen: 3**
 
 Werkzeug und Material · CR2016 · passender Schraubendreher · Münze
 
@@ -3538,105 +3549,105 @@ Werkzeug und Material · CR2016 · passender Schraubendreher · Münze
 - Opel Movano · 2020 · Movano B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Movano_B/2016_2021/2020/manual_user/ID-OMVBOLSE1907-de_30_online.pdf#page=24)
 - Opel Vivaro · 2019 · Vivaro B · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Vivaro_B/2014_2019/2019/manual_user/ID-OVIBOLSE1808-de_17_online.pdf#page=24)
 
-**Gruppe 16 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 17 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Münze
 
 - Audi Q2 · 2016 · Q2 · 81A012720AB · 11/2016 · en-GB · [Quelle](https://www.manualesaudi.com/PDF/Audi.Q2.Manual.ingles.pdf#page=40)
 - Audi Q3 · 2014 · Q3 · MMI 2014 · [Quelle](https://www.manualesaudi.com/AudiQ3/AudiQ32014/en_GB/onboard/o_m00154.htm)
 
-**Gruppe 17 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 18 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · CR2032 · integrierter Schlüssel · schmale Kunststoffspitze
 
 - BMW 1er · 2022 · F40 · 02/2022 · [Quelle](https://www.kfz-handbuch.de/bmw/1er-reihe/f40/65197d6d64aa1573992747?p=95)
 - BMW X5 · 2021 · G05 · 06/2021 · [Quelle](https://www.kfz-handbuch.de/bmw/x5/g05-f95/6540d80a5459c870954210?p=96)
 
-**Gruppe 18 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 19 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Typgleiche Knopfzelle
 
 - Opel Combo · 2019 · Combo E · 2019.75 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Combo_E/2019_2025/2019_75/manual_user/ID-OCBEOLSE1905-de_7_online.pdf#page=25)
 - Opel Grandland · 2018 · Grandland X · 2018.75 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Grandland_X/2018_2023/2018_75/manual_user/ID-OGDAOLSE1804-de_10_online.pdf#page=26)
 
-**Gruppe 19 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 20 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · CR2032
 
 - Opel Ampera · 2012 · Ampera · 2012.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Ampera/2012_2017/2012_5/manual_user/om_ampera_kta-2724_2-de_eu_my12_ed0212_12_de_de_online.pdf#page=25)
 - Opel Ampera · 2014 · Ampera · 2014 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Ampera/2012_2017/2014/manual_user/om_ampera_kta-2724_4-de_eu_my14_ed1213_16_de_de_online%5BAmpera%5D.pdf#page=26)
 
-**Gruppe 20 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 21 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · CR1620 · passender Schraubendreher
 
 - Opel Agila · 2011 · Agila B · 2011 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Agila_B/2011_2016/2011/manual_user/Agila_7_de.pdf#page=19)
 - Opel Agila · 2012 · Agila B · 2012.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Agila_B/2011_2016/2012_5/manual_user/om_agila_kta-2668_6-de_eu_my13_ed0512_9_de_de_online%5Bagila%5D.pdf#page=21)
 
-**Gruppe 21 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 22 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · Typgleiche Knopfzelle · kleiner Schraubendreher
 
 - Opel Crossland · 2018 · Crossland X · 2018.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Crossland_X/2017_2022/2018_5/manual_user/ID-OCDAOLSE1801-de_7_online.pdf#page=24)
 - Opel Crossland · 2019 · Crossland X · 2019.75 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Crossland_X/2017_2022/2019_75/manual_user/ID-OCDAOLSE1905-de_11_online.pdf#page=24)
 
-**Gruppe 22 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 23 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · CR2016 · Münze · fusselfreies Tuch
 
 - Smart fortwo · 2009–2015 · 451 · Coupé · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=169)
 - Smart fortwo · 2013–2015 · 451 · Coupé · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=173)
 
-**Gruppe 23 · Marken: 1 · Zuordnungen: 2**
+**Gruppe 24 · Marken: 1 · Zuordnungen: 2**
 
 Werkzeug und Material · CR2016 · Münze · fusselfreies Tuch
 
 - Smart fortwo · 2009–2015 · 451 · Cabrio · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2009/owners_manual.pdf#page=169)
 - Smart fortwo · 2013–2015 · 451 · Cabrio · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=173)
 
-**Gruppe 24 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 25 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Münze
 
 - Audi A1 · 2010 · A1 · MMI 2010 · [Quelle](https://www.manualesaudi.com/AudiA1/A12010/en_GB/onboard/o_m00073.htm)
 
-**Gruppe 25 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 26 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Batteriehalter
 
 - Audi TT · 2014 · TT Coupé · 2014 · en-GB · [Quelle](https://www.manualesaudi.com/AudiTT/TTCoupe2014/en_GB/ba/page_00068.htm)
 
-**Gruppe 26 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 27 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · CR2032
 
 - BMW iX · 2022 · I20 · iX · 02/2022 · [Quelle](https://www.kfz-handbuch.de/bmw/ix/i20/66054edc4cc1f873931432?p=82)
 
-**Gruppe 27 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 28 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · CR2032
 
 - Opel Insignia · 2020 · Insignia B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Insignia_B/2017_2022/2020/manual_user/ID-OINBOLSE1908-de_18_online.pdf#page=24)
 
-**Gruppe 28 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 29 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · CR2032 · passender Schraubendreher
 
 - Opel GT · 2009 · GT Roadster · MY 9.0 · KTA-2651/2-D · [Quelle](https://www.opel.at/content/dam/opel/austria/service/manuals/gt/2008/manuals/gt-betriebsanleitung-my-9.pdf#page=21)
 
-**Gruppe 29 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 30 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · CR2032 · Münze · fusselfreies Tuch
 
 - Smart fortwo · 2016 · 453 · Coupé · Benzin · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2016/owners_manual.pdf#page=54)
 
-**Gruppe 30 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 31 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · 3 V · CR2032 oder CR2032H wie im Original · passendes Werkzeug für die Nut
 
 - Smart #3 · 2026 · #3 · 202602U01 · [Quelle](https://cdn.manual.smart.com/smartHC11_1_de.pdf#page=58)
 
-**Gruppe 31 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 32 · Marken: 1 · Zuordnungen: 1**
 
 Werkzeug und Material · Typgleiche Knopfzelle · Notschlüssel
 

@@ -700,5 +700,10 @@
   "a3BladeEarly": "Schließe die Motorhaube und schalte die Zündung aus. Tippe den Hebel kurz in Stellung 4. Warte, bis beide Wischer in Servicestellung stehen bleiben.",
   "a3BladeCompare": "Für 2015 dient der Link zur Ausgabe 2014 nur zum Vergleich der Aufnahme. Schließe die Haube. Aktiviere die Servicestellung nach deinem eigenen Bordbuch. Übernimm keine Hebelzeiten aus anderen Modelljahren. Erst bei Stillstand und ausgeschalteter Zündung weiterarbeiten.",
   "a3BladeLate": "Schließe die Motorhaube und schalte die Zündung aus. Halte den Hebel mindestens 2 Sekunden in Stellung 4. Warte auf Stillstand in Servicestellung. Zum Zurückstellen erst beide Arme ablegen, dann die Zündung einschalten und den Hebel erneut mindestens 2 Sekunden in Stellung 4 halten.",
-  "a3BladeLock": "Halte auch das Blatt fest. Drücke den Verriegelungsknopf und ziehe das Blatt in Pfeilrichtung der Handbuchabbildung ab. Schiebe das passende neue Blatt bis zum hörbaren Einrasten ein."
+  "a3BladeLock": "Halte auch das Blatt fest. Drücke den Verriegelungsknopf und ziehe das Blatt in Pfeilrichtung der Handbuchabbildung ab. Schiebe das passende neue Blatt bis zum hörbaren Einrasten ein.",
+  "p8KeyTool": "Schlitzschraubendreher (ca. 3 mm), dünner Kunststoffheber, identische Knopfzelle",
+  "p8KeyScope": "Vergleiche die Abbildungen 33 und 34 der Quelle mit deinem Bordbuch und Schlüssel. Nur bei herausnehmbarem Notschlüssel, äußerer Führung und Schiebedeckel fortfahren. VW empfiehlt den Wechsel im Fachbetrieb.",
+  "p8KeyOpen": "Entriegle den Notschlüssel und ziehe ihn heraus. Führe die 3-mm-Klinge entlang der äußeren Führung etwa 12 mm in Pfeilrichtung ein (Abb. 33 A). Drehe vorsichtig im Uhrzeigersinn, bis der Deckel aufspringt.",
+  "p8KeySlide": "Schiebe den Deckel in Pfeilrichtung ab (Abb. 33 B). Lass die Zelle zunächst im Fach.",
+  "p8KeyClose": "Hebe die Zelle mit dem Kunststoffheber in Pfeilrichtung heraus (Abb. 34). Drücke die passende neue Zelle entgegen dem Pfeil ein. Setze den Deckel wie in Abb. 33 B an und drücke ihn entgegen dem Pfeil fest, bis er einrastet. Stecke den Notschlüssel wieder ein."
 }

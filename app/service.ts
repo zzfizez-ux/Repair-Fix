@@ -471,6 +471,18 @@ function extras(label: string): Guide[] {
         ["2.0 TDI", t.p8Dip20],
       ]).get(engine);
       if (dipScope) rows.push(passatOil(label, passatMaintenance, dipScope));
+      if (["1.4 TSI", "1.6 TDI", "2.0 TDI"].includes(engine))
+        rows.push(
+          guide(
+            label,
+            "https://www.passatde.com/52/batterie_ersetzen.html",
+            "b8-key",
+            t.remote,
+            t.p8KeyTool,
+            [t.child, t.p8KeyScope, t.p8KeyOpen, t.p8KeySlide, t.sameCell, t.p8KeyClose, t.checkCell],
+            "Elektrik",
+          ),
+        );
       front(
         book(wagon ? sources.a2 : sources.w1, 2),
         t.position,
