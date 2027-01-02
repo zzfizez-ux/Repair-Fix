@@ -329,6 +329,21 @@ for (const brand of core) {
         const b8Dip = rows.filter((g) => g.id === "svc-b8-dip");
         const b8Match = /^Passat B8 (3G2|Variant 3G5) · (1\.4 TSI|1\.6 TDI|2\.0 TDI)$/.exec(profile.label);
         assert.equal(b8Dip.length, b8Match ? 1 : 0);
+        if (b8Match) {
+          const filters = rows.filter((g) => g.id === "svc-intake");
+          assert.equal(filters.length, b8Match[2].endsWith("TDI") ? 1 : 0);
+          for (const filter of filters) {
+            assert.equal(filter.source, b8Dip[0].source.replace("#page=120", "#page=108"));
+            assert(filter.steps[0].startsWith(b8Match[2]));
+            assert.doesNotMatch(filter.tools, /T25|T27/);
+            assert.match(filter.tools, /1,5 Nm/);
+            assert.match(filter.steps[3], /CUAA/);
+            assert.match(filter.steps[4], /Nur V1/);
+            assert.match(filter.steps[5], /Nur V2/);
+            assert.match(filter.steps[6], /12 °C/);
+            assert.match(filter.steps[8], /Schneesieb.*Deckelschrauben mit 1,5 Nm/);
+          }
+        }
         const visual = rows.filter((g) => g.id === "svc-b8-visual");
         assert.equal(visual.length, b8Match ? 1 : 0);
         if (b8Match) {
@@ -473,12 +488,6 @@ for (const brand of core) {
               assert(g.tools.includes("Komfortzugang"));
             if (g.id === "svc-key" && profile.label.startsWith("W169"))
               assert.equal(g.tools, "2 × CR2025");
-            if (g.id === "svc-intake" && profile.label.startsWith("Passat"))
-              assert(
-                g.tools.includes(
-                  profile.label.includes("Variant") ? "T27" : "T25",
-                ),
-              );
           }
         }
         allCare.push(...rows);
@@ -1721,7 +1730,7 @@ assert.deepEqual(counts, {
   "svc-inlet": 5,
   "svc-sensors": 5,
   "svc-cabin": 40,
-  "svc-intake": 13,
+  "svc-intake": 14,
   "svc-b8-key": 6,
   "svc-b8-tsi-air": 2,
   "svc-b8-plugs": 2,

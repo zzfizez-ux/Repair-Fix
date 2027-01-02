@@ -282,7 +282,6 @@ const cabin = (
 // Access depends on the body and hardware. Intake routes also require an engine match.
 const sources = {
   m0: "https://club.autodoc.de/pdf-manuals/club/golf/vii-5g1/air-filter/pdf/DE-anleitung-vw-golf-7-luftfilter-wechseln.pdf",
-  m1: "https://club.autodoc.de/pdf-manuals/club/vw/passat-b8-variant-3g5-cb5/air-filter/pdf/DE-anleitung-vw-passat-b8-variant-3g5-cb5-luftfilter-wechseln.pdf",
   m2: "https://club.autodoc.de/pdf-manuals/club/audi/a3-sportback-8va-8vf/air-filter/pdf/DE-anleitung-audi-a3-sportback-8va-8vf-luftfilter-wechseln.pdf",
   m4: "https://club.autodoc.de/pdf-manuals/club/bmw/1-schragheck-e87/air-filter/pdf/DE-anleitung-bmw-1-schragheck-e87-luftfilter-wechseln.pdf",
   m5: "https://club.autodoc.de/pdf-manuals/club/e-90/saloon/engine-air-filter/pdf/DE-anleitung-bmw-e90-luftfilter-wechseln.pdf",
@@ -300,7 +299,6 @@ const sources = {
   golf: "https://motoriefaidate.it/guida-auto/come-cambiare-batteria-chiave-volkswagen-golf-7/",
   bmw: "https://www.e90post.com/goodiesforyou/manual-german.pdf",
   audi: "https://sb952effb4c14a0dc.jimcontent.com/download/version/1703856943/module/9694138482/name/Audi%2520A4%2520B8%2520Owner%2527s%2520Manual.pdf",
-  m11: "https://club.autodoc.de/manuals/anleitung-vw-passat-limousine-3g2-cb2-luftfilter-wechseln-37770",
   y01: "https://www.kfz-handbuch.de/bmw/1er-reihe/e87/652fdd77d97a8559041313?p=25",
   y10: "https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-bmw/",
   a3: "https://motoriefaidate.it/guida-auto/sostituzione-batteria-chiave-audi-a3/",
@@ -472,12 +470,12 @@ function extras(label: string): Guide[] {
       ]).get(engine);
       if (dipScope) rows.push(passatOil(label, passatMaintenance, dipScope));
       // VW §4.35, printed p.112. Only the visible upper area, no cover removal.
-      const visualScope = new Map([
+      const engineScope = new Map([
         ["1.4 TSI", t.p8View14],
         ["1.6 TDI", t.p8View16],
         ["2.0 TDI", t.p8View20],
       ]).get(engine);
-      if (visualScope)
+      if (engineScope)
         rows.push(
           guide(
             label,
@@ -485,7 +483,7 @@ function extras(label: string): Guide[] {
             "b8-visual",
             t.p8Visual,
             t.p8Light,
-            [visualScope, t.p8Danger, t.opWashPark, t.p8Look, t.p8Trace, t.p8Report],
+            [engineScope, t.p8Danger, t.opWashPark, t.p8Look, t.p8Trace, t.p8Report],
             "Motor",
           ),
         );
@@ -531,16 +529,19 @@ function extras(label: string): Guide[] {
             "Motor",
           ),
         );
-      if (!wagon && engine.includes("TDI")) intake(sources.m11);
-      if (wagon && engine === "2.0 TDI")
+      // VW 4.32.4–5: housing and screw drive cannot be inferred from body style.
+      if (engineScope && (engine === "1.6 TDI" || engine === "2.0 TDI"))
         rows.push(
           guide(
             label,
-            book(sources.m1, 2),
+            book(passatMaintenance, 108),
             "intake",
             t.intake,
-            t.tool27,
-            [t.fit, t.cool, t.t27, t.seal, t.fasten, t.endBox],
+            t.p8DieselTools,
+            [
+              engineScope, t.fit, t.cool, t.p8Box, t.p8V1, t.p8V2,
+              t.p8Flap, t.p8Drain, t.p8Screen, t.endBox,
+            ],
             "Motor",
           ),
         );

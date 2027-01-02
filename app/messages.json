@@ -8194,5 +8194,47 @@
     "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 non hybride uniquement. Vérifie le code moteur sur l’étiquette du véhicule. Arrête en cas de différence.",
     "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Tylko Passat B8 bez napędu hybrydowego. Sprawdź kod silnika na naklejce z danymi pojazdu. Przerwij w razie niezgodności.",
     "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Doar Passat B8 fără propulsie hibridă. Verifică pe eticheta vehiculului codul motorului. Oprește-te dacă diferă."
+  ],
+  "Originalfilter nach FIN, passender Bit am Fahrzeug geprüft, Drehmomentschraubendreher für 1,5 Nm, ggf. Staubsauger": [
+    "Genuine filter matched by VIN, bit checked against the screw head, torque screwdriver rated for 1.5 Nm, vacuum if needed",
+    "Filtre d’origine selon le VIN, embout adapté à la vis vérifié sur place, tournevis dynamométrique pour 1,5 Nm, aspirateur si nécessaire",
+    "Oryginalny filtr dobrany według VIN, bit dopasowany do śruby w aucie, wkrętak dynamometryczny do 1,5 Nm, w razie potrzeby odkurzacz",
+    "Filtru original conform VIN, bit verificat pe capul șurubului, șurubelniță dinamometrică pentru 1,5 Nm, aspirator la nevoie"
+  ],
+  "Bestimme die Gehäuseversion vor dem Öffnen anhand des Teilekatalogs zur FIN und der VW-Bilder auf Druckseite 104–105 (V1) oder 106 (V2). Bei unklarer Zuordnung, CUAA oder einer am Deckel auszuklipsenden Leitung stoppen.": [
+    "Before opening, identify the housing using the parts catalogue for your VIN and VW illustrations on printed pages 104–105 (V1) or 106 (V2). Stop if unsure, for CUAA or if a line must be unclipped from the lid.",
+    "Avant ouverture, identifie le boîtier avec le catalogue de pièces par VIN et les figures VW des pages imprimées 104–105 (V1) ou 106 (V2). Arrête en cas de doute, de moteur CUAA ou de conduite à déclipser du couvercle.",
+    "Przed otwarciem sprawdź wersję obudowy według VIN w katalogu części i na rysunkach VW na drukowanych stronach 104–105 (V1) lub 106 (V2). Przerwij w razie wątpliwości, silnika CUAA lub konieczności wypięcia przewodu z pokrywy.",
+    "Înainte de deschidere identifică varianta carcasei în catalogul de piese după VIN și în imaginile VW de la paginile tipărite 104–105 (V1) sau 106 (V2). Oprește-te dacă ai dubii, dacă motorul este CUAA sau dacă trebuie desprinsă o conductă de pe capac."
+  ],
+  "Nur V1 (S. 104). Löse die markierten Deckelschrauben. Hebe den Deckel samt Luftführung vorsichtig zur Seite. Ziehe nicht an den Leitungen.": [
+    "V1 only (p. 104). Undo the marked lid screws. Carefully lift the lid to one side with the air ducts attached. Do not pull on the lines.",
+    "V1 uniquement (p. 104). Desserre les vis indiquées. Soulève et écarte délicatement le couvercle avec les conduits d’air. Ne tire pas sur les conduites.",
+    "Tylko V1 (s. 104). Poluzuj zaznaczone śruby pokrywy. Ostrożnie unieś pokrywę wraz z kanałami powietrza i odsuń na bok. Nie ciągnij za przewody.",
+    "Doar V1 (p. 104). Slăbește șuruburile marcate. Ridică ușor capacul împreună cu tubulatura de aer și deplasează-l lateral. Nu trage de conducte."
+  ],
+  "Nur V2 (S. 106). Drehe die markierten Schrauben ganz heraus, lege sie sicher ab und hebe den Deckel an.": [
+    "V2 only (p. 106). Remove the marked screws completely, put them somewhere safe and lift the lid.",
+    "V2 uniquement (p. 106). Retire les vis indiquées, mets-les en lieu sûr et soulève le couvercle.",
+    "Tylko V2 (s. 106). Wykręć zaznaczone śruby, odłóż je w bezpieczne miejsce i unieś pokrywę.",
+    "Doar V2 (p. 106). Scoate complet șuruburile marcate, pune-le într-un loc sigur și ridică capacul."
+  ],
+  "Nimm den Filter heraus. Falls eine Warmluftklappe vorhanden ist, muss sie über +12 °C vollständig geschlossen sein. Bei Fehlstellung stoppen. Lass keinen Schmutz in den Ansaugtrakt fallen.": [
+    "Lift out the filter. If fitted, the warm air flap must be fully closed above +12 °C. Stop if it is out of position. Keep dirt out of the intake.",
+    "Retire le filtre. Si un volet d’air chaud est présent, il doit être complètement fermé au-dessus de +12 °C. Arrête si sa position est incorrecte. Évite toute entrée de saleté dans l’admission.",
+    "Wyjmij filtr. Jeśli jest klapa ciepłego powietrza, powyżej +12 °C musi być całkowicie zamknięta. Przerwij przy nieprawidłowym położeniu. Chroń dolot przed brudem.",
+    "Scoate filtrul. Dacă există o clapetă de aer cald, aceasta trebuie să fie complet închisă peste +12 °C. Oprește-te dacă poziția este incorectă. Nu lăsa murdăria să pătrundă în admisie."
+  ],
+  "Prüfe Gehäuse, Ablaufschlauch, Luftmassenmesser und Ansaugschlauch (S. 108). Sauge losen Schmutz nur aus dem Gehäuse. Bei verstopftem Ablauf, Nässe oder verschmutztem Sensor die Werkstatt hinzuziehen. Sensor nicht berühren.": [
+    "Inspect the housing, drain hose, air mass meter and intake hose (p. 108). Vacuum loose debris from the housing only. Get workshop help for a blocked drain, moisture or a dirty sensor. Do not touch the sensor.",
+    "Vérifie le boîtier, le tuyau de drainage, le débitmètre et le tuyau d’admission (p. 108). Aspire les débris dans le boîtier uniquement. Si le drain est bouché, le capteur sale ou en présence d’humidité, fais appel à un atelier. Ne touche pas le capteur.",
+    "Sprawdź obudowę, wąż odpływowy, przepływomierz i wąż dolotowy (s. 108). Odkurz tylko wnętrze obudowy. W razie zatkania odpływu, wilgoci lub zabrudzenia czujnika skorzystaj z pomocy warsztatu. Nie dotykaj czujnika.",
+    "Verifică carcasa, furtunul de drenaj, debitmetrul și furtunul de admisie (p. 108). Aspiră resturile doar din carcasă. Pentru drenaj blocat, umezeală sau senzor murdar, apelează la atelier. Nu atinge senzorul."
+  ],
+  "Nur bei V1 zuerst das Schneesieb (17) nach S. 105 einsetzen. Bei beiden Versionen den Filter mittig und ohne eingeklemmte Dichtung einsetzen. Deckel ohne Kraft auflegen. Nur die Deckelschrauben mit 1,5 Nm anziehen.": [
+    "V1 only, fit the snow screen (17) first as shown on p. 105. For both versions, centre the filter without trapping its seal. Seat the lid without force. Tighten only the lid screws to 1.5 Nm.",
+    "Sur V1 uniquement, pose d’abord la grille pare-neige (17) selon la p. 105. Pour les deux versions, centre le filtre sans pincer le joint. Pose le couvercle sans forcer. Serre uniquement les vis du couvercle à 1,5 Nm.",
+    "Tylko w V1 najpierw włóż siatkę przeciwśnieżną (17) według s. 105. W obu wersjach wyśrodkuj filtr bez przycięcia uszczelki. Załóż pokrywę bez użycia siły. Dokręć tylko śruby pokrywy momentem 1,5 Nm.",
+    "Doar la V1 montează întâi sita de protecție împotriva zăpezii (17) conform p. 105. La ambele versiuni centrează filtrul fără a prinde garnitura. Așază capacul fără a forța. Strânge doar șuruburile capacului la 1,5 Nm."
   ]
 }

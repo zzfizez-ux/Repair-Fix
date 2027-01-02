@@ -4,9 +4,9 @@
 
 **29 Marken und 306 Modellnamen** stehen zur Auswahl. Für **103 Modelle** gibt es mindestens eine fahrzeugspezifische Zuordnung. Die Tabelle nennt nur die erfassten Ausführungen und Jahre.
 
-**2049 Zuordnungen** ergeben **3375 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
+**2050 Zuordnungen** ergeben **3378 Zeilen** in der Jahresliste. Dieselbe Anleitung kann für mehrere Ausführungen und Baujahre gelten. Die CSV enthält zusätzlich Werkzeug, Material und Quellen. Leere Felder bedeuten, dass die Angabe fehlt.
 
-**771 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
+**772 Zuordnungen zum Teilewechsel** umfassen Lampen, Schlüsselbatterien, Wischerblätter, Filter und Zündkerzen. Gezählt werden ausgewählte Wechselanleitungen einschließlich Wartungsteilen. Reine Ausbauanleitungen und Werkstattverweise bleiben außen vor.
 
 ### Zuordnungen nach Bereich
 
@@ -17,8 +17,8 @@ Jede Kombination aus Marke, Modell, Ausführung und Arbeit zählt einmal. Die Ge
 | Wartung | 680 |
 | Elektrik | 673 |
 | Pflege | 270 |
+| Motor | 149 |
 | Kühlung | 149 |
-| Motor | 148 |
 | Innenraum | 127 |
 | Karosserie | 2 |
 
@@ -38,7 +38,7 @@ Die Jahresbereiche sind Suchfenster im ausgelieferten Katalog. Sie belegen weder
 | Opel | 22 | 407 | 128 | 407 |
 | Porsche | 2 | 91 | 31 | 92 |
 | Smart | 4 | 74 | 39 | 237 |
-| Volkswagen | 22 | 406 | 156 | 755 |
+| Volkswagen | 22 | 407 | 157 | 758 |
 
 ## Gemeinsame Anleitungen
 
@@ -365,7 +365,7 @@ Diese Themen werden zentral gepflegt und zählen in der Jahresliste nicht mehrfa
 | Passat | 2015–2017 | Passat B8 3G2 · 1.6 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
 | Passat | 2015–2017 | Passat B8 3G2 · 2.0 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor |
 | Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.4 TSI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · Zündkerzen wechseln · 1.4 TSI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
-| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.6 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
+| Passat | 2015–2017 | Passat B8 Variant 3G5 · 1.6 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Passat | 2015–2017 | Passat B8 Variant 3G5 · 2.0 TDI | Innenraumfilter wechseln · Motorölstand am Messstab prüfen · Motorraum von oben auf Lecks und Schäden prüfen · Schlüsselbatterie wechseln · Frontwischerblätter wechseln · Motorluftfilter wechseln · TDI · Nächsten Wartungstermin ablesen · 12-V-Steckdose · Sicherung im Plan finden · Kühlmittelstand prüfen · kalter Motor · Heckwischerblatt wechseln |
 | Tiguan | 2018–2019 | Tiguan II AD1 · 2.0 TDI | Innenraumfilter wechseln · Frontwischerblätter wechseln |
 | Touareg | 2008–2009 | Touareg I 7L6 · 3.0 V6 TDI | Innenraumfilter wechseln |

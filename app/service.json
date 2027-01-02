@@ -714,5 +714,12 @@
   "p8Report": "Bei Auffälligkeiten nicht starten oder weiterfahren. Halte Abstand und rufe die Pannenhilfe. Sonst Haube sicher verriegeln. Auch ohne sichtbare Spuren bleibt die vollständige Werkstattprüfung von oben und unten nach VW 4.35 nötig.",
   "p8View14": "1.4 TSI · CZCA / CZDA / CZEA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.",
   "p8View16": "1.6 TDI · CLHC / DCXA / DCZA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.",
-  "p8View20": "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen."
+  "p8View20": "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.",
+  "p8DieselTools": "Originalfilter nach FIN, passender Bit am Fahrzeug geprüft, Drehmomentschraubendreher für 1,5 Nm, ggf. Staubsauger",
+  "p8Box": "Bestimme die Gehäuseversion vor dem Öffnen anhand des Teilekatalogs zur FIN und der VW-Bilder auf Druckseite 104–105 (V1) oder 106 (V2). Bei unklarer Zuordnung, CUAA oder einer am Deckel auszuklipsenden Leitung stoppen.",
+  "p8V1": "Nur V1 (S. 104). Löse die markierten Deckelschrauben. Hebe den Deckel samt Luftführung vorsichtig zur Seite. Ziehe nicht an den Leitungen.",
+  "p8V2": "Nur V2 (S. 106). Drehe die markierten Schrauben ganz heraus, lege sie sicher ab und hebe den Deckel an.",
+  "p8Flap": "Nimm den Filter heraus. Falls eine Warmluftklappe vorhanden ist, muss sie über +12 °C vollständig geschlossen sein. Bei Fehlstellung stoppen. Lass keinen Schmutz in den Ansaugtrakt fallen.",
+  "p8Drain": "Prüfe Gehäuse, Ablaufschlauch, Luftmassenmesser und Ansaugschlauch (S. 108). Sauge losen Schmutz nur aus dem Gehäuse. Bei verstopftem Ablauf, Nässe oder verschmutztem Sensor die Werkstatt hinzuziehen. Sensor nicht berühren.",
+  "p8Screen": "Nur bei V1 zuerst das Schneesieb (17) nach S. 105 einsetzen. Bei beiden Versionen den Filter mittig und ohne eingeklemmte Dichtung einsetzen. Deckel ohne Kraft auflegen. Nur die Deckelschrauben mit 1,5 Nm anziehen."
 }

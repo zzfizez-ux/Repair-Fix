@@ -44,7 +44,7 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Leuchte in der Vordertürverkleidung · Glühlampe wechseln](#arbeit-34) | 1 | 1 | 2 | 1 | 0 |
 | [Lufteinlass unter der Frontscheibe freihalten](#arbeit-35) | 2 | 27 | 76 | 2 | 1 |
 | [Motorluftfilter wechseln](#arbeit-36) | 2 | 5 | 10 | 3 | 0 |
-| [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 14 | 3 | 1 |
+| [Motorluftfilter wechseln · TDI](#arbeit-37) | 2 | 3 | 15 | 4 | 1 |
 | [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 43 | 110 | 12 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
 | [Motorölstand im Bordcomputer prüfen](#arbeit-40) | 1 | 6 | 6 | 1 | 0 |
@@ -2318,7 +2318,7 @@ Werkzeug und Material · Originalfilter nach FIN · Federbandschellenzange VAS 6
 
 ## Motorluftfilter wechseln · TDI
 
-**Gruppe 1 · Marken: 2 · Zuordnungen: 11**
+**Gruppe 1 · Marken: 2 · Zuordnungen: 9**
 
 Werkzeug und Material · Passender Motorluftfilter · Torx T25 · Ratsche · fusselfreies Tuch
 
@@ -2331,8 +2331,6 @@ Werkzeug und Material · Passender Motorluftfilter · Torx T25 · Ratsche · fus
 - Volkswagen Golf · 2014–2016 · Golf VII Variant BA5 · 1.6 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/golf/vii-5g1/air-filter/pdf/DE-anleitung-vw-golf-7-luftfilter-wechseln.pdf#page=2)
 - Volkswagen Golf · 2014–2016 · Golf VII Variant BA5 · 2.0 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/golf/vii-5g1/air-filter/pdf/DE-anleitung-vw-golf-7-luftfilter-wechseln.pdf#page=2)
 - Volkswagen Golf · 2021–2023 · Golf VIII CD1 · 2.0 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/vw/golf-viii-schragheck-cd1/air-filter/pdf/DE-anleitung-vw-golf-viii-schragheck-cd1-luftfilter-wechseln.pdf#page=2)
-- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://club.autodoc.de/manuals/anleitung-vw-passat-limousine-3g2-cb2-luftfilter-wechseln-37770)
-- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://club.autodoc.de/manuals/anleitung-vw-passat-limousine-3g2-cb2-luftfilter-wechseln-37770)
 
 **Gruppe 2 · Marken: 1 · Zuordnungen: 2**
 
@@ -2341,11 +2339,19 @@ Werkzeug und Material · Passender Motorluftfilter · Torx T25 · Ratsche · fus
 - Volkswagen Passat · 2011–2013 · Passat B7 362 · 1.6 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/b7/saloon-362/air-filter/pdf/DE-anleitung-vw-passat-b7-limousine-luftfilter-wechseln.pdf#page=2)
 - Volkswagen Passat · 2011–2013 · Passat B7 362 · 2.0 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/b7/saloon-362/air-filter/pdf/DE-anleitung-vw-passat-b7-limousine-luftfilter-wechseln.pdf#page=2)
 
-**Gruppe 3 · Marken: 1 · Zuordnungen: 1**
+**Gruppe 3 · Marken: 1 · Zuordnungen: 2**
 
-Werkzeug und Material · Passender Motorluftfilter · Torx T27 · Ratsche · fusselfreies Tuch
+Werkzeug und Material · Originalfilter nach FIN, passender Bit am Fahrzeug geprüft, Drehmomentschraubendreher für 1,5 Nm, ggf. Staubsauger
 
-- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://club.autodoc.de/pdf-manuals/club/vw/passat-b8-variant-3g5-cb5/air-filter/pdf/DE-anleitung-vw-passat-b8-variant-3g5-cb5-luftfilter-wechseln.pdf#page=2)
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=108)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=108)
+
+**Gruppe 4 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Originalfilter nach FIN, passender Bit am Fahrzeug geprüft, Drehmomentschraubendreher für 1,5 Nm, ggf. Staubsauger
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=108)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=108)
 
 
 <a name="arbeit-38"></a>
