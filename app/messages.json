@@ -8140,5 +8140,59 @@
     "Soulève la pile avec le levier en plastique dans le sens de la flèche (fig. 34). Enfonce la pile identique en sens inverse. Positionne le couvercle (fig. 33 B) et presse en sens inverse de la flèche jusqu’au clic. Réinsère la clé de secours.",
     "Podważ baterię plastikowym narzędziem zgodnie ze strzałką (rys. 34). Wciśnij identyczną nową baterię w przeciwnym kierunku. Przyłóż pokrywę (rys. 33 B) i dociśnij przeciwnie do strzałki aż do zatrzaśnięcia. Wsuń kluczyk awaryjny.",
     "Ridică bateria cu spatula de plastic în sensul săgeții (fig. 34). Apasă bateria nouă identică în sens invers. Așază capacul ca în fig. 33 B și apasă în sens opus săgeții până se fixează cu un clic. Reintrodu cheia de urgență."
+  ],
+  "Motorraum von oben auf Lecks und Schäden prüfen": [
+    "Check the engine bay from above for leaks and damage",
+    "Repérer les fuites et dommages dans le compartiment moteur par le haut",
+    "Sprawdzenie komory silnika od góry pod kątem wycieków i uszkodzeń",
+    "Verificarea de sus a compartimentului motor pentru scurgeri și deteriorări"
+  ],
+  "Tageslicht, kein Werkzeug. Nur Sichtprüfung von oben ohne Demontage.": [
+    "Daylight, no tools. Visual check from above only, no disassembly.",
+    "Lumière du jour, sans outil. Contrôle visuel par le haut uniquement, sans démontage.",
+    "Światło dzienne, bez narzędzi. Tylko oględziny od góry, bez demontażu.",
+    "Lumină naturală, fără scule. Doar inspecție vizuală de sus, fără demontare."
+  ],
+  "Bei Dampf, Rauch, Kraftstoffgeruch oder austretender Flüssigkeit die Haube geschlossen lassen. Nicht starten. Abstand halten, Zündquellen meiden und Hilfe rufen.": [
+    "If you notice steam, smoke, a fuel smell or leaking fluid, keep the bonnet closed. Do not start the engine. Stay back, avoid ignition sources and call for help.",
+    "En cas de vapeur, de fumée, d’odeur de carburant ou de fuite, laisse le capot fermé. Ne démarre pas. Éloigne-toi, évite toute source d’inflammation et appelle les secours.",
+    "W razie pary, dymu, zapachu paliwa lub wycieku nie otwieraj maski. Nie uruchamiaj silnika. Oddal się, unikaj źródeł zapłonu i wezwij pomoc.",
+    "Dacă observi abur, fum, miros de combustibil sau scurgeri, lasă capota închisă. Nu porni motorul. Păstrează distanța, evită sursele de aprindere și cere ajutor."
+  ],
+  "Der Lüfter kann selbst anlaufen. Greife nicht hinein. Sieh von außen auf Motor, Schläuche, Leitungen und Anschlüsse. Lass alle Deckel und Verbindungen geschlossen.": [
+    "The fan can start automatically. Keep hands out. Look at the engine, hoses, lines and connections from outside. Leave all caps and fittings closed.",
+    "Le ventilateur peut démarrer seul. Garde les mains à l’extérieur. Observe le moteur, les flexibles, les conduites et les raccords sans ouvrir de bouchon ni défaire de raccord.",
+    "Wentylator może ruszyć sam. Nie wkładaj rąk do środka. Obejrzyj z zewnątrz silnik, węże, przewody i złącza. Nie odkręcaj korków ani nie rozłączaj przewodów.",
+    "Ventilatorul poate porni automat. Nu introduce mâinile. Privește din exterior motorul, furtunurile, conductele și racordurile. Nu desface capacele sau racordurile."
+  ],
+  "Prüfe die sichtbaren Bereiche von Kraftstoffsystem, Kühlung, Heizung, Schmierung, Klimaanlage, Ansaugung und Bremsanlage. Achte auf Tropfen, feuchte Spuren, Scheuerstellen, spröde Stellen, Risse und Leitungen außerhalb ihrer Halter.": [
+    "Inspect visible parts of the fuel, cooling, heating, lubrication, air conditioning, intake and brake systems. Look for drops, wet marks, chafing, brittle patches, cracks and lines out of their clips.",
+    "Observe les parties visibles des circuits de carburant, de refroidissement, de chauffage, de lubrification, de climatisation, d’admission et de freinage. Repère les gouttes, traces humides, frottements, zones cassantes, fissures et conduites sorties de leurs supports.",
+    "Obejrzyj widoczne części układów paliwowego, chłodzenia, ogrzewania, smarowania, klimatyzacji, dolotu i hamulców. Szukaj kropli, wilgotnych śladów, przetarć, oznak kruszenia, pęknięć i przewodów poza uchwytami.",
+    "Verifică zonele vizibile ale sistemelor de alimentare cu combustibil, răcire, încălzire, ungere, climatizare, admisie și frânare. Caută picături, urme umede, frecare, zone casante, fisuri și conducte ieșite din suporturi."
+  ],
+  "Bei Auffälligkeiten nicht starten oder weiterfahren. Halte Abstand und rufe die Pannenhilfe. Sonst Haube sicher verriegeln. Auch ohne sichtbare Spuren bleibt die vollständige Werkstattprüfung von oben und unten nach VW 4.35 nötig.": [
+    "If anything looks wrong, do not start or drive. Stay back and call roadside assistance. Otherwise latch the bonnet securely. Even if nothing is visible, a full workshop inspection from above and below under VW 4.35 is still needed.",
+    "En cas d’anomalie, ne démarre pas et ne roule pas. Éloigne-toi et appelle le dépannage. Sinon, verrouille bien le capot. Même si tout semble normal, le contrôle complet en atelier par le haut et le bas selon VW 4.35 reste nécessaire.",
+    "W razie nieprawidłowości nie uruchamiaj silnika i nie jedź. Oddal się i wezwij pomoc drogową. W przeciwnym razie dokładnie zamknij maskę. Nawet przy braku śladów konieczna jest pełna kontrola w warsztacie od góry i od dołu według VW 4.35.",
+    "În caz de probleme, nu porni motorul și nu circula. Păstrează distanța și cheamă asistența rutieră. Altfel, închide bine capota. Chiar dacă nu vezi urme, rămâne necesară verificarea completă în atelier de sus și de jos conform VW 4.35."
+  ],
+  "1.4 TSI · CZCA / CZDA / CZEA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.": [
+    "1.4 TSI · CZCA / CZDA / CZEA · Non-hybrid Passat B8 only. Check the engine code on the vehicle data sticker. Stop if it does not match.",
+    "1.4 TSI · CZCA / CZDA / CZEA · Passat B8 non hybride uniquement. Vérifie le code moteur sur l’étiquette du véhicule. Arrête en cas de différence.",
+    "1.4 TSI · CZCA / CZDA / CZEA · Tylko Passat B8 bez napędu hybrydowego. Sprawdź kod silnika na naklejce z danymi pojazdu. Przerwij w razie niezgodności.",
+    "1.4 TSI · CZCA / CZDA / CZEA · Doar Passat B8 fără propulsie hibridă. Verifică pe eticheta vehiculului codul motorului. Oprește-te dacă diferă."
+  ],
+  "1.6 TDI · CLHC / DCXA / DCZA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.": [
+    "1.6 TDI · CLHC / DCXA / DCZA · Non-hybrid Passat B8 only. Check the engine code on the vehicle data sticker. Stop if it does not match.",
+    "1.6 TDI · CLHC / DCXA / DCZA · Passat B8 non hybride uniquement. Vérifie le code moteur sur l’étiquette du véhicule. Arrête en cas de différence.",
+    "1.6 TDI · CLHC / DCXA / DCZA · Tylko Passat B8 bez napędu hybrydowego. Sprawdź kod silnika na naklejce z danymi pojazdu. Przerwij w razie niezgodności.",
+    "1.6 TDI · CLHC / DCXA / DCZA · Doar Passat B8 fără propulsie hibridă. Verifică pe eticheta vehiculului codul motorului. Oprește-te dacă diferă."
+  ],
+  "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.": [
+    "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Non-hybrid Passat B8 only. Check the engine code on the vehicle data sticker. Stop if it does not match.",
+    "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 non hybride uniquement. Vérifie le code moteur sur l’étiquette du véhicule. Arrête en cas de différence.",
+    "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Tylko Passat B8 bez napędu hybrydowego. Sprawdź kod silnika na naklejce z danymi pojazdu. Przerwij w razie niezgodności.",
+    "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Doar Passat B8 fără propulsie hibridă. Verifică pe eticheta vehiculului codul motorului. Oprește-te dacă diferă."
   ]
 }

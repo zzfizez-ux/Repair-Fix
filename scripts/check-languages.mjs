@@ -329,6 +329,16 @@ for (const brand of core) {
         const b8Dip = rows.filter((g) => g.id === "svc-b8-dip");
         const b8Match = /^Passat B8 (3G2|Variant 3G5) · (1\.4 TSI|1\.6 TDI|2\.0 TDI)$/.exec(profile.label);
         assert.equal(b8Dip.length, b8Match ? 1 : 0);
+        const visual = rows.filter((g) => g.id === "svc-b8-visual");
+        assert.equal(visual.length, b8Match ? 1 : 0);
+        if (b8Match) {
+          const [job] = visual;
+          assert.equal(job.source, b8Dip[0].source.replace("#page=120", "#page=116"));
+          assert(job.steps[0].startsWith(b8Dip[0].steps[0].split(" · ").slice(1, 3).join(" · ")));
+          assert.match(job.tools, /ohne Demontage/);
+          assert.match(job.steps[1], /geschlossen lassen/);
+          assert.match(job.steps.at(-1), /von oben und unten/);
+        }
         const b8Keys = rows.filter((g) => g.id === "svc-b8-key");
         assert.equal(b8Keys.length, b8Match ? 1 : 0);
         if (b8Match) {
@@ -1715,6 +1725,7 @@ assert.deepEqual(counts, {
   "svc-b8-key": 6,
   "svc-b8-tsi-air": 2,
   "svc-b8-plugs": 2,
+  "svc-b8-visual": 6,
   "svc-b8-dip": 6,
   "svc-key": 33,
   "svc-front": 39,

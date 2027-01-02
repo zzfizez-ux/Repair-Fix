@@ -48,28 +48,29 @@ Suche zuerst nach der Arbeit. Eine Gruppe bündelt Einträge mit gleichem deutsc
 | [Motorölstand am Messstab prüfen](#arbeit-38) | 3 | 43 | 110 | 12 | 1 |
 | [Motorölstand im Bordcomputer messen](#arbeit-39) | 1 | 1 | 10 | 1 | 0 |
 | [Motorölstand im Bordcomputer prüfen](#arbeit-40) | 1 | 6 | 6 | 1 | 0 |
-| [Nächsten Servicetermin mit ASSYST PLUS ablesen](#arbeit-41) | 1 | 13 | 16 | 1 | 0 |
-| [Nächsten Wartungstermin ablesen](#arbeit-42) | 7 | 56 | 159 | 28 | 0 |
-| [Nebelschlussleuchte · Glühlampe wechseln](#arbeit-43) | 2 | 2 | 9 | 2 | 0 |
-| [Parksensoren außen reinigen](#arbeit-44) | 2 | 15 | 58 | 2 | 0 |
-| [Rückfahrkamera reinigen](#arbeit-45) | 2 | 21 | 33 | 10 | 0 |
-| [Rückfahrlicht · Glühlampe wechseln](#arbeit-46) | 2 | 2 | 9 | 2 | 0 |
-| [Scheibenwaschflüssigkeit nachfüllen](#arbeit-47) | 6 | 55 | 93 | 20 | 0 |
-| [Scheibenwaschwasser nachfüllen](#arbeit-48) | 1 | 13 | 16 | 1 | 0 |
-| [Schlüsselbatterie wechseln](#arbeit-49) | 7 | 63 | 168 | 32 | 0 |
-| [Schlüsselbatterie wechseln · CR2025](#arbeit-50) | 1 | 6 | 9 | 1 | 0 |
-| [Schlüsselbatterie wechseln · CR2032](#arbeit-51) | 1 | 6 | 6 | 1 | 0 |
-| [Schlüsselbatterie wechseln · elektronischer Schlüssel](#arbeit-52) | 1 | 1 | 4 | 1 | 0 |
-| [Schlüsselbatterie wechseln · Klappschlüssel](#arbeit-53) | 1 | 9 | 13 | 4 | 0 |
-| [Seitenblinker · Glühlampe wechseln](#arbeit-54) | 3 | 13 | 23 | 12 | 0 |
-| [Serviceanzeige · Ölrestlebensdauer ablesen](#arbeit-55) | 1 | 10 | 15 | 6 | 0 |
-| [Sicherung für einen Stromkreis finden](#arbeit-56) | 1 | 2 | 6 | 2 | 0 |
-| [Sicherungsbelegung nachschlagen](#arbeit-57) | 7 | 53 | 145 | 29 | 0 |
-| [Vordere Wischerblätter wechseln](#arbeit-58) | 1 | 4 | 4 | 1 | 0 |
-| [Wartungsmeldung ablesen und verstehen](#arbeit-59) | 1 | 1 | 4 | 4 | 0 |
-| [Wasserkasten unter der Frontscheibe von Laub befreien](#arbeit-60) | 1 | 13 | 23 | 1 | 0 |
-| [Wischerblatt hinten wechseln](#arbeit-61) | 1 | 4 | 6 | 4 | 0 |
-| [Zündkerzen wechseln · 1.4 TSI](#arbeit-62) | 1 | 1 | 2 | 1 | 0 |
+| [Motorraum von oben auf Lecks und Schäden prüfen](#arbeit-41) | 1 | 1 | 6 | 3 | 0 |
+| [Nächsten Servicetermin mit ASSYST PLUS ablesen](#arbeit-42) | 1 | 13 | 16 | 1 | 0 |
+| [Nächsten Wartungstermin ablesen](#arbeit-43) | 7 | 56 | 159 | 28 | 0 |
+| [Nebelschlussleuchte · Glühlampe wechseln](#arbeit-44) | 2 | 2 | 9 | 2 | 0 |
+| [Parksensoren außen reinigen](#arbeit-45) | 2 | 15 | 58 | 2 | 0 |
+| [Rückfahrkamera reinigen](#arbeit-46) | 2 | 21 | 33 | 10 | 0 |
+| [Rückfahrlicht · Glühlampe wechseln](#arbeit-47) | 2 | 2 | 9 | 2 | 0 |
+| [Scheibenwaschflüssigkeit nachfüllen](#arbeit-48) | 6 | 55 | 93 | 20 | 0 |
+| [Scheibenwaschwasser nachfüllen](#arbeit-49) | 1 | 13 | 16 | 1 | 0 |
+| [Schlüsselbatterie wechseln](#arbeit-50) | 7 | 63 | 168 | 32 | 0 |
+| [Schlüsselbatterie wechseln · CR2025](#arbeit-51) | 1 | 6 | 9 | 1 | 0 |
+| [Schlüsselbatterie wechseln · CR2032](#arbeit-52) | 1 | 6 | 6 | 1 | 0 |
+| [Schlüsselbatterie wechseln · elektronischer Schlüssel](#arbeit-53) | 1 | 1 | 4 | 1 | 0 |
+| [Schlüsselbatterie wechseln · Klappschlüssel](#arbeit-54) | 1 | 9 | 13 | 4 | 0 |
+| [Seitenblinker · Glühlampe wechseln](#arbeit-55) | 3 | 13 | 23 | 12 | 0 |
+| [Serviceanzeige · Ölrestlebensdauer ablesen](#arbeit-56) | 1 | 10 | 15 | 6 | 0 |
+| [Sicherung für einen Stromkreis finden](#arbeit-57) | 1 | 2 | 6 | 2 | 0 |
+| [Sicherungsbelegung nachschlagen](#arbeit-58) | 7 | 53 | 145 | 29 | 0 |
+| [Vordere Wischerblätter wechseln](#arbeit-59) | 1 | 4 | 4 | 1 | 0 |
+| [Wartungsmeldung ablesen und verstehen](#arbeit-60) | 1 | 1 | 4 | 4 | 0 |
+| [Wasserkasten unter der Frontscheibe von Laub befreien](#arbeit-61) | 1 | 13 | 23 | 1 | 0 |
+| [Wischerblatt hinten wechseln](#arbeit-62) | 1 | 4 | 6 | 4 | 0 |
+| [Zündkerzen wechseln · 1.4 TSI](#arbeit-63) | 1 | 1 | 2 | 1 | 0 |
 
 <a name="arbeit-1"></a>
 
@@ -2560,6 +2561,32 @@ Werkzeug und Material · Fahrerdisplay mit Menü Motorölstand · kein Werkzeug
 
 <a name="arbeit-41"></a>
 
+## Motorraum von oben auf Lecks und Schäden prüfen
+
+**Gruppe 1 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Tageslicht, kein Werkzeug. Nur Sichtprüfung von oben ohne Demontage.
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.4 TSI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+
+**Gruppe 2 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Tageslicht, kein Werkzeug. Nur Sichtprüfung von oben ohne Demontage.
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 1.6 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+
+**Gruppe 3 · Marken: 1 · Zuordnungen: 2**
+
+Werkzeug und Material · Tageslicht, kein Werkzeug. Nur Sichtprüfung von oben ohne Demontage.
+
+- Volkswagen Passat · 2015–2017 · Passat B8 3G2 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+- Volkswagen Passat · 2015–2017 · Passat B8 Variant 3G5 · 2.0 TDI · [Quelle](https://www.docdroid.net/file/download/gJOmfyL/vw-passat-b8-maintenance-eng-pdf.pdf#page=116)
+
+
+<a name="arbeit-42"></a>
+
 ## Nächsten Servicetermin mit ASSYST PLUS ablesen
 
 **Gruppe 1 · Marken: 1 · Zuordnungen: 16**
@@ -2584,7 +2611,7 @@ Werkzeug und Material · Bordcomputer · kein Werkzeug
 - Mercedes-Benz SLC · 2016 · R172 Roadster · 09/2016 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-slk-roadster-2016-september-r172-owners-manual-1.pdf#page=249)
 
 
-<a name="arbeit-42"></a>
+<a name="arbeit-43"></a>
 
 ## Nächsten Wartungstermin ablesen
 
@@ -2888,7 +2915,7 @@ Werkzeug und Material · Fahrzeugdisplay · kein Werkzeug
 - Volkswagen Golf · 2021–2023 · Golf VIII CD1 · 2.0 TDI · [Quelle](https://www.youtube.com/watch?v=p8ISndGZ8JI)
 
 
-<a name="arbeit-43"></a>
+<a name="arbeit-44"></a>
 
 ## Nebelschlussleuchte · Glühlampe wechseln
 
@@ -2912,7 +2939,7 @@ Werkzeug und Material · H21W · 21 W · passender Schraubendreher · sauberes T
 - BMW 3er · 2005–2006 · E90 · 320d 2.0 120 kW · [Quelle](https://www.e90post.com/goodiesforyou/manual-german.pdf#page=191)
 
 
-<a name="arbeit-44"></a>
+<a name="arbeit-45"></a>
 
 ## Parksensoren außen reinigen
 
@@ -2985,7 +3012,7 @@ Werkzeug und Material · Sauberes weiches Tuch · lösemittelfreier Reiniger fü
 - Volkswagen Virtus · 2024 · Virtus · Brasil · MY2024 · 24B.5B1.VIR.66 · [Quelle](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-virtus/my24/Virtus_BR_24B.5B1.VIR_66_LOW.pdf#page=279)
 
 
-<a name="arbeit-45"></a>
+<a name="arbeit-46"></a>
 
 ## Rückfahrkamera reinigen
 
@@ -3073,7 +3100,7 @@ Werkzeug und Material · Klares Wasser · sauberes, weiches Tuch
 - Opel Vivaro · 2019 · Vivaro B · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Vivaro_B/2014_2019/2019/manual_user/ID-OVIBOLSE1808-de_17_online.pdf#page=171)
 
 
-<a name="arbeit-46"></a>
+<a name="arbeit-47"></a>
 
 ## Rückfahrlicht · Glühlampe wechseln
 
@@ -3097,7 +3124,7 @@ Werkzeug und Material · P21W · 21 W · passender Schraubendreher · sauberes T
 - BMW 3er · 2005–2006 · E90 · 320d 2.0 120 kW · [Quelle](https://www.e90post.com/goodiesforyou/manual-german.pdf#page=191)
 
 
-<a name="arbeit-47"></a>
+<a name="arbeit-48"></a>
 
 ## Scheibenwaschflüssigkeit nachfüllen
 
@@ -3295,7 +3322,7 @@ Werkzeug und Material · Kunststoffverträgliche Scheibenwaschflüssigkeit mit s
 - Smart #5 · 2026 · #5 · HY11 · 202601 · QAPSSP5220676 · [Quelle](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=272)
 
 
-<a name="arbeit-48"></a>
+<a name="arbeit-49"></a>
 
 ## Scheibenwaschwasser nachfüllen
 
@@ -3321,7 +3348,7 @@ Werkzeug und Material · Freigegebene, zur Jahreszeit passende Fertigmischung ·
 - Mercedes-Benz SLC · 2016 · R172 Roadster · 09/2016 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-slk-roadster-2016-september-r172-owners-manual-1.pdf#page=248)
 
 
-<a name="arbeit-49"></a>
+<a name="arbeit-50"></a>
 
 ## Schlüsselbatterie wechseln
 
@@ -3654,7 +3681,7 @@ Werkzeug und Material · Typgleiche Knopfzelle · Notschlüssel
 - Volkswagen Golf · 2021–2023 · Golf VIII CD1 · 2.0 TDI · [Quelle](https://rundumauto.com/ratgeber/schluessel-batterie-wechseln-volkswagen/)
 
 
-<a name="arbeit-50"></a>
+<a name="arbeit-51"></a>
 
 ## Schlüsselbatterie wechseln · CR2025
 
@@ -3673,7 +3700,7 @@ Werkzeug und Material · CR2025 · 3 V · Notschlüssel · fusselfreies Tuch
 - Mercedes-Benz SLC · 2016 · R172 Roadster · 09/2016 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-slk-roadster-2016-september-r172-owners-manual-1.pdf#page=70)
 
 
-<a name="arbeit-51"></a>
+<a name="arbeit-52"></a>
 
 ## Schlüsselbatterie wechseln · CR2032
 
@@ -3689,7 +3716,7 @@ Werkzeug und Material · CR2032 · 3 V · Schlüssel mit herausziehbarem Batteri
 - Mercedes-Benz GLC · 2020 · X253 SUV · 10/2020 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-glc-suv-2020-october-x253-mbux-owners-manual-1.pdf#page=78)
 
 
-<a name="arbeit-52"></a>
+<a name="arbeit-53"></a>
 
 ## Schlüsselbatterie wechseln · elektronischer Schlüssel
 
@@ -3703,7 +3730,7 @@ Werkzeug und Material · CR2032 · herausnehmbares Schlüsselblatt
 - Opel Astra · 2019 · Astra K · 2019.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Astra_K/2016_2021/2019_5/manual_user/ID-OASKOLSE1901-de_20_online.pdf#page=25)
 
 
-<a name="arbeit-53"></a>
+<a name="arbeit-54"></a>
 
 ## Schlüsselbatterie wechseln · Klappschlüssel
 
@@ -3741,7 +3768,7 @@ Werkzeug und Material · CR2032
 - Opel Corsa · 2017 · Corsa E · 2017.5 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Corsa_E/2017_2022/2017_5/manual_user/ID-OCREOLSE1701-de_23_online.pdf#page=24)
 
 
-<a name="arbeit-54"></a>
+<a name="arbeit-55"></a>
 
 ## Seitenblinker · Glühlampe wechseln
 
@@ -3829,7 +3856,7 @@ Werkzeug und Material · WY5W · geeignetes Lösewerkzeug · Schutzbrille · Han
 - Smart fortwo · 2013–2015 · 451 · Cabrio · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=178)
 
 
-<a name="arbeit-55"></a>
+<a name="arbeit-56"></a>
 
 ## Serviceanzeige · Ölrestlebensdauer ablesen
 
@@ -3879,7 +3906,7 @@ Werkzeug und Material · Fahrzeugdisplay · kein Werkzeug
 - Opel Insignia · 2020 · Insignia B · 2020 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Insignia_B/2017_2022/2020/manual_user/ID-OINBOLSE1908-de_18_online.pdf#page=112)
 
 
-<a name="arbeit-56"></a>
+<a name="arbeit-57"></a>
 
 ## Sicherung für einen Stromkreis finden
 
@@ -3900,7 +3927,7 @@ Werkzeug und Material · Betriebsanleitung · Taschenlampe
 - Opel Corsa · 2019 · Corsa E · 2019 · [Quelle](https://public-servicebox.opel.com/OVddb/OV/de_DE/Corsa_E/2017_2022/2019/manual_user/ID-OCREOLSE1808-de_28_online.pdf#page=181)
 
 
-<a name="arbeit-57"></a>
+<a name="arbeit-58"></a>
 
 ## Sicherungsbelegung nachschlagen
 
@@ -4195,7 +4222,7 @@ Werkzeug und Material · Betriebsanleitung · Taschenlampe
 - Smart #5 · 2026 · #5 · HY11 · 202601 · QAPSSP5220676 · [Quelle](https://cdn.manual.smart.com/smart_HY11_1_de.pdf#page=294)
 
 
-<a name="arbeit-58"></a>
+<a name="arbeit-59"></a>
 
 ## Vordere Wischerblätter wechseln
 
@@ -4209,7 +4236,7 @@ Werkzeug und Material · Passende Frontwischer mit Schiebeverschluss · kein Spe
 - Mercedes-Benz GLC · 2020 · X253 SUV · 10/2020 · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-do/pdf/mercedes-glc-suv-2020-october-x253-mbux-owners-manual-1.pdf#page=142)
 
 
-<a name="arbeit-59"></a>
+<a name="arbeit-60"></a>
 
 ## Wartungsmeldung ablesen und verstehen
 
@@ -4238,7 +4265,7 @@ Werkzeug und Material · Fahrzeugdisplay · kein Werkzeug
 - Smart fortwo · 2013–2015 · 451 · Cabrio · Elektro · US · [Quelle](https://www.mbusa.com/content/dam/mb-nafta/us/smart/manuals/2013/ev_owners_manual.pdf#page=91)
 
 
-<a name="arbeit-60"></a>
+<a name="arbeit-61"></a>
 
 ## Wasserkasten unter der Frontscheibe von Laub befreien
 
@@ -4271,7 +4298,7 @@ Werkzeug und Material · Von Hand · optional Staubsauger für trockenes Laub
 - Volkswagen Voyage · 2023 · Voyage · Brasil · MY2023 · 23A.5B1.VOY.66 · [Quelle](https://www.vw.com.br/idhub/content/dam/onehub_pkw/importers/br/literatura-de-bordo/manual-voyage/23A.5B1.VOY_66_Manual%20de%20instru%C3%A7%C3%B5es_Voyage.pdf#page=255)
 
 
-<a name="arbeit-61"></a>
+<a name="arbeit-62"></a>
 
 ## Wischerblatt hinten wechseln
 
@@ -4302,7 +4329,7 @@ Werkzeug und Material · Kein Spezialwerkzeug · passendes Heckwischerblatt mit 
 - Mercedes-Benz E-Klasse · 2016 · S213 T-Modell · 09/2016 · Heckwischer mit zwei Clips · [Quelle](https://static.oneweb.mercedes-benz.com/css-oom-assets/en-lk/pdf/mercedes-e-class-estate-2016-september-s213-audio20-owners-manual-1.pdf#page=141)
 
 
-<a name="arbeit-62"></a>
+<a name="arbeit-63"></a>
 
 ## Zündkerzen wechseln · 1.4 TSI
 

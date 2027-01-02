@@ -471,6 +471,24 @@ function extras(label: string): Guide[] {
         ["2.0 TDI", t.p8Dip20],
       ]).get(engine);
       if (dipScope) rows.push(passatOil(label, passatMaintenance, dipScope));
+      // VW §4.35, printed p.112. Only the visible upper area, no cover removal.
+      const visualScope = new Map([
+        ["1.4 TSI", t.p8View14],
+        ["1.6 TDI", t.p8View16],
+        ["2.0 TDI", t.p8View20],
+      ]).get(engine);
+      if (visualScope)
+        rows.push(
+          guide(
+            label,
+            book(passatMaintenance, 116),
+            "b8-visual",
+            t.p8Visual,
+            t.p8Light,
+            [visualScope, t.p8Danger, t.opWashPark, t.p8Look, t.p8Trace, t.p8Report],
+            "Motor",
+          ),
+        );
       if (["1.4 TSI", "1.6 TDI", "2.0 TDI"].includes(engine))
         rows.push(
           guide(

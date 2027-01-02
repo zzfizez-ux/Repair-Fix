@@ -705,5 +705,14 @@
   "p8KeyScope": "Vergleiche die Abbildungen 33 und 34 der Quelle mit deinem Bordbuch und Schlüssel. Nur bei herausnehmbarem Notschlüssel, äußerer Führung und Schiebedeckel fortfahren. VW empfiehlt den Wechsel im Fachbetrieb.",
   "p8KeyOpen": "Entriegle den Notschlüssel und ziehe ihn heraus. Führe die 3-mm-Klinge entlang der äußeren Führung etwa 12 mm in Pfeilrichtung ein (Abb. 33 A). Drehe vorsichtig im Uhrzeigersinn, bis der Deckel aufspringt.",
   "p8KeySlide": "Schiebe den Deckel in Pfeilrichtung ab (Abb. 33 B). Lass die Zelle zunächst im Fach.",
-  "p8KeyClose": "Hebe die Zelle mit dem Kunststoffheber in Pfeilrichtung heraus (Abb. 34). Drücke die passende neue Zelle entgegen dem Pfeil ein. Setze den Deckel wie in Abb. 33 B an und drücke ihn entgegen dem Pfeil fest, bis er einrastet. Stecke den Notschlüssel wieder ein."
+  "p8KeyClose": "Hebe die Zelle mit dem Kunststoffheber in Pfeilrichtung heraus (Abb. 34). Drücke die passende neue Zelle entgegen dem Pfeil ein. Setze den Deckel wie in Abb. 33 B an und drücke ihn entgegen dem Pfeil fest, bis er einrastet. Stecke den Notschlüssel wieder ein.",
+  "p8Visual": "Motorraum von oben auf Lecks und Schäden prüfen",
+  "p8Light": "Tageslicht, kein Werkzeug. Nur Sichtprüfung von oben ohne Demontage.",
+  "p8Danger": "Bei Dampf, Rauch, Kraftstoffgeruch oder austretender Flüssigkeit die Haube geschlossen lassen. Nicht starten. Abstand halten, Zündquellen meiden und Hilfe rufen.",
+  "p8Look": "Der Lüfter kann selbst anlaufen. Greife nicht hinein. Sieh von außen auf Motor, Schläuche, Leitungen und Anschlüsse. Lass alle Deckel und Verbindungen geschlossen.",
+  "p8Trace": "Prüfe die sichtbaren Bereiche von Kraftstoffsystem, Kühlung, Heizung, Schmierung, Klimaanlage, Ansaugung und Bremsanlage. Achte auf Tropfen, feuchte Spuren, Scheuerstellen, spröde Stellen, Risse und Leitungen außerhalb ihrer Halter.",
+  "p8Report": "Bei Auffälligkeiten nicht starten oder weiterfahren. Halte Abstand und rufe die Pannenhilfe. Sonst Haube sicher verriegeln. Auch ohne sichtbare Spuren bleibt die vollständige Werkstattprüfung von oben und unten nach VW 4.35 nötig.",
+  "p8View14": "1.4 TSI · CZCA / CZDA / CZEA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.",
+  "p8View16": "1.6 TDI · CLHC / DCXA / DCZA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen.",
+  "p8View20": "2.0 TDI · CRLB / DDAA / DFCA / DFGA · Passat B8 ohne Hybridantrieb. Gleiche den Motorcode mit dem Fahrzeugdatenträger ab. Bei Abweichung stoppen."
 }
